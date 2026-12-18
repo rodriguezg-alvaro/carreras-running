@@ -1,0 +1,266 @@
+# carreras-running — Especificación del MVP
+
+> Documento de referencia del proyecto. Recoge las decisiones tomadas antes de empezar a programar.
+> Última actualización: 19/12/2026.
+
+## 1. Objetivo
+
+Reunir de forma automática, cada semana, **todas las carreras de running de entre 5 km y maratón (42,195 km)**, tanto de asfalto como de trail, en una región concreta. La información se obtiene de muchas fuentes, se limpia, se deduplica y se publica en:
+
+- un **Excel** descargable,
+- una **web** con filtros (GitHub Pages),
+- un **email semanal** para el propietario con las carreras nuevas.
+
+El MVP empieza por la **Comunidad de Madrid**. El diseño tiene que permitir añadir otras regiones de España y del extranjero **sin escribir código nuevo**, salvo cuando haga falta una fuente local.
+
+## 2. Alcance del MVP
+
+| Decisión | Valor |
+|---|---|
+| Región | Comunidad de Madrid (sus 179 municipios) |
+| Distancias | Se incluye la carrera si **al menos una** de sus distancias está entre 4,5 y 42,5 km. Se muestran todas sus distancias. |
+| Tipo | Asfalto y trail/montaña, clasificadas en el campo `tipo` |
+| Horizonte | Todo lo publicado: cualquier carrera futura que aparezca en alguna fuente |
+| Datos por carrera | Fecha, municipio, distancias, enlace de inscripción, precio, estado de inscripción y desnivel (trail) |
+| Salidas | CSV maestro, Excel, web con filtros y email semanal al propietario |
+| Novedades | Las carreras nuevas aparecen marcadas como "nueva" en la web y el Excel, y llegan en un email semanal al propietario |
+| Frecuencia | Semanal y automática (GitHub Actions), con opción de lanzarla a mano |
+| MVP terminado cuando | **(1)** Madrid tiene cobertura completa y fiable **y (2)** el proceso funciona solo cada semana sin intervención |
+
+**Fuera del MVP:** newsletter pública, mapa, anuncios, dominio propio y otras regiones (aunque la arquitectura ya las contempla).
+
+## 3. Arquitectura
+
+**Principio:** el código va por fuente y las regiones son configuración.
+
+- Un **adaptador** sabe leer una fuente concreta (Finishers, Sportmaniacs, etc.). Se escribe una sola vez.
+- Una **región** se define en `config/regions.yaml`. Indica qué fuentes usar y con qué parámetros (slug, provincia, código de país…).
+- Añadir una región nueva consiste en añadir un bloque de configuración. Solo las fuentes locales, como el PDF del Ayuntamiento de Madrid, están ligadas a una región concreta.
+
+```
+config/regions.yaml ──► para cada región:
+   para cada fuente configurada:
+      fetch (con caché, respetando robots.txt)
+      → parse            → RawRace[]           (datos tal cual vienen de la fuente)
+      → normalize        → Race[]              (fechas ISO, km, moneda ISO, tipo)
+      → geo-validate     (¿el municipio pertenece de verdad a la región?)
+      → filter           (distancia 4,5–42,5 km; fecha futura)
+   merge + dedupe de todas las fuentes
+   → actualizar data/races.csv  (dato maestro)
+   → exportar data/races.xlsx y site/data/races.json
+   → generar el resumen semanal y enviar el email
+```
+
+### Interfaz de un adaptador
+
+```python
+class SourceAdapter(Protocol):
+    id: str                       # "finishers", "sportmaniacs"...
+    kind: Literal["oficial", "inscripcion", "agregador", "editorial"]
+    supported_countries: set[str] # {"ES", "PT", "FR", ...} o {"*"}
+
+    def fetch(self, query: RegionQuery) -> Iterable[RawRace]: ...
+```
+
+`RegionQuery` lleva `region_id`, `country` (ISO-3166) y los parámetros propios de cada fuente sacados del YAML. Los adaptadores **no saben nada de Madrid**: todo lo que depende de la región llega por parámetro.
+
+### Preparado para la expansión internacional
+
+- Fechas en ISO 8601, distancias siempre en km (convirtiendo millas cuando haga falta) y precios con su moneda ISO 4217.
+- Las fuentes declaran en `supported_countries` los países que cubren.
+- La validación geográfica es configurable por región: lista de municipios (MVP) o geocodificación más adelante.
+- Tanto el texto de los nombres como su normalización deben funcionar con acentos y en cualquier idioma.
+
+Ejemplo de `config/regions.yaml`:
+
+```yaml
+comunidad-de-madrid:
+  country: ES
+  name: Comunidad de Madrid
+  municipalities_file: config/municipios/es-madrid.csv   # INE, 179 municipios
+  sources:
+    finishers:    { slug: "europa/espana/comunidad-autonoma-de-madrid" }
+    sportmaniacs: { province: "Madrid" }
+    ahotu:        { slug: "madrid-esp" }
+    gotrail:      { slug: "espana/comunidad-de-madrid" }
+    ayto_madrid_pdf: {}          # fuente local de la capital
+    # rockthesport, deporticket, eventsthinker... cuando se verifiquen
+```
+
+## 4. Fuentes
+
+Prioridad para el MVP. **Antes de programar cada adaptador hay que verificar:** que el listado es accesible, si se puede filtrar por región, si los datos están en el HTML o llegan por JS/API, qué dice el robots.txt y qué dicen los términos de uso.
+
+| # | Fuente | Tipo | Cobertura | Notas | Prioridad |
+|---|---|---|---|---|---|
+| 1 | Sportmaniacs (`sportmaniacs.com/es/races`) | Inscripción | España y otros | Listado de próximas carreras con filtro por provincia y paginado. Tiene carreras muy locales. | Alta |
+| 2 | Finishers (`finishers.com`) | Agregador | Internacional (Europa sobre todo) | 38 carreras en la Comunidad de Madrid, con pueblos y trail. **Asigna mal algunas carreras** (Maratón de Almagro, de Ciudad Real, aparece en Madrid), así que la validación geográfica es imprescindible. | Alta |
+| 3 | Ayuntamiento de Madrid (PDF anual de carreras urbanas) | Oficial | Solo la capital | Trae distancias y distrito. Usar el **PDF**, no el JSON de datos abiertos (casi vacío y sin distancias). Leer con pdfplumber. | Alta |
+| 4 | GoTrail.run / running.life | Agregador de trail | Internacional | ~31 trails en la región de Madrid y mínimo 5 km. running.life devolvió error con acceso automático: comprobar si bloquea bots. | Alta (trail) |
+| 5 | Ahotu (`ahotu.com`) | Agregador | Internacional (decenas de miles de eventos) | Datos en el HTML. Clave para la expansión. | Media-alta |
+| 6 | RockTheSport | Inscripción | España y Portugal | Gestiona grandes carreras (Maratón de Madrid). No se encontró aún su calendario público: investigar. | Alta si es accesible |
+| 7 | Deporticket | Inscripción | España | Por verificar | Alta si es accesible |
+| 8 | Eventsthinker | Inscripción/cronometraje | Madrid | Aparece en muchas carreras del PDF del Ayuntamiento. Por verificar. | Media-alta |
+| 9 | Otras plataformas de inscripción y cronometraje (p. ej. Toprun, MyChip, Cronochip, RunRunSports) | Inscripción | España | Hacer un inventario: ver qué plataformas aparecen en las URLs de inscripción de las carreras ya obtenidas y priorizarlas según cuántas carreras cubren. | Media |
+| 10 | Correrjuntos | Editorial | España y Latinoamérica | Grandes carreras con estado oficial/provisional. Útil para **confirmar fechas**. | Media-baja |
+| 11 | Fed. Madrileña de Montañismo (vía carrerasdemontana.com) | Oficial/blog | Madrid trail | Pocas pruebas (~8/año) y texto libre. | Baja |
+| 12 | RFEA, calendario nacional (PDF) | Oficial | España | Solo carreras homologadas. Sirve para validar. | Baja |
+| — | Fed. de Atletismo de Madrid | Oficial | Madrid | No se encontró un calendario de ruta en su web. Descartada por ahora. | — |
+
+**Truco para descubrir fuentes:** cada carrera tiene una `url_inscripcion`. Contar los dominios que aparecen en esas URLs dice qué plataformas de inscripción conviene integrar a continuación.
+
+## 5. Modelo de datos (`data/races.csv`)
+
+Una fila por **carrera** (evento). Las distancias van como lista dentro de la misma fila.
+
+| Campo | Tipo | Ejemplo / notas |
+|---|---|---|
+| `race_id` | str | Estable: slug del nombre normalizado + año + municipio |
+| `nombre` | str | "Medio Maratón de Carabanchel" |
+| `fecha_inicio` | date | 2027-05-16 |
+| `fecha_fin` | date? | Para eventos de varios días |
+| `hora_salida` | str? | "09:00" |
+| `municipio` | str | "Madrid" |
+| `distrito_zona` | str? | "Carabanchel" |
+| `provincia` | str | "Madrid" |
+| `region_id` | str | "comunidad-de-madrid" |
+| `pais` | str | "ES" |
+| `lat`, `lon` | float? | Para el mapa futuro |
+| `tipo` | enum | `asfalto` · `trail` · `mixto` · `desconocido` |
+| `distancias_km` | list[float] | `5;10;21.0975` |
+| `categorias` | list[str] | `5K;10K;Media` (ver §6) |
+| `desnivel_positivo_m` | str? | Por distancia en trail: `25:1200;10:400` |
+| `precio_min`, `precio_max` | float? | |
+| `moneda` | str | "EUR" |
+| `inscripcion_estado` | enum | `abierta` · `proximamente` · `cerrada` · `agotada` · `desconocido` |
+| `url_oficial` | url? | |
+| `url_inscripcion` | url? | |
+| `fecha_confirmada` | bool | Falso si la fuente la marca como provisional |
+| `fuentes` | list[str] | `finishers;sportmaniacs` |
+| `urls_fuente` | list[url] | |
+| `primera_vez_visto` | date | Para detectar novedades |
+| `ultima_vez_visto` | date | Para comprobar que la carrera sigue publicada |
+| `estado` | enum | `activa` · `no_verificada` · `cancelada` · `celebrada` |
+| `es_nueva` | bool | Derivado: `primera_vez_visto` en los últimos 7 días |
+| `notas` | str? | |
+
+Además, en `data/raw/<fuente>/<fecha>.json` se guarda lo que devolvió cada fuente, para poder auditar y depurar.
+
+## 6. Reglas de negocio
+
+**Categorías de distancia** (para filtrar en la web):
+
+| Categoría | Rango (km) |
+|---|---|
+| 5K | 4,5 – 6 |
+| 6–9K | 6 – 9,5 |
+| 10K | 9,5 – 10,5 |
+| 11–20K | 10,5 – 20,5 (15K, 16K…) |
+| Media | 20,5 – 21,5 |
+| 22–41K | 21,5 – 41,5 |
+| Maratón | 41,5 – 42,5 |
+
+Las distancias fuera de 4,5–42,5 km (infantiles, ultras) se guardan, pero no cuentan para incluir la carrera.
+
+**Tipo:** se clasifica como `trail` si la fuente lo dice o si aparecen palabras como trail, montaña, cross de montaña, CxM o skyrace. Si no, `asfalto`. Si hay dudas, `desconocido`, y se revisa en la ficha.
+
+**Distancia que falta:** si el listado no trae la distancia, se abre la ficha de la carrera (o su web oficial) para obtenerla.
+
+**Validación geográfica:** el municipio tiene que estar en la lista de municipios de la región (INE). Si no está, la carrera se descarta y se anota en el log. Así se evita el caso de Almagro.
+
+**Deduplicación y fusión:**
+- Son candidatas a duplicado las carreras con fecha a ±1 día y el mismo municipio.
+- Se comparan los nombres normalizados (minúsculas, sin tildes, sin números de edición romanos u ordinales, sin años ni patrocinadores frecuentes) con `rapidfuzz` (`token_set_ratio ≥ 85`).
+- Al fusionar, cada campo se toma de la fuente de mayor prioridad: oficial > inscripción > agregador > editorial. Las distancias se unen. Las fuentes se acumulan.
+
+**Comprobación de vigencia:**
+- Cada ejecución actualiza `ultima_vez_visto` de las carreras encontradas.
+- Una carrera futura que lleva 3 ejecuciones sin aparecer en ninguna fuente pasa a `no_verificada`. **No se borra nunca.**
+- Una carrera con fecha pasada pasa a `celebrada` y deja de mostrarse en la web, pero se mantiene en el histórico.
+
+## 7. Buenas prácticas de scraping
+
+- Comprobar el robots.txt antes de cada fuente y respetarlo. Si los términos de uso prohíben el scraping, la fuente no se usa.
+- User-Agent identificable, con una URL o email de contacto.
+- Como máximo ~1 petición por segundo y por dominio. Caché HTTP (`requests-cache`). Reintentos con espera creciente.
+- Usar Playwright solo si los datos se cargan con JS y no hay una API pública. Antes, mirar si existe JSON en la página (`__NEXT_DATA__`, JSON-LD `schema.org/Event`).
+- Si una fuente falla, el resto del proceso sigue y el error queda en el resumen.
+
+## 8. Stack técnico
+
+- Python 3.12
+- `httpx` o `requests` + `requests-cache`; `selectolax` o `beautifulsoup4`; `pdfplumber`
+- `pydantic` para el modelo de datos; `rapidfuzz` para la deduplicación
+- `pandas` + `openpyxl` para el CSV y el Excel
+- `pytest`, con **fixtures HTML guardadas** de cada fuente (los tests no dependen de la red)
+- Web: HTML + JS sin frameworks que lee `races.json`, publicada en GitHub Pages
+- Email: SMTP (por ejemplo, Gmail con contraseña de aplicación) o Resend. Credenciales en **GitHub Secrets**.
+
+## 9. Estructura del repositorio
+
+```
+carreras-running/
+├── CLAUDE.md
+├── README.md
+├── docs/SPEC.md
+├── config/
+│   ├── regions.yaml
+│   └── municipios/es-madrid.csv
+├── src/carreras/
+│   ├── models.py          # Race, RawRace, RegionQuery
+│   ├── sources/           # un fichero por adaptador
+│   ├── normalize.py
+│   ├── geo.py
+│   ├── dedupe.py
+│   ├── store.py           # lectura y escritura de CSV, exportación a XLSX y JSON
+│   ├── notify.py          # email semanal
+│   └── pipeline.py        # punto de entrada: python -m carreras.pipeline --region comunidad-de-madrid
+├── tests/
+│   ├── fixtures/<fuente>/*.html
+│   └── test_*.py
+├── data/
+│   ├── races.csv
+│   ├── races.xlsx
+│   └── raw/
+├── site/
+│   ├── index.html
+│   └── data/races.json
+└── .github/workflows/weekly.yml
+```
+
+## 10. Automatización (GitHub Actions)
+
+`weekly.yml`:
+- Se lanza cada **lunes a las 06:00 hora de Madrid** (cron en UTC: `0 5 * * 1` en invierno) y también a mano (`workflow_dispatch`).
+- Pasos: instalar → ejecutar el pipeline → hacer commit de `data/` y `site/data/` si hay cambios → publicar en GitHub Pages → enviar el email.
+- El resumen de cada fuente (carreras encontradas, errores) se escribe en el *job summary* de Actions.
+
+## 11. Web (GitHub Pages)
+
+- Una sola página con una tabla de carreras futuras ordenadas por fecha.
+- Filtros por fechas, categoría de distancia, tipo (asfalto/trail), municipio, inscripción abierta y "solo nuevas".
+- Etiqueta visible **NUEVA** y botón para descargar el Excel.
+- Pensada para móvil.
+
+## 12. Email semanal (solo para el propietario)
+
+- Asunto: "🏃 X carreras nuevas en Comunidad de Madrid · semana DD/MM".
+- Contenido: carreras nuevas (nombre, fecha, municipio, distancias, precio, enlace), cambios relevantes (fecha cambiada, inscripción abierta, no verificada) y estado de cada fuente.
+- Destinatario en un secret (`NOTIFY_EMAIL`).
+
+## 13. Orden de construcción
+
+1. Esqueleto del repositorio, modelos, `regions.yaml` y lista de municipios del INE.
+2. Verificar cada fuente de §4 (accesibilidad, robots.txt, términos de uso, formato) y apuntar el resultado en `docs/sources.md`.
+3. Adaptadores, empezando por los de prioridad Alta, cada uno con tests sobre fixtures.
+4. Normalización, validación geográfica, filtro y deduplicación.
+5. CSV maestro, exportación a Excel y JSON.
+6. Web en GitHub Pages.
+7. Workflow semanal y email.
+8. Auditoría de cobertura: comparar con el PDF del Ayuntamiento y una muestra manual de pueblos, e inventariar las plataformas de inscripción que falten.
+
+## 14. Decisiones pendientes
+
+- Proveedor de email (SMTP de Gmail o Resend).
+- Si un adaptador necesita Playwright, valorar su coste en Actions.
+- Más adelante: mapa, newsletter pública, dominio propio y alojamiento para anuncios (Cloudflare Pages o Netlify).
