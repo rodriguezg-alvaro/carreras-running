@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "carreras"
+version = "0.1.0"
+description = "Recopilación semanal de carreras de running (5 km a maratón) por región"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.32",
+    "requests-cache>=1.2",
+    "selectolax>=0.3",
+    "beautifulsoup4>=4.12",
+    "pdfplumber>=0.11",
+    "pydantic>=2.7",
+    "rapidfuzz>=3.9",
+    "pandas>=2.2",
+    "openpyxl>=3.1",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
