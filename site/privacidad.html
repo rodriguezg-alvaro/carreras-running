@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacidad · Carreras de running</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+<style>
+  @font-face { font-family: "Inter Tight"; src: url(fonts/inter-tight-latin.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+  @font-face { font-family: "JetBrains Mono"; src: url(fonts/jetbrains-mono-latin.woff2) format("woff2"); font-weight: 100 800; font-display: swap; }
+  :root { --paper: #F4F1EA; --ink: #111111; --muted: #57534B; --accent: #FF4F00; --accent-text: #B83300;
+          --sans: "Inter Tight", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace; }
+  @media (prefers-color-scheme: dark) { :root { --paper: #111111; --ink: #F4F1EA; --muted: #A9A398; --accent-text: #FF7A3D; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--sans); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px) 72px; }
+  .topbar { display: flex; justify-content: space-between; gap: 12px; padding: 20px 0; border-bottom: 1px solid var(--ink);
+            font: 700 13px/1.2 var(--mono); letter-spacing: .04em; text-transform: uppercase; }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:hover { color: var(--accent-text); }
+  h1 { margin: 48px 0 8px; font-weight: 900; font-size: clamp(44px, 8vw, 88px); line-height: .9; letter-spacing: -.045em; }
+  .updated { font: 400 12px var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin: 0 0 32px; }
+  h2 { margin: 36px 0 8px; padding-top: 14px; border-top: 1px solid var(--ink); font: 700 13px var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><a href="./" style="text-decoration:none">← Carreras</a><span>Privacidad</span></div>
+  <h1>Privacidad</h1>
+  <p class="updated">Newsletter semanal · actualizado el 19/12/2026</p>
+
+  <p>Esta web es un proyecto personal y sin ánimo de lucro. La única información personal que recoge es el email de quien se suscribe a la newsletter. La web no usa cookies ni herramientas de analítica.</p>
+
+  <h2>Qué datos se guardan</h2>
+  <ul>
+    <li>Tu dirección de email.</li>
+    <li>La región cuyas carreras quieres recibir (por ejemplo, Comunidad de Madrid).</li>
+    <li>La fecha en que te suscribiste y confirmaste la suscripción.</li>
+  </ul>
+
+  <h2>Para qué</h2>
+  <p>Solo para enviarte, como mucho una vez por semana, el email con las carreras nuevas de tu región. No se usan para nada más, no se ceden a nadie y no se venden.</p>
+
+  <h2>Base legal</h2>
+  <p>Tu consentimiento, que das al marcar la casilla y confirmar la suscripción desde el email que recibes (art. 6.1.a del RGPD). Puedes retirarlo cuando quieras.</p>
+
+  <h2>Dónde se guardan</h2>
+  <p>En <a href="https://buttondown.com" rel="noopener">Buttondown</a>, el servicio que envía la newsletter y que actúa como encargado del tratamiento. Buttondown tiene sede en Estados Unidos, así que los datos pueden salir del Espacio Económico Europeo con las garantías que ofrece ese proveedor; consulta su <a href="https://buttondown.com/legal/privacy" rel="noopener">política de privacidad</a>. Los emails nunca se guardan en el repositorio del proyecto.</p>
+
+  <h2>Cuánto tiempo</h2>
+  <p>Mientras sigas suscrito. Si te das de baja, tu email deja de recibir envíos y puedes pedir que se borre del todo.</p>
+
+  <h2>Tus derechos</h2>
+  <p>Cada email trae un enlace para darte de baja con un clic. Para acceder a tus datos, corregirlos o borrarlos, responde a cualquiera de los emails de la newsletter. Si crees que no se han atendido bien tus derechos, puedes reclamar ante la <a href="https://www.aepd.es" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
+</div>
+</body>
+</html>

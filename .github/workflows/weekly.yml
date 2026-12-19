@@ -183,6 +183,9 @@ jobs:
       SMTP_FROM: ${{ secrets.SMTP_FROM }}
       NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
       SITE_URL: ${{ vars.SITE_URL }}
+      # Newsletter pública (docs/newsletter.md): sin la clave no se crea nada.
+      BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+      NEWSLETTER_STATUS: ${{ vars.NEWSLETTER_STATUS || 'draft' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -203,7 +206,9 @@ jobs:
           echo "SITE_URL=https://${owner,,}.github.io/${GITHUB_REPOSITORY#*/}/" >> "$GITHUB_ENV"
 
       - name: Vista previa del email
-        run: python -m carreras.notify --region "$REGION" --dry-run --preview-dir email-preview
+        run: |
+          python -m carreras.notify --region "$REGION" --dry-run --preview-dir email-preview
+          python -m carreras.newsletter --region "$REGION" --dry-run --preview-dir email-preview
 
       - uses: actions/upload-artifact@v4
         with:
@@ -214,6 +219,13 @@ jobs:
       - name: Enviar
         if: env.SMTP_USER != '' && env.SMTP_PASSWORD != '' && env.NOTIFY_EMAIL != ''
         run: python -m carreras.notify --region "$REGION" --require-date "${{ needs.update.outputs.run_date }}"
+
+      - name: Newsletter
+        # Por defecto se crea como borrador en Buttondown; con la variable NEWSLETTER_STATUS
+        # = about_to_send se envía sola. Un fallo aquí no impide el email al propietario.
+        if: env.BUTTONDOWN_API_KEY != ''
+        continue-on-error: true
+        run: python -m carreras.newsletter --region "$REGION" --require-date "${{ needs.update.outputs.run_date }}"
 
       - name: Aviso si faltan secretos
         if: env.SMTP_USER == '' || env.SMTP_PASSWORD == '' || env.NOTIFY_EMAIL == ''

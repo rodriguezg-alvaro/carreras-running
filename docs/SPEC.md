@@ -27,7 +27,7 @@ El MVP empieza por la **Comunidad de Madrid**. El diseño tiene que permitir añ
 | Frecuencia | Semanal y automática (GitHub Actions), con opción de lanzarla a mano |
 | MVP terminado cuando | **(1)** Madrid tiene cobertura completa y fiable **y (2)** el proceso funciona solo cada semana sin intervención |
 
-**Fuera del MVP:** newsletter pública, mapa, anuncios y dominio propio.
+**Fuera del MVP:** mapa, anuncios y dominio propio. La newsletter pública se añadió el 19/12/2026 (§12 bis).
 
 **Regiones añadidas después del MVP:** provincia de Barcelona (19/12/2026; 311 municipios, región `provincia-de-barcelona`) y provincia de Sevilla (19/12/2026; 106 municipios, región `provincia-de-sevilla`). Mismo proceso que Madrid: CSV, Excel y web compartidos (la web elige la región en su selector) y un email propio.
 
@@ -218,6 +218,7 @@ carreras-running/
 │   ├── dedupe.py
 │   ├── store.py           # lectura y escritura de CSV, exportación a XLSX y JSON
 │   ├── notify.py          # email semanal
+│   ├── newsletter.py      # newsletter pública (Buttondown)
 │   └── pipeline.py        # punto de entrada: python -m carreras.pipeline --region comunidad-de-madrid
 ├── tests/
 │   ├── fixtures/<fuente>/*.html
@@ -261,6 +262,14 @@ carreras-running/
 - HTML pensado para clientes de correo (tablas y estilos en línea) y versión en texto plano con el mismo contenido.
 - Destinatario en un secret (`NOTIFY_EMAIL`).
 
+## 12 bis. Newsletter pública (añadida el 19/12/2026)
+
+- Formulario en la web (bloque «Las nuevas, cada lunes.») con casilla de consentimiento obligatoria y enlace a `site/privacidad.html`.
+- **Los emails de los suscriptores se guardan en Buttondown, nunca en el repositorio.** Cada suscriptor lleva su región en `metadata.region`.
+- Cada lunes, tras el email del propietario, `carreras.newsletter` crea en Buttondown un email por región con las carreras nuevas y activas de la semana (como mucho 60), filtrado a los suscriptores de esa región. Si no hay nuevas, no se crea.
+- Por defecto se crea como borrador; con la variable `NEWSLETTER_STATUS = about_to_send` se envía sola. La clave va en el secret `BUTTONDOWN_API_KEY`.
+- Puesta en marcha y detalles: `docs/newsletter.md`.
+
 ## 13. Orden de construcción
 
 1. Esqueleto del repositorio, modelos, `regions.yaml` y lista de municipios del INE.
@@ -276,4 +285,4 @@ carreras-running/
 
 - Proveedor de email (SMTP de Gmail o Resend).
 - Si un adaptador necesita Playwright, valorar su coste en Actions.
-- Más adelante: mapa, newsletter pública, dominio propio y alojamiento para anuncios (Cloudflare Pages o Netlify).
+- Más adelante: mapa, dominio propio y alojamiento para anuncios (Cloudflare Pages o Netlify).
