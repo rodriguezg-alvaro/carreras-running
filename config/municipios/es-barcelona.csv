@@ -1,0 +1,312 @@
+ine_code,nombre,nombre_ine,provincia,pais
+08001,Abrera,Abrera,Barcelona,ES
+08002,Aguilar de Segarra,Aguilar de Segarra,Barcelona,ES
+08003,Alella,Alella,Barcelona,ES
+08004,Alpens,Alpens,Barcelona,ES
+08005,L'Ametlla del Vallès,"Ametlla del Vallès, L'",Barcelona,ES
+08006,Arenys de Mar,Arenys de Mar,Barcelona,ES
+08007,Arenys de Munt,Arenys de Munt,Barcelona,ES
+08008,Argençola,Argençola,Barcelona,ES
+08009,Argentona,Argentona,Barcelona,ES
+08010,Artés,Artés,Barcelona,ES
+08011,Avià,Avià,Barcelona,ES
+08012,Avinyó,Avinyó,Barcelona,ES
+08013,Avinyonet del Penedès,Avinyonet del Penedès,Barcelona,ES
+08014,Aiguafreda,Aiguafreda,Barcelona,ES
+08015,Badalona,Badalona,Barcelona,ES
+08016,Bagà,Bagà,Barcelona,ES
+08017,Balenyà,Balenyà,Barcelona,ES
+08018,Balsareny,Balsareny,Barcelona,ES
+08019,Barcelona,Barcelona,Barcelona,ES
+08020,Begues,Begues,Barcelona,ES
+08021,Bellprat,Bellprat,Barcelona,ES
+08022,Berga,Berga,Barcelona,ES
+08023,Bigues i Riells del Fai,Bigues i Riells del Fai,Barcelona,ES
+08024,Borredà,Borredà,Barcelona,ES
+08025,El Bruc,"Bruc, El",Barcelona,ES
+08026,El Brull,"Brull, El",Barcelona,ES
+08027,Les Cabanyes,"Cabanyes, Les",Barcelona,ES
+08028,Cabrera d'Anoia,Cabrera d'Anoia,Barcelona,ES
+08029,Cabrera de Mar,Cabrera de Mar,Barcelona,ES
+08030,Cabrils,Cabrils,Barcelona,ES
+08031,Calaf,Calaf,Barcelona,ES
+08032,Caldes d'Estrac,Caldes d'Estrac,Barcelona,ES
+08033,Caldes de Montbui,Caldes de Montbui,Barcelona,ES
+08034,Calders,Calders,Barcelona,ES
+08035,Calella,Calella,Barcelona,ES
+08036,Calonge de Segarra,Calonge de Segarra,Barcelona,ES
+08037,Calldetenes,Calldetenes,Barcelona,ES
+08038,Callús,Callús,Barcelona,ES
+08039,Campins,Campins,Barcelona,ES
+08040,Canet de Mar,Canet de Mar,Barcelona,ES
+08041,Canovelles,Canovelles,Barcelona,ES
+08042,Cànoves i Samalús,Cànoves i Samalús,Barcelona,ES
+08043,Canyelles,Canyelles,Barcelona,ES
+08044,Capellades,Capellades,Barcelona,ES
+08045,Capolat,Capolat,Barcelona,ES
+08046,Cardedeu,Cardedeu,Barcelona,ES
+08047,Cardona,Cardona,Barcelona,ES
+08048,Carme,Carme,Barcelona,ES
+08049,Casserres,Casserres,Barcelona,ES
+08050,Castellar del Riu,Castellar del Riu,Barcelona,ES
+08051,Castellar del Vallès,Castellar del Vallès,Barcelona,ES
+08052,Castellar de n'Hug,Castellar de n'Hug,Barcelona,ES
+08053,Castellbell i el Vilar,Castellbell i el Vilar,Barcelona,ES
+08054,Castellbisbal,Castellbisbal,Barcelona,ES
+08055,Castellcir,Castellcir,Barcelona,ES
+08056,Castelldefels,Castelldefels,Barcelona,ES
+08057,Castell de l'Areny,Castell de l'Areny,Barcelona,ES
+08058,Castellet i la Gornal,Castellet i la Gornal,Barcelona,ES
+08059,Castellfollit del Boix,Castellfollit del Boix,Barcelona,ES
+08060,Castellfollit de Riubregós,Castellfollit de Riubregós,Barcelona,ES
+08061,Castellgalí,Castellgalí,Barcelona,ES
+08062,Castellnou de Bages,Castellnou de Bages,Barcelona,ES
+08063,Castellolí,Castellolí,Barcelona,ES
+08064,Castellterçol,Castellterçol,Barcelona,ES
+08065,Castellví de la Marca,Castellví de la Marca,Barcelona,ES
+08066,Castellví de Rosanes,Castellví de Rosanes,Barcelona,ES
+08067,Centelles,Centelles,Barcelona,ES
+08068,Cervelló,Cervelló,Barcelona,ES
+08069,Collbató,Collbató,Barcelona,ES
+08070,Collsuspina,Collsuspina,Barcelona,ES
+08071,Copons,Copons,Barcelona,ES
+08072,Corbera de Llobregat,Corbera de Llobregat,Barcelona,ES
+08073,Cornellà de Llobregat,Cornellà de Llobregat,Barcelona,ES
+08074,Cubelles,Cubelles,Barcelona,ES
+08075,Dosrius,Dosrius,Barcelona,ES
+08076,Esparreguera,Esparreguera,Barcelona,ES
+08077,Esplugues de Llobregat,Esplugues de Llobregat,Barcelona,ES
+08078,L'Espunyola,"Espunyola, L'",Barcelona,ES
+08079,L'Estany,"Estany, L'",Barcelona,ES
+08080,Fígols,Fígols,Barcelona,ES
+08081,Fogars de Montclús,Fogars de Montclús,Barcelona,ES
+08082,Fogars de la Selva,Fogars de la Selva,Barcelona,ES
+08083,Folgueroles,Folgueroles,Barcelona,ES
+08084,Fonollosa,Fonollosa,Barcelona,ES
+08085,Font-rubí,Font-rubí,Barcelona,ES
+08086,Les Franqueses del Vallès,"Franqueses del Vallès, Les",Barcelona,ES
+08087,Gallifa,Gallifa,Barcelona,ES
+08088,La Garriga,"Garriga, La",Barcelona,ES
+08089,Gavà,Gavà,Barcelona,ES
+08090,Gaià,Gaià,Barcelona,ES
+08091,Gelida,Gelida,Barcelona,ES
+08092,Gironella,Gironella,Barcelona,ES
+08093,Gisclareny,Gisclareny,Barcelona,ES
+08094,La Granada,"Granada, La",Barcelona,ES
+08095,Granera,Granera,Barcelona,ES
+08096,Granollers,Granollers,Barcelona,ES
+08097,Gualba,Gualba,Barcelona,ES
+08098,Sant Salvador de Guardiola,Sant Salvador de Guardiola,Barcelona,ES
+08099,Guardiola de Berguedà,Guardiola de Berguedà,Barcelona,ES
+08100,Gurb,Gurb,Barcelona,ES
+08101,L'Hospitalet de Llobregat,"Hospitalet de Llobregat, L'",Barcelona,ES
+08102,Igualada,Igualada,Barcelona,ES
+08103,Jorba,Jorba,Barcelona,ES
+08104,La Llacuna,"Llacuna, La",Barcelona,ES
+08105,La Llagosta,"Llagosta, La",Barcelona,ES
+08106,Llinars del Vallès,Llinars del Vallès,Barcelona,ES
+08107,Lliçà d'Amunt,Lliçà d'Amunt,Barcelona,ES
+08108,Lliçà de Vall,Lliçà de Vall,Barcelona,ES
+08109,Lluçà,Lluçà,Barcelona,ES
+08110,Malgrat de Mar,Malgrat de Mar,Barcelona,ES
+08111,Malla,Malla,Barcelona,ES
+08112,Manlleu,Manlleu,Barcelona,ES
+08113,Manresa,Manresa,Barcelona,ES
+08114,Martorell,Martorell,Barcelona,ES
+08115,Martorelles,Martorelles,Barcelona,ES
+08116,Les Masies de Roda,"Masies de Roda, Les",Barcelona,ES
+08117,Les Masies de Voltregà,"Masies de Voltregà, Les",Barcelona,ES
+08118,El Masnou,"Masnou, El",Barcelona,ES
+08119,Masquefa,Masquefa,Barcelona,ES
+08120,Matadepera,Matadepera,Barcelona,ES
+08121,Mataró,Mataró,Barcelona,ES
+08122,Mediona,Mediona,Barcelona,ES
+08123,Molins de Rei,Molins de Rei,Barcelona,ES
+08124,Mollet del Vallès,Mollet del Vallès,Barcelona,ES
+08125,Montcada i Reixac,Montcada i Reixac,Barcelona,ES
+08126,Montgat,Montgat,Barcelona,ES
+08127,Monistrol de Montserrat,Monistrol de Montserrat,Barcelona,ES
+08128,Monistrol de Calders,Monistrol de Calders,Barcelona,ES
+08129,Muntanyola,Muntanyola,Barcelona,ES
+08130,Montclar,Montclar,Barcelona,ES
+08131,Montesquiu,Montesquiu,Barcelona,ES
+08132,Montmajor,Montmajor,Barcelona,ES
+08133,Montmaneu,Montmaneu,Barcelona,ES
+08134,Figaró-Montmany,Figaró-Montmany,Barcelona,ES
+08135,Montmeló,Montmeló,Barcelona,ES
+08136,Montornès del Vallès,Montornès del Vallès,Barcelona,ES
+08137,Montseny,Montseny,Barcelona,ES
+08138,Moià,Moià,Barcelona,ES
+08139,Mura,Mura,Barcelona,ES
+08140,Navarcles,Navarcles,Barcelona,ES
+08141,Navàs,Navàs,Barcelona,ES
+08142,La Nou de Berguedà,"Nou de Berguedà, La",Barcelona,ES
+08143,Òdena,Òdena,Barcelona,ES
+08144,Olvan,Olvan,Barcelona,ES
+08145,Olèrdola,Olèrdola,Barcelona,ES
+08146,Olesa de Bonesvalls,Olesa de Bonesvalls,Barcelona,ES
+08147,Olesa de Montserrat,Olesa de Montserrat,Barcelona,ES
+08148,Olivella,Olivella,Barcelona,ES
+08149,Olost,Olost,Barcelona,ES
+08150,Orís,Orís,Barcelona,ES
+08151,Oristà,Oristà,Barcelona,ES
+08152,Orpí,Orpí,Barcelona,ES
+08153,Òrrius,Òrrius,Barcelona,ES
+08154,Pacs del Penedès,Pacs del Penedès,Barcelona,ES
+08155,Palafolls,Palafolls,Barcelona,ES
+08156,Palau-solità i Plegamans,Palau-solità i Plegamans,Barcelona,ES
+08157,Pallejà,Pallejà,Barcelona,ES
+08158,El Papiol,"Papiol, El",Barcelona,ES
+08159,Parets del Vallès,Parets del Vallès,Barcelona,ES
+08160,Perafita,Perafita,Barcelona,ES
+08161,Piera,Piera,Barcelona,ES
+08162,Els Hostalets de Pierola,"Hostalets de Pierola, Els",Barcelona,ES
+08163,Pineda de Mar,Pineda de Mar,Barcelona,ES
+08164,El Pla del Penedès,"Pla del Penedès, El",Barcelona,ES
+08165,La Pobla de Claramunt,"Pobla de Claramunt, La",Barcelona,ES
+08166,La Pobla de Lillet,"Pobla de Lillet, La",Barcelona,ES
+08167,Polinyà,Polinyà,Barcelona,ES
+08168,Pontons,Pontons,Barcelona,ES
+08169,El Prat de Llobregat,"Prat de Llobregat, El",Barcelona,ES
+08170,Els Prats de Rei,"Prats de Rei, Els",Barcelona,ES
+08171,Prats de Lluçanès,Prats de Lluçanès,Barcelona,ES
+08172,Premià de Mar,Premià de Mar,Barcelona,ES
+08174,Puigdàlber,Puigdàlber,Barcelona,ES
+08175,Puig-reig,Puig-reig,Barcelona,ES
+08176,Pujalt,Pujalt,Barcelona,ES
+08177,La Quar,"Quar, La",Barcelona,ES
+08178,Rajadell,Rajadell,Barcelona,ES
+08179,Rellinars,Rellinars,Barcelona,ES
+08180,Ripollet,Ripollet,Barcelona,ES
+08181,La Roca del Vallès,"Roca del Vallès, La",Barcelona,ES
+08182,El Pont de Vilomara i Rocafort,"Pont de Vilomara i Rocafort, El",Barcelona,ES
+08183,Roda de Ter,Roda de Ter,Barcelona,ES
+08184,Rubí,Rubí,Barcelona,ES
+08185,Rubió,Rubió,Barcelona,ES
+08187,Sabadell,Sabadell,Barcelona,ES
+08188,Sagàs,Sagàs,Barcelona,ES
+08189,Sant Pere Sallavinera,Sant Pere Sallavinera,Barcelona,ES
+08190,Saldes,Saldes,Barcelona,ES
+08191,Sallent,Sallent,Barcelona,ES
+08192,Santpedor,Santpedor,Barcelona,ES
+08193,Sant Iscle de Vallalta,Sant Iscle de Vallalta,Barcelona,ES
+08194,Sant Adrià de Besòs,Sant Adrià de Besòs,Barcelona,ES
+08195,Sant Agustí de Lluçanès,Sant Agustí de Lluçanès,Barcelona,ES
+08196,Sant Andreu de la Barca,Sant Andreu de la Barca,Barcelona,ES
+08197,Sant Andreu de Llavaneres,Sant Andreu de Llavaneres,Barcelona,ES
+08198,Sant Antoni de Vilamajor,Sant Antoni de Vilamajor,Barcelona,ES
+08199,Sant Bartomeu del Grau,Sant Bartomeu del Grau,Barcelona,ES
+08200,Sant Boi de Llobregat,Sant Boi de Llobregat,Barcelona,ES
+08201,Sant Boi de Lluçanès,Sant Boi de Lluçanès,Barcelona,ES
+08202,Sant Celoni,Sant Celoni,Barcelona,ES
+08203,Sant Cebrià de Vallalta,Sant Cebrià de Vallalta,Barcelona,ES
+08204,Sant Climent de Llobregat,Sant Climent de Llobregat,Barcelona,ES
+08205,Sant Cugat del Vallès,Sant Cugat del Vallès,Barcelona,ES
+08206,Sant Cugat Sesgarrigues,Sant Cugat Sesgarrigues,Barcelona,ES
+08207,Sant Esteve de Palautordera,Sant Esteve de Palautordera,Barcelona,ES
+08208,Sant Esteve Sesrovires,Sant Esteve Sesrovires,Barcelona,ES
+08209,Sant Fost de Campsentelles,Sant Fost de Campsentelles,Barcelona,ES
+08210,Sant Feliu de Codines,Sant Feliu de Codines,Barcelona,ES
+08211,Sant Feliu de Llobregat,Sant Feliu de Llobregat,Barcelona,ES
+08212,Sant Feliu Sasserra,Sant Feliu Sasserra,Barcelona,ES
+08213,Sant Fruitós de Bages,Sant Fruitós de Bages,Barcelona,ES
+08214,Vilassar de Dalt,Vilassar de Dalt,Barcelona,ES
+08215,Sant Hipòlit de Voltregà,Sant Hipòlit de Voltregà,Barcelona,ES
+08216,Sant Jaume de Frontanyà,Sant Jaume de Frontanyà,Barcelona,ES
+08217,Sant Joan Despí,Sant Joan Despí,Barcelona,ES
+08218,Sant Joan de Vilatorrada,Sant Joan de Vilatorrada,Barcelona,ES
+08219,Vilassar de Mar,Vilassar de Mar,Barcelona,ES
+08220,Sant Julià de Vilatorta,Sant Julià de Vilatorta,Barcelona,ES
+08221,Sant Just Desvern,Sant Just Desvern,Barcelona,ES
+08222,Sant Llorenç d'Hortons,Sant Llorenç d'Hortons,Barcelona,ES
+08223,Sant Llorenç Savall,Sant Llorenç Savall,Barcelona,ES
+08224,Sant Martí de Centelles,Sant Martí de Centelles,Barcelona,ES
+08225,Sant Martí d'Albars,Sant Martí d'Albars,Barcelona,ES
+08226,Sant Martí de Tous,Sant Martí de Tous,Barcelona,ES
+08227,Sant Martí Sarroca,Sant Martí Sarroca,Barcelona,ES
+08228,Sant Martí Sesgueioles,Sant Martí Sesgueioles,Barcelona,ES
+08229,Sant Mateu de Bages,Sant Mateu de Bages,Barcelona,ES
+08230,Premià de Dalt,Premià de Dalt,Barcelona,ES
+08231,Sant Pere de Ribes,Sant Pere de Ribes,Barcelona,ES
+08232,Sant Pere de Riudebitlles,Sant Pere de Riudebitlles,Barcelona,ES
+08233,Sant Pere de Torelló,Sant Pere de Torelló,Barcelona,ES
+08234,Sant Pere de Vilamajor,Sant Pere de Vilamajor,Barcelona,ES
+08235,Sant Pol de Mar,Sant Pol de Mar,Barcelona,ES
+08236,Sant Quintí de Mediona,Sant Quintí de Mediona,Barcelona,ES
+08237,Sant Quirze de Besora,Sant Quirze de Besora,Barcelona,ES
+08238,Sant Quirze del Vallès,Sant Quirze del Vallès,Barcelona,ES
+08239,Sant Quirze Safaja,Sant Quirze Safaja,Barcelona,ES
+08240,Sant Sadurní d'Anoia,Sant Sadurní d'Anoia,Barcelona,ES
+08241,Sant Sadurní d'Osormort,Sant Sadurní d'Osormort,Barcelona,ES
+08242,Marganell,Marganell,Barcelona,ES
+08243,Santa Cecília de Voltregà,Santa Cecília de Voltregà,Barcelona,ES
+08244,Santa Coloma de Cervelló,Santa Coloma de Cervelló,Barcelona,ES
+08245,Santa Coloma de Gramenet,Santa Coloma de Gramenet,Barcelona,ES
+08246,Santa Eugènia de Berga,Santa Eugènia de Berga,Barcelona,ES
+08247,Santa Eulàlia de Riuprimer,Santa Eulàlia de Riuprimer,Barcelona,ES
+08248,Santa Eulàlia de Ronçana,Santa Eulàlia de Ronçana,Barcelona,ES
+08249,Santa Fe del Penedès,Santa Fe del Penedès,Barcelona,ES
+08250,Santa Margarida de Montbui,Santa Margarida de Montbui,Barcelona,ES
+08251,Santa Margarida i els Monjos,Santa Margarida i els Monjos,Barcelona,ES
+08252,Barberà del Vallès,Barberà del Vallès,Barcelona,ES
+08253,Santa Maria de Besora,Santa Maria de Besora,Barcelona,ES
+08254,L'Esquirol,"Esquirol, L'",Barcelona,ES
+08255,Santa Maria de Merlès,Santa Maria de Merlès,Barcelona,ES
+08256,Santa Maria de Martorelles,Santa Maria de Martorelles,Barcelona,ES
+08257,Santa Maria de Miralles,Santa Maria de Miralles,Barcelona,ES
+08258,Santa Maria d'Oló,Santa Maria d'Oló,Barcelona,ES
+08259,Santa Maria de Palautordera,Santa Maria de Palautordera,Barcelona,ES
+08260,Santa Perpètua de Mogoda,Santa Perpètua de Mogoda,Barcelona,ES
+08261,Santa Susanna,Santa Susanna,Barcelona,ES
+08262,Sant Vicenç de Castellet,Sant Vicenç de Castellet,Barcelona,ES
+08263,Sant Vicenç dels Horts,Sant Vicenç dels Horts,Barcelona,ES
+08264,Sant Vicenç de Montalt,Sant Vicenç de Montalt,Barcelona,ES
+08265,Sant Vicenç de Torelló,Sant Vicenç de Torelló,Barcelona,ES
+08266,Cerdanyola del Vallès,Cerdanyola del Vallès,Barcelona,ES
+08267,Sentmenat,Sentmenat,Barcelona,ES
+08268,Cercs,Cercs,Barcelona,ES
+08269,Seva,Seva,Barcelona,ES
+08270,Sitges,Sitges,Barcelona,ES
+08271,Sobremunt,Sobremunt,Barcelona,ES
+08272,Sora,Sora,Barcelona,ES
+08273,Subirats,Subirats,Barcelona,ES
+08274,Súria,Súria,Barcelona,ES
+08275,Tavèrnoles,Tavèrnoles,Barcelona,ES
+08276,Tagamanent,Tagamanent,Barcelona,ES
+08277,Talamanca,Talamanca,Barcelona,ES
+08278,Taradell,Taradell,Barcelona,ES
+08279,Terrassa,Terrassa,Barcelona,ES
+08280,Tavertet,Tavertet,Barcelona,ES
+08281,Teià,Teià,Barcelona,ES
+08282,Tiana,Tiana,Barcelona,ES
+08283,Tona,Tona,Barcelona,ES
+08284,Tordera,Tordera,Barcelona,ES
+08285,Torelló,Torelló,Barcelona,ES
+08286,La Torre de Claramunt,"Torre de Claramunt, La",Barcelona,ES
+08287,Torrelavit,Torrelavit,Barcelona,ES
+08288,Torrelles de Foix,Torrelles de Foix,Barcelona,ES
+08289,Torrelles de Llobregat,Torrelles de Llobregat,Barcelona,ES
+08290,Ullastrell,Ullastrell,Barcelona,ES
+08291,Vacarisses,Vacarisses,Barcelona,ES
+08292,Vallbona d'Anoia,Vallbona d'Anoia,Barcelona,ES
+08293,Vallcebre,Vallcebre,Barcelona,ES
+08294,Vallgorguina,Vallgorguina,Barcelona,ES
+08295,Vallirana,Vallirana,Barcelona,ES
+08296,Vallromanes,Vallromanes,Barcelona,ES
+08297,Veciana,Veciana,Barcelona,ES
+08298,Vic,Vic,Barcelona,ES
+08299,Vilada,Vilada,Barcelona,ES
+08300,Viladecavalls,Viladecavalls,Barcelona,ES
+08301,Viladecans,Viladecans,Barcelona,ES
+08302,Vilanova del Camí,Vilanova del Camí,Barcelona,ES
+08303,Vilanova de Sau,Vilanova de Sau,Barcelona,ES
+08304,Vilobí del Penedès,Vilobí del Penedès,Barcelona,ES
+08305,Vilafranca del Penedès,Vilafranca del Penedès,Barcelona,ES
+08306,Vilalba Sasserra,Vilalba Sasserra,Barcelona,ES
+08307,Vilanova i la Geltrú,Vilanova i la Geltrú,Barcelona,ES
+08308,Viver i Serrateix,Viver i Serrateix,Barcelona,ES
+08901,Rupit i Pruit,Rupit i Pruit,Barcelona,ES
+08902,Vilanova del Vallès,Vilanova del Vallès,Barcelona,ES
+08903,Sant Julià de Cerdanyola,Sant Julià de Cerdanyola,Barcelona,ES
+08904,Badia del Vallès,Badia del Vallès,Barcelona,ES
+08905,La Palma de Cervelló,"Palma de Cervelló, La",Barcelona,ES

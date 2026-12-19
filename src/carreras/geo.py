@@ -7,14 +7,15 @@ import re
 import unicodedata
 from pathlib import Path
 
-_ARTICLE_SUFFIX = re.compile(r"^(?P<name>.+?)\s*[,(]\s*(?P<art>el|la|los|las|l')\s*\)?$", re.I)
+_ARTICLE_SUFFIX = re.compile(r"^(?P<name>.+?)\s*[,(]\s*(?P<art>el|la|los|las|l'|els|les)\s*\)?$", re.I)
 
 
 def normalize_place(name: str) -> str:
     """Minúsculas, sin tildes ni signos, y con el artículo delante.
 
     "Rozas de Madrid (Las)", "Rozas de Madrid, Las" y "Las Rozas de Madrid"
-    dan lo mismo. Funciona con cualquier alfabeto latino.
+    dan lo mismo. También con los artículos catalanes ("Masnou, El",
+    "Franqueses del Vallès, Les", "Hospitalet de Llobregat, L'"). Funciona con cualquier alfabeto latino.
     """
     text = name.strip()
     m = _ARTICLE_SUFFIX.match(text)

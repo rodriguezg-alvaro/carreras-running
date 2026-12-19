@@ -37,11 +37,11 @@ class SourceResult:
     kind: SourceKind | None = None
 
 
-def save_raw(source_id: str, races: list[RawRace], raw_dir: Path | None) -> None:
-    """Guarda lo que devolvió la fuente en data/raw/<fuente>/<fecha>.json (auditoría)."""
+def save_raw(source_id: str, races: list[RawRace], raw_dir: Path | None, region_id: str) -> None:
+    """Guarda lo que devolvió la fuente en data/raw/<región>/<fuente>/<fecha>.json (auditoría)."""
     if raw_dir is None:
         return
-    out = raw_dir / source_id / f"{date.today().isoformat()}.json"
+    out = raw_dir / region_id / source_id / f"{date.today().isoformat()}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     payload = [r.model_dump(mode="json") for r in races]
     out.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -70,7 +70,7 @@ def run(
         try:
             query = region.query_for(source_id, municipalities.normalized_names())
             races = list(adapter.fetch(query))
-            save_raw(source_id, races, raw_dir)
+            save_raw(source_id, races, raw_dir, region_id)
             results.append(SourceResult(source_id, "ok", races, kind=adapter.kind))
         except Exception as exc:  # una fuente caída no para el proceso
             log.exception("Fuente %s ha fallado", source_id)

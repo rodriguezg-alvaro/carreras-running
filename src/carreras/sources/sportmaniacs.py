@@ -16,6 +16,7 @@ Parámetros en regions.yaml:
 
 from __future__ import annotations
 
+import html as htmllib
 import logging
 import re
 from collections.abc import Iterator
@@ -102,6 +103,8 @@ class SportmaniacsAdapter:
             place = text(footer)
             if time is not None:
                 place = place.replace(text(time), "", 1).strip()
+            # El pie llega doblemente escapado: «Sant Sadurní d&#039;Anoia».
+            place = htmllib.unescape(place)
             cards.append(
                 {
                     "url": urljoin(BASE_URL, href),

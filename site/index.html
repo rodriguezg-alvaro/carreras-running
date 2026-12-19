@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Carreras de running · Comunidad de Madrid</title>
-<meta name="description" content="Todas las carreras de running de 5 km a maratón (asfalto y trail) de la Comunidad de Madrid, actualizadas cada semana.">
+<title>Carreras de running · Madrid y Barcelona</title>
+<meta name="description" content="Todas las carreras de running de 5 km a maratón (asfalto y trail) de la Comunidad de Madrid y la provincia de Barcelona, actualizadas cada semana.">
 <meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -183,7 +183,7 @@
     <div class="hero">
       <h1>Todas las carreras.<br>Un solo sitio.</h1>
       <div class="hero-side">
-        <p>De 5 km a maratón, asfalto y montaña, en los 179 municipios de la Comunidad de Madrid. Se actualiza cada semana.</p>
+        <p id="hero-text">De 5 km a maratón, asfalto y montaña, en los 179 municipios de la Comunidad de Madrid. Se actualiza cada semana.</p>
         <a class="cta" href="data/races.xlsx" download>DESCARGAR EXCEL ↓</a>
       </div>
     </div>
@@ -241,11 +241,14 @@
 
 <script>
 "use strict";
-// Regiones publicadas. Al añadir una región en config/regions.yaml y publicar su web, se añade aquí.
+// Regiones publicadas. Al añadir una región en config/regions.yaml, se añade aquí.
+// Todas comparten data/races.json; la región se elige con ?region=<id> (la primera es la de por defecto).
 const REGIONS = [
-  { id: "comunidad-de-madrid", name: "Comunidad de Madrid", short: "Madrid", href: "./" },
+  { id: "comunidad-de-madrid", name: "Comunidad de Madrid", short: "Madrid", donde: "la Comunidad de Madrid", municipios: 179 },
+  { id: "provincia-de-barcelona", name: "Provincia de Barcelona", short: "Barcelona", donde: "la provincia de Barcelona", municipios: 311 },
 ];
-const CURRENT_REGION = "comunidad-de-madrid";
+const REGION = REGIONS.find((r) => r.id === new URLSearchParams(location.search).get("region")) || REGIONS[0];
+const regionHref = (r) => (r === REGIONS[0] ? "./" : `./?region=${encodeURIComponent(r.id)}`);
 const CATS = ["5K", "6–9K", "10K", "11–20K", "Media", "22–41K", "Maratón"];
 const TIPO = { asfalto: "Asfalto", trail: "Montaña", mixto: "Mixto", desconocido: "Sin clasificar" };
 const INSC = { abierta: "Abierta", proximamente: "Próximamente", cerrada: "Cerrada", agotada: "Agotada", desconocido: "" };
@@ -296,15 +299,13 @@ function setupFilters() {
   $("clear").addEventListener("click", () => { $("filters").reset(); render(); });
 }
 
-function setupCities(total) {
+function setupCities(counts) {
   const list = $("cities-list");
   for (const r of REGIONS) {
-    const current = r.id === CURRENT_REGION;
-    list.append(el("li", {}, el("a", { href: r.href, "aria-current": current ? "page" : null },
-      el("span", {}, r.name), current && total ? el("small", {}, `${total} carreras`) : null)));
+    const current = r === REGION;
+    list.append(el("li", {}, el("a", { href: regionHref(r), "aria-current": current ? "page" : null },
+      el("span", {}, r.name), counts[r.id] ? el("small", {}, `${counts[r.id]} carreras`) : null)));
   }
-  const region = REGIONS.find((r) => r.id === CURRENT_REGION);
-  if (region) $("region-short").textContent = region.short;
   const menu = $("cities");
   document.addEventListener("click", (e) => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
   document.addEventListener("keydown", (e) => {
@@ -408,15 +409,21 @@ function render() {
 }
 
 async function main() {
+  $("region-short").textContent = REGION.short;
+  $("hero-text").textContent = `De 5 km a maratón, asfalto y montaña, en los ${REGION.municipios} municipios de ${REGION.donde}. Se actualiza cada semana.`;
+  document.title = `Carreras de running · ${REGION.name}`;
   try {
     const res = await fetch("data/races.json", { cache: "no-cache" });
     if (!res.ok) throw new Error(res.status);
     const data = await res.json();
-    RACES = data.carreras;
+    const counts = {};
+    for (const r of data.carreras) counts[r.region_id] = (counts[r.region_id] || 0) + 1;
+    RACES = data.carreras.filter((r) => r.region_id === REGION.id);
     setupFilters();
-    setupCities(RACES.length);
+    setupCities(counts);
     render();
-    const upd = toDate(data.fecha_datos);
+    // Cada región se actualiza en su propia ejecución: su fecha es la última vez que se vio alguna de sus carreras.
+    const upd = toDate(RACES.reduce((m, r) => (r.ultima_vez_visto > m ? r.ultima_vez_visto : m), "") || data.fecha_datos);
     $("meta").textContent = `${RACES.length} carreras · 5K → 42K · act. ${upd.toLocaleDateString("es-ES", { day: "2-digit", month: "2-digit", year: "2-digit" })}`;
     $("credits").replaceChildren(
       `Datos del ${fmtLong.format(upd)}. Fuentes: ${[...new Set(RACES.flatMap((r) => r.fuentes))].map((s) => SOURCE_NAMES[s] || s).join(" · ")}. `,

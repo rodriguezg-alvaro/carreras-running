@@ -156,3 +156,12 @@ def test_month_only_race_line():
     line = notify.race_line(race("m", "Cross de Sanse", date(2027, 2, 1), fecha_precision="mes",
                                  fecha_confirmada=False))
     assert line["fecha"] == "febrero 2027 (sin día)"
+
+
+def test_region_site_url():
+    from carreras.notify import region_site_url
+
+    assert region_site_url(None, "provincia-de-barcelona") is None
+    assert region_site_url("https://x.github.io/carreras-running/", "provincia-de-barcelona") == (
+        "https://x.github.io/carreras-running/?region=provincia-de-barcelona"
+    )

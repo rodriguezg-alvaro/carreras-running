@@ -7,7 +7,10 @@ para completar la fecha exacta y las coordenadas cuando está.
 
 Parámetros en regions.yaml:
   path:      ruta del calendario de la región (obligatorio)
-  details:   true para abrir la ficha de cada carrera (web oficial, coordenadas)
+  details:   true para abrir la ficha de cada carrera (web oficial, coordenadas).
+             Si la región trae su lista de municipios, solo se abren las fichas de
+             las carreras de esos municipios (útil cuando el calendario es más amplio
+             que la región, p. ej. toda Cataluña para la provincia de Barcelona)
   max_pages: tope de páginas (por defecto 60)
 """
 
@@ -21,6 +24,7 @@ from urllib.parse import urljoin
 
 from selectolax.lexbor import LexborHTMLParser as HTMLParser, LexborNode as Node
 
+from carreras.geo import normalize_place
 from carreras.models import RawRace, RegionQuery, SourceKind
 from carreras.sources._html import HttpGetter, infer_date, json_ld, text
 from carreras.sources.base import register
@@ -74,13 +78,20 @@ class LivewireCalendarAdapter:
                 break
             for race in new:
                 seen.add(race.source_url)
-                if details:
+                if details and self._in_region(race, query):
                     try:
                         self.enrich_from_detail(race, self.client.get(race.source_url).text)
                     except Exception as exc:  # una ficha rota no tumba el listado
                         log.warning("%s: ficha %s ilegible: %s", self.id, race.source_url, exc)
                 yield race
             page += 1
+
+    @staticmethod
+    def _in_region(race: RawRace, query: RegionQuery) -> bool:
+        """¿Merece la pena abrir la ficha? Sin lista de municipios, siempre."""
+        if not query.municipalities or not race.municipality:
+            return True
+        return normalize_place(race.municipality) in query.municipalities
 
     # ----------------------------------------------------------------- parseo
 

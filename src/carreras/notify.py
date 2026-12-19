@@ -31,6 +31,7 @@ from email.message import EmailMessage
 from email.utils import formataddr, make_msgid
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlencode
 
 from carreras.config import DEFAULT_CONFIG, load_region
 from carreras.models import Race
@@ -323,6 +324,13 @@ def send(email: Email, settings: SmtpSettings) -> None:
 # --------------------------------------------------------------------------- CLI
 
 
+def region_site_url(site_url: str | None, region_id: str) -> str | None:
+    """La web es una sola para todas las regiones: cada una se abre con ?region=<id>."""
+    if not site_url:
+        return None
+    return f"{site_url.split('?')[0]}?{urlencode({'region': region_id})}"
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Envía el email semanal con las carreras nuevas.")
     parser.add_argument("--region", required=True)
@@ -343,7 +351,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.require_date and run["fecha"] != args.require_date:
             raise NotifyError(f"La última ejecución es del {run['fecha']}, no del {args.require_date}")
         races = [s.race for s in read_master(args.data_dir / "races.csv")]
-        email = build_email(run, races, region.name, args.site_url)
+        email = build_email(run, races, region.name, region_site_url(args.site_url, region.region_id))
         if args.dry_run:
             args.preview_dir.mkdir(parents=True, exist_ok=True)
             (args.preview_dir / "email.txt").write_text(f"Asunto: {email.subject}\n\n{email.text}", encoding="utf-8")

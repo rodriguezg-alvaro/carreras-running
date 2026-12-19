@@ -2502,5 +2502,2815 @@
     "detail": "Es en Navas del Marqués (Ávila); dorsal.pro la lista en la provincia de Madrid."
    }
   ]
+ },
+ {
+  "fecha": "2026-12-19",
+  "region_id": "provincia-de-barcelona",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 6,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 908,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 485,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 234,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 10,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 733,
+   "ninguna distancia entre 4.5 y 42.5 km": 44,
+   "no es carrera a pie": 14,
+   "ya celebrada": 7
+  },
+  "tras_deduplicar": 461,
+  "nuevas": 461,
+  "actualizadas": 0,
+  "total_maestro": 461,
+  "publicadas": 817,
+  "cambios": [
+   {
+    "race_id": "cursa-nadal-bigues-riells-fai-2026-bigues-i-riells-del-fai",
+    "nombre": "Cursa de Nadal Bigues i Riells del Fai",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nadal-santa-coloma-gramenet-2026-santa-coloma-de-gramenet",
+    "nombre": "La de Nadal - Santa Coloma de Gramenet",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-pare-noel-barcelona-2026-barcelona",
+    "nombre": "Cursa Pare Noel Barcelona 2026",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-tio-cabrils-2026-cabrils",
+    "nombre": "La Cursa del Tió - Cabrils",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "duatlo-cross-cornella-2026-cornella-de-llobregat",
+    "nombre": "Duatló Cross Cornellà 2026",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mou-te-per-esclerosi-multiple-2026-montmelo",
+    "nombre": "Mou-te per l esclerosi multiple 2026",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "papa-noel-barcelona-2026-sant-adria-de-besos",
+    "nombre": "Carrera de Papá Noel Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-nadal-sant-sadurni-anoia-2026-sant-sadurni-d-anoia",
+    "nombre": "Cursa de Nadal Sant Sadurní d'Anoia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-5k-sant-vicenc-montalt-2026-sant-vicenc-de-montalt",
+    "nombre": "Cursa la 5K de Sant Vicenç de Montalt",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-antiracista-santa-perpetua-mogoda-2026-santa-perpetua-de-mogoda",
+    "nombre": "Cursa Antiracista Santa Perpètua de Mogoda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-masnou-2026-el-masnou",
+    "nombre": "San Silvestre del Masnou",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "folguerolenca-cursa-sant-esteve-2026-folgueroles",
+    "nombre": "La Folguerolenca Cursa de Sant Esteve",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-silvestre-manresana-2026-manresa",
+    "nombre": "Sant Silvestre Manresana",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-entre-ponts-2026-roda-de-ter",
+    "nombre": "Cursa entre Ponts",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-bolet-2026-ullastrell",
+    "nombre": "Cursa del Bolet",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-silvestre-racc-badalona-2026-badalona",
+    "nombre": "Sant Silvestre RACC Badalona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-cap-any-canyelles-2026-canyelles",
+    "nombre": "Cursa Solidària Cap d'Any Canyelles",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "capo-puja-al-castell-2026-castelldefels",
+    "nombre": "El Capó Puja al Castell",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-corredors-polinya-2026-polinya",
+    "nombre": "San Silvestre Corredors Polinyà",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sotabosc-2026-sant-esteve-de-palautordera",
+    "nombre": "La Sotabosc",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dona-sant-joan-vilatorrada-2026-sant-joan-de-vilatorrada",
+    "nombre": "Cursa de la Dona Sant Joan de Vilatorrada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-nadal-torrelavit-2026-torrelavit",
+    "nombre": "Cursa de Nadal de Torrelavit",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ultima-escudellada-2026-torrelles-de-llobregat",
+    "nombre": "L'Última Escudellada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-silvestre-muntanya-penedes-2026-vilafranca-del-penedes",
+    "nombre": "Sant Silvestre Muntanya Penedès",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-silvestre-vilanova-geltru-2026-vilanova-i-la-geltru",
+    "nombre": "Sant Silvestre - Vilanova i la Geltrú",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-silvestre-avinyo-2026-avinyo",
+    "nombre": "Sant Silvestre - Avinyó",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "b100-cursa-dels-nassos-2026-barcelona",
+    "nombre": "B100 Cursa dels Nassos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-silvestre-berga-2026-berga",
+    "nombre": "Sant Silvestre de Berga",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sant-silvestre-canovelles-2026-canovelles",
+    "nombre": "Cursa Sant Silvestre Canovelles",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-sant-silvestre-garriga-2026-la-garriga",
+    "nombre": "Cursa Solidària Sant Silvestre - La Garriga",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-silvestre-manlleu-2026-manlleu",
+    "nombre": "Sant Silvestre de Manlleu",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-antirracista-sabadell-2026-sabadell",
+    "nombre": "Cursa Antirracista de Sabadell",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-cap-any-sabadell-2026-sabadell",
+    "nombre": "Cursa de Cap d'Any de Sabadell",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-gall-sant-cugat-2026-sant-cugat-del-valles",
+    "nombre": "Cursa del Gall Sant Cugat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sant-silvestre-taradell-2026-taradell",
+    "nombre": "Cursa Sant Silvestre Taradell",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sant-silvestre-vilanova-cami-2026-vilanova-del-cami",
+    "nombre": "Cursa Sant Silvestre Vilanova del Camí",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-torronada-2027-calldetenes",
+    "nombre": "Cursa la Torronada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-crematorrons-llica-amunt-2027-llica-d-amunt",
+    "nombre": "Cursa Crematorrons Lliçà d’Amunt",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-reis-cornella-llobregat-2027-cornella-de-llobregat",
+    "nombre": "Cursa Solidària de Reis - Cornellà de Llobregat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-nadal-5k-vila-masquefa-2027-masquefa",
+    "nombre": "Cursa de Nadal 5K Vila de Masquefa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-tio-premia-mar-2027-premia-de-mar",
+    "nombre": "La Cursa del Tió - Premià de Mar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "crematorrons-tordera-2027-tordera",
+    "nombre": "Crematorrons - Tordera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-silvestre-cncatalunya-barcelona-2027-barcelona",
+    "nombre": "Sant Silvestre CNCatalunya - Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cinc-cims-corbera-llobregat-2027-corbera-de-llobregat",
+    "nombre": "Cinc Cims Corbera de Llobregat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navarclina-2027-navarcles",
+    "nombre": "La Navarclina 2027",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-mateu-xtrail-2027-premia-de-dalt",
+    "nombre": "Sant Mateu Xtrail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-reis-sant-julia-cerdanyola-2027-sant-julia-de-cerdanyola",
+    "nombre": "Cursa Reis Sant Julià de Cerdanyola",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-marato-sitges-2027-sitges",
+    "nombre": "Mitja Marató de Sitges",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "canitrail-ordal-2027-subirats",
+    "nombre": "Canitrail d’Ordal",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-les-franqueses-valles-2027-les-franqueses-del-valles",
+    "nombre": "Cros Popular de les Franqueses del Vallès",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-polinya-2027-polinya",
+    "nombre": "Cursa Popular de Polinyà",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-mercabarna-2027-el-prat-de-llobregat",
+    "nombre": "Cursa Mercabarna",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-mollet-valles-st-vicenc-2027-mollet-del-valles",
+    "nombre": "Cursa Mollet del Vallès - St. Vicenç",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "duatlo-granollers-circuit-barcelona-2027-montmelo",
+    "nombre": "Duatló de Granollers Circuit Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-cami-les-tres-fonts-2027-badalona",
+    "nombre": "Cursa Camí de les Tres Fonts",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-marato-internacional-granollers-2027-granollers",
+    "nombre": "La Mitja Marató Internacional de Granollers",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "llanera-trail-2027-sabadell",
+    "nombre": "La Llanera Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "llanera-trail-2027-sentmenat",
+    "nombre": "La Llanera Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-marxa-familiar-per-vida-les-franqueses-valles-2027-les-franqueses-del-valles",
+    "nombre": "Cursa-Marxa Familiar per la Vida - Les Franqueses del Vallès",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-moritz-sant-antoni-2027-barcelona",
+    "nombre": "Cursa Moritz Sant Antoni",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-senglar-cabrera-2027-cabrera-de-mar",
+    "nombre": "Trail del Senglar - Cabrera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-sant-cugat-2027-sant-cugat-del-valles",
+    "nombre": "Mitja Sant Cugat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dona-trail-2027-sant-iscle-de-vallalta",
+    "nombre": "Cursa de la Dona Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "10k-vilafranca-2027-vilafranca-del-penedes",
+    "nombre": "10K Vilafranca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-santi-centelles-2027-centelles",
+    "nombre": "Cursa Popular Santi Centelles",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-marato-colomenca-2027-ripollet",
+    "nombre": "Mitja Marató Colomenca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trirelay-duatlo-pineda-mar-2027-pineda-de-mar",
+    "nombre": "Trirelay Duatló - Pineda de Mar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "santkutrail-2027-sant-cugat-sesgarrigues",
+    "nombre": "Santkutrail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run4cancer-2027-sallent",
+    "nombre": "Run4cancer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-marato-colomenca-2027-santa-coloma-de-gramenet",
+    "nombre": "Mitja Marató Colomenca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-marato-barcelona-2027-barcelona",
+    "nombre": "Mitja Marató Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "parunda-2027-barcelona",
+    "nombre": "Parunda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "duatlo-ciutat-prat-2027-el-prat-de-llobregat",
+    "nombre": "Duatló Ciutat del Prat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "runprimer-trail-dels-senglars-2027-santa-eulalia-de-riuprimer",
+    "nombre": "Runprimer 360 Trail dels Senglars",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "arrels-trail-2027-les-franqueses-del-valles",
+    "nombre": "Arrels Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-familiar-per-vida-mataro-2027-mataro",
+    "nombre": "Cursa Familiar per la Vida Mataró",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-correblau-2027-barcelona",
+    "nombre": "Cursa Correblau",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-muntanya-farell-2027-caldes-de-montbui",
+    "nombre": "Cursa Muntanya del Farell",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-muntanya-llacuna-2027-la-llacuna",
+    "nombre": "Cursa de Muntanya de La Llacuna",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "xtrail-run-mataro-2027-mataro",
+    "nombre": "Xtrail Series Run Mataró",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ruta-dels-senders-navarcles-2027-navarcles",
+    "nombre": "Ruta dels Senders, Navarcles",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sismica-race-2027-sant-andreu-de-la-barca",
+    "nombre": "Sismica Race",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-sant-pau-2027-sant-pere-de-ribes",
+    "nombre": "Cros de Sant Pau",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "duatlo-viladecans-2027-viladecans",
+    "nombre": "Duatló de Viladecans",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sitges-rock-trail-2027-sitges",
+    "nombre": "Sitges Rock Trail 2027",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-benefica-malalties-minoritaries-2027-badalona",
+    "nombre": "Cursa Benèfica Malalties Minoritàries",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dona-cornella-2027-cornella-de-llobregat",
+    "nombre": "Cursa de la Dona de Cornella",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-senglar-llavaneres-2027-sant-andreu-de-llavaneres",
+    "nombre": "Trail del Senglar - Llavaneres",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-per-pau-antiracista-2027-sant-quirze-del-valles",
+    "nombre": "Cursa per la Pau i Antiracista",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "senders-can-costa-2027-sant-vicenc-dels-horts",
+    "nombre": "Senders de Can Costa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-fanny-salles-2027-terrassa",
+    "nombre": "Cursa Fanny Sallés",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-santi-centelles-2027-terrassa",
+    "nombre": "Cursa Popular Santi Centelles",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-marato-terrassa-2027-terrassa",
+    "nombre": "Mitja Marató de Terrassa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-antiracista-vilafranca-penedes-2027-vilafranca-del-penedes",
+    "nombre": "Cursa Antiracista de Vilafranca del Penedès",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "maasaiada-2027-campins",
+    "nombre": "La Maasaiada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "oli-trail-montserrat-2027-olesa-de-montserrat",
+    "nombre": "Oli Trail Montserrat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-mateu-xtrail-2027-premia-de-dalt-2",
+    "nombre": "Sant Mateu Xtrail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "correbocs-2027-sant-cugat-sesgarrigues",
+    "nombre": "Correbocs",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "duatlo-ciutat-badalona-2027-badalona",
+    "nombre": "Duatló Ciutat de Badalona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "unirun-2027-barcelona",
+    "nombre": "UNIRUN",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "unirun-cursa-les-universitats-2027-barcelona",
+    "nombre": "UNIRUN – La cursa de les universitats",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-per-igualtat-bigues-riells-2027-bigues-i-riells-del-fai",
+    "nombre": "Cursa per la Igualtat Bigues i Riells",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dona-cabrils-2027-cabrils",
+    "nombre": "Cursa de la Dona Cabrils",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "maasaiada-2027-campins-2",
+    "nombre": "La Maasaiada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-serreta-2027-cardedeu",
+    "nombre": "Cursa de la Serreta",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dona-pineda-mar-2027-pineda-de-mar",
+    "nombre": "Cursa de la Dona Pineda de Mar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-isidret-2027-sant-boi-de-llucanes",
+    "nombre": "Sant Isidret",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dona-subirats-2027-sant-cugat-sesgarrigues",
+    "nombre": "Cursa de la Dona de Subirats",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lokamunia-42k-2027-sant-marti-sarroca",
+    "nombre": "Lokamunia 42K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "antena-solidaria-2027-barcelona",
+    "nombre": "Antena Solidària",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dona-santa-coloma-gramenet-2027-barcelona",
+    "nombre": "Cursa de la Dona Santa Coloma de Gramenet",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "punk-trail-sant-vicenc-castellet-2027-castellet-i-la-gornal",
+    "nombre": "Punk Trail Sant Vicenç de Castellet",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "backyard-ultra-terrassa-2027-terrassa",
+    "nombre": "Backyard Ultra Terrassa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-roc-gros-2027-balenya",
+    "nombre": "Cursa del Roc Gros",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marato-barcelona-2027-barcelona",
+    "nombre": "Marató Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "petita-jab-trail-2027-l-espunyola",
+    "nombre": "Petita JAB Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-muntanya-solidaria-cami-dels-ibers-2027-la-roca-del-valles",
+    "nombre": "Cursa de Muntanya Solidària Camí Dels Ibers",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-serralavella-2027-ullastrell",
+    "nombre": "Trail Serralavella",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-marato-rams-vic-2027-vic",
+    "nombre": "Mitja Marató de Rams de Vic",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-marxa-familiar-per-vida-badalona-2027-badalona",
+    "nombre": "Cursa-Marxa Familiar per la Vida - Badalona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-cientifica-sant-pau-2027-barcelona",
+    "nombre": "Cursa Científica Sant Pau",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dona-manresa-2027-manresa",
+    "nombre": "Cursa Dona Manresa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pugo-regis-trail-2027-puig-reig",
+    "nombre": "Pugo Regis Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "puja-castell-rubio-2027-rubio",
+    "nombre": "Puja el Castell de Rubió",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-vilanova-cami-2027-vilanova-del-cami",
+    "nombre": "Cursa Popular Vilanova del Camí",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dels-colls-2027-vilanova-i-la-geltru",
+    "nombre": "Cursa dels Colls",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "festival-ciutat-gava-2027-gava",
+    "nombre": "Running Festival \"Ciutat de Gavà\"",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-nocturna-dels-mussols-2027-sant-quirze-del-valles",
+    "nombre": "Cursa Nocturna dels Mussols",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-comarques-2027-alpens",
+    "nombre": "Cursa 3 Comarques",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bastarda-2027-barcelona",
+    "nombre": "La Bastarda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-senglar-cabrils-2027-cabrils",
+    "nombre": "Trail del Senglar - Cabrils",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cinc-cims-2027-corbera-de-llobregat",
+    "nombre": "Cinc Cims",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-nocturna-2027-l-hospitalet-de-llobregat",
+    "nombre": "Cursa Nocturna de L",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ponle-freno-badalona-2027-montgat",
+    "nombre": "Ponle Freno Badalona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-marato-montornes-montmelo-vilanova-roca-2027-montmelo",
+    "nombre": "Mitja Marató Montornès-Montmeló-Vilanova-La Roca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "casta-run-2027-sant-joan-despi",
+    "nombre": "Casta Run",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sobrepuny-trail-2027-la-nou-de-bergueda",
+    "nombre": "Sobrepuny Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-caldes-estrach-viles-2027-caldes-d-estrac",
+    "nombre": "Cursa de Caldes d'Estrach 3 Viles",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-vallforners-2027-canoves-i-samalus",
+    "nombre": "Trail de Vallforners",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "encantada-font-rubi-2027-font-rubi",
+    "nombre": "Encantada Font-Rubí",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-martorell-5k-2027-martorell",
+    "nombre": "Cursa de Martorell 5K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ca-co-per-t-e-2027-piera",
+    "nombre": "CA.CO per el T.E.A",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "salomon-run-barcelona-2027-barcelona",
+    "nombre": "Salomon Run Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sahara-2027-centelles",
+    "nombre": "Cursa del Sahara",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "triatlo-triplay-prat-llobregat-2027-el-prat-de-llobregat",
+    "nombre": "Triatló Triplay - El Prat de Llobregat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "oxfam-intermon-trailwalker-penedes-2027-vilafranca-del-penedes",
+    "nombre": "Oxfam Intermón Trailwalker Penedès",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "caminada-aiguafreda-2027-aiguafreda",
+    "nombre": "Caminada d’Aiguafreda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-mossos-esquadra-badalona-2027-badalona",
+    "nombre": "Cursa Mossos d'Esquadra Badalona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dona-canyelles-2027-canyelles",
+    "nombre": "Cursa de la Dona de Canyelles",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "casserrenca-2027-casserres",
+    "nombre": "La Casserrenca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-muntaya-castellbisbal-2027-castellbisbal",
+    "nombre": "Cursa de Muntaya de Castellbisbal",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "punk-trail-pont-vilomara-2027-el-pont-de-vilomara-i-rocafort",
+    "nombre": "Punk Trail Pont de Vilomara",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-batalla-dels-prats-rei-2027-els-prats-de-rei",
+    "nombre": "Cursa de la Batalla dels Prats de Rei",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-marato-montornes-montmelo-vilanova-roca-2027-montornes-del-valles",
+    "nombre": "Mitja Marató Montornès-Montmeló-Vilanova-La Roca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-cervol-cursa-solidaria-2027-sant-sadurni-d-anoia",
+    "nombre": "Trail del Cérvol - Cursa Solidària",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-orientacio-lluis-barrera-2027-vilafranca-del-penedes",
+    "nombre": "Cursa d'Orientació Lluís Barrera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "xtrail-run-orrius-2027-orrius",
+    "nombre": "Xtrail Series Run Òrrius",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sanitat-catalana-2027-badalona",
+    "nombre": "Cursa de la Sanitat Catalana",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "backyardxtrem-2027-argentona",
+    "nombre": "BackyardXtrem",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-marxa-familiar-per-vida-matadepera-2027-matadepera",
+    "nombre": "Cursa-Marxa Familiar per la Vida - Matadepera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-roca-negra-2027-sant-boi-de-llobregat",
+    "nombre": "Cursa de la Roca Negra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-medijocs-2027-sant-cugat-del-valles",
+    "nombre": "Cursa Medijocs",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pels-camins-dels-matxos-2027-torello",
+    "nombre": "Pels Camins Dels Matxos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "jurasic-trail-race-2027-capellades",
+    "nombre": "Jurasic Trail Race",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marato-per-equips-els-7k-riu-2027-cornella-de-llobregat",
+    "nombre": "Marató per Equips/ Els 7k del Riu",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-per-ela-sant-adria-besos-2027-sant-adria-de-besos",
+    "nombre": "Cursa Solidària per l'ELA Sant Adrià de Besòs",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cerdanyola-trail-2027-sant-julia-de-cerdanyola",
+    "nombre": "Cerdanyola Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vilatrail-2027-vilassar-de-dalt",
+    "nombre": "Vilatrail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cabrilenca-2027-cabrils",
+    "nombre": "Cabrilenca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-km-contra-cancer-castellbell-vilar-2027-castellbell-i-el-vilar",
+    "nombre": "Cursa Km contra el Càncer Castellbell i el Vilar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marato-mediterrani-2027-castelldefels",
+    "nombre": "Marató Del Mediterrani",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "triatlo-ciutat-mataro-2027-mataro",
+    "nombre": "Triatló Ciutat de Mataró",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "olvanesa-34k-2027-olvan",
+    "nombre": "L'Olvanesa 34K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-pineda-mar-2027-pineda-de-mar",
+    "nombre": "Cursa de Pineda de Mar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "talaia-2027-vilanova-i-la-geltru",
+    "nombre": "La Talaia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-les-tortugues-garriga-2027-la-garriga",
+    "nombre": "Cursa de les Tortugues de la Garriga",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "senders-can-costa-2027-barcelona",
+    "nombre": "Senders de Can Costa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-montgat-2027-montgat",
+    "nombre": "Cursa de Montgat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-cardedeu-cursa-solidaria-2027-cardedeu",
+    "nombre": "Cursa de Cardedeu i Cursa Solidària",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "triatlo-ciutat-prat-2027-el-prat-de-llobregat",
+    "nombre": "Triatló Ciutat del Prat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "les-classiques-berga-2027-berga",
+    "nombre": "Les Clàssiques de Berga",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "romanica-navas-2027-navas",
+    "nombre": "La Romànica Navàs",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-corte-ingles-2027-barcelona",
+    "nombre": "Cursa El Corte Inglés",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ultra-trail-barcelona-2027-barcelona",
+    "nombre": "Ultra Trail Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "wings-for-life-barcelona-2027-barcelona",
+    "nombre": "Wings for Life - Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "beguetana-trail-2027-begues",
+    "nombre": "Beguetana Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corre-unha-causa-cornella-llobregat-2027-cornella-de-llobregat",
+    "nombre": "Corre por unha Causa - Cornellà de Llobregat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "batalles-dels-herois-half-marathon-2027-el-bruc",
+    "nombre": "Batalles dels Herois Half Marathon",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-delta-prat-2027-el-prat-de-llobregat",
+    "nombre": "Cursa Delta Prat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-km-contra-cancer-gava-2027-gava",
+    "nombre": "Cursa Km contra el Càncer Gavà",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "font-font-2027-gurb",
+    "nombre": "De Font en Font",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ultra-trail-barcelona-2027-sant-fruitos-de-bages",
+    "nombre": "Ultra Trail Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "xtrail-run-vallgorguina-2027-vallgorguina",
+    "nombre": "Xtrail Series Run Vallgorguina",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-pujada-al-ros-2027-viladecavalls",
+    "nombre": "Trail Pujada al Ros",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-cervesa-2027-aiguafreda",
+    "nombre": "Cursa de la Cervesa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "travessa-montseny-2027-aiguafreda",
+    "nombre": "Travessa del Montseny",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vertical-trail-bergueda-2027-berga",
+    "nombre": "Vertical Trail Berguedà",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cavacursa-giro-ribot-2027-santa-fe-del-penedes",
+    "nombre": "Cavacursa Giro-Ribot",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-sora-2027-sora",
+    "nombre": "Trail de Sora",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "green-urban-badalona-5k-2027-badalona",
+    "nombre": "Green Urban Badalona 5k",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "checkpoint-race-barcelona-2027-barcelona",
+    "nombre": "Checkpoint Race Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-nou-barris-2027-barcelona",
+    "nombre": "Cursa de Nou Barris",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "desafio-barcelona-2027-barcelona",
+    "nombre": "Desafío Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-des-connecta-per-autisme-2027-castelldefels",
+    "nombre": "Cursa Solidària Des-Connecta per l'Autisme",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-cercs-solidari-2027-cercs",
+    "nombre": "Trail Cercs Solidari",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marxa-creu-torreta-2027-granollers",
+    "nombre": "Marxa de la Creu (La Torreta)",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-roca-2027-la-roca-del-valles",
+    "nombre": "Trail La Roca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-oris-2027-oris",
+    "nombre": "Trail Orís",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-primavera-sant-andreu-barca-2027-sant-andreu-de-la-barca",
+    "nombre": "Cursa de Primavera de Sant Andreu de la Barca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "samunta-trail-race-2027-sant-marti-sarroca",
+    "nombre": "Samuntà Trail Race",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sant-quirze-2027-sant-quirze-del-valles",
+    "nombre": "Cursa de Sant Quirze",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "can-we-run-barcelona-2027-santa-coloma-de-gramenet",
+    "nombre": "Can we Run Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-10km-ciutat-vilanova-2027-vilanova-i-la-geltru",
+    "nombre": "Cursa 10km Ciutat de Vilanova",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "igualada-urban-2027-igualada",
+    "nombre": "Igualada Urban Running",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corriolera-2027-navarcles",
+    "nombre": "La Corriolera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "koniungo-2027-vilafranca-del-penedes",
+    "nombre": "Koniungo 10",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "green-urban-badalona-5k-2027-badalona-2",
+    "nombre": "Green Urban Badalona 5k",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-ciutat-esplugues-2027-esplugues-de-llobregat",
+    "nombre": "Cursa Solidària Ciutat d'Esplugues",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dona-premia-2027-premia-de-mar",
+    "nombre": "Cursa de la Dona Premià",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "campus-run-sant-cugat-2027-sant-cugat-del-valles",
+    "nombre": "Campus Run Sant Cugat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-diagonal-dir-guardia-urbana-2027-barcelona",
+    "nombre": "Cursa Diagonal DiR Guàrdia Urbana",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "punk-trail-sant-joan-vilatorrada-2027-sant-joan-de-vilatorrada",
+    "nombre": "Punk Trail Sant Joan de Vilatorrada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "aquatlo-vilanova-transtriatlon-2027-vilanova-i-la-geltru",
+    "nombre": "Aquatló de Vilanova Transtriatlon",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marxa-trail-arenys-mar-2027-arenys-de-mar",
+    "nombre": "Marxa Popular Trail Arenys de Mar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "capacidades-barcelona-2027-barcelona",
+    "nombre": "Carrera de las Capacidades - Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-km-contra-cancer-barcelona-al-port-2027-barcelona",
+    "nombre": "Cursa Km contra el Càncer Barcelona al Port",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-vall-hebron-2027-barcelona",
+    "nombre": "Cursa Vall d'Hebron",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vigia-trail-2027-barcelona",
+    "nombre": "Vigía Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "petjades-cervols-2027-vallirana",
+    "nombre": "Petjades de Cérvols",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "triatlo-vilanova-geltru-2027-vilanova-i-la-geltru",
+    "nombre": "Triatló Vilanova i la Geltrú",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-nocturna-lianca-2027-barcelona",
+    "nombre": "Trail Nocturna Lianca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-pineda-mar-2027-pineda-de-mar-2",
+    "nombre": "Cursa de Pineda de Mar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "abrera-corre-d9-2027-abrera",
+    "nombre": "Abrera Corre D9",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trirelay-triatlo-pineda-mar-2027-pineda-de-mar",
+    "nombre": "TRIRELAY Triatló Pineda de Mar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-serrat-llobater-2027-sant-feliu-sasserra",
+    "nombre": "Cursa del Serrat Llobater",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dels-blaus-gracia-2027-barcelona",
+    "nombre": "Cursa dels 10 Blaus de Gràcia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-ba-2027-manresa",
+    "nombre": "Mitja VI-BA",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-senyor-castell-2027-palafolls",
+    "nombre": "Trail Senyor del Castell",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-km-contra-cancer-sant-cugat-valles-2027-sant-cugat-del-valles",
+    "nombre": "Cursa Km contra el Càncer Sant Cugat del Vallès",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "els-santa-2027-santa-perpetua-de-mogoda",
+    "nombre": "Els 10 de Santa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marxa-solidaria-cuques-llum-2027-sant-celoni",
+    "nombre": "Marxa Solidària Cuques de Llum",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-antiracista-barcelona-2027-barcelona",
+    "nombre": "Cursa Antiracista de Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dels-anys-2027-el-prat-de-llobregat",
+    "nombre": "La Cursa dels 150 Anys",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-foc-olesa-montserrat-2027-olesa-de-montserrat",
+    "nombre": "Cursa del Foc Olesa de Montserrat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-campana-2027-vacarisses",
+    "nombre": "Cursa de la Campana",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "100x100half-berga-2027-berga",
+    "nombre": "100x100Half Berga",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-nocturna-cornella-2027-cornella-de-llobregat",
+    "nombre": "Cursa Nocturna de Cornellà",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-nocturn-alianca-llica-amunt-2027-llica-d-amunt",
+    "nombre": "Trail Nocturn l'Aliança Lliçà d'Amunt",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-estiu-premia-mar-2027-premia-de-mar",
+    "nombre": "Cursa d'Estiu de Premià de Mar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-hospitalet-2027-l-hospitalet-de-llobregat",
+    "nombre": "Cursa Solidaria Hospitalet",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-green-urban-premia-8k-2027-premia-de-dalt",
+    "nombre": "Cursa Green Urban Premià 8K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-green-urban-premia-8k-2027-premia-de-mar",
+    "nombre": "Cursa Green Urban Premià 8K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-ciutat-cooperativa-moli-nou-2027-sant-boi-de-llobregat",
+    "nombre": "Cursa Popular Ciutat Cooperativa - Molí Nou",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-sant-joan-elois-2027-prats-de-llucanes",
+    "nombre": "Cros de Sant Joan i Elois",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marxa-nocturna-calella-2027-calella",
+    "nombre": "Marxa Nocturna de Calella",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "punk-trail-salelles-2027-sant-salvador-de-guardiola",
+    "nombre": "Punk Trail de Salelles",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-vallalta-2027-barcelona",
+    "nombre": "Trail Vallalta",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "festa-vilassar-cursa-dani-2027-barcelona",
+    "nombre": "La Festa de Vilassar - Cursa DANI",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sansi-viladecans-5k-2027-sant-boi-de-llobregat",
+    "nombre": "La Sansi de Viladecans 5K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-sant-esteve-2027-sant-esteve-de-palautordera",
+    "nombre": "Trail Sant Esteve",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "gran-premi-fundacio-isidre-esteve-2027-montmelo",
+    "nombre": "Gran Premi Fundació Isidre Esteve",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-carme-2027-santa-margarida-de-montbui",
+    "nombre": "Cross de Carme",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "clar-lluna-2027-santa-maria-de-palautordera",
+    "nombre": "Clar de Lluna",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dani-vilassar-mar-2027-vilassar-de-mar",
+    "nombre": "La Cursa Dani Vilassar de Mar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-palleja-2027-palleja",
+    "nombre": "Cursa de Pallejà",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "punktrail-calaf-2027-calaf",
+    "nombre": "Punktrail Calaf",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaris-granada-2027-santa-fe-del-penedes",
+    "nombre": "Cursa Solidaris la Granada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-poble-sec-5k-2027-barcelona",
+    "nombre": "Cursa del Poble-Sec 5K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sant-jaume-gironella-quim-raich-2027-gironella",
+    "nombre": "Cursa Sant Jaume Gironella Memorial Quim Raïch",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-les-santes-mataro-2027-mataro",
+    "nombre": "Cursa Popular Les Santes Mataró",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "font-run-mediona-2027-mediona",
+    "nombre": "Font Run - Mediona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-moixero-2027-baga",
+    "nombre": "Trail del Moixeró",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "punk-trail-coromina-2027-cardona",
+    "nombre": "Punk Trail La Coromina",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-festa-major-castellbisbal-2027-castellbisbal",
+    "nombre": "Cursa Festa Major Castellbisbal",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sant-felix-vilafranca-penedes-2027-vilafranca-del-penedes",
+    "nombre": "Cursa Sant Fèlix - Vilafranca del Penedès",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-maria-victor-2027-palau-solita-i-plegamans",
+    "nombre": "Cursa Popular Maria Víctor",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-hyundai-vallpark-motors-cursa-festa-major-ripollet-2027-ripollet",
+    "nombre": "Cursa Hyundai Vallpark Motors Cursa Festa Major de Ripollet",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "merce-bimbo-global-race-2027-barcelona",
+    "nombre": "Mercè Bimbo Global Race",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "portal-avalanche-2027-berga",
+    "nombre": "Portal Avalanche",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pedraforca-xtrail-2027-saldes",
+    "nombre": "Pedraforca Xtrail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vertical-colonia-montserrat-2027-sant-cugat-del-valles",
+    "nombre": "Vertical Colònia Montserrat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-festa-major-estiu-clemente-hernandez-2027-santa-coloma-de-gramenet",
+    "nombre": "Cursa Popular de la Festa Major d'Estiu Clemente Hernández",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-festa-major-santa-perpetua-mogoda-2027-santa-perpetua-de-mogoda",
+    "nombre": "Cursa Popular de Festa Major Santa Perpètua de Mogoda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "burriac-atac-2027-vilassar-de-mar",
+    "nombre": "Burriac Atac",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-moli-2027-argentona",
+    "nombre": "Cursa El Molí",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "travessia-platja-calella-2027-calella",
+    "nombre": "Travessia de la Platja de Calella",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-mosquit-2027-manresa",
+    "nombre": "Cursa del Mosquit",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "curses-populars-festa-major-sabadell-2027-sabadell",
+    "nombre": "Curses Populars Festa Major de Sabadell",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-vinya-sant-llorenc-hortons-pampol-trail-2027-sant-llorenc-d-hortons",
+    "nombre": "Cursa de la Vinya de Sant Llorenç d'Hortons i Pampol Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "transenyera-2027-castellbell-i-el-vilar",
+    "nombre": "Transenyera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bellaterra-2027-cerdanyola-del-valles",
+    "nombre": "La 6.6 de Bellaterra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-vall-tenes-2027-llica-d-amunt",
+    "nombre": "Cursa de la Vall del Tenes",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "triatlo-club-natacio-castellet-2027-sant-vicenc-de-castellet",
+    "nombre": "Triatló Club Natació Castellet",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-setembre-2027-santa-coloma-de-cervello",
+    "nombre": "Cros Popular 11 de Setembre",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "enrucada-2027-tiana",
+    "nombre": "L'Enrucada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-viladecans-2027-viladecans",
+    "nombre": "Cursa Popular Viladecans",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marxa-minerva-calella-2027-calella",
+    "nombre": "Marxa de la Minerva - Calella",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-castell-montesquiu-2027-montesquiu",
+    "nombre": "Cursa del Castell de Montesquiu",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-ametlla-merola-2027-puig-reig",
+    "nombre": "Cross L'Ametlla de Merola",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cabro-run-2027-sallent",
+    "nombre": "Cabró Run",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-festa-major-sant-feliu-codines-2027-sant-feliu-de-codines",
+    "nombre": "Cursa Festa Major Sant Feliu de Codines",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "triatlo-badalona-2027-badalona",
+    "nombre": "Triatló Badalona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "aquatlo-cnb-2027-barcelona",
+    "nombre": "Aquatló CNB",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-merce-2027-barcelona",
+    "nombre": "Cursa de la Mercè",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-prat-llobregat-2027-el-prat-de-llobregat",
+    "nombre": "Cursa Popular del Prat de Llobregat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "folguerolenca-trail-2027-folgueroles",
+    "nombre": "Folguerolenca Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-caminada-km-contra-cancer-granollers-2027-granollers",
+    "nombre": "Cursa i Caminada Km contra el Càncer Granollers",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sant-miquel-2027-molins-de-rei",
+    "nombre": "Cursa Popular Sant Miquel",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sot-2027-monistrol-de-calders",
+    "nombre": "Cursa del Sot",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marxa-trail-km-contra-cancer-sant-cebria-vallalta-2027-sant-cebria-de-vallalta",
+    "nombre": "Marxa - Trail Km contra el Càncer Sant Cebrià de Vallalta",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "caminada-per-serralada-litoral-2027-teia",
+    "nombre": "Caminada Popular per la Serralada Litoral",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "som-valles-trail-2027-cerdanyola-del-valles",
+    "nombre": "Som Vallés Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-pont-vilomara-rocafort-2027-el-pont-de-vilomara-i-rocafort",
+    "nombre": "Cursa El Pont de Vilomara i Rocafort",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-nocturna-cervesa-2027-tona",
+    "nombre": "Cursa Nocturna de la Cervesa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-canet-2027-canet-de-mar",
+    "nombre": "Cros de Canet",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-llagosta-2027-la-llagosta",
+    "nombre": "Cursa de la Llagosta",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-senders-penedes-2027-les-cabanyes",
+    "nombre": "Trail Senders del Penedès",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "murtrail-2027-martorelles",
+    "nombre": "Murtrail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "salomon-ultra-pirineu-2027-baga",
+    "nombre": "Salomon Ultra Pirineu",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-barbera-valles-2027-barbera-del-valles",
+    "nombre": "Cursa de Barberà del Vallès",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-marato-costa-barcelona-maresme-2027-barcelona",
+    "nombre": "Mitja Marató Costa Barcelona Maresme",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dona-corbera-llobregat-2027-corbera-de-llobregat",
+    "nombre": "Cursa de la Dona - Corbera de Llobregat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-mercabarna-2027-el-prat-de-llobregat-2",
+    "nombre": "Cursa Mercabarna",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marxa-bonesvalls-2027-olesa-de-bonesvalls",
+    "nombre": "Marxa Bonesvalls",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vilarnau-correcava-2027-sant-sadurni-d-anoia",
+    "nombre": "Vilarnau Correcava",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cims-tres-turons-2027-sant-vicenc-de-montalt",
+    "nombre": "Cims Del Tres Turons",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-km-contra-cancer-santa-coloma-gramenet-2027-santa-coloma-de-gramenet",
+    "nombre": "Cursa Km Contra el Càncer Santa Coloma de Gramenet",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-caminada-santa-margarida-montbui-marxa-contra-cancer-2027-santa-margarida-de-montbui",
+    "nombre": "Cursa i Caminada Santa Margarida de Montbui en Marxa Contra el Càncer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-santa-margarida-els-monjos-2027-santa-margarida-i-els-monjos",
+    "nombre": "Cursa Santa Margarida i els Monjos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-trinxavambes-2027-vallromanes",
+    "nombre": "La Nocturna Trinxavambes",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-pais-cava-2027-vilafranca-del-penedes",
+    "nombre": "Cursa Solidària País del Cava",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "metropolitan-sky-run-barcelona-2027-barcelona",
+    "nombre": "Metropolitan Sky Run Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "tota-castanya-2027-gurb",
+    "nombre": "A tota castanya",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-benefica-maria-villota-festival-velocidad-2027-montmelo",
+    "nombre": "Cursa Benéfica María de Villota - Festival de la Velocidad",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-tardor-sant-andreu-barca-2027-sant-andreu-de-la-barca",
+    "nombre": "Cursa de la Tardor-Sant Andreu de la Barca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "els-termes-arenys-munt-2027-arenys-de-munt",
+    "nombre": "Els Termes - Arenys de Munt",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "aquatlo-cet10-barcelona-2027-barcelona",
+    "nombre": "Aquatló CET10 Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ironman-calella-barcelona-2027-calella",
+    "nombre": "Ironman Calella - Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "kom-trail-2027-llinars-del-valles",
+    "nombre": "KOM Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-ciutat-mataro-2027-mataro",
+    "nombre": "Cros Ciutat de Mataró",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "milla-5kongres-2027-barcelona",
+    "nombre": "La Milla - 5Kongrés",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "punk-trail-castellgali-2027-castellgali",
+    "nombre": "Punk Trail Castellgalí",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-antiracista-osona-2027-vic",
+    "nombre": "Cursa Antiracista d'Osona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-vertical-walden-2027-sant-just-desvern",
+    "nombre": "Cursa Vertical Walden",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-santa-margarida-els-monjos-2027-sant-marti-sarroca",
+    "nombre": "Cursa Santa Margarida i els Monjos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-bisaura-2027-sant-quirze-de-besora",
+    "nombre": "Trail del Bisaura",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-tordera-2027-tordera",
+    "nombre": "Cros de Tordera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-sants-2027-barcelona",
+    "nombre": "Cros Popular de Sants",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run-like-hero-barcelona-2027-barcelona",
+    "nombre": "Run Like a Hero Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-ciutat-cornella-2027-cornella-de-llobregat",
+    "nombre": "Cursa Popular \"Ciutat de Cornellà\"",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-igualada-2027-igualada",
+    "nombre": "Cursa Popular Igualada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "salvatge-trail-2027-rellinars",
+    "nombre": "Salvatge Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "race-for-life-pel-cancer-mama-2027-sabadell",
+    "nombre": "Race for Life pel Càncer de Mama",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-fem-sui-2027-sant-antoni-de-vilamajor",
+    "nombre": "Trail Fem Sui",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corriols-guardiola-2027-sant-salvador-de-guardiola",
+    "nombre": "Corriols de Guardiola",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vicentina-2027-sant-vicenc-dels-horts",
+    "nombre": "La Vicentina",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-parc-dels-talls-2027-vilobi-del-penedes",
+    "nombre": "Cursa Parc dels Talls",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "congost-trail-challenge-2027-aiguafreda",
+    "nombre": "Congost Trail Challenge",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-companys-2027-barcelona",
+    "nombre": "Cursa Companys",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "destralera-trail-2027-la-pobla-de-lillet",
+    "nombre": "La Destralera Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "dragonera-trail-2027-sant-fost-de-campsentelles",
+    "nombre": "La Dragonera Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marato-mitja-al-parc-collserola-2027-barcelona",
+    "nombre": "Marató i Mitja al Parc de Collserola",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "rural-trail-bigues-riells-2027-bigues-i-riells-del-fai",
+    "nombre": "La Rural Trail Bigues i Riells",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-canovelles-2027-canovelles",
+    "nombre": "Cros de Canovelles",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-neandertal-capellades-2027-capellades",
+    "nombre": "Cursa Neandertal de Capellades",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "km-urbans-manresa-2027-manresa",
+    "nombre": "10 km Urbans de Manresa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marato-muntanya-catalunya-2027-sant-llorenc-savall",
+    "nombre": "Marató de Muntanya de Catalunya",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-muntanya-turo-les-guineus-2027-sant-vicenc-de-castellet",
+    "nombre": "Cursa de Muntanya Turó de les Guineus",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "escaldada-2027-suria",
+    "nombre": "Escaldada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-familiar-per-vida-terrassa-2027-terrassa",
+    "nombre": "Cursa Familiar per la Vida Terrassa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-pau-dinares-terrassa-2027-terrassa",
+    "nombre": "Cursa Solidària Pau Dinarès - Terrassa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "oncocursa-2027-vic",
+    "nombre": "Oncocursa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-ciutat-calella-2027-calella",
+    "nombre": "Cros Ciutat de Calella",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "tast-mitja-2027-la-garriga",
+    "nombre": "El Tast de la Mitja",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trenca-pics-2027-navas",
+    "nombre": "Trenca 3 Pics",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sant-galderic-2027-tavernoles",
+    "nombre": "Cursa de Sant Galderic",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-benefica-malalties-minoritaries-2027-badalona-2",
+    "nombre": "Cursa Benèfica Malalties Minoritàries",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "antena-solidaria-2027-barcelona-2",
+    "nombre": "Antena Solidària",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "montjuic-tibidabo-2027-barcelona",
+    "nombre": "Montjuïc Tibidabo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-ciutat-cerdanyola-2027-cerdanyola-del-valles",
+    "nombre": "Cros Ciutat de Cerdanyola",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marxa-garraf-2027-gava",
+    "nombre": "Marxa del Garraf",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-semi-urba-llavaneres-2027-sant-andreu-de-llavaneres",
+    "nombre": "Cros Semi Urbà de Llavaneres",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pujada-sant-pau-2027-santa-margarida-i-els-monjos",
+    "nombre": "Pujada a Sant Pau",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-torres-foc-2027-calella",
+    "nombre": "Trail Torres Del Foc",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-alba-2027-collbato",
+    "nombre": "Cursa de l'Alba",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-muntanya-mtr-2027-mura",
+    "nombre": "Cursa de Muntanya MTR",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vilanova-night-run-2027-vilanova-i-la-geltru",
+    "nombre": "Vilanova Night Run",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-dels-arenys-2027-arenys-de-mar",
+    "nombre": "Cros dels Arenys",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-favor-cancer-infantil-2027-el-prat-de-llobregat",
+    "nombre": "Cursa Solidària a Favor del Càncer Infantil",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-granollers-2027-granollers",
+    "nombre": "Cros de Granollers",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pink-run-mir-2027-montcada-i-reixac",
+    "nombre": "Pink Run MiR",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carenes-cogullo-2027-rajadell",
+    "nombre": "Carenes del Cogulló",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vallalta-trail-2027-sant-iscle-de-vallalta",
+    "nombre": "Vallalta Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "hivernal-panna-bandoler-2027-sant-marti-de-tous",
+    "nombre": "Hivernal Panna el Bandoler",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-les-caves-2027-subirats",
+    "nombre": "Cursa de les Caves",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-toca-sons-2027-taradell",
+    "nombre": "Trail Toca-Sons",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "rogaine-festa-major-sant-marti-2027-torrelles-de-llobregat",
+    "nombre": "Rogaine Festa Major de Sant Martí",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-avia-2027-avia",
+    "nombre": "Nocturna d'Avià",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "volta-maria-2027-avia",
+    "nombre": "Volta a la Maria",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vertical-torre-diagonal-one-2027-barcelona",
+    "nombre": "Carrera Vertical - Torre Diagonal One",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corre-contra-cancer-barcelona-zona-nord-2027-barcelona",
+    "nombre": "Corre Contra el Càncer - Barcelona Zona Nord",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sant-marti-2027-barcelona",
+    "nombre": "Cursa Popular Sant Martí",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-bombers-barcelona-2027-barcelona",
+    "nombre": "Cursa de Bombers Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-muntanya-farell-caldes-montbui-2027-caldes-de-montbui",
+    "nombre": "Cursa Muntanya del Farell - Caldes de Montbui",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pota-roja-cervello-2027-cervello",
+    "nombre": "La Pota Roja Cervelló",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-caminada-km-contra-cancer-anoia-2027-igualada",
+    "nombre": "Cursa i Caminada Km Contra el Càncer Anoia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "correr-per-correr-2027-manlleu",
+    "nombre": "Córrer per Córrer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "palauenca-2027-palau-solita-i-plegamans",
+    "nombre": "La Palauenca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-antirracista-sabadell-2027-sabadell",
+    "nombre": "Cursa Antirracista de Sabadell",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-vila-sant-boi-2027-sant-boi-de-llobregat",
+    "nombre": "Cursa Popular Vila de Sant Boi",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-ciutat-sant-cugat-2027-sant-cugat-del-valles",
+    "nombre": "Cros Ciutat de Sant Cugat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marato-montseny-2027-sant-esteve-de-palautordera",
+    "nombre": "Marató del Montseny",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "up-xic-trail-2027-sant-hipolit-de-voltrega",
+    "nombre": "Up Xic Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursarroca-2027-sant-marti-sarroca",
+    "nombre": "Cursarroca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-valldaneu-2027-sant-marti-de-centelles",
+    "nombre": "Cursa de Valldaneu",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-cardedeu-2027-cardedeu",
+    "nombre": "Cros de Cardedeu",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "roc-clusa-trail-2027-castell-de-l-areny",
+    "nombre": "Roc de la Clusa Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "milles-nocturnes-cerdanyola-5k-2027-cerdanyola-del-valles",
+    "nombre": "Milles Nocturnes Cerdanyola - 5K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursafosca-2027-torrelles-de-foix",
+    "nombre": "Cursafosca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "burriacxtrem-2027-argentona",
+    "nombre": "BurriacXtrem",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mujer-barcelona-2027-barcelona",
+    "nombre": "Carrera de la Mujer - Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-3turons-diablada-2027-barcelona",
+    "nombre": "Cros 3Turons-La Diablada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-miquel-2027-bigues-i-riells-del-fai",
+    "nombre": "Sant Miquel 360",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-can-mercader-2027-cornella-de-llobregat",
+    "nombre": "Cross Can Mercader",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "gualba-trail-2027-gualba",
+    "nombre": "Gualba Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-parets-valles-2027-llica-de-vall",
+    "nombre": "Cursa de Parets del Vallès",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vinya-cross-solidari-oller-mas-2027-manresa",
+    "nombre": "Vinya-Cross Solidari Oller del Mas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-marato-maresme-2027-premia-de-mar",
+    "nombre": "Mitja Marató del Maresme",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-antoni-amoros-2027-santa-coloma-de-gramenet",
+    "nombre": "Cros Antoni Amorós",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-esquiador-2027-veciana",
+    "nombre": "Cursa de l'Esquiador",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "5k10k-vic-2027-vic",
+    "nombre": "5K10K Vic",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-marato-espirall-2027-vilafranca-del-penedes",
+    "nombre": "Mitja Marató Espirall",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-tractor-2027-casserres",
+    "nombre": "Cursa del Tractor",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-pineda-2027-pineda-de-mar",
+    "nombre": "Cros de Pineda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-hivern-sant-climent-2027-sant-climent-de-llobregat",
+    "nombre": "Trail Popular d’Hivern de Sant Climent",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "jean-bouin-2027-barcelona",
+    "nombre": "Jean Bouin",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-cng4camins-2027-granollers",
+    "nombre": "Cursa solidària CNG4Camins",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "duatlo-muntanya-roca-valles-2027-la-roca-del-valles",
+    "nombre": "Duatló de Muntanya de la Roca del Vallès",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bell-race-2027-sallent",
+    "nombre": "Bell Race",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pujada-sant-pau-2027-sant-marti-sarroca",
+    "nombre": "Pujada a Sant Pau",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pujada-baixada-guanta-2027-sentmenat",
+    "nombre": "Pujada i Baixada a Guanta",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-per-infancia-2027-terrassa",
+    "nombre": "Cursa Solidaria per a la Infancia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-cec-collserola-2027-barcelona",
+    "nombre": "Cursa CEC-Collserola",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-club-natacio-sabadell-2027-sabadell",
+    "nombre": "Cursa del Club Natació Sabadell",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sant-andreu-barcelona-2027-barcelona",
+    "nombre": "Cursa de Sant Andreu - Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "caminada-llinars-valles-2027-llinars-del-valles",
+    "nombre": "Caminada Popular Llinars del Vallès",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-malgrat-2027-malgrat-de-mar",
+    "nombre": "Cros de Malgrat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-quintos-2027-aiguafreda",
+    "nombre": "Cursa de Quintos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-ens-mou-cardedeu-2027-cardedeu",
+    "nombre": "Cursa Ens Mou Cardedeu",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-familiar-per-vida-2027-cardedeu",
+    "nombre": "Cursa Familiar per la Vida",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-glacada-llica-vall-2027-llica-de-vall",
+    "nombre": "Cursa La Glaçada Lliçà de Vall",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-alella-2027-alella",
+    "nombre": "Cros d'Alella",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ciudades-contra-cancer-pancreas-barcelona-2027-barcelona",
+    "nombre": "Carrera de las Ciudades Contra el Cáncer de Páncreas - Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sagrera-2027-barcelona",
+    "nombre": "Cursa Popular de la Sagrera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-les-empreses-2027-l-hospitalet-de-llobregat",
+    "nombre": "Cursa de les Empreses",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-10km-per-marato-3cat-manlleu-2027-manlleu",
+    "nombre": "Cursa 10km per la Marató de 3Cat - Manlleu",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "neorural-2027-martorelles",
+    "nombre": "La Neorural",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-mataro-contra-abus-sexual-infantil-2027-mataro",
+    "nombre": "La Mitja Mataró Contra l'Abús Sexual Infantil",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "junts-marato-3cat-sant-boi-2027-sant-boi-de-llobregat",
+    "nombre": "Junts x la Marató de 3Cat Sant Boi",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-dels-avets-2027-sant-celoni",
+    "nombre": "Cursa Solidària dels Avets",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-marato-10k-ciutat-vilanova-2027-vilanova-i-la-geltru",
+    "nombre": "Mitja Marató i 10K Ciutat de Vilanova",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ]
  }
 ]

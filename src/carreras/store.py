@@ -374,7 +374,7 @@ def write_json(path: Path, races: list[StoredRace], today: date) -> int:
 
 EXCEL_COLUMNS = [
     ("Nueva", 8), ("Fecha", 11), ("Fecha fin", 11), ("Confirmada", 11), ("Hora", 7), ("Carrera", 45),
-    ("Municipio", 22), ("Distrito/zona", 16), ("Tipo", 10), ("Distancias (km)", 18), ("Categorías", 22),
+    ("Municipio", 22), ("Distrito/zona", 16), ("Provincia", 12), ("Tipo", 10), ("Distancias (km)", 18), ("Categorías", 22),
     ("Desnivel+ (m)", 14), ("Precio mín.", 10), ("Precio máx.", 10), ("Moneda", 8), ("Inscripción", 13),
     ("Web oficial", 30), ("Inscripción (enlace)", 30), ("Estado", 13), ("Fuentes", 22), ("Notas", 30),
 ]
@@ -390,6 +390,7 @@ def _excel_row(race: Race, today: date) -> list[Any]:
         race.nombre,
         race.municipio,
         race.distrito_zona,
+        race.provincia,
         race.tipo.value,
         ", ".join(_fmt_num(d) for d in race.distancias_km),
         ", ".join(race.categorias),

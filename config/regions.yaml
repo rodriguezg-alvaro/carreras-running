@@ -24,3 +24,21 @@ comunidad-de-madrid:
     # ahotu:        Cloudflare devuelve un reto JS (403) incluso para robots.txt
     # deporticket:  Cloudflare devuelve un reto JS (403)
     # eventsthinker: conexión reiniciada; inscribe a través de RockTheSport
+
+provincia-de-barcelona:
+  country: ES
+  name: Provincia de Barcelona
+  municipalities_file: config/municipios/es-barcelona.csv   # INE, 1/1/2026, 311 municipios
+  municipality_aliases_file: config/municipios/es-barcelona-alias.csv  # nombres en castellano, núcleos -> municipio
+  overrides_file: config/overrides/provincia-de-barcelona.yaml          # correcciones manuales
+  sources:
+    sportmaniacs: { province: "Barcelona" }
+    # youevent (province_id 648): sin carreras en la provincia (19/12/2026); con la lista
+    # vacía su servidor responde 500. Volver a probar si empieza a tener eventos aquí.
+    # running.life y GoTrail no tienen página por provincia en Cataluña: se lee toda
+    # Cataluña y la validación geográfica deja solo la provincia. Las fichas solo se
+    # abren para los municipios de la región (ver running_life.py).
+    running_life: { path: "calendario-carreras/espana/cataluna", details: true }
+    gotrail:      { path: "calendario-montana/espana/cataluna" }
+    dorsal_pro:   { province: "barcelona" }
+    correrjuntos: { province: "Barcelona" }

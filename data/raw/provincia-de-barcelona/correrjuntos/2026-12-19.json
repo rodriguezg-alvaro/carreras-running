@@ -1,0 +1,318 @@
+[
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/blog/maraton-barcelona-guia",
+  "name": "Zurich Marató Barcelona",
+  "date_text": "2027-03-14",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Maratón"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/blog/media-maraton-barcelona-2026",
+  "name": "Mitja Marató Barcelona",
+  "date_text": "2027-02-14",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": "Cataluña",
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Media maratón"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/cursa-bombers-barcelona",
+  "name": "Cursa dels Bombers Barcelona",
+  "date_text": "2026-11-08",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "16",
+   "20"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://ajuntament.barcelona.cat/",
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "10K",
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/blog/carrera-de-la-mujer-barcelona-2026",
+  "name": "Carrera de la Mujer Barcelona 2026",
+  "date_text": "2026-11-22",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": "Recreación con IA",
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Popular"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/cursa-merce-barcelona",
+  "name": "Cursa de la Merce Barcelona",
+  "date_text": "2026-09-20",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://www.barcelona.cat/cursamerce/es",
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Popular",
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/cursa-corte-ingles-barcelona",
+  "name": "Cursa El Corte Inglés Barcelona",
+  "date_text": "2026-03-22",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "10",
+   "18"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Popular",
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/jean-bouin-barcelona",
+  "name": "Jean Bouin Barcelona",
+  "date_text": "2026-11-29",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K",
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "15",
+   "17"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://www.jeanbouin.cat/",
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Popular",
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/cros-de-sants-barcelona",
+  "name": "Cros Popular de Sants",
+  "date_text": "2026-10-18",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "15",
+   "19.50"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://crospopulardesants.cat/historia/",
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Popular",
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/cursa-nassos-barcelona",
+  "name": "Cursa dels Nassos",
+  "date_text": "2026-12-31",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "12",
+   "20"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Popular",
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/ultra-pirineu",
+  "name": "Ultra Pirineu",
+  "date_text": "2026-09-26",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Bagà",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "100K",
+   "68K",
+   "42K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "55",
+   "90"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Trail",
+   "event_status": "EventScheduled"
+  }
+ }
+]

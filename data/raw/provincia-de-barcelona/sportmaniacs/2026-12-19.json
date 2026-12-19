@@ -1,0 +1,350 @@
+[
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/cursa-de-nadal-de-sant-sadurni-drsquoanoia-2026",
+  "name": " CURSA DE NADAL DE SANT SADURNI D’ANOIA 2026",
+  "date_text": "2026-12-20",
+  "end_date_text": "2026-12-20",
+  "start_time": null,
+  "municipality": "Sant Sadurní d&#039;Anoia",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10km",
+   "10km",
+   "5km",
+   "5km",
+   "0.7km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": "cerrada",
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/cursa-de-nadal-de-sant-sadurni-drsquoanoia-2026",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": [
+    {
+     "name": "Caminada 10k 20/12/2026 10:30",
+     "distance": "10km",
+     "open": false,
+     "price": "13.00",
+     "currency": null
+    },
+    {
+     "name": "Cursa 10k 20/12/2026 10:30",
+     "distance": "10km",
+     "open": false,
+     "price": "15.00",
+     "currency": null
+    },
+    {
+     "name": "Cursa 5 km 20/12/2026 10:30",
+     "distance": "5km",
+     "open": false,
+     "price": "13.00",
+     "currency": null
+    },
+    {
+     "name": "Caminada 5k 20/12/2026 10:30",
+     "distance": "5km",
+     "open": false,
+     "price": "11.00",
+     "currency": null
+    },
+    {
+     "name": "Cursa Infantil ( aprox. 700m) 20/12/2026 10:00",
+     "distance": "0.7km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    }
+   ]
+  }
+ },
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/cursa-pare-noel-barcelona-2026",
+  "name": "Cursa Pare Noel Barcelona 2026",
+  "date_text": "2026-12-20",
+  "end_date_text": "2026-12-20",
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": "cerrada",
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/cursa-pare-noel-barcelona-2026",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": [
+    {
+     "name": "Cursa",
+     "distance": "5km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    }
+   ]
+  }
+ },
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/duatlo-cross-cornella-2026",
+  "name": "Duatló Cross Cornellà 2026",
+  "date_text": "2026-12-20",
+  "end_date_text": "2026-12-20",
+  "start_time": null,
+  "municipality": "Cornellà de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/duatlo-cross-cornella-2026",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": []
+  }
+ },
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/mou-te-per-l-esclerosi-multiple-2026",
+  "name": "Mou-te per l esclerosi multiple 2026",
+  "date_text": "2026-12-20",
+  "end_date_text": "2026-12-20",
+  "start_time": null,
+  "municipality": "Montmeló",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5km",
+   "20km",
+   "10km",
+   "5km",
+   "1.609km",
+   "0.2km",
+   "10km",
+   "1.609km",
+   "1.609km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": "cerrada",
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/mou-te-per-l-esclerosi-multiple-2026",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": [
+    {
+     "name": "Cursa bicicleta 5 km",
+     "distance": "5km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "Cursa bicicleta 20 km",
+     "distance": "20km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "Cursa Patins 10 km",
+     "distance": "10km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "Cursa 5 km",
+     "distance": "5km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "Cursa Patins Milla",
+     "distance": "1.609km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "Cursa Mini 200 mts",
+     "distance": "0.2km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "Cursa 10 km",
+     "distance": "10km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "Cursa Milla Fundació Esclerosi Múltiple",
+     "distance": "1.609km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "Cursa bicicleta Milla Infantil",
+     "distance": "1.609km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    }
+   ]
+  }
+ },
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/la-navarclina-2027",
+  "name": "La Navarclina 2027",
+  "date_text": "2027-01-10",
+  "end_date_text": "2027-01-10",
+  "start_time": null,
+  "municipality": "Navarcles",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10km",
+   "5km",
+   "10km",
+   "1km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "6.00",
+   "6.00",
+   "5.00",
+   "0.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/la-navarclina-2027",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": [
+    {
+     "name": "CURSA 10K 10/01/2027 11:00",
+     "distance": "10km",
+     "open": true,
+     "price": "6.00",
+     "currency": "EUR"
+    },
+    {
+     "name": "CURSA 5K 10/01/2027 10:50",
+     "distance": "5km",
+     "open": true,
+     "price": "6.00",
+     "currency": "EUR"
+    },
+    {
+     "name": "CAMINADA 10K 10/01/2027 09:00",
+     "distance": "10km",
+     "open": true,
+     "price": "5.00",
+     "currency": "EUR"
+    },
+    {
+     "name": "CURSA INFANTIL 10/01/2027 10:15",
+     "distance": "1km",
+     "open": true,
+     "price": "0.00",
+     "currency": "EUR"
+    }
+   ]
+  }
+ },
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/sitges-rock-trail-2027",
+  "name": "Sitges Rock Trail 2027",
+  "date_text": "2027-02-27",
+  "end_date_text": "2027-02-27",
+  "start_time": null,
+  "municipality": "Sitges",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "25km",
+   "12km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "29.00",
+   "22.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/sitges-rock-trail-2027",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": [
+    {
+     "name": "Trail Rock",
+     "distance": "25km",
+     "open": true,
+     "price": "29.00",
+     "currency": "EUR"
+    },
+    {
+     "name": "Speed Rock 12 km",
+     "distance": "12km",
+     "open": true,
+     "price": "22.00",
+     "currency": "EUR"
+    }
+   ]
+  }
+ }
+]

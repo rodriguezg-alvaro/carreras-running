@@ -1,7 +1,7 @@
 """Auditoría de cobertura (paso 8 de SPEC §13).
 
 Compara listas de referencia hechas a mano o sacadas de otras webs con el dato maestro
-y con lo que devolvieron las fuentes en la última ejecución (`data/raw/`), para saber
+y con lo que devolvieron las fuentes en la última ejecución (`data/raw/<región>/`), para saber
 qué carreras faltan y por qué.
 
 Las listas de referencia son CSV en `data/audit/` con las columnas:
@@ -133,8 +133,9 @@ def main(argv: list[str] | None = None) -> int:
             urls=tuple(u for u in (s.race.url_oficial, s.race.url_inscripcion, *s.race.urls_fuente) if u),
         )
         for s in read_master(args.data_dir / "races.csv")
+        if s.race.region_id == region.region_id
     ]
-    raw = load_raw(args.data_dir / "raw", municipalities)
+    raw = load_raw(args.data_dir / "raw" / region.region_id, municipalities)
 
     totals: Counter[str] = Counter()
     for path in args.files:

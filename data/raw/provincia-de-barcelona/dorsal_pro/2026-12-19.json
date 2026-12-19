@@ -1,0 +1,7025 @@
+[
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-adria-de-besos/carrera-de-papa-noel-barcelona",
+  "name": "Carrera de Papá Noel Barcelona",
+  "date_text": "2026-12-20",
+  "end_date_text": null,
+  "start_time": "10:30",
+  "municipality": "Sant Adrià de Besòs",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "16.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://es.cursaparenoel.cat/",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-sadurni-d-anoia/cursa-de-nadal-sant-sadurni-danoia-10-km",
+  "name": "Cursa de Nadal Sant Sadurní d'Anoia",
+  "date_text": "2026-12-20",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Sadurní d'Anoia",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sansasua.cat/cursa-de-nadal",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-vicenc-de-montalt/cursa-la-5k-de-sant-vicenc-de-montalt",
+  "name": "Cursa la 5K de Sant Vicenç de Montalt",
+  "date_text": "2026-12-20",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Vicenç de Montalt",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesport.cat/cursa-la-5k-de-sant-vicenc-de-montalt",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/el-masnou/sant-silvestre-del-masnou",
+  "name": "Sant Silvestre del Masnou",
+  "date_text": "2026-12-26",
+  "end_date_text": null,
+  "start_time": "10:30",
+  "municipality": "El Masnou",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "12.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://lasansi.com/es/sant-silvestre-masnou",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/canyelles/cursa-solidaria-cap-dany-canyelles",
+  "name": "Cursa Solidària Cap d'Any Canyelles",
+  "date_text": "2026-12-27",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Canyelles",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://weevens.com/esdeveniments/cursa-solidaria-bureau-vallee-cap-dany-canyelles-2026",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/badalona/sant-silvestre-racc-badalona-10-km",
+  "name": "Sant Silvestre RACC Badalona",
+  "date_text": "2026-12-27",
+  "end_date_text": null,
+  "start_time": "09:00",
+  "municipality": "Badalona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "17.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://zonavipevents.com/sant-silvestre-badalona",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sabadell/cursa-antirracista-de-sabadell",
+  "name": "Cursa Antirracista de Sabadell",
+  "date_text": "2026-12-31",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sabadell",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/en/races/cursa-antirracista-de-sabadell",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sabadell/cursa-de-cap-dany-de-sabadell-10-km",
+  "name": "Cursa de Cap d'Any de Sabadell",
+  "date_text": "2026-12-31",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sabadell",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://capdanyrace.cat",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/cursa-dels-nassos-10-km",
+  "name": "Cursa dels Nassos",
+  "date_text": "2026-12-31",
+  "end_date_text": null,
+  "start_time": "17:15",
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "18.50"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://cursadenassos.barcelona/",
+  "registration_url": "https://xipgroc.cat/ca/curses/Nassos2026/10k/inscripcio/cursa",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/berga/sant-silvestre-de-berga",
+  "name": "Sant Silvestre de Berga",
+  "date_text": "2026-12-31",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Berga",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://jaberga.com/santsilvestre",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cornella-de-llobregat/cursa-solidaria-de-reis-cornella-de-llobregat",
+  "name": "Cursa Solidària de Reis - Cornellà de Llobregat",
+  "date_text": "2027-01-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cornellà de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://corresolidaris.org/cursadereis",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sitges/mitja-marato-de-sitges",
+  "name": "Mitja Marató de Sitges",
+  "date_text": "2027-01-10",
+  "end_date_text": null,
+  "start_time": "09:00",
+  "municipality": "Sitges",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "23.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://mitjasitges.cat/",
+  "registration_url": "https://mitjasitges.cat/",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/vilafranca-del-penedes/10k-vilafranca",
+  "name": "10 Km Vilafranca",
+  "date_text": "2027-01",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Vilafranca del Penedès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "14.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://10k.vilafranca.cat",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/les-franqueses-del-valles/cros-popular-de-les-franqueses-del-valles",
+  "name": "Cros Popular de les Franqueses del Vallès",
+  "date_text": "2027-01-16",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Les Franqueses del Vallès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://lesfranqueses.cat",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sabadell/la-llanera-trail-14-km",
+  "name": "La Llanera Trail",
+  "date_text": "2027-01-24",
+  "end_date_text": null,
+  "start_time": "08:30",
+  "municipality": "Sabadell",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "14 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "16.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://lallanera.cat",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/granollers/mitja-marato-granollers",
+  "name": "La Mitja de Granollers",
+  "date_text": "2027-01-24",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Granollers",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "40.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://www.lamitja.cat/",
+  "registration_url": "https://xipgroc.cat/ca/curses/Granollers2027/21k/inscripcio/10-30",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/corro-d-avall/cursa-marxa-familiar-per-la-vida-10-km",
+  "name": "Cursa-Marxa familiar per la vida",
+  "date_text": "2027-01",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Corró d'Avall",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://running.life/en/event/cursa-marxa-familiar-per-la-vida",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/cursa-moritz-sant-antoni",
+  "name": "Cursa Moritz Sant Antoni",
+  "date_text": "2027-01-31",
+  "end_date_text": null,
+  "start_time": "10:45",
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "13.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursasantantoni.cat/inscripcions-5k/",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-cugat-del-valles/media-maraton-sant-cugat",
+  "name": "Mitja Marató Sant Cugat",
+  "date_text": "2027-01-31",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Cugat del Vallès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "21,1 km",
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "20.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://mitjasantcugat.cat/recorregut/",
+  "registration_url": "https://mitjasantcugat.cat/recorregut/",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cabrera-de-mar/trail-del-senglar-cabrera-9-km",
+  "name": "Trail del Senglar - Cabrera",
+  "date_text": "2027-01-31",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cabrera de Mar",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "9 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "21.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://traildelsenglar.com/cabrera-de-mar/",
+  "registration_url": "https://traildelsenglar.com/cabrera-de-mar/",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-cugat-sesgarrigues/santkutrail-5-km",
+  "name": "Santkutrail",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Cugat Sesgarrigues",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5 km",
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.santkutrail.com/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/mollet-del-valles/cursa-mollet-del-valles-st-vicenc-10-km",
+  "name": "Cursa Mollet del Vallès - St. Vicenç",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Mollet del Vallès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://camollet.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/terrassa/cursa-popular-santi-centelles",
+  "name": "Cursa Popular Santi Centelles",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "centelles",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.mitjaterrassa.org/curses/santi-centelles/informacio-general/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-pere-de-ribes/cros-de-sant-pau-11-km",
+  "name": "Cros de Sant Pau",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Pere de Ribes",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.weevens.com/esdeveniments/58e-cros-de-sant-pau-2026/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/san-acisclo-de-vallalta/cursa-de-la-dona-trail",
+  "name": "Cursa de la Dona Trail",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "San Acisclo de Vallalta",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "8 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://vallaltatrail.com/dona-trail/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/mitja-marato-barcelona",
+  "name": "Mitja Marató Barcelona",
+  "date_text": "2027-02-14",
+  "end_date_text": null,
+  "start_time": "08:30",
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "36.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://www.mitjamarato.barcelona/",
+  "registration_url": "https://www.rockthesport.com/ca/esdeveniment/hyundai-mitja-marato-barcelona-by-brooks-2027/my-registration",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/santa-coloma-de-gramenet/mitja-marato-colomenca",
+  "name": "Mitja Marató Colomenca",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Santa Coloma de Gramenet",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://mitjacolomenca.cat/",
+  "registration_url": "https://mitjacolomenca.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-cugat-del-valles/media-maraton-sant-cugat-10-km",
+  "name": "Mitja Marató Sant Cugat",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Cugat del Vallès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "17.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://mitjasantcugat.cat/recorregut/",
+  "registration_url": "https://mitjasantcugat.cat/recorregut/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-cugat-sesgarrigues/santkutrail-12-km",
+  "name": "SantkuTrail by Camikursa",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Cugat Sesgarrigues",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "15.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.santkutrail.com/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cabrera-de-mar/trail-del-senglar-cabrera-21-097-km",
+  "name": "Trail del Senglar - Cabrera",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cabrera de Mar",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "21 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "0.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://traildelsenglar.com/cabrera-de-mar/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/mataro/xtrail-series-run-mataro-10-km",
+  "name": "Xtrail Series Run Mataró",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Mataró",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "24.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.xtrailseriesrun.com/mataro",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/cursa-correblau-10-km",
+  "name": "Cursa Correblau",
+  "date_text": "2027-02-21",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://aprenemautisme.org/correblau",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/les-cabanyes/cursa-de-sant-valenti-3k",
+  "name": "Cursa de Sant Valentí 3K",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Les Cabanyes",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "3 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursalescabanyes.wordpress.com/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sitges/sitges-rock-trail-12-km",
+  "name": "Sitges Rock Trail",
+  "date_text": "2027-02-27",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sitges",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sitgesrocktrail.cat/es/inscripciones/",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/caldes-de-montbui/cursa-muntanya-del-farell-12-km",
+  "name": "Cursa Muntanya del Farell",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Caldes de Montbui",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cncaldes.cat/noticies/noticia/391",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/ripollet/mitja-marato-colomenca-10-km",
+  "name": "Mitja Marató Colomenca",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Ripollet",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://uca.cat/categoria/curses/mitja-marato-colomenca/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/terrassa/mitja-marato-de-terrassa-5-km",
+  "name": "Mitja Marató de Terrassa",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Terrassa",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5 km",
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://mitjaterrassa.org",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/terrassa/mitja-marato-terrassa",
+  "name": "Mitja Marató Terrassa",
+  "date_text": "2027-02-28",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Terrassa",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "24.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://mitjaterrassa.org",
+  "registration_url": "https://www.mitjaterrassa.org/curses/mitja-marato/informacio-general/",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-andreu-de-la-barca/sismica-race-10-km",
+  "name": "Sismica Race",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Andreu de la Barca",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sismicarace.es/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/badalona/trail-benefica-malalties-minoritaries-10-km",
+  "name": "Trail Benèfica Malalties Minoritàries",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Badalona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursa-benefica-malalties-minoritaries.webnode.es/cursa-trail/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/campins/la-maasaiada-15-km",
+  "name": "La Maasaiada",
+  "date_text": "2027-03-01",
+  "end_date_text": null,
+  "start_time": "08:00",
+  "municipality": "Campins",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "15 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "10.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://lamaasaiada.cat/",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/olesa-de-montserrat/oli-trail-montserrat-11-km",
+  "name": "Oli Trail Montserrat",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Olesa de Montserrat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.olitrail.com/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-cugat-sesgarrigues/correbocs-10-km",
+  "name": "Correbocs",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Cugat Sesgarrigues",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://running.life/en/event/correbocs",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cornella-de-llobregat/cursa-de-la-dona-de-cornella",
+  "name": "Cursa de la Dona de Cornella",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cornellà de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "5.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/cursa-de-la-dona-de-cornella-2026",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/bigues-i-riells/cursa-per-la-igualtat-bigues-i-riells",
+  "name": "Cursa per la Igualtat Bigues i Riells",
+  "date_text": "2027-03-07",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Bigues i Riells",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://biguesiriells.cat",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/unirun",
+  "name": "UNIRUN",
+  "date_text": "2027-03-07",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://unirun.cat",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/torrebonica/backyard-ultra-terrassa",
+  "name": "Backyard Ultra Terrassa",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Torrebonica",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "6 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://web.rockthesport.com/es/event/backyard-ultra-terrassa",
+  "registration_url": "https://web.rockthesport.com/es/event/backyard-ultra-terrassa",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/la-roca-del-valles/cursa-de-muntanya-solidaria-cami-dels-ibers-12-km",
+  "name": "Cursa de Muntanya Solidària Camí Dels Ibers",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "La Roca del Vallès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.elsibers.cat",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/els-hostalets-de-balenya/cursa-del-roc-gros-12-km",
+  "name": "Cursa del Roc Gros",
+  "date_text": "2027-03-14",
+  "end_date_text": null,
+  "start_time": "08:30",
+  "municipality": "Els Hostalets de Balenyà",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "20.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.cursadelrocgros.com/",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-boi-de-llucanes/sant-isidret-13-km",
+  "name": "Sant Isidret",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Boi de Lluçanès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.9hsports.cat/ca/informacio_cursa/1088",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/zurich-marato-barcelona",
+  "name": "Zurich Marató Barcelona",
+  "date_text": "2027-03-14",
+  "end_date_text": null,
+  "start_time": "08:30",
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "70.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://zurichmaratobarcelona.es/",
+  "registration_url": "https://www.rockthesport.com/ca/esdeveniment/zurich-marato-barcelona-2027/inscripcio/selecciona-tarifa",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/caldes-d-estrac/cursa-de-caldes-d-estrach-3-viles",
+  "name": "Cursa Caldes d’Estrac 3 Viles",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Caldes d'Estrac",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "16.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesport.cat/cursa-caldes-3-viles-10k/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/pineda-de-mar/cursa-de-la-dona-pineda-de-mar",
+  "name": "Cursa de la Dona Pineda de Mar",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Pineda de Mar",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "12.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesport.cat/4a-cursa-de-la-dona-pineda-de-mar-5k/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/premia-de-dalt/sant-mateu-xtrail-10-km",
+  "name": "Sant Mateu Xtrail",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Premià de Dalt",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "25.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://misports.cat/curses/sant-mateu-xtrail/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-andreu-de-llavaneres/trail-del-senglar-llavaneres-10-km",
+  "name": "Trail del Senglar - Llavaneres",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Andreu de Llavaneres",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "22.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://traildelsenglar.com/llavaneres/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/ullastrell/trail-serralavella",
+  "name": "Trail Serralavella",
+  "date_text": "2027-03-15",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Ullastrell",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://trailserralavella.com",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-quirze-del-valles/cursa-nocturna-dels-mussols-14-km",
+  "name": "Cursa Nocturna dels Mussols",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Quirze del Vallès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "14 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursadelsmussols.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/gava/running-festival-ciutat-de-gava-10-km",
+  "name": "Running Festival \"Ciutat de Gavà\"",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Gavà",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/running-festival-ciutat-de-gava-2026",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/martorell/cursa-de-martorell-5k",
+  "name": "Cursa de Martorell 5K",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Martorell",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "10.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://martorellatletic.cat/26-cursa-de-martorell/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/vic/mitja-marato-de-rams-de-vic-21-km",
+  "name": "Mitja Marató de Rams de Vic",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Vic",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "21 km",
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/puig-reig/pugo-regis-trail-14-km",
+  "name": "Pugo Regis Trail",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Puig-reig",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "14 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/premia-de-dalt/sant-mateu-xtrail-25-km",
+  "name": "Sant Mateu Xtrail",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Premià de Dalt",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "25 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://misports.cat/curses/sant-mateu-xtrail/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/canoves-i-samalus/trail-de-vallforners-16-km",
+  "name": "Trail de Vallforners",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cànoves i Samalús",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "16 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.9hsports.cat/ca/informacio_cursa/1117",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/vilafranca-del-penedes/oxfam-intermon-trailwalker-penedes-100-km",
+  "name": "Oxfam Intermón Trailwalker Penedès",
+  "date_text": "2027-04-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Vilafranca del Penedès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "100 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://oxfamintermon.org/es/trailwalker",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/salomon-run-barcelona-10-km",
+  "name": "Salomon Run Barcelona",
+  "date_text": "2027-04-10",
+  "end_date_text": null,
+  "start_time": "09:00",
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "18.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.rockthesport.com/es/evento/salomon-run-barcelona-2026/inscripcion/formulario?fee_tag=10K",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-sadurni-d-anoia/trail-del-cervol-cursa-solidaria-12-km",
+  "name": "Trail Del Cérvol - Cursa Solidària",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Sadurní d'Anoia",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/trail-del-cervol-solidari",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/castellbisbal/cursa-de-muntaya-de-castellbisbal-13-km",
+  "name": "Cursa de Muntaya de Castellbisbal",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Castellbisbal",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "24.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.mindundisteam.com/cursa-muntanya/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/montornes-del-valles/mitja-marato-montornes-montmelo-vilanova-la-roca-16-km",
+  "name": "Mitja Marató Montornès-Montmeló-Vilanova-La Roca",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "montmelo",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "16 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "22.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://rocanegra.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/orrius/xtrail-series-run-orrius-10-km",
+  "name": "Xtrail Series Run Òrrius",
+  "date_text": "2027-04-11",
+  "end_date_text": null,
+  "start_time": "09:00",
+  "municipality": "Òrrius",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "27.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://xtrailseriesrun.com/orrius",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/corbera-de-llobregat/cinc-cims-corbera-de-llobregat-10-km",
+  "name": "Cinc Cims",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Corbera de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "22.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "http://www.cinccims.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/alpens/cursa-3-comarques-13-km",
+  "name": "Cursa 3 Comarques",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Alpens",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "16.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursa3comarques.com/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/badalona/cursa-mossos-d-esquadra-badalona-10-km",
+  "name": "Cursa Mossos d'Esquadra Badalona",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Badalona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "13.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.cursamossos.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/castelldefels/marato-del-mediterrani-10-km",
+  "name": "Marató del Mediterrani RACC",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Castelldefels",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "19.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.zonavipevents.com/marato-del-mediterrani/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/torello/pels-camins-del-matxos-23-km",
+  "name": "Pels Camins del Matxos",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Torelló",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "23 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "50.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.matxos.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/montgat/ponle-freno-badalona-10-km",
+  "name": "Ponle Freno Badalona",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Montgat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "10.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.atresmedia.com/ponle-freno/carreras/2026/badalona/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/la-nou-de-bergueda/sobrepuny-trail-12-km",
+  "name": "Sobrepuny Trail",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "La Nou de Berguedà",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "28.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.sobrepunytrail.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cabrils/trail-del-senglar-cabrils-10-km",
+  "name": "Trail del Senglar - Cabrils",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cabrils",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "22.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://traildelsenglar.com/cabrils/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/l-hospitalet-de-llobregat/cursa-nocturna-de-lhospitalet-10-km",
+  "name": "Cursa Nocturna de L",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "L'Hospitalet de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursanocturnalh.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-julia-de-cerdanyola/cerdanyola-trail-12-km",
+  "name": "Cerdanyola Trail",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Julià de Cerdanyola",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.jaberga.com/trailcerdanyola",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/vilassar-de-dalt/vilatrail-11-km",
+  "name": "Vilatrail",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Vilassar de Dalt",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.vilatrail.com/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-joan-despi/casta-run-10-km",
+  "name": "Casta Run",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Joan Despí",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/en/races/castarun-2026",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-cugat-del-valles/cursa-medijocs",
+  "name": "Cursa Medijocs",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Cugat del Vallès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://medijocs.comb.cat/cursaatletica.htm",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/la-bastarda",
+  "name": "La Bastarda",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "37,63 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://labastardadelcam.wordpress.com/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/villanueva-y-geltru/la-talaia-10-km",
+  "name": "La Talaia",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Villanueva y Geltrú",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.weevens.com/esdeveniments/la-talaia-2026/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cornella-de-llobregat/marato-per-equips-els-7k-del-riu-21-097-km",
+  "name": "Marató per Equips/ Els 7k del Riu",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cornellà de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "21,097 km",
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "http://www.corresolidaris.org/marato-per-equips/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/montgat/cursa-de-montgat-10-km",
+  "name": "Cursa de Montgat",
+  "date_text": "2027-04-30",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Montgat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "10.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://xipgroc.cat/ca/curses/Montgat2026/10k/inscripcio/llarga",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cardedeu/cursa-de-cardedeu-i-cursa-solidaria-10-km",
+  "name": "Cursa de Cardedeu i Cursa Solidària",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cardedeu",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://corrigaires.cat/cursa-solidaria-de-cardedeu/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/navas/la-romanica-navas-27-km",
+  "name": "La Romànica Navàs",
+  "date_text": "2027-05-08",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Navàs",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "27 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://laromanicanavas.cat",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/berga/les-classiques-de-berga-13-km",
+  "name": "Les Clàssiques de Berga",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Berga",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "26.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.9hsports.cat/ca/informacio_cursa/1042",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cornella-de-llobregat/corre-por-unha-causa-cornella-de-llobregat-10-km",
+  "name": "Corre por unha Causa - Cornellà de Llobregat",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cornellà de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/corre-por-una-causa-barcelona-2026",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/el-prat-de-llobregat/cursa-delta-prat-10-km",
+  "name": "Cursa Delta Prat",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "El Prat de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.cursadeltaprat.org",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/la-cursa-el-corte-ingles",
+  "name": "La Cursa El Corte Inglés",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://lacursa.barcelona/",
+  "registration_url": "https://lacursa.barcelona/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-fruitos-de-bages/ultra-trail-barcelona-11-km",
+  "name": "Ultra Trail Barcelona",
+  "date_text": "2027-05-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://ultratrailbcn.com/inscripciones/",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/l-hospitalet-de-llobregat/cursa-nocturna-ciutat-de-l-hospitalet-by-ifp-10-km",
+  "name": "Cursa Nocturna Ciutat de L’Hospitalet by IFP",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "L' Hospitalet de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursanocturnalh.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/berga/les-classiques-de-berga-28-km",
+  "name": "Les Clàssiques Berga",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Berga",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "27 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "39.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.9hsports.cat/ca/informacio_cursa/1042",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/vallgorguina/xtrail-series-run-vallgorguina-10-km",
+  "name": "Xtrail Series Run Vallgorguina",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Vallgorguina",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "24.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.xtrailseriesrun.com/vallgorguina",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/el-fort-pienc/checkpoint-race-barcelona-10-km",
+  "name": "Checkpoint Race Barcelona",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.corredorespopulares.es/inscripcion/checkpoint_race/index.php",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/cursa-de-nou-barris-10-km",
+  "name": "Cursa de Nou Barris",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursanoubarris.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/pineda-de-mar/desafio-barcelona-10-km",
+  "name": "Desafío Barcelona",
+  "date_text": "2027-05-16",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://desafiodeguerreros.com.es/carreras/p/desafio-barcelona",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/badalona/green-urban-badalona-5k",
+  "name": "Green Urban Badalona 5k",
+  "date_text": "2027-05-16",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Badalona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gurbangames.com/esdeveniments",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/la-bleda/samunta-trail-race-13-km",
+  "name": "Samuntà Trail Race",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "La Bleda",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.samuntatrailrace.cat",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/premia-de-mar/cursa-de-la-dona-premia-de-mar",
+  "name": "Cursa de la dona - PREMIÀ DE MAR",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Premià de Mar",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/cursa-diagonal-dir-guardia-urbana-milla-10-km",
+  "name": "Cursa Diagonal DiR Guàrdia Urbana MILLA",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.dir.cat/ca/cursa-diagonal",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/senders-de-can-costa-13-km",
+  "name": "Senders de Can Costa",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sendersdecancosta.com/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/arenys-de-mar/marxa-trail-d-arenys-de-mar",
+  "name": "Marxa Trail d’Arenys de Mar",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Arenys de Mar",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesport.cat/2026-47a-marxa-trail-arenys/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/vallirana/petjades-de-cervols-10-km",
+  "name": "Petjades de Cérvols",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Vallirana",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/en/races/2a-edicio-petjades-de-cervols",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/vallbona/vigia-trail-13-km",
+  "name": "Vigía Trail",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Vallbona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://vigiatrail.runningvigia.com/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-feliu-sasserra/cursa-del-serrat-llobater-12-km",
+  "name": "Cursa del Serrat Llobater",
+  "date_text": "2027-06-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Feliu Sasserra",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursadelserrat.com",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/pineda-de-mar/cursa-de-pineda-de-mar",
+  "name": "Cursa de Pineda de Mar",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Pineda de Mar",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesport.cat/2026-cursa-pineda-de-mar-10k/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-adria-de-besos/cursa-solidaria-per-l-ela-sant-adria-de-besos-3-km",
+  "name": "Cursa Solidària per l'ELA Sant Adrià de Besòs",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Adrià de Besòs",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "3 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.lasansi.com/ca/sant-adria-de-besos",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/olesa-de-montserrat/cursa-del-foc-10-km",
+  "name": "Cursa del Foc",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Olesa de Montserrat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.cursadelfoc.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/premia-de-mar/cursa-green-urban-premia-8k",
+  "name": "Cursa Green Urban Premià 8K",
+  "date_text": "2027-06-20",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Premià de Mar",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gurbangames.com/esdeveniments",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/trail-nocturna-lianca-15-km",
+  "name": "Trail Nocturna Lianca",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "15 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/la-festa-de-vilassar-cursa-dani-10-km",
+  "name": "La Festa de Vilassar - Cursa DANI",
+  "date_text": "2027-07",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://danievents.cat/service/cursa-dani-vilassar-de-mar-2025/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/palleja/cursa-palleja-10-km",
+  "name": "Cursa Pallejà",
+  "date_text": "2027-07",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Pallejà",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursadepalleja.es/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-boi-de-llobregat/la-sansi-de-viladecans-5k",
+  "name": "La Sansi de Viladecans 5K",
+  "date_text": "2027-07",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Boi de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.lasansi.com/es/sansi-viladecans",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-esteve-de-palautordera/trail-sant-esteve-10-km",
+  "name": "Trail Sant Esteve",
+  "date_text": "2027-07",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Esteve de Palautordera",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://trailse.com/es/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/baga/trail-del-moixero-12-km",
+  "name": "Trail del Moixeró",
+  "date_text": "2027-08",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Bagà",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://trailmoixero.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/vilassar-de-mar/burriac-atac-15-42-km",
+  "name": "Burriac Atac",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Vilassar de Mar",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "15,42 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/pedraforca/pedraforca-xtrail-10-km",
+  "name": "Pedraforca Xtrail",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Pedraforca",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://misports.cat/curses/pedraforca-xtrail/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/el-brull/matagalls-montserrat",
+  "name": "Matagalls Montserrat",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "El Brull",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "84,3 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/merce-bimbo-global-race",
+  "name": "Mercè Bimbo Global Race",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/el-pont-de-vilomara/cursa-el-pont-de-vilomara-i-rocafort",
+  "name": "Cursa El Pont de Vilomara i Rocafort",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "El Pont de Vilomara",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "http://www.cursaelpont.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/baga/salomon-ultra-pirineu-100-km",
+  "name": "Salomon Ultra Pirineu",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Bagà",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "100 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://ultrapirineu.com/inscripcions-2027/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-andreu-de-la-barca/cursa-de-la-tardor-sant-andreu-de-la-barca-10-km",
+  "name": "Cursa de la Tardor-Sant Andreu de la Barca",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Andreu de la Barca",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.cursadelatardor.com/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/l-hospitalet-de-llobregat/metropolitan-sky-run-barcelona",
+  "name": "Metropolitan Sky Run Barcelona",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "L' Hospitalet de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "0,105 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://metropolitanskyrun.com/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/baga/salomon-ultra-pirineu-42-195-km",
+  "name": "Salomon Ultra Pirineu",
+  "date_text": "2027-10-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Bagà",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "42 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://ultrapirineu.com/curses/marato-43k/",
+  "registration_url": "https://ultrapirineu.com/inscripcions-2027/",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/santa-susanna/barcelona-spartan-weekend-10-km",
+  "name": "Barcelona Spartan Weekend",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.spartan.com/en/race/detail/10073/overview",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/tordera/cros-de-tordera",
+  "name": "Cros de Tordera",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Tordera",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesport.cat/circuit-maresmenc-cros",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/la-bleda/cursa-santa-margarida-i-els-monjos-10-km",
+  "name": "Cursa Santa Margarida i els Monjos",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "santa margarida i els monjos",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.weevens.com/esdeveniments/cros-de-5-i-10km-dels-monjos",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-just-desvern/cursa-vertical-walden",
+  "name": "Cursa Vertical Walden",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Just Desvern",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.9hsports.cat/ca/informacio_cursa/1301",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/vallromanes/la-nocturna-trinxavambes-10-km",
+  "name": "La Nocturna Trinxavambes",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Vallromanes",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://misports.cat/curses/nocturna-trinxavambes/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-quirze-de-besora/trail-del-bisaura-14-km",
+  "name": "Trail del Bisaura",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Quirze de Besora",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "14 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.traildelbisaura.com/es",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-salvador-de-guardiola/corriols-de-guardiola-10-km",
+  "name": "Corriols de Guardiola",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Salvador de Guardiola",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.corriolsdeguardiola.cat",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/cros-popular-de-sants",
+  "name": "Cros Popular de Sants",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://crospopulardesants.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/corbera-de-llobregat/cursa-de-la-dona-corbera-de-llobregat",
+  "name": "Cursa de la Dona - Corbera de Llobregat",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Corbera de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "7 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.cinccims.cat",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/santa-coloma-de-gramenet/cursa-km-contra-el-cancer-santa-coloma-de-gramenet",
+  "name": "Cursa Km Contra el Càncer Santa Coloma de Gramenet",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Santa Coloma de Gramenet",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/xxii-cursa-km-contra-el-cancer-santa-coloma-de-gramenet",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/el-prat-de-llobregat/cursa-mercabarna-10-km",
+  "name": "Cursa Mercabarna",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "El Prat de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.cursamercabarna.cat",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/vilobi-del-penedes/cursa-parc-dels-talls",
+  "name": "Cursa Parc dels Talls",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Vilobí del Penedès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "15 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.vilobi.cat/cursa-parc-dels-talls",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cornella-de-llobregat/cursa-popular-ciutat-de-cornella-10-km",
+  "name": "Cursa Popular \"Ciutat de Cornellà\"",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cornellà de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cornellaatletic.com/la-de-deu",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/igualada/cursa-popular-igualada",
+  "name": "Cursa Popular Igualada",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Igualada",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/en/races/48a-cursa-popular-igualada-2026",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-vicenc-dels-horts/la-vicentina-10-km",
+  "name": "La Vicentina",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Vicenç dels Horts",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesport.cat/2026cursa-la-vicentina-5k-10k",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/olesa-de-bonesvalls/marxa-bonesvalls-14-km",
+  "name": "Marxa Bonesvalls",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Olesa de Bonesvalls",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "14 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.marxabonesvalls.cat",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/montcada-i-reixac/pink-run-mir",
+  "name": "Pink Run MiR",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Montcada i Reixac",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.nonstoprun.com/pinkrun/index.php",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sabadell/race-for-life-pel-cancer-de-mama",
+  "name": "Race for Life pel Càncer de Mama",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sabadell",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.oncolliga.cat/agenda/race-for-life-pel-cancer-de-mama-sabadell/?occurrence=2026-10-18",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/rellinars/salvatge-trail-12-km",
+  "name": "Salvatge Trail",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Rellinars",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cerellinars.cat/salvatgetrail",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-antoni-de-vilamajor/trail-fem-sui-15-km",
+  "name": "Trail Fem Sui",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Antoni de Vilamajor",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "15 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.femsui.cat",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-sadurni-d-anoia/vilarnau-correcava",
+  "name": "Vilarnau Correcava",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Sadurní d'Anoia",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/vilarnau-correcava-2026",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/aiguafreda/congost-trail-challenge-11-km",
+  "name": "Congost Trail Challenge",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Aiguafreda",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://congosttrailchallenge.cat",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/cursa-companys-10-km",
+  "name": "Cursa Companys",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursacompanys.cat",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/la-pobla-de-lillet/la-destralera-trail",
+  "name": "La Destralera Trail",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "La Pobla de Lillet",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cronocheck.com/destralera2026",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-fost-de-campsentelles/dragonera-13-km",
+  "name": "La Dragonera Trail",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Fost de Campsentelles",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.ladragoneratrail.com/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/manresa/5k-i-10k-urbans-de-manresa-10-km",
+  "name": "5K i 10K Urbans de Manresa",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Manresa",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-vicenc-de-montalt/cims-del-tres-turons",
+  "name": "Cims Del Tres Turons",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Vicenç de Montalt",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/cims-dels-tres-turons-2026",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barbera-del-valles/cursa-de-barbera-del-valles",
+  "name": "Cursa de Barberà del Vallès",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barberà del Vallès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/en/races/i-cursa-de-barbera-del-valles",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-vicenc-de-castellet/cursa-de-muntanya-turo-de-les-guineus",
+  "name": "Cursa de Muntanya Turó de les Guineus",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Vicenç de Castellet",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripcions.cat/turodelesguineus2026",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/terrassa/cursa-familiar-per-la-vida-terrassa",
+  "name": "Cursa Familiar per la Vida Terrassa",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Terrassa",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://deportistasporlavidaylafamilia.com/ix-marxa-cursa-familiar-per-la-vida-terrassa",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/santa-margarida-de-montbui/cursa-i-caminada-santa-margarida-de-montbui-en-marxa-contra-el-cancer",
+  "name": "Cursa i Caminada Santa Margarida de Montbui en Marxa Contra el Càncer",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Santa Margarida de Montbui",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/xi-cursa-i-caminada-km-contra-el-cancer-santa-margarida-de-montbui",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/capellades/cursa-neandertal-de-capellades-13-km",
+  "name": "Cursa Neandertal de Capellades",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Capellades",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursaneandertal.com",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/vilafranca-del-penedes/cursa-solidaria-pais-del-cava",
+  "name": "Cursa Solidària País del Cava",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Vilafranca del Penedès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/xv-cursa-solidaria-pais-del-cava-",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/terrassa/cursa-solidaria-pau-dinares-terrassa",
+  "name": "Cursa Solidària Pau Dinarès - Terrassa",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Terrassa",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://dina35.org/activitat/cursa-solidaria-dina35",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/suria/escaldada",
+  "name": "Escaldada",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Súria",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://dsport.cat/ca/fitxa_cursa.php?id_cursa=1185",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/bigues-i-riells/la-rural-trail-bigues-i-riells-10-km",
+  "name": "La Rural Trail Bigues i Riells",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Bigues i Riells",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://ruraltrail.com",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-llorenc-savall/marato-de-muntanya-de-catalunya-12-km",
+  "name": "Marató de Muntanya de Catalunya",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Llorenç Savall",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://maratocatalunya.cat",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/marato-i-mitja-al-parc-de-collserola",
+  "name": "Marató i Mitja al Parc de Collserola",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "21,097 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripcio.feec.cat/inscripcion/iv-marxa-nordica-a-la-marato-de-collserola",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/pineda-de-mar/mitja-marato-costa-barcelona-maresme",
+  "name": "Mitja Marató Costa Barcelona Maresme",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesport.cat/mitja-marato-costa-barcelona-maresme-2026/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/vic/oncocursa",
+  "name": "Oncocursa",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Vic",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "14 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://9hsports.cat/ca/informacio_cursa/1299",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/calella/cros-ciutat-de-calella",
+  "name": "Cros Ciutat de Calella",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Calella",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesport.cat/circuit-maresmenc-cros",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/la-garriga/el-tast-de-la-mitja-10-km",
+  "name": "El Tast de la Mitja",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "La Garriga",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://eltast.lamitja.cat",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cerdanyola-del-valles/cros-ciutat-de-cerdanyola",
+  "name": "Cros Ciutat de Cerdanyola",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cerdanyola del Vallès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://atcerdanyola.com/curses/crosCerdanyola",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/collbato/cursa-de-lalba-12-km",
+  "name": "Cursa de l'Alba",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Collbató",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursalba.cat",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/mura/cursa-de-muntanya-mtr",
+  "name": "Cursa de Muntanya MTR",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Mura",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "15 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripcions.cat/mtr2026",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/folgueroles/increible-trail-100-km",
+  "name": "Increïble Trail",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Folgueroles",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "100 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://increibletrail.org",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/calella/trail-torres-del-foc-12-km",
+  "name": "Trail Torres Del Foc",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Calella",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://b3sportevents.com/es/trailtorresdelfoc",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/villanueva-y-geltru/vilanova-night-run",
+  "name": "Vilanova Night Run",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Villanueva y Geltrú",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://vilanovanightrun.com",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/subirats/cursa-de-les-caves-10-km",
+  "name": "Cursa de les Caves",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Subirats",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://weevens.com/esdeveniments/cursa-de-muntanya-serralats",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/tavernoles/cursa-de-sant-galderic",
+  "name": "Cursa de Sant Galderic",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Tavèrnoles",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursasantgalderic.blogspot.com",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/montjuic-tibidabo-10-km",
+  "name": "Montjuïc Tibidabo",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://montjuictibidabo.cat/la-cursa/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/navas/trenca-3-pics",
+  "name": "Trenca 3 Pics",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Navás",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://trenca3pics.weebly.com",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/san-acisclo-de-vallalta/vallalta-trail-10-km",
+  "name": "Vallalta Trail",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "San Acisclo de Vallalta",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://vallaltatrail.com/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-iscle-de-vallalta/vallalta-xtrail-20-km",
+  "name": "Vallalta Trail",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Iscle de Vallalta",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "20 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://vallaltatrail.com/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/antena-solidaria-10-km",
+  "name": "Antena Solidària",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "15.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.antenasolidaria.cat/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/carrera-vertical-torre-diagonal-one",
+  "name": "Carrera Vertical - Torre Diagonal One",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://carreraverticaltorrediagonalone.es",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-marti-de-centelles/cursa-de-valldaneu",
+  "name": "Cursa de Valldaneu",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Martí de Centelles",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://santmarticentelles.cat/serveis/esports",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/avia/nocturna-davia",
+  "name": "Nocturna d'Avià",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Avià",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://9hsports.cat/ca/informacio_cursa/1292",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/manlleu/correr-per-correr",
+  "name": "Córrer per Córrer",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Manlleu",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://9hsports.cat/ca/informacio_cursa/1312",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/granollers/cros-de-granollers",
+  "name": "Cros de Granollers",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Granollers",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cagranollers.com/cros-internacional",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/arenys-de-mar/cros-dels-arenys",
+  "name": "Cros dels Arenys",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Arenys de Mar",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesport.cat/circuit-maresmenc-cros",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/cursa-bombers-barcelona",
+  "name": "Cursa Bombers de Barcelona",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://cursadebombers.barcelona",
+  "registration_url": "https://cursadebombers.barcelona",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/el-prat-de-llobregat/cursa-solidaria-a-favor-del-cancer-infantil",
+  "name": "Cursa Solidària a Favor del Càncer Infantil",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "El Prat de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripcions.cat/cursasolidariarotary2026",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-marti-sarroca/cursarroca",
+  "name": "Cursarroca",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Martí Sarroca",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://webtretzesports.wixsite.com/cursarroca",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-marti-de-tous/hivernal-panna-el-bandoler",
+  "name": "Hivernal Panna el Bandoler",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Martí de Tous",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "18 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://panna.cat",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cervello/la-pota-roja-cervello-14-km",
+  "name": "La Pota Roja Cervelló",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cervelló",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "14 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://lapotaroja.com",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-esteve-de-palautordera/marato-del-montseny",
+  "name": "Marató del Montseny",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Esteve de Palautordera",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "36 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://maratomontseny.com",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/gava/marxa-del-garraf-23-km",
+  "name": "Marxa del Garraf",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Gavà",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "23 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripcio.feec.cat/inscripcion/31ena-marxa-del-garraf",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/taradell/trail-toca-sons",
+  "name": "Trail Toca-Sons",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Taradell",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://innovitsport.com/esdeveniments/trail-tocasons",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cardedeu/cros-de-cardedeu",
+  "name": "Cros de Cardedeu",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cardedeu",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://corrigaires.cat/cros-de-cardedeu",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-andreu-de-llavaneres/cros-semi-urba-de-llavaneres",
+  "name": "Cros Semi Urbà de Llavaneres",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Andreu de Llavaneres",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesport.cat/circuit-maresmenc-cros",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/torrelles-de-foix/cursa-fosca",
+  "name": "Cursa Fosca",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Torrelles de Foix",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "14 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursafosca.cat",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cerdanyola-del-valles/milles-nocturnes-cerdanyola-5k",
+  "name": "Milles Nocturnes Cerdanyola - 5K",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cerdanyola del Vallès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://atcerdanyola.com/curses/milles-cerdanyola",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/vic/5k10k-vic-10-km",
+  "name": "5K10K Vic",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Vic",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://5k10kvic.cat",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/argentona/burriacxtrem-11-km",
+  "name": "BurriacXtrem",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Argentona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gmargentona.com/xtrem/burriac-xtrem-2026",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/cros-3turons-la-diablada",
+  "name": "Cros 3Turons-La Diablada",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cros3turons-ladiablada.cat",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cornella-de-llobregat/cross-can-mercader-5-km",
+  "name": "Cross Can Mercader",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cornellà de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/en/races/cross-can-mercader-marat-3cat-2026",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/badalona/cursa-benefica-malalties-minoritaries-12-km",
+  "name": "Cursa Benèfica Malalties Minoritàries",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Badalona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursa-benefica-malalties-minoritaries.webnode.es/cursa-trail",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/caldes-de-montbui/cursa-muntanya-del-farell-caldes-de-montbui-12-km",
+  "name": "Cursa Muntanya del Farell - Caldes de Montbui",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Caldes de Montbui",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cncaldes.cat/atletisme",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/cursa-popular-sant-marti-10-km",
+  "name": "Cursa Popular Sant Martí",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursasantmarti.cat",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-boi-de-llobregat/cursa-popular-vila-de-sant-boi-10-km",
+  "name": "Cursa Popular Vila de Sant Boi",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Boi de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursasantboi.com",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/palau-solita-i-plegamans/la-palauenca-10-km",
+  "name": "La Palauenca",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Palau-solità i Plegamans",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/en/races/la-palauenca-2026",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-hipolit-de-voltrega/up-xic-trail-11-km",
+  "name": "Up Xic Trail",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Hipòlit de Voltregà",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://upxictrail.com",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/manresa/vinya-cross-solidari-oller-del-mas-10-km",
+  "name": "Vinya-Cross Solidari Oller del Mas",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Manresa",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://vinya-cross.es",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/avia/volta-a-la-maria",
+  "name": "Volta a la Maria",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Avià",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "18 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://9hsports.cat/ca/informacio_cursa/1293",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/pineda-de-mar/cros-de-pineda",
+  "name": "Cros de Pineda",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Pineda de Mar",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesport.cat/circuit-maresmenc-cros",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-climent-de-llobregat/trail-popular-dhivern-de-sant-climent",
+  "name": "Trail Popular d’Hivern de Sant Climent",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Climent de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://amicsdelacursailamuntanya.cat/trail-popular-hivern",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/carrera-de-la-mujer-barcelona",
+  "name": "Carrera de la Mujer Barcelona",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://www.carreradelamujer.com/muj-barcelona",
+  "registration_url": "https://www.carreradelamujer.com/muj-barcelona",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/santa-coloma-de-gramenet/cros-antoni-amoros",
+  "name": "Cros Antoni Amorós",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Santa Coloma de Gramenet",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "7 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/en/races/viii-cros-antoni-amoros",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/cursa-jean-bouin-10-km",
+  "name": "Cursa Jean Bouin",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://jeanbouin.mundodeportivo.com",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/granollers/cursa-solidaria-cng4camins-10-km",
+  "name": "Cursa solidària CNG4Camins",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Granollers",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://9hsports.cat/ca/informacio_cursa/1276",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/terrassa/cursa-solidaria-per-a-la-infancia-10-km",
+  "name": "Cursa Solidària per a la Infància",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Terrassa",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/en/races/xi-cursa-solidria-per-a-la-infncia",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/gualba/gualba-trail-10-km",
+  "name": "Gualba Trail",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Gualba",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/xii-gualba-trail",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/premia-de-mar/la-mitja-marato-dani-del-maresme",
+  "name": "La Mitja Marató Dani del Maresme",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Premià de Mar",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://danievents.cat/service/cursa-dani-maresme/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/vilafranca-del-penedes/mitja-marato-espirall-10-km",
+  "name": "Mitja Marató Espirall",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Vilafranca del Penedès",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/mitja-espirall-vilafranca-2026",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/santa-margarida-i-els-monjos/pujada-a-sant-pau",
+  "name": "Pujada a Sant Pau",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Santa Margarida i els Monjos",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://corremperlaterra.wordpress.com/la-cursa",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sentmenat/pujada-i-baixada-a-guanta-12-km",
+  "name": "Pujada i Baixada a Guanta",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sentmenat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://lasansi.com/ca/pujada-guanta",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/castell-de-l-areny/roc-de-la-clusa",
+  "name": "Roc de la Clusa Trail",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Castell de l'Areny",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "17 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://misports.cat/curses/roc-de-la-clusa/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sant-sadurni-d-anoia/vilarnau-correcava-12-km",
+  "name": "Vilarnau Correcava",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sant Sadurní d'Anoia",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.rockthesport.com/ca/esdeveniment/vilarnau-correcava-2026",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/cursa-cec-collserola",
+  "name": "Cursa CEC-Collserola",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://collserola.cec.cat",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/carrera-de-las-ciudades-contra-el-cancer-de-pancreas-barcelona-10-km",
+  "name": "Carrera de las Ciudades Contra el Cáncer de Páncreas - Barcelona",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://carreracancerpancreas.es/cursa-barcelona/carrera-barcelona",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/l-hospitalet-de-llobregat/cursa-de-les-empreses-10-km",
+  "name": "Cursa de les Empreses",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "L'Hospitalet de Llobregat",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursaempreses.com",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sabadell/cursa-del-club-natacio-sabadell-10-km",
+  "name": "Cursa del Club Natació Sabadell",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sabadell",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/en/races/xxxiv-cursa-del-club-nataci-sabadell",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/barcelona/cursa-popular-de-la-sagrera-10-km",
+  "name": "Cursa Popular de la Sagrera",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Barcelona",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://cursadelasagrera.cat",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/martorelles/la-neorural",
+  "name": "La Neorural",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Martorelles",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "25 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://laneorural.com",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/vilanova-i-la-geltru/mitja-marato-i-10k-ciutat-de-vilanova-10-km",
+  "name": "Mitja Marató i 10K Ciutat de Vilanova",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Vilanova i la Geltrú",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://mitjavilanova.com",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/aiguafreda/cursa-de-quintos",
+  "name": "Cursa de Quintos",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Aiguafreda",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://9hsports.cat/ca/informacio_cursa/1303",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ }
+]
