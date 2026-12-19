@@ -12,10 +12,11 @@ from dataclasses import dataclass, field
 from datetime import date
 
 from carreras.config import RegionConfig
-from carreras.dedupe import dedupe
+from carreras.dedupe import dedupe, merge
 from carreras.geo import Municipalities
 from carreras.models import SOURCE_KIND_PRIORITY, Race, RawRace, SourceKind
 from carreras.normalize import MAX_KM, MIN_KM, in_scope, is_running_race, to_race
+from carreras.overrides import MANUAL_SOURCE, Overrides, apply_merges
 
 log = logging.getLogger(__name__)
 
@@ -44,10 +45,15 @@ def process(
     municipalities: Municipalities,
     source_kinds: dict[str, SourceKind],
     today: date | None = None,
+    overrides: Overrides | None = None,
 ) -> tuple[list[Race], ProcessStats]:
     today = today or date.today()
     stats = ProcessStats()
-    order = {s: i for i, s in enumerate(region.sources)}
+    overrides = overrides or Overrides()
+    if overrides.add:
+        raw_by_source = {MANUAL_SOURCE: overrides.add, **raw_by_source}
+        source_kinds = {MANUAL_SOURCE: SourceKind.OFICIAL, **source_kinds}
+    order = {s: i for i, s in enumerate([MANUAL_SOURCE, *region.sources])}
 
     def priority(race: Race) -> tuple[int, int]:
         return min(
@@ -59,12 +65,17 @@ def process(
     for source_id, raws in raw_by_source.items():
         stats.raw[source_id] += len(raws)
         for raw in raws:
+            if overrides.is_excluded([raw.source_url]):
+                stats.discard("excluida a mano", raw)
+                continue
             race = _process_one(raw, region, municipalities, today, stats)
             if race is not None:
                 stats.kept[source_id] += 1
                 races.append(race)
 
     merged = dedupe(races, priority)
+    merged = apply_merges(merged, overrides, lambda group: merge(group, priority))
+    merged.sort(key=lambda r: (r.fecha_inicio, r.municipio, r.nombre))
     stats.final = len(merged)
     stats.multi_source = sum(1 for r in merged if len(r.fuentes) > 1)
     stats.without_distance = sum(1 for r in merged if not r.distancias_km)

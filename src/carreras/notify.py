@@ -47,6 +47,7 @@ CHANGE_LABELS = {
     "no_verificada": "Ya no aparece en las fuentes (no verificada)",
     "reaparece": "Vuelve a aparecer",
     "cancelada": "Cancelada",
+    "excluida": "Excluida a mano",
 }
 SOURCE_STATES = {
     "ok": "✅ ok",

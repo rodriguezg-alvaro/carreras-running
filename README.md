@@ -24,7 +24,7 @@ python scripts/check_sources.py
 
 | Fichero | Qué es |
 |---|---|
-| `data/races.csv` | **Dato maestro.** Una carrera por fila (columnas de SPEC §5). Nunca se borran filas: pasan a `celebrada`, `no_verificada` o `cancelada`. La columna interna `ejecuciones_sin_ver` cuenta las ejecuciones seguidas en que no ha aparecido (a las 3 pasa a `no_verificada`). |
+| `data/races.csv` | **Dato maestro.** Una carrera por fila (columnas de SPEC §5). Nunca se borran filas: pasan a `celebrada`, `no_verificada`, `cancelada` o `excluida`. La columna interna `ejecuciones_sin_ver` cuenta las ejecuciones seguidas en que no ha aparecido (a las 3 pasa a `no_verificada`). |
 | `data/races.xlsx` | Generado del CSV. Hoja «Próximas» (filtros, enlaces y nuevas resaltadas) y hoja «Dato maestro» con el CSV completo. |
 | `site/data/races.json` | Generado del CSV para la web: solo carreras futuras. |
 | `data/runs.json` | Registro de cada ejecución: estado de cada fuente, descartes, nuevas y cambios relevantes (para el email). |
@@ -81,6 +81,16 @@ Deja `email-preview/email.txt` y `email-preview/email.html`. Para enviarlo de ve
 ```bash
 set -a && . ./.env && set +a && python -m carreras.notify --region comunidad-de-madrid
 ```
+
+## Correcciones manuales
+
+Lo que las reglas automáticas no resuelven se corrige en `config/overrides/<region>.yaml` (cada entrada con su `reason`):
+
+- **`merge`**: dos o más URLs de fuente (columna `urls_fuente` del CSV) que son la misma carrera. Manda la fuente más fiable.
+- **`exclude`**: una URL de fuente que no es de la región o no es una carrera. Si ya estaba en el CSV, pasa a `excluida` y deja de publicarse.
+- **`add`**: una carrera que no publica ninguna fuente (nombre, fecha, municipio y distancias). Pasa por los mismos filtros que el resto y aparece en la web como «añadida a mano».
+
+Los cambios se aplican en la siguiente ejecución del pipeline. El archivo de Madrid trae comentado un ejemplo de `add`.
 
 ## Auditoría de cobertura
 

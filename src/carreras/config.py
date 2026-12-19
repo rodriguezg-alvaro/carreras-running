@@ -20,6 +20,7 @@ class RegionConfig:
     municipalities_file: Path
     sources: dict[str, dict]
     municipality_aliases_file: Path | None = None
+    overrides_file: Path | None = None  # correcciones manuales (carreras.overrides)
 
     def query_for(self, source_id: str, municipalities: frozenset[str] = frozenset()) -> RegionQuery:
         return RegionQuery(
@@ -44,6 +45,7 @@ def load_regions(path: Path = DEFAULT_CONFIG) -> dict[str, RegionConfig]:
             municipality_aliases_file=(
                 Path(cfg["municipality_aliases_file"]) if cfg.get("municipality_aliases_file") else None
             ),
+            overrides_file=Path(cfg["overrides_file"]) if cfg.get("overrides_file") else None,
         )
     return regions
 

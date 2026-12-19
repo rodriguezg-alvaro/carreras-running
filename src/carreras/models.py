@@ -47,6 +47,7 @@ class RaceStatus(StrEnum):
     NO_VERIFICADA = "no_verificada"
     CANCELADA = "cancelada"
     CELEBRADA = "celebrada"
+    EXCLUIDA = "excluida"  # corrección manual: no es de la región o no es una carrera
 
 
 class RegionQuery(BaseModel):

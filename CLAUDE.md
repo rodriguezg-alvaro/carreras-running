@@ -10,7 +10,7 @@ Proyecto personal: recopilar cada semana, de forma automática, todas las carrer
 - **Preparado para lo internacional:** fechas ISO, km, moneda ISO 4217, país ISO-3166 y `supported_countries` en cada adaptador.
 - **El CSV es el dato maestro** (`data/races.csv`). El Excel y el JSON se generan a partir de él.
 - **Una carrera = una fila.** Las distancias van como lista.
-- **Nunca se borran carreras.** Pasan a `no_verificada`, `cancelada` o `celebrada`.
+- **Nunca se borran carreras.** Pasan a `no_verificada`, `cancelada`, `celebrada` o, por corrección manual, `excluida`.
 - **Scraping respetuoso:** respetar robots.txt y términos de uso, User-Agent identificable, ~1 petición/s por dominio y caché. Si una fuente lo prohíbe, no se usa.
 
 ## Convenciones
