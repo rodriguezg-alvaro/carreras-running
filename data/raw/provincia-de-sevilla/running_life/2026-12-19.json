@@ -4228,37 +4228,6 @@
  },
  {
   "source": "running_life",
-  "source_url": "https://running.life/es/carrera/cxm-los-molinos-del-ciudadeja",
-  "name": "CxM Los Molinos del Ciudadeja",
-  "date_text": "2027-01-24",
-  "end_date_text": null,
-  "start_time": null,
-  "municipality": "Las Navas de la Concepción",
-  "district": null,
-  "province": null,
-  "region": "Andalucía",
-  "country": "España",
-  "lat": 37.9332489,
-  "lon": -5.4655542,
-  "distances_text": [
-   "14 km",
-   "24 km"
-  ],
-  "elevation_text": [],
-  "race_type_hint": "trail",
-  "price_text": [],
-  "currency": null,
-  "registration_status_text": null,
-  "official_url": "https://inscripciones.tecnocrono.com/inscripcion/ix-cxm-los-molinos-del-ciudadeja/",
-  "registration_url": null,
-  "date_confirmed": true,
-  "extra": {
-   "description": "Carrera por montaña en Las Navas de la Concepción el 24 de enero de 2027 con dos recorridos de aproximadamente 24 km (+1200 m) y 14 km (+300 m).",
-   "event_status": "EventScheduled"
-  }
- },
- {
-  "source": "running_life",
   "source_url": "https://running.life/es/carrera/circuito-campo-a-traves-freila",
   "name": "Circuito Campo a Través - Freila",
   "date_text": "2027-01-24",
@@ -4525,6 +4494,36 @@
   "registration_url": null,
   "date_confirmed": false,
   "extra": {}
+ },
+ {
+  "source": "running_life",
+  "source_url": "https://running.life/es/carrera/carrera-nocturna-san-anton-arquillos",
+  "name": "Carrera Nocturna San Antón Arquillos",
+  "date_text": "2027-01-30",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Arquillos",
+  "district": null,
+  "province": null,
+  "region": "Andalucía",
+  "country": "España",
+  "lat": 38.1810037,
+  "lon": -3.428383,
+  "distances_text": [
+   "5 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": true,
+  "extra": {
+   "description": "Carrera popular nocturna en Arquillos con pruebas infantiles y una prueba de 5K por las calles del pueblo en honor a San Antón Abad.",
+   "event_status": "EventScheduled"
+  }
  },
  {
   "source": "running_life",
@@ -5120,36 +5119,6 @@
   "date_confirmed": true,
   "extra": {
    "description": "El evento Media Maraton Internacional de Torremolinos tendrá lugar en Torremolinos del viernes 5 de febrero de 2027 al domingo 7 de febrero de 2027. Puedes corr..",
-   "event_status": "EventScheduled"
-  }
- },
- {
-  "source": "running_life",
-  "source_url": "https://running.life/es/carrera/5km-de-la-media-maraton-de-torremolinos",
-  "name": "5Km de la Media Maraton de Torremolinos",
-  "date_text": "2027-02-07",
-  "end_date_text": null,
-  "start_time": null,
-  "municipality": "Torremolinos",
-  "district": null,
-  "province": null,
-  "region": "Andalucía",
-  "country": "España",
-  "lat": 36.6225541,
-  "lon": -4.4994767,
-  "distances_text": [
-   "Media maratón"
-  ],
-  "elevation_text": [],
-  "race_type_hint": null,
-  "price_text": [],
-  "currency": null,
-  "registration_status_text": null,
-  "official_url": null,
-  "registration_url": null,
-  "date_confirmed": true,
-  "extra": {
-   "description": "Media maratón en Torremolinos el 7 de febrero de 2027 con inscripción promocional en mayo y junio 2026 y tarifa estándar desde el 1 de julio.",
    "event_status": "EventScheduled"
   }
  },
@@ -6531,38 +6500,6 @@
  },
  {
   "source": "running_life",
-  "source_url": "https://running.life/es/carrera/corre-por-una-causa-sevilla",
-  "name": "Corre Por Una Causa - Sevilla",
-  "date_text": "2027-02-21",
-  "end_date_text": null,
-  "start_time": null,
-  "municipality": "Sevilla",
-  "district": null,
-  "province": null,
-  "region": "Andalucía",
-  "country": "España",
-  "lat": 37.3890924,
-  "lon": -5.9844589,
-  "distances_text": [
-   "5 km",
-   "10 km"
-  ],
-  "elevation_text": [],
-  "race_type_hint": null,
-  "price_text": [],
-  "currency": null,
-  "registration_status_text": null,
-  "official_url": "https://web.rockthesport.com/es/event/corre-por-una-causa-sevilla-2027",
-  "registration_url": null,
-  "date_confirmed": false,
-  "extra": {
-   "detail_start_date": "2027-03-14",
-   "description": "Carrera solidaria en el Parque del Alamillo de Sevilla con distancias de 10 km, 5 km, 1 km y 350 m, organizada por Entreculturas en su XVI edición.",
-   "event_status": "EventScheduled"
-  }
- },
- {
-  "source": "running_life",
   "source_url": "https://running.life/es/carrera/cross-pantano-del-viboras",
   "name": "Cross Pantano del Víboras",
   "date_text": "2027-02-21",
@@ -7160,61 +7097,6 @@
   "date_confirmed": true,
   "extra": {
    "description": "El evento Carrera Popular de Guadalcacín tendrá lugar en Guadalcacín el sábado 6 de marzo de 2027.",
-   "event_status": "EventScheduled"
-  }
- },
- {
-  "source": "running_life",
-  "source_url": "https://running.life/es/carrera/quedada-deportiva-archidona",
-  "name": "Quedada Deportiva Archidona",
-  "date_text": "2027-03-06",
-  "end_date_text": null,
-  "start_time": null,
-  "municipality": "Archidona",
-  "district": null,
-  "province": null,
-  "region": "Andalucía",
-  "country": null,
-  "lat": null,
-  "lon": null,
-  "distances_text": [],
-  "elevation_text": [],
-  "race_type_hint": null,
-  "price_text": [],
-  "currency": null,
-  "registration_status_text": null,
-  "official_url": null,
-  "registration_url": null,
-  "date_confirmed": false,
-  "extra": {}
- },
- {
-  "source": "running_life",
-  "source_url": "https://running.life/es/carrera/media-maraton-ciudad-de-malaga",
-  "name": "Media Maratón Ciudad de Málaga",
-  "date_text": "2027-03-07",
-  "end_date_text": null,
-  "start_time": null,
-  "municipality": "Málaga",
-  "district": null,
-  "province": null,
-  "region": "Andalucía",
-  "country": "España",
-  "lat": 36.721261,
-  "lon": -4.4212655,
-  "distances_text": [
-   "Media maratón"
-  ],
-  "elevation_text": [],
-  "race_type_hint": null,
-  "price_text": [],
-  "currency": null,
-  "registration_status_text": null,
-  "official_url": null,
-  "registration_url": null,
-  "date_confirmed": true,
-  "extra": {
-   "description": "Un medio maratón de 21,097 km en Málaga el 7 de marzo de 2027, con salida y meta en el Paseo del Parque y un tiempo límite de 3 horas.",
    "event_status": "EventScheduled"
   }
  },
@@ -30564,34 +30446,6 @@
  },
  {
   "source": "running_life",
-  "source_url": "https://running.life/es/carrera/cross-de-torremolinos",
-  "name": "Cross de Torremolinos",
-  "date_text": "2027-11-27",
-  "end_date_text": null,
-  "start_time": null,
-  "municipality": "Torremolinos",
-  "district": null,
-  "province": null,
-  "region": "Andalucía",
-  "country": null,
-  "lat": null,
-  "lon": null,
-  "distances_text": [
-   "3 km",
-   "8 km"
-  ],
-  "elevation_text": [],
-  "race_type_hint": "trail",
-  "price_text": [],
-  "currency": null,
-  "registration_status_text": null,
-  "official_url": null,
-  "registration_url": null,
-  "date_confirmed": false,
-  "extra": {}
- },
- {
-  "source": "running_life",
   "source_url": "https://running.life/es/carrera/carrera-el-kilo-de-benameji",
   "name": "Carrera El Kilo de Benamejí",
   "date_text": "2027-11-27",
@@ -31671,33 +31525,6 @@
  },
  {
   "source": "running_life",
-  "source_url": "https://running.life/es/carrera/cv-benahadux",
-  "name": "CV Benahadux",
-  "date_text": "2027-12-11",
-  "end_date_text": null,
-  "start_time": null,
-  "municipality": "Benahadux",
-  "district": null,
-  "province": null,
-  "region": "Andalucía",
-  "country": null,
-  "lat": null,
-  "lon": null,
-  "distances_text": [
-   "5 km"
-  ],
-  "elevation_text": [],
-  "race_type_hint": "trail",
-  "price_text": [],
-  "currency": null,
-  "registration_status_text": null,
-  "official_url": null,
-  "registration_url": null,
-  "date_confirmed": false,
-  "extra": {}
- },
- {
-  "source": "running_life",
   "source_url": "https://running.life/es/carrera/circuito-diputacion-de-sevilla-de-campo-a-traves-las-cabezas-de-san-juan",
   "name": "Circuito Diputación de Sevilla de Campo a Través - Las Cabezas de San Juan",
   "date_text": "2027-12-11",
@@ -32134,6 +31961,59 @@
   "distances_text": [
    "3 km"
   ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {}
+ },
+ {
+  "source": "running_life",
+  "source_url": "https://running.life/es/carrera/san-silvestre-ciudad-de-motril",
+  "name": "San Silvestre Ciudad de Motril",
+  "date_text": "2027-12-17",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Motril",
+  "district": null,
+  "province": null,
+  "region": "Andalucía",
+  "country": null,
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "3 km",
+   "6 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {}
+ },
+ {
+  "source": "running_life",
+  "source_url": "https://running.life/es/carrera/ucarunner",
+  "name": "UCArunner",
+  "date_text": "2027-12-17",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Puerto Real",
+  "district": null,
+  "province": null,
+  "region": "Andalucía",
+  "country": null,
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
   "elevation_text": [],
   "race_type_hint": null,
   "price_text": [],

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T12:09:03+00:00",
+ "generado": "2026-12-19T22:08:33+00:00",
  "fecha_datos": "2026-12-19",
  "total": 986,
  "nuevas": 986,
@@ -5787,15 +5787,15 @@
    "fecha_confirmada": true,
    "fecha_precision": "dia",
    "fuentes": [
-    "running_life",
     "gotrail",
-    "dorsal_pro"
+    "dorsal_pro",
+    "running_life"
    ],
    "urls_fuente": [
-    "https://running.life/es/carrera/cxm-los-molinos-del-ciudadeja",
     "https://gotrail.run/es/carrera/cxm-los-molinos-del-ciudadeja",
     "https://www.dorsal.pro/carreras/las-navas-de-la-concepcion/cxm-los-molinos-del-ciudadeja-14-km",
-    "https://www.dorsal.pro/carreras/las-navas-de-la-concepcion/cxm-los-molinos-del-ciudadeja-24-km"
+    "https://www.dorsal.pro/carreras/las-navas-de-la-concepcion/cxm-los-molinos-del-ciudadeja-24-km",
+    "https://running.life/es/carrera/cxm-los-molinos-del-ciudadeja"
    ],
    "primera_vez_visto": "2026-12-19",
    "ultima_vez_visto": "2026-12-19",
@@ -6952,6 +6952,49 @@
    "ultima_vez_visto": "2026-12-19",
    "estado": "activa",
    "notas": "municipio sin verificar: la fuente no da el lugar",
+   "es_nueva": true
+  },
+  {
+   "race_id": "corre-una-causa-sevilla-2027-sevilla",
+   "nombre": "Corre Por Una Causa - Sevilla",
+   "fecha_inicio": "2027-02-01",
+   "fecha_fin": null,
+   "hora_salida": null,
+   "municipio": "Sevilla",
+   "distrito_zona": null,
+   "provincia": "Sevilla",
+   "region_id": "provincia-de-sevilla",
+   "pais": "ES",
+   "lat": 37.389092,
+   "lon": -5.984459,
+   "tipo": "asfalto",
+   "distancias_km": [
+    10.0
+   ],
+   "categorias": [
+    "10K"
+   ],
+   "desnivel_positivo_m": {},
+   "precio_min": null,
+   "precio_max": null,
+   "moneda": "EUR",
+   "inscripcion_estado": "desconocido",
+   "url_oficial": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/corre-por-una-causa-sevilla-2026",
+   "fecha_confirmada": false,
+   "fecha_precision": "mes",
+   "fuentes": [
+    "dorsal_pro",
+    "running_life"
+   ],
+   "urls_fuente": [
+    "https://www.dorsal.pro/carreras/sevilla/corre-por-una-causa-sevilla-10-km",
+    "https://running.life/es/carrera/corre-por-una-causa-sevilla"
+   ],
+   "primera_vez_visto": "2026-12-19",
+   "ultima_vez_visto": "2026-12-19",
+   "estado": "activa",
+   "notas": null,
    "es_nueva": true
   },
   {
@@ -8587,51 +8630,6 @@
    "ultima_vez_visto": "2026-12-19",
    "estado": "activa",
    "notas": "municipio sin verificar: la fuente no da el lugar",
-   "es_nueva": true
-  },
-  {
-   "race_id": "corre-una-causa-sevilla-2027-sevilla",
-   "nombre": "Corre Por Una Causa - Sevilla",
-   "fecha_inicio": "2027-02-21",
-   "fecha_fin": null,
-   "hora_salida": null,
-   "municipio": "Sevilla",
-   "distrito_zona": null,
-   "provincia": "Sevilla",
-   "region_id": "provincia-de-sevilla",
-   "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
-   "tipo": "asfalto",
-   "distancias_km": [
-    5.0,
-    10.0
-   ],
-   "categorias": [
-    "5K",
-    "10K"
-   ],
-   "desnivel_positivo_m": {},
-   "precio_min": null,
-   "precio_max": null,
-   "moneda": "EUR",
-   "inscripcion_estado": "desconocido",
-   "url_oficial": null,
-   "url_inscripcion": "https://web.rockthesport.com/es/event/corre-por-una-causa-sevilla-2027",
-   "fecha_confirmada": false,
-   "fecha_precision": "dia",
-   "fuentes": [
-    "running_life",
-    "dorsal_pro"
-   ],
-   "urls_fuente": [
-    "https://running.life/es/carrera/corre-por-una-causa-sevilla",
-    "https://www.dorsal.pro/carreras/sevilla/corre-por-una-causa-sevilla-10-km"
-   ],
-   "primera_vez_visto": "2026-12-19",
-   "ultima_vez_visto": "2026-12-19",
-   "estado": "activa",
-   "notas": null,
    "es_nueva": true
   },
   {
