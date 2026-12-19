@@ -176,3 +176,27 @@ def test_month_only_race_round_trip_past_and_day_announced(tmp_path):
     stored, rep = run(stored, [day], D0 + timedelta(days=7))
     assert [c.kind for c in rep.changes] == ["fecha_concretada"]
     assert stored[0].race.fecha_precision == "dia"
+
+
+def test_rows_that_arrive_merged_retire_the_spare_one():
+    a = race(name="IX VILLARETRAIL", day=date(2027, 2, 21), url="https://youevent/9044", race_id="ix-villaretrail")
+    b = race(name="Villaretrail", day=date(2027, 4, 18), url="https://running.life/villaretrail",
+             race_id="villaretrail", fecha_confirmada=False)
+    stored, _ = run([], [a, b], D0, ok=("youevent", "running_life"))
+    assert len(stored) == 2
+    merged = a.model_copy(update={"urls_fuente": ["https://youevent/9044", "https://running.life/villaretrail"],
+                                  "fuentes": ["youevent", "running_life"]})
+    stored, rep = run(stored, [merged], D0 + timedelta(days=7), ok=("youevent", "running_life"))
+    states = sorted((s.race.race_id, s.race.estado) for s in stored)
+    assert states == [("ix-villaretrail", RaceStatus.ACTIVA), ("villaretrail", RaceStatus.EXCLUIDA)]
+    spare = next(s.race for s in stored if s.race.race_id == "villaretrail")
+    assert "duplicado: fusionada con ix-villaretrail" in spare.notas
+    assert [c.kind for c in rep.changes] == ["fusionada"]
+    # La semana siguiente la carrera sigue reconociéndose en la fila buena.
+    stored, rep = run(stored, [merged], D0 + timedelta(days=14), ok=("youevent", "running_life"))
+    assert sorted((s.race.race_id, s.race.estado) for s in stored) == states and rep.new == 0
+    # Si deja de fusionarse y la carrera vuelve a llegar sola, la fila se reactiva.
+    b_again = b.model_copy(update={"fecha_inicio": date(2027, 4, 18)})
+    stored, _ = run(stored, [a, b_again], D0 + timedelta(days=21), ok=("youevent", "running_life"))
+    back = next(s.race for s in stored if s.race.race_id == "villaretrail")
+    assert back.estado == RaceStatus.ACTIVA and "duplicado" not in (back.notas or "")

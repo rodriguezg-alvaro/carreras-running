@@ -201,8 +201,9 @@ def _merge_into(old: Race, new: Race, today: date) -> Race:
     for key in ("lat", "lon", "url_oficial", "url_inscripcion", "precio_min", "precio_max", "hora_salida"):
         if data[key] is None:
             data[key] = getattr(old, key)
-    if old.estado == RaceStatus.EXCLUIDA:
+    if old.estado == RaceStatus.EXCLUIDA and "excluida a mano" in (old.notas or ""):
         data["estado"], data["notas"] = old.estado, old.notas  # una exclusión manual no caduca
+    # Un duplicado retirado que vuelve a llegar solo (la fusión ya no se da) se reactiva.
     elif new.estado != RaceStatus.CANCELADA:
         data["estado"] = RaceStatus.ACTIVA
     return Race(**data)
