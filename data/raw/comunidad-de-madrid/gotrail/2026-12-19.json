@@ -13,7 +13,10 @@
   "country": "España",
   "lat": 40.744654,
   "lon": -3.6027866,
-  "distances_text": [],
+  "distances_text": [
+   "9 km",
+   "20 km"
+  ],
   "elevation_text": [],
   "race_type_hint": "trail",
   "price_text": [],

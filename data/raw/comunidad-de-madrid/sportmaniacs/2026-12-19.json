@@ -38,12 +38,12 @@
  },
  {
   "source": "sportmaniacs",
-  "source_url": "https://sportmaniacs.com/es/races/xlii-carrera-popular---villa-de-aranjuez-2026",
-  "name": "XLII CARRERA POPULAR - VILLA DE ARANJUEZ 2026",
+  "source_url": "https://sportmaniacs.com/es/races/pinto",
+  "name": "PINTO",
   "date_text": "2026-12-20",
   "end_date_text": "2026-12-20",
   "start_time": null,
-  "municipality": "Aranjuez",
+  "municipality": "Pinto",
   "district": null,
   "province": "Madrid",
   "region": null,
@@ -59,45 +59,18 @@
   "currency": null,
   "registration_status_text": "cerrada",
   "official_url": null,
-  "registration_url": "https://sportmaniacs.com/es/services/inscription/xlii-carrera-popular---villa-de-aranjuez-2026",
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/pinto",
   "date_confirmed": null,
   "extra": {
    "subevents": [
     {
-     "name": "10K",
+     "name": "PINTO 20/12/2026 10:00",
      "distance": "10km",
      "open": false,
      "price": "0.00",
      "currency": null
     }
    ]
-  }
- },
- {
-  "source": "sportmaniacs",
-  "source_url": "https://sportmaniacs.com/es/races/xlii-cross-de-invierno-ciudad-de-los-poetas-2026",
-  "name": "XLII CROSS DE INVIERNO CIUDAD DE LOS POETAS 2026",
-  "date_text": "2026-12-20",
-  "end_date_text": "2026-12-20",
-  "start_time": null,
-  "municipality": "Madrid",
-  "district": null,
-  "province": "Madrid",
-  "region": null,
-  "country": "España",
-  "lat": null,
-  "lon": null,
-  "distances_text": [],
-  "elevation_text": [],
-  "race_type_hint": null,
-  "price_text": [],
-  "currency": null,
-  "registration_status_text": null,
-  "official_url": null,
-  "registration_url": "https://sportmaniacs.com/es/services/inscription/xlii-cross-de-invierno-ciudad-de-los-poetas-2026",
-  "date_confirmed": null,
-  "extra": {
-   "subevents": []
   }
  },
  {
