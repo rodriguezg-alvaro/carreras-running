@@ -773,7 +773,7 @@
  {
   "source": "gotrail",
   "source_url": "https://gotrail.run/es/carrera/sendero-solidario-por-elena",
-  "name": "Sendero Solidario por Elena",
+  "name": "Sendero Solidario Fines",
   "date_text": "2027-01-10",
   "end_date_text": null,
   "start_time": null,
@@ -794,7 +794,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "Sendero solidario en Fines con desayuno incluido y recaudación destinada a la rehabilitación de un vecino.",
+   "description": "El evento Sendero Solidario Fines tendrá lugar en Fines el domingo 10 de enero de 2027.",
    "event_status": "EventScheduled"
   }
  },
@@ -1509,7 +1509,7 @@
   "source": "gotrail",
   "source_url": "https://gotrail.run/es/carrera/desafio-urbano-cambil",
   "name": "Desafío Urbano Cambil",
-  "date_text": "2027-02-06",
+  "date_text": "2027-02-13",
   "end_date_text": null,
   "start_time": null,
   "municipality": "Cambil",
@@ -1519,9 +1519,7 @@
   "country": "España",
   "lat": 37.6786907,
   "lon": -3.5654535,
-  "distances_text": [
-   "4 km"
-  ],
+  "distances_text": [],
   "elevation_text": [],
   "race_type_hint": "trail",
   "price_text": [],
@@ -1531,7 +1529,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "El evento Desafío Urbano Cambil tendrá lugar en Cambil el sábado 6 de febrero de 2027.",
+   "description": "Carrera urbana en Cambil el 13 de febrero de 2027 con categorías para todas las edades y un recorrido absoluto de 4.480 metros con más de 400 escalones.",
    "event_status": "EventScheduled"
   }
  },

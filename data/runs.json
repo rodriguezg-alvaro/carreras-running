@@ -6610,5 +6610,48 @@
     "detail": "2027-03-21 → 2027-03-14 (confirmada)"
    }
   ]
+ },
+ {
+  "fecha": "2026-12-19",
+  "region_id": "provincia-de-sevilla",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 5,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 1137,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 432,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 74,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 3,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 16,
+   "municipio fuera de la región": 1345,
+   "no es carrera a pie": 16,
+   "ya celebrada": 2
+  },
+  "tras_deduplicar": 169,
+  "nuevas": 0,
+  "actualizadas": 169,
+  "total_maestro": 169,
+  "publicadas": 986,
+  "cambios": []
  }
 ]

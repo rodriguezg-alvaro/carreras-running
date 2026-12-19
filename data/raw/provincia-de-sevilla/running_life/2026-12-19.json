@@ -1952,7 +1952,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "Carrera urbana en Segura de la Sierra con tres recorridos, plazas limitadas a 250 participantes y bolsa del corredor incluida.",
+   "description": "La IV San Silvestre de Segura de la Sierra recorre su casco urbano el 27 de diciembre con recorridos de 350 metros, 1.100 metros y 4.000 metros para todas las e..",
    "event_status": "EventScheduled"
   }
  },
@@ -3062,7 +3062,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "Carrera popular y solidaria en Jaén el 31 de diciembre organizada por el Club de Atletismo Quiebrajano con inscripciones en Deportime y donaciones para la Asoci..",
+   "description": "Carrera popular y solidaria en Jaén el 31 de diciembre de 2026, organizada por el Club de Atletismo Quiebrajano, sin clasificación oficial por tiempos.",
    "event_status": "EventScheduled"
   }
  },
@@ -3617,7 +3617,7 @@
  {
   "source": "running_life",
   "source_url": "https://running.life/es/carrera/sendero-solidario-por-elena",
-  "name": "Sendero Solidario por Elena",
+  "name": "Sendero Solidario Fines",
   "date_text": "2027-01-10",
   "end_date_text": null,
   "start_time": null,
@@ -3630,7 +3630,7 @@
   "lon": -2.2633692,
   "distances_text": [],
   "elevation_text": [],
-  "race_type_hint": "trail",
+  "race_type_hint": null,
   "price_text": [],
   "currency": null,
   "registration_status_text": null,
@@ -3638,7 +3638,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "Sendero solidario en Fines con desayuno incluido y recaudación destinada a la rehabilitación de un vecino.",
+   "description": "El evento Sendero Solidario Fines tendrá lugar en Fines el domingo 10 de enero de 2027.",
    "event_status": "EventScheduled"
   }
  },
@@ -3669,7 +3669,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "Carrera urbana en Jaén con pruebas de 4 km (infantil) y 10 km homologada por la RFEA; inscripción incluye pack runner, chip y servicios médicos.",
+   "description": "Carrera urbana nocturna en Jaén el 16 de enero de 2027 con recorridos de 4 km y 10 km en circuito urbano asfaltado.",
    "event_status": "EventScheduled"
   }
  },
@@ -4100,7 +4100,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "Carrera popular en Lahiguera el 23 de enero de 2027 con pruebas infantiles, competitivas y una marcha para mayores; inscripciones hasta el 20 de enero y cuota g..",
+   "description": "Carrera popular en Lahiguera con pruebas infantiles y adultas sobre recorridos de 0,5 a 4 kilómetros.",
    "event_status": "EventScheduled"
   }
  },
@@ -5036,7 +5036,7 @@
   "source": "running_life",
   "source_url": "https://running.life/es/carrera/desafio-urbano-cambil",
   "name": "Desafío Urbano Cambil",
-  "date_text": "2027-02-06",
+  "date_text": "2027-02-13",
   "end_date_text": null,
   "start_time": null,
   "municipality": "Cambil",
@@ -5046,9 +5046,7 @@
   "country": "España",
   "lat": 37.6786907,
   "lon": -3.5654535,
-  "distances_text": [
-   "4 km"
-  ],
+  "distances_text": [],
   "elevation_text": [],
   "race_type_hint": null,
   "price_text": [],
@@ -5058,7 +5056,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "El evento Desafío Urbano Cambil tendrá lugar en Cambil el sábado 6 de febrero de 2027.",
+   "description": "Carrera urbana en Cambil el 13 de febrero de 2027 con categorías para todas las edades y un recorrido absoluto de 4.480 metros con más de 400 escalones.",
    "event_status": "EventScheduled"
   }
  },
@@ -5097,8 +5095,8 @@
   "source": "running_life",
   "source_url": "https://running.life/es/carrera/media-maraton-internacional-de-torremolinos",
   "name": "Media Maraton Internacional de Torremolinos",
-  "date_text": "2027-02-07",
-  "end_date_text": null,
+  "date_text": "2027-02-05",
+  "end_date_text": "2027-02-07",
   "start_time": null,
   "municipality": "Torremolinos",
   "district": null,
@@ -5109,6 +5107,7 @@
   "lon": -4.4994767,
   "distances_text": [
    "5 km",
+   "10 km",
    "Media maratón"
   ],
   "elevation_text": [],
@@ -5120,7 +5119,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "La XXXVII Media Maraton de Torremolinos ofrece el 7 de febrero de 2027 un recorrido urbano homologado de 21,097 km por la ciudad y el paseo maritimo.",
+   "description": "El evento Media Maraton Internacional de Torremolinos tendrá lugar en Torremolinos del viernes 5 de febrero de 2027 al domingo 7 de febrero de 2027. Puedes corr..",
    "event_status": "EventScheduled"
   }
  },
@@ -5610,7 +5609,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "Carrera de montaña en Marbella y Ojén con cuatro modalidades de 24,30 y 13,49 kilómetros por Sierra Blanca.",
+   "description": "Carrera de montaña en Marbella y Ojén el 13 de febrero de 2027 con distancias de 24,30 km y 13,49 km y modalidad de senderismo.",
    "event_status": "EventScheduled"
   }
  },
@@ -5822,7 +5821,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "Carrera solidaria en Berja el 14 de febrero de 2027 con recorridos de 5 km y 10 km; la recaudación se destina a la asociación Argar.",
+   "description": "Carrera solidaria en Berja el 14 de febrero de 2027 con recorridos de 5 km y 10 km, además de carreras infantiles, en apoyo de la lucha contra el cáncer infanti..",
    "event_status": "EventScheduled"
   }
  },
@@ -6163,7 +6162,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "Carrera urbana en Canena el 20 de febrero de 2027 con pruebas infantiles y una 5 km para adultos, inscripciones online, cronometraje con chip y premios por cate..",
+   "description": "Carrera popular en Canena con recorridos infantiles y prueba de 5K por el casco urbano, con medallas, trofeos y chocolate con tortas al finalizar.",
    "event_status": "EventScheduled"
   }
  },
@@ -6553,12 +6552,12 @@
   "price_text": [],
   "currency": null,
   "registration_status_text": null,
-  "official_url": null,
+  "official_url": "https://web.rockthesport.com/es/event/corre-por-una-causa-sevilla-2027",
   "registration_url": null,
   "date_confirmed": false,
   "extra": {
-   "detail_start_date": "2026-02-22",
-   "description": "Carrera solidaria de Entreculturas en Parque del Alamillo, Sevilla, con pruebas para adultos, niños y una marcha familiar. Cupo limitado, recogida de dorsales e..",
+   "detail_start_date": "2027-03-14",
+   "description": "Carrera solidaria en el Parque del Alamillo de Sevilla con distancias de 10 km, 5 km, 1 km y 350 m, organizada por Entreculturas en su XVI edición.",
    "event_status": "EventScheduled"
   }
  },
@@ -7397,7 +7396,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "El XIV Cross Batalla de Munda se celebra en Montilla el 7 de marzo de 2027 con recorridos de 10 y 19,2 kilómetros por caminos agrarios.",
+   "description": "Cross en Montilla con recorridos de 19,2 y 10 km para corredores, senderistas y marcha nórdica, con avituallamientos, cronometraje y bolsa del corredor.",
    "event_status": "EventScheduled"
   }
  },
@@ -7459,7 +7458,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "Carrera de montaña en Beas de Segura con dos recorridos lineales: media maratón de 28 km y mini trail de 15 km, ambos con llegada en el Parque Virgen de la Paz.",
+   "description": "Carrera de montaña en Beas de Segura el 7 de marzo de 2027 con recorridos de 15 km y 28 km y llegada en el Parque Virgen de la Paz.",
    "event_status": "EventScheduled"
   }
  },
@@ -8054,7 +8053,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "Carrera por montaña en Luque el 13 de marzo de 2027 con recorridos de 26 km y 15 km, modalidad de relevos y paso por el Parque Natural de las Sierras Subbéticas..",
+   "description": "Carrera por montaña en Luque con recorridos de 26 km y 15 km por el Parque Natural de las Sierras Subbéticas, con modalidad de relevos en equipos de dos.",
    "event_status": "EventScheduled"
   }
  },
@@ -9826,7 +9825,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "XVIII CALAMORRO SKYRACE en Benalmádena el 4 de abril de 2027 con 28,5 km Skyrace (+2200 m) y 12 km CXM (+689 m).",
+   "description": "La XVIII Calamorro Skyrace en Benalmádena el 4 de abril de 2027 ofrece una Skyrace de 28,5 km y una prueba Open de 12 km en la Merrell Skyrunner World Series.",
    "event_status": "EventScheduled"
   }
  },
