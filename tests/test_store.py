@@ -195,3 +195,8 @@ def test_rows_that_arrive_merged_retire_the_spare_one():
     # La semana siguiente la carrera sigue reconociéndose en la fila buena.
     stored, rep = run(stored, [merged], D0 + timedelta(days=14), ok=("youevent", "running_life"))
     assert sorted((s.race.race_id, s.race.estado) for s in stored) == states and rep.new == 0
+    # Si deja de fusionarse y la carrera vuelve a llegar sola, la fila se reactiva.
+    b_again = b.model_copy(update={"fecha_inicio": date(2027, 4, 18)})
+    stored, _ = run(stored, [a, b_again], D0 + timedelta(days=21), ok=("youevent", "running_life"))
+    back = next(s.race for s in stored if s.race.race_id == "villaretrail")
+    assert back.estado == RaceStatus.ACTIVA and "duplicado" not in (back.notas or "")
