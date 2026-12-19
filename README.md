@@ -24,7 +24,7 @@ python scripts/check_sources.py
 
 | Fichero | Qué es |
 |---|---|
-| `data/races.csv` | **Dato maestro.** Una carrera por fila (columnas de SPEC §5). Nunca se borran filas: pasan a `celebrada`, `no_verificada` o `cancelada`. La columna interna `ejecuciones_sin_ver` cuenta las ejecuciones seguidas en que no ha aparecido (a las 3 pasa a `no_verificada`). |
+| `data/races.csv` | **Dato maestro.** Una carrera por fila (columnas de SPEC §5). Nunca se borran filas: pasan a `celebrada`, `no_verificada`, `cancelada` o `excluida`. La columna interna `ejecuciones_sin_ver` cuenta las ejecuciones seguidas en que no ha aparecido (a las 3 pasa a `no_verificada`). |
 | `data/races.xlsx` | Generado del CSV. Hoja «Próximas» (filtros, enlaces y nuevas resaltadas) y hoja «Dato maestro» con el CSV completo. |
 | `site/data/races.json` | Generado del CSV para la web: solo carreras futuras. |
 | `data/runs.json` | Registro de cada ejecución: estado de cada fuente, descartes, nuevas y cambios relevantes (para el email). |

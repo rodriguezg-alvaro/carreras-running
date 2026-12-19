@@ -19,6 +19,7 @@ from pathlib import Path
 from carreras.config import DEFAULT_CONFIG, load_region
 from carreras.geo import Municipalities
 from carreras.models import RawRace, SourceKind
+from carreras.overrides import MANUAL_SOURCE, load_overrides
 from carreras.process import format_stats, process
 from carreras.store import append_run_log, read_master, update_master, write_excel, write_json, write_master
 from carreras.sources import REGISTRY
@@ -101,17 +102,19 @@ def main(argv: list[str] | None = None) -> int:
     results = run(args.region, args.config, raw_dir=None if args.no_write else args.data_dir / "raw", only=args.only)
     region = load_region(args.region, args.config)
     municipalities = Municipalities(region.municipalities_file, region.municipality_aliases_file)
+    overrides = load_overrides(region.overrides_file, region.country)
     races, stats = process(
         {r.source_id: r.races for r in results if r.status == "ok"},
         region,
         municipalities,
         {r.source_id: r.kind for r in results if r.kind is not None},
         today=today,
+        overrides=overrides,
     )
     text = [summary(results), "", format_stats(stats)]
 
     if not args.no_write:
-        report = publish(args, region.region_id, races, results, stats, today)
+        report = publish(args, region.region_id, races, results, stats, today, overrides.exclude)
         text += [
             "",
             f"**Dato maestro:** {report['total_maestro']} carreras ({report['publicadas']} próximas publicadas). "
@@ -130,7 +133,7 @@ def main(argv: list[str] | None = None) -> int:
     return 1 if any(r.status == "error" for r in results) else 0
 
 
-def publish(args, region_id, races, results, stats, today) -> dict:
+def publish(args, region_id, races, results, stats, today, excluded=None) -> dict:
     """Actualiza data/races.csv y genera data/races.xlsx y site/data/races.json."""
     master = args.data_dir / "races.csv"
     runs_log = args.data_dir / "runs.json"
@@ -142,10 +145,11 @@ def publish(args, region_id, races, results, stats, today) -> dict:
         stored,
         races,
         region_id,
-        sources_ok={r.source_id for r in results if r.status == "ok"},
+        sources_ok={r.source_id for r in results if r.status == "ok"} | {MANUAL_SOURCE},
         today=today,
         # Una ejecución parcial o repetida el mismo día no cuenta ausencias.
         count_misses=not same_day and not args.only,
+        excluded=excluded,
     )
     write_master(master, stored, today)
     write_excel(args.data_dir / "races.xlsx", master, stored, today)

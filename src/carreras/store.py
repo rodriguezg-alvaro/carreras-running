@@ -175,6 +175,8 @@ def _find_match(new: Race, candidates: list[StoredRace], taken: set[int]) -> Sto
         s for s in candidates
         if id(s) not in taken and s.race.region_id == new.region_id and s.race.estado != RaceStatus.CELEBRADA
     ]
+    # Una fila excluida (a mano o por ser un duplicado) solo se usa si no hay otra.
+    pool.sort(key=lambda s: s.race.estado == RaceStatus.EXCLUIDA)
     urls = set(new.urls_fuente)
     for s in pool:  # 1) misma ficha en alguna fuente y fechas cercanas
         if urls & set(s.race.urls_fuente) and abs((s.race.fecha_inicio - new.fecha_inicio).days) <= URL_MATCH_MAX_DAYS:
@@ -199,7 +201,9 @@ def _merge_into(old: Race, new: Race, today: date) -> Race:
     for key in ("lat", "lon", "url_oficial", "url_inscripcion", "precio_min", "precio_max", "hora_salida"):
         if data[key] is None:
             data[key] = getattr(old, key)
-    if new.estado != RaceStatus.CANCELADA:
+    if old.estado == RaceStatus.EXCLUIDA:
+        data["estado"], data["notas"] = old.estado, old.notas  # una exclusión manual no caduca
+    elif new.estado != RaceStatus.CANCELADA:
         data["estado"] = RaceStatus.ACTIVA
     return Race(**data)
 
@@ -220,6 +224,7 @@ def update_master(
     sources_ok: set[str],
     today: date,
     count_misses: bool = True,
+    excluded: dict[str, str] | None = None,
 ) -> tuple[list[StoredRace], UpdateReport]:
     """Incorpora las carreras de esta ejecución al dato maestro.
 
@@ -227,9 +232,12 @@ def update_master(
     no aparece solo cuenta como ausente si alguna de sus fuentes ha funcionado.
     `count_misses=False` en una segunda ejecución del mismo día, para no contar
     dos veces la misma ausencia.
+    `excluded`: URL de fuente -> motivo (correcciones manuales). Las carreras con
+    alguna de esas URLs pasan a `excluida`: no se borran, pero dejan de publicarse.
     """
     report = UpdateReport(today, region_id, seen=len(found))
     taken: set[int] = set()
+    matched: list[tuple[Race, StoredRace]] = []
     used_ids = {s.race.race_id for s in stored}
 
     for new in found:
@@ -244,11 +252,36 @@ def update_master(
             report.changes.append(Change(new.race_id, new.nombre, "nueva"))
             continue
         taken.add(id(match))
+        matched.append((new, match))
         old = match.race
         merged = _merge_into(old, new, today)
-        _record_changes(old, merged, match.misses, report)
+        if old.estado != RaceStatus.EXCLUIDA:
+            _record_changes(old, merged, match.misses, report)
         match.race, match.misses = merged, 0
         report.updated += 1
+
+    # Filas que eran la misma carrera y esta semana llegan fusionadas (por las reglas
+    # o por una corrección manual): la sobrante no se borra, pasa a excluida.
+    for new, match in matched:
+        urls = set(new.urls_fuente)
+        for s in stored:
+            r = s.race
+            if (
+                id(s) in taken or r.region_id != region_id
+                or r.estado in (RaceStatus.EXCLUIDA, RaceStatus.CELEBRADA)
+                or not urls & set(r.urls_fuente)
+                or abs((r.fecha_inicio - new.fecha_inicio).days) > URL_MATCH_MAX_DAYS
+            ):
+                continue
+            taken.add(id(s))
+            note = f"duplicado: fusionada con {match.race.race_id}"
+            s.race = r.model_copy(update={
+                "estado": RaceStatus.EXCLUIDA, "notas": "; ".join(filter(None, [r.notas, note])),
+            })
+            match.race = match.race.model_copy(
+                update={"primera_vez_visto": min(match.race.primera_vez_visto, r.primera_vez_visto)}
+            )
+            report.changes.append(Change(r.race_id, r.nombre, "fusionada", match.race.race_id))
 
     for s in stored:
         r = s.race
@@ -268,6 +301,18 @@ def update_master(
             )
 
     for s in stored:
+        r = s.race
+        reason = next((excluded[u] for u in r.urls_fuente if u in excluded), None) if excluded else None
+        if r.region_id == region_id and reason and r.estado != RaceStatus.EXCLUIDA:
+            note = f"excluida a mano: {reason}"
+            s.race = r.model_copy(update={
+                "estado": RaceStatus.EXCLUIDA, "notas": "; ".join(filter(None, [r.notas, note])),
+            })
+            report.changes.append(Change(r.race_id, r.nombre, "excluida", reason))
+
+    for s in stored:
+        if s.race.estado == RaceStatus.EXCLUIDA:
+            continue
         if s.race.region_id == region_id and is_past(s.race, today) and s.race.estado != RaceStatus.CELEBRADA:
             s.race = s.race.model_copy(update={"estado": RaceStatus.CELEBRADA})
     return stored, report

@@ -93,6 +93,7 @@
 - Los bloqueos de Ahotu, Deporticket y madrid.es son de CDN anti-bot (Cloudflare/Akamai) y afectan a IPs de centro de datos, así que **lo esperable es que GitHub Actions también quede bloqueado**. No se ha comprobado si el bloqueo depende del User-Agent porque eso exigiría hacerse pasar por un navegador.
 - Las fuentes viables (running.life, Sportmaniacs, Correrjuntos, RFEA) respondieron sin problema desde la nube.
 - Confirmación definitiva: lanzar el workflow "Comprobar fuentes" y comparar con esta tabla.
+- **Comprobado el 19/12/2026:** la primera ejecución del workflow semanal en GitHub Actions recogió sin errores running.life (385 carreras), GoTrail (114) y Sportmaniacs (6). Correrjuntos, dorsal.pro y Youevent se añadieron después y aún no se han ejecutado allí.
 
 ## Estimación de cobertura
 - Con running.life + Sportmaniacs + PDF del Ayuntamiento + Correrjuntos se cubren ~390 carreras antes de filtrar distancia (4,5–42,5 km) y deduplicar.

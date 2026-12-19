@@ -140,7 +140,7 @@ Una fila por **carrera** (evento). Las distancias van como lista dentro de la mi
 | `urls_fuente` | list[url] | |
 | `primera_vez_visto` | date | Para detectar novedades |
 | `ultima_vez_visto` | date | Para comprobar que la carrera sigue publicada |
-| `estado` | enum | `activa` · `no_verificada` · `cancelada` · `celebrada` |
+| `estado` | enum | `activa` · `no_verificada` · `cancelada` · `celebrada` · `excluida` (corrección manual) |
 | `es_nueva` | bool | Derivado: `primera_vez_visto` en los últimos 7 días |
 | `notas` | str? | |
 
@@ -177,6 +177,8 @@ Las distancias fuera de 4,5–42,5 km (infantiles, ultras) se guardan, pero no c
 - Cada ejecución actualiza `ultima_vez_visto` de las carreras encontradas.
 - Una carrera futura que lleva 3 ejecuciones sin aparecer en ninguna fuente pasa a `no_verificada`. **No se borra nunca.**
 - Una carrera con fecha pasada pasa a `celebrada` y deja de mostrarse en la web, pero se mantiene en el histórico.
+
+**Correcciones manuales** (`config/overrides/<region>.yaml`, añadidas el 19/12/2026): fusionar carreras que las reglas no detectan, excluir las que una fuente pone en la región por error (pasan a `excluida`, no se borran) y añadir las que no publica ninguna fuente (fuente `manual`, prioridad oficial). Cada entrada lleva su motivo.
 
 ## 7. Buenas prácticas de scraping
 

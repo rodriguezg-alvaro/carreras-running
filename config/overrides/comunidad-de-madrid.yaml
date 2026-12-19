@@ -1,0 +1,42 @@
+# Correcciones manuales de la Comunidad de Madrid (ver src/carreras/overrides.py).
+#
+# Para lo que las reglas automáticas no resuelven. Cada entrada lleva `reason`.
+# Las carreras se identifican por la URL de alguna de sus fuentes (columna
+# `urls_fuente` de data/races.csv).
+#
+#   merge:   misma carrera que las reglas no fusionan (fechas o nombres muy distintos).
+#            Al fusionar manda la fuente más fiable: oficial > inscripción > agregador.
+#   exclude: carrera que una fuente pone en la región por error. No se borra: pasa a
+#            `excluida` y deja de publicarse.
+#   add:     carrera que no publica ninguna fuente. Pasa por los mismos filtros.
+
+merge:
+  - reason: Misma carrera. Youevent (inscripción) da el 21/02/2027; running.life y dorsal.pro, el 18/04 como fecha prevista.
+    urls:
+      - https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9044
+      - https://running.life/es/carrera/villaretrail
+  - reason: Misma carrera con dos nombres («III Carrera de Navidad de La Cabrera» y «Carrera la Cabrereña»), el mismo día.
+    urls:
+      - https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8986
+      - https://running.life/es/carrera/carrera-la-cabrerena
+  - reason: Misma carrera. Youevent y dorsal.pro dan el 23/05/2027; running.life, el 30/05.
+    urls:
+      - https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8951
+      - https://running.life/es/carrera/iberika-trail-lozoyuela
+
+exclude:
+  - url: https://www.dorsal.pro/carreras/madrid/beer-night-trail-de-navas-del-marques
+    reason: Es en Navas del Marqués (Ávila); dorsal.pro la lista en la provincia de Madrid.
+
+add: []
+# Ejemplo (pendiente de confirmar la fecha con la organización):
+#  - name: Medio Maratón Las Rozas
+#    date: 2027-03-07          # AAAA-MM-DD, o AAAA-MM si solo se sabe el mes
+#    confirmed: false          # fecha prevista, aún sin confirmar
+#    municipality: Las Rozas de Madrid
+#    distances: ["21.0975 km"]
+#    type: road                # road | trail
+#    time: "09:30"             # opcional
+#    prices: [20]              # opcional, con currency: EUR
+#    official_url: https://...
+#    reason: No la publica ninguna de nuestras fuentes (auditoría del 19/12/2026).
