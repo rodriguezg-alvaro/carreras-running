@@ -237,3 +237,12 @@ def test_costs_section():
     assert "Solo para ti" in email.html and "Media por ejecución" in email.html
     assert email.text.index("== FUENTES ==") < email.text.index("SOLO PARA TI")
     assert "SOLO PARA TI" not in build_email(RUN, RACES, "Comunidad de Madrid").text
+
+
+def test_sources_block_html():
+    email = build_email(RUN, RACES, "Comunidad de Madrid")
+    assert "📡 Fuentes" in email.html
+    assert "1/2 · 1 con problemas" in email.html          # sin_adaptador no cuenta
+    assert "running.life" in email.html and "Agregador" in email.html   # nombre y tipo del adaptador
+    assert "Bloqueada" in email.html and "BlockedBySite: 403" in email.html
+    assert ">385<" in email.html

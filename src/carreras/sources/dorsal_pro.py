@@ -75,6 +75,7 @@ def municipality_in_name(name: str, known: frozenset[str], current: str) -> str 
 @register
 class DorsalProAdapter:
     id = "dorsal_pro"
+    name = "dorsal.pro"  # nombre para el email
     kind = SourceKind.AGREGADOR
     supported_countries = {"ES"}
 

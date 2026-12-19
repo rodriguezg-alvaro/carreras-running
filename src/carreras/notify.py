@@ -298,6 +298,40 @@ def _cost_note(report: CostReport) -> str:
     return note
 
 
+KIND_LABELS = {"oficial": "web oficial", "inscripcion": "plataforma de inscripción",
+               "agregador": "agregador", "editorial": "editorial"}
+STATE_STYLE = {  # estado → (texto, color del texto, fondo)
+    "ok": ("Funciona", "#166534", "#dcfce7"),
+    "error": ("Error", "#991b1b", "#fee2e2"),
+    "bloqueada": ("Bloqueada", "#9a3412", "#ffedd5"),
+    "sin_adaptador": ("Sin adaptador", "#4b5563", "#e5e7eb"),
+    "pais_no_soportado": ("País no soportado", "#4b5563", "#e5e7eb"),
+}
+
+
+def _source_items(sources: dict[str, Any]) -> list[dict[str, Any]]:
+    """Fuentes con su nombre legible, tipo, estado normalizado, carreras y error."""
+    from carreras.sources import REGISTRY
+
+    items = []
+    for source_id, info in sources.items():
+        status = info.get("estado", "")
+        error = (info.get("error") or "")[:200]
+        if status == "error" and error.startswith(("BlockedBySite", "RobotsDisallowed")):
+            status = "bloqueada"
+        cls = REGISTRY.get(source_id)
+        kind = getattr(cls, "kind", None)
+        items.append({
+            "id": source_id,
+            "name": getattr(cls, "name", None) or source_id,
+            "kind": KIND_LABELS.get(getattr(kind, "value", kind) or "", ""),
+            "status": status,
+            "count": int(info.get("carreras") or 0) if status == "ok" else 0,
+            "error": error,
+        })
+    return items
+
+
 def _source_rows(sources: dict[str, Any]) -> list[tuple[str, str, str]]:
     rows = []
     for source_id, info in sources.items():
@@ -570,6 +604,69 @@ def _costs_html(report: CostReport) -> str:
             f'<td style="padding:16px">{head}{body}</td></tr></table></td></tr>')
 
 
+def _sources_html(ctx) -> str:
+    e = html.escape
+    run = ctx["run"]
+    # primero las que fallan; después, de más a menos carreras
+    items = sorted(_source_items(run.get("fuentes", {})), key=lambda i: (i["status"] == "ok", -i["count"]))
+    ok, total = _sources_ok(ctx)
+    top = max((i["count"] for i in items), default=0) or 1
+    all_ok = ok == total
+    summary_fg, summary_bg = ("#166534", "#dcfce7") if all_ok else ("#991b1b", "#fee2e2")
+    summary = "Todas funcionan" if all_ok else f"{total - ok} con problemas"
+
+    def row(i: dict[str, Any]) -> str:
+        label, fg, bg = STATE_STYLE.get(i["status"], (i["status"], C_MUTED, C_BG))
+        kind = (f'<div style="font-size:11px;color:{C_MUTED};margin:1px 0 0 18px">{e(i["kind"]).capitalize()}</div>'
+                if i["kind"] else "")
+        if i["status"] == "ok":
+            pct = max(2, round(100 * i["count"] / top))
+            bar = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:6px">'
+                   f'<tr><td width="{pct}%" style="height:6px;background:{C_BRAND};border-radius:3px;font-size:0;'
+                   f'line-height:0">&nbsp;</td><td width="{100 - pct}%" style="height:6px;font-size:0;line-height:0">'
+                   f'&nbsp;</td></tr></table>')
+            right = (f'<div style="font-size:18px;font-weight:800;color:{C_TEXT};line-height:20px">{i["count"]}</div>'
+                     f'<div style="font-size:11px;color:{C_MUTED}">carreras</div>')
+        else:
+            bar = (f'<div style="font-size:12px;color:{fg};margin-top:4px;line-height:16px">{e(i["error"])}</div>'
+                   if i["error"] else "")
+            right = (f'<span style="display:inline-block;padding:2px 8px;border-radius:999px;background:{bg};'
+                     f'color:{fg};font-size:11px;font-weight:700;white-space:nowrap">{e(label)}</span>')
+        dot = f'<span style="color:{"#16a34a" if i["status"] == "ok" else fg};font-size:14px">●</span>'
+        return (
+            f'<tr><td valign="top" style="padding:10px 0;border-top:1px solid {C_LINE}">'
+            f'<div style="font-size:14px;font-weight:700;color:{C_TEXT}">{dot} {e(i["name"])}</div>{kind}{bar}</td>'
+            f'<td width="76" align="right" valign="top" style="padding:10px 0 10px 12px;border-top:1px solid {C_LINE}">'
+            f'{right}</td></tr>'
+        )
+
+    def tile(value: Any, label: str) -> str:
+        return (f'<td width="33%" align="center" style="background:{C_BG};border-radius:8px;padding:10px 4px">'
+                f'<div style="font-size:18px;font-weight:800;color:{C_TEXT}">{value}</div>'
+                f'<div style="font-size:11px;color:{C_MUTED};line-height:14px">{label}</div></td>')
+
+    found = sum(i["count"] for i in items)
+    return (
+        f'<tr><td style="padding:24px 24px 20px"><table role="presentation" width="100%" cellpadding="0" '
+        f'cellspacing="0" style="border:1px solid {C_LINE};border-radius:12px;background:#ffffff"><tr>'
+        f'<td style="padding:16px">'
+        f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
+        f'<td style="font-size:16px;font-weight:700;color:{C_TEXT}">📡 Fuentes</td>'
+        f'<td align="right"><span style="display:inline-block;padding:3px 10px;border-radius:999px;'
+        f'background:{summary_bg};color:{summary_fg};font-size:12px;font-weight:700">{ok}/{total} · {summary}'
+        f'</span></td></tr></table>'
+        f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:8px">'
+        f'{"".join(row(i) for i in items)}</table>'
+        f'<table role="presentation" width="100%" cellpadding="0" cellspacing="6" style="margin-top:8px"><tr>'
+        f'{tile(found, "encontradas en las fuentes")}{tile(run.get("tras_deduplicar", 0), "tras quitar duplicados")}'
+        f'{tile(run.get("publicadas", 0), "publicadas en la web")}</tr></table>'
+        f'<div style="font-size:11px;color:{C_MUTED};margin-top:6px;line-height:15px">Las fuentes se solapan y '
+        f'algunas traen carreras de fuera de la región: por eso «encontradas» es mayor que el resultado. '
+        f'Total en el dato maestro: {run.get("total_maestro", 0)}.</div>'
+        f'</td></tr></table></td></tr>'
+    )
+
+
 def _button(url: str, label: str) -> str:
     return (f'<a href="{html.escape(url, quote=True)}" style="display:inline-block;padding:12px 22px;'
             f'background:{C_ACCENT};color:#ffffff;border-radius:8px;font-weight:700;font-size:15px;'
@@ -664,21 +761,7 @@ def _html(ctx) -> str:
                     f'{_button(site_url, "Ver todas las carreras y el Excel")}</td></tr>')
 
     # Pie: fuentes y cifras
-    src = "".join(
-        f'<tr><td style="padding:3px 8px 3px 0;font-size:12px;color:{C_TEXT}">{e(sid)}</td>'
-        f'<td style="padding:3px 8px;font-size:12px;white-space:nowrap">{e(state)}</td>'
-        f'<td style="padding:3px 0;font-size:12px;color:{C_MUTED}">{e(extra)}</td></tr>'
-        for sid, state, extra in ctx["sources"]
-    )
-    rows.append(
-        f'<tr><td style="padding:24px 24px 28px"><div style="border-top:1px solid {C_LINE};padding-top:16px">'
-        f'<div style="font-size:12px;font-weight:700;color:{C_MUTED};text-transform:uppercase;letter-spacing:.6px;'
-        f'margin-bottom:6px">Estado de las fuentes</div>'
-        f'<table role="presentation" cellpadding="0" cellspacing="0">{src}</table>'
-        f'<div style="font-size:12px;color:{C_MUTED};margin-top:10px">Tras deduplicar: '
-        f'{run.get("tras_deduplicar", 0)} · publicadas en la web: {run.get("publicadas", 0)} · total en el dato '
-        f'maestro: {run.get("total_maestro", 0)}</div></div></td></tr>'
-    )
+    rows.append(_sources_html(ctx))
 
     # Solo para el propietario: coste de las ejecuciones
     report = ctx["costs"]

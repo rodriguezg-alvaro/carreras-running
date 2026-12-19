@@ -237,11 +237,13 @@ class LivewireCalendarAdapter:
 @register
 class RunningLifeAdapter(LivewireCalendarAdapter):
     id = "running_life"
+    name = "running.life"  # nombre para el email
     base_url = "https://running.life"
 
 
 @register
 class GoTrailAdapter(LivewireCalendarAdapter):
     id = "gotrail"
+    name = "gotrail.run"  # nombre para el email
     base_url = "https://gotrail.run"
     default_type = "trail"
