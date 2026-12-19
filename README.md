@@ -96,9 +96,9 @@ Resultados y recomendaciones en `docs/coverage.md`.
 
 - [x] 1. Esqueleto, modelos, `config/regions.yaml` y municipios del INE (179)
 - [x] 2. Verificación de fuentes
-- [ ] 3. Adaptadores: running.life, GoTrail y Sportmaniacs hechos; faltan PDF del Ayuntamiento y Correrjuntos
+- [ ] 3. Adaptadores: running.life, GoTrail y Sportmaniacs hechos; falta Correrjuntos (el PDF del Ayuntamiento se descarta: no hay calendario vigente)
 - [x] 4. Normalización, validación geográfica, filtro y deduplicación
 - [x] 5. CSV maestro, Excel y JSON
 - [x] 6. Web (`site/index.html`)
 - [x] 7. Workflow semanal y email (`.github/workflows/weekly.yml`, `src/carreras/notify.py`)
-- [x] 8. Auditoría de cobertura (`docs/coverage.md`): cobertura estimada del 80–90 %; falta comparar con el PDF del Ayuntamiento
+- [x] 8. Auditoría de cobertura (`docs/coverage.md`): cobertura estimada del 80–90 %
