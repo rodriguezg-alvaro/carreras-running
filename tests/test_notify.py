@@ -45,7 +45,7 @@ RACES = [
 
 def test_subject_and_order():
     email = build_email(RUN, RACES, "Comunidad de Madrid", "https://site.example/")
-    assert email.subject == "🏃 2 carreras nuevas en Comunidad de Madrid · semana 21/12"
+    assert email.subject == "Update Comunidad de Madrid - Semana 52"
     # ordenadas por fecha: la media (3 ene) antes que el 10K (10 ene)
     assert email.text.index("Media <Aranjuez>") < email.text.index("10K Aranjuez")
     assert "dom 3 ene 2027 (prevista)" in email.text
@@ -68,9 +68,9 @@ def test_html_escapes_names():
 
 def test_singular_and_empty_week():
     run = {**RUN, "cambios": [RUN["cambios"][1]]}
-    assert build_email(run, RACES, "Comunidad de Madrid").subject.startswith("🏃 1 carrera nueva en")
+    assert build_email(run, RACES, "Comunidad de Madrid").text.count("\n- ") >= 1
     empty = build_email({**RUN, "cambios": []}, RACES, "Comunidad de Madrid")
-    assert empty.subject.startswith("🏃 0 carreras nuevas")
+    assert "0 nuevas" in empty.text
     assert "Esta semana no hay carreras nuevas." in empty.text
     assert "Sin cambios relevantes." in empty.text
 
@@ -137,6 +137,8 @@ def test_send(monkeypatch, port, cls_name, tls):
 def test_cli_dry_run_and_stale(tmp_path, monkeypatch):
     from carreras.store import StoredRace, write_master
 
+    monkeypatch.delenv("GITHUB_REPOSITORY", raising=False)  # sin repositorio: no hay apartado de costes
+
     data = tmp_path / "data"
     data.mkdir()
     (data / "runs.json").write_text(json.dumps([RUN]))
@@ -144,7 +146,7 @@ def test_cli_dry_run_and_stale(tmp_path, monkeypatch):
     preview = tmp_path / "preview"
     args = ["--region", "comunidad-de-madrid", "--data-dir", str(data), "--preview-dir", str(preview)]
     assert notify.main(args + ["--dry-run"]) == 0
-    assert (preview / "email.txt").read_text().startswith("Asunto: 🏃 2 carreras nuevas")
+    assert (preview / "email.txt").read_text().startswith("Asunto: Update Comunidad de Madrid - Semana 52")
     assert notify.main(args + ["--dry-run", "--require-date", "2026-12-28"]) == 1
     # sin secretos no envía y falla de forma controlada
     for k in ("SMTP_USER", "SMTP_PASSWORD", "NOTIFY_EMAIL"):
@@ -181,7 +183,7 @@ def test_new_races_grouped_by_month_and_excluded_hidden():
     excluded = race("x", "No es de aquí", date(2027, 1, 5), estado=RaceStatus.EXCLUIDA)
     run = {**RUN, "cambios": [*RUN["cambios"], {"race_id": "x", "nombre": "No es de aquí", "kind": "nueva"}]}
     email = build_email(run, [*RACES, excluded], "Comunidad de Madrid")
-    assert email.subject.startswith("🏃 2 carreras nuevas")
+    assert "== CARRERAS NUEVAS (2) ==" in email.text
     assert "\nENERO 2027\n" in email.text
     assert "No es de aquí" not in email.text
 
@@ -203,3 +205,30 @@ def test_week_changes_merges_runs_of_last_7_days():
     ]
     got = week_changes(runs, "comunidad-de-madrid", date(2026, 12, 21))
     assert [(c["race_id"], c.get("detail")) for c in got] == [("a", None), ("c", "2")]
+
+
+def test_subject_uses_iso_week():
+    from carreras.notify import make_subject
+    assert make_subject("Provincia de Sevilla", date(2027, 1, 4)) == "Update Provincia de Sevilla - Semana 1"
+    assert make_subject("Comunidad de Madrid", date(2026, 12, 19)) == "Update Comunidad de Madrid - Semana 51"
+
+
+def test_costs_section():
+    from datetime import datetime, timezone
+    from carreras.costs import CostReport, RunCost
+
+    t = datetime(2026, 12, 21, 5, 0, tzinfo=timezone.utc)
+    report = CostReport(
+        recent=[RunCost(9, t, "comunidad-de-madrid", "schedule", None, 400, 8, 0.048, in_progress=True),
+                RunCost(8, t, None, "workflow_dispatch", "success", 900, 17, 0.102)],
+        runs_count=10, total_cost=1.2, total_minutes=200, since=t, usd_per_minute=0.006, public_repo=True,
+    )
+    email = build_email(RUN, RACES, "Comunidad de Madrid", costs=report)
+    assert "== SOLO PARA TI · COSTE DE LAS EJECUCIONES ==" in email.text
+    assert "comunidad-de-madrid (programada) · 6 min 40 s (en curso) · 8 min · 0,048 USD" in email.text
+    assert "— (manual) · 15 min 00 s · 17 min · 0,10 USD" in email.text
+    assert "Media de todo el periodo (10 ejecuciones desde el 21/12/2026): 0,12 USD por ejecución (20,0 min)" in email.text
+    assert "coste real es 0" in email.text
+    assert "Solo para ti" in email.html and "Media por ejecución" in email.html
+    assert email.text.index("== FUENTES ==") < email.text.index("SOLO PARA TI")
+    assert "SOLO PARA TI" not in build_email(RUN, RACES, "Comunidad de Madrid").text

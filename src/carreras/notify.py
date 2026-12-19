@@ -33,7 +33,9 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlencode
 
+from carreras import costs as costs_mod
 from carreras.config import DEFAULT_CONFIG, load_region
+from carreras.costs import CostReport
 from carreras.models import Race
 from carreras.store import read_master
 
@@ -204,6 +206,7 @@ def build_email(
     site_url: str | None = None,
     max_new: int = MAX_NEW_IN_EMAIL,
     changes: list[dict[str, Any]] | None = None,
+    costs: CostReport | None = None,
 ) -> Email:
     by_id = {r.race_id: r for r in races}
     run_date = date.fromisoformat(run["fecha"])
@@ -242,13 +245,52 @@ def build_email(
         "sources": _source_rows(run.get("fuentes", {})),
         "run": run,
         "site_url": site_url,
+        "costs": costs,
     }
-    n = len(new)
-    subject = (
-        f"🏃 {n} {'carrera nueva' if n == 1 else 'carreras nuevas'} en {region_name}"
-        f" · semana {run_date.day:02d}/{run_date.month:02d}"
-    )
+    subject = make_subject(region_name, run_date)
     return Email(subject=subject, text=_text(ctx), html=_html(ctx))
+
+
+def make_subject(region_name: str, run_date: date) -> str:
+    """«Update Comunidad de Madrid - Semana 51» (semana ISO de la fecha de la ejecución)."""
+    return f"Update {region_name} - Semana {run_date.isocalendar().week}"
+
+
+def fmt_money(amount: float, currency: str = "USD") -> str:
+    text = f"{amount:,.3f}" if 0 < amount < 0.1 else f"{amount:,.2f}"
+    return text.replace(",", "X").replace(".", ",").replace("X", ".") + f" {currency}"
+
+
+def fmt_duration(seconds: int) -> str:
+    m, s = divmod(seconds, 60)
+    return f"{m} min {s:02d} s" if m else f"{s} s"
+
+
+def _cost_rows(report: CostReport) -> list[dict[str, str]]:
+    rows = []
+    for c in report.recent:
+        d = c.started.date()
+        rows.append({
+            "fecha": f"{WEEKDAYS[d.weekday()]} {d.day} {MONTHS[d.month - 1]} {d.year}",
+            "region": c.region_id or "—",
+            "origen": "programada" if c.event == "schedule" else "manual",
+            "fecha_corta": f"{WEEKDAYS[d.weekday()]} {d.day} {MONTHS[d.month - 1]}",
+            "duracion": fmt_duration(c.duration_s) + (" (en curso)" if c.in_progress else ""),
+            "duracion_corta": f"{c.duration_s // 60}:{c.duration_s % 60:02d}" + ("*" if c.in_progress else ""),
+            "minutos": str(c.minutes),
+            "coste": fmt_money(c.cost, report.currency),
+        })
+    return rows
+
+
+def _cost_note(report: CostReport) -> str:
+    rate = f"{report.usd_per_minute:g}".replace(".", ",")
+    note = (f"Minutos facturables: cada job se redondea hacia arriba al minuto. Tarifa: {rate} {report.currency}"
+            f"/min (runner Linux de 2 núcleos).")
+    if report.public_repo:
+        note += (" El repositorio es público, así que GitHub no cobra estos minutos: el coste real es 0 y la"
+                 " cifra es lo que costaría en un repositorio privado.")
+    return note
 
 
 def _source_rows(sources: dict[str, Any]) -> list[tuple[str, str, str]]:
@@ -374,6 +416,21 @@ def _text(ctx) -> str:
     ]
     if site_url:
         out.append(f"Web y Excel: {site_url}")
+    report = ctx["costs"]
+    if report is not None:
+        out += ["", "== SOLO PARA TI · COSTE DE LAS EJECUCIONES =="]
+        if report.errors:
+            out.append("No se han podido leer los costes de GitHub Actions esta semana.")
+        else:
+            for r in _cost_rows(report):
+                out.append(f"- {r['fecha']} · {r['region']} ({r['origen']}) · {r['duracion']} · "
+                           f"{r['minutos']} min · {r['coste']}")
+            since = report.since.date().strftime("%d/%m/%Y") if report.since else "—"
+            avg_min = f"{report.average_minutes:.1f}".replace(".", ",")
+            out.append(f"Media de todo el periodo ({report.runs_count} ejecuciones desde el {since}): "
+                       f"{fmt_money(report.average_cost, report.currency)} por ejecución ({avg_min} min) · "
+                       f"total {fmt_money(report.total_cost, report.currency)}")
+            out.append(_cost_note(report))
     return "\n".join(out) + "\n"
 
 
@@ -459,6 +516,53 @@ def _upcoming_row(r: dict[str, Any]) -> str:
         f'<b>{name}</b><br><span style="font-size:12px;color:{C_MUTED}">{e(r["municipio"])} · {e(dists)}{kind}'
         f'{" · " + e(r["precio"]) if r["precio"] else ""}</span></td></tr>'
     )
+
+
+def _costs_html(report: CostReport) -> str:
+    e = html.escape
+    th = (f'style="padding:6px 8px;text-align:left;font-size:11px;color:{C_MUTED};text-transform:uppercase;'
+          f'letter-spacing:.4px;border-bottom:1px solid {C_LINE}"')
+    thr = th.replace("text-align:left", "text-align:right")
+    td = f'style="padding:6px 8px;font-size:13px;border-bottom:1px solid {C_LINE}"'
+    tdr = f'style="padding:6px 8px;font-size:13px;border-bottom:1px solid {C_LINE};text-align:right;white-space:nowrap"'
+    head = (f'<div style="font-size:12px;font-weight:700;color:#5b21b6;text-transform:uppercase;letter-spacing:.6px">'
+            f'🔒 Solo para ti</div><div style="font-size:16px;font-weight:700;color:{C_TEXT};margin:2px 0 10px">'
+            f'Coste de las ejecuciones</div>')
+    if report.errors:
+        body = (f'<div style="font-size:13px;color:{C_MUTED}">No se han podido leer los costes de GitHub Actions '
+                f'esta semana.</div>')
+    else:
+        trs = "".join(
+            f'<tr><td {td}>{e(r["fecha_corta"])}<br><span style="color:{C_MUTED};font-size:11px">'
+            f'{e(r["region"])} · {e(r["origen"])}</span></td><td {tdr}>{e(r["duracion_corta"])}</td>'
+            f'<td {tdr}>{e(r["minutos"])}</td><td {tdr}><b>{e(r["coste"])}</b></td></tr>'
+            for r in _cost_rows(report)
+        )
+        since = report.since.date().strftime("%d/%m/%Y") if report.since else "—"
+        avg_min = f"{report.average_minutes:.1f}".replace(".", ",")
+        body = (
+            f'<div style="font-size:13px;font-weight:700;margin-bottom:4px">Últimas {len(report.recent)} ejecuciones'
+            f'</div><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;'
+            f'border-radius:8px"><tr><th {th}>Ejecución</th><th {thr}>Duración</th>'
+            f'<th {thr}>Min</th><th {thr}>Coste</th></tr>{trs}</table>'
+            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="6" style="margin-top:10px"><tr>'
+            f'<td width="50%" style="background:#ffffff;border-radius:8px;padding:10px 12px">'
+            f'<div style="font-size:11px;color:{C_MUTED};text-transform:uppercase;letter-spacing:.4px">'
+            f'Media por ejecución</div><div style="font-size:20px;font-weight:800;color:#5b21b6">'
+            f'{e(fmt_money(report.average_cost, report.currency))}</div><div style="font-size:12px;color:{C_MUTED}">'
+            f'{avg_min} min · {report.runs_count} ejecuciones desde el {since}</div></td>'
+            f'<td width="50%" style="background:#ffffff;border-radius:8px;padding:10px 12px">'
+            f'<div style="font-size:11px;color:{C_MUTED};text-transform:uppercase;letter-spacing:.4px">'
+            f'Total del periodo</div><div style="font-size:20px;font-weight:800;color:{C_TEXT}">'
+            f'{e(fmt_money(report.total_cost, report.currency))}</div><div style="font-size:12px;color:{C_MUTED}">'
+            f'{report.total_minutes} min facturables</div></td></tr></table>'
+            f'<div style="font-size:12px;color:{C_MUTED};margin-top:8px;line-height:17px">'
+            f'{"* En curso: cuenta lo que lleva hasta el envío del email. " if any(c.in_progress for c in report.recent) else ""}'
+            f'{e(_cost_note(report))}</div>'
+        )
+    return (f'<tr><td style="padding:0 24px 28px"><table role="presentation" width="100%" cellpadding="0" '
+            f'cellspacing="0" style="background:#f5f3ff;border:1px solid #ddd6fe;border-radius:12px"><tr>'
+            f'<td style="padding:16px">{head}{body}</td></tr></table></td></tr>')
 
 
 def _button(url: str, label: str) -> str:
@@ -571,6 +675,11 @@ def _html(ctx) -> str:
         f'maestro: {run.get("total_maestro", 0)}</div></div></td></tr>'
     )
 
+    # Solo para el propietario: coste de las ejecuciones
+    report = ctx["costs"]
+    if report is not None:
+        rows.append(_costs_html(report))
+
     return (
         '<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -657,6 +766,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--data-dir", type=Path, default=Path("data"))
     parser.add_argument("--site-url", default=os.environ.get("SITE_URL"), help="URL de la web (enlace en el email)")
     parser.add_argument("--dry-run", action="store_true", help="No envía: guarda la vista previa")
+    parser.add_argument("--no-costs", action="store_true", help="Sin el apartado de costes de GitHub Actions")
     parser.add_argument("--preview-dir", type=Path, default=Path("email-preview"))
     parser.add_argument(
         "--require-date", help="Falla si la última ejecución no es de esta fecha (YYYY-MM-DD)", default=None
@@ -673,8 +783,9 @@ def main(argv: list[str] | None = None) -> int:
         races = [s.race for s in read_master(args.data_dir / "races.csv")]
         all_runs = json.loads(runs_path.read_text(encoding="utf-8"))
         changes = week_changes(all_runs, args.region, date.fromisoformat(run["fecha"]))
+        report = None if args.no_costs else costs_mod.from_env()
         email = build_email(
-            run, races, region.name, region_site_url(args.site_url, region.region_id), changes=changes
+            run, races, region.name, region_site_url(args.site_url, region.region_id), changes=changes, costs=report
         )
         if args.dry_run:
             args.preview_dir.mkdir(parents=True, exist_ok=True)

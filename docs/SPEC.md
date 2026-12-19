@@ -249,13 +249,14 @@ carreras-running/
 
 ## 12. Email semanal (solo para el propietario)
 
-- Asunto: "🏃 X carreras nuevas en Comunidad de Madrid · semana DD/MM".
+- Asunto: "Update <región> - Semana <N>", con N la semana ISO de la fecha de la ejecución (p. ej. "Update Comunidad de Madrid - Semana 51").
 - Contenido, en este orden:
   1. Cabecera con la semana y cuatro cifras: nuevas, cambios, carreras en los próximos 7 días y fuentes ok.
   2. **Carreras nuevas**, agrupadas por mes: fecha, nombre (enlazado), municipio, hora, distancias, tipo (asfalto/trail), precio, estado de la inscripción y desnivel. Las excluidas no salen.
   3. **Cambios** agrupados por tipo (inscripción abierta, fecha cambiada/confirmada, canceladas, no verificadas, fusionadas…), ordenados por fecha de la carrera.
   4. **Próximos 7 días**: lista compacta de todas las carreras activas de la semana que empieza.
   5. Botón a la web y, al pie, estado de cada fuente y cifras del proceso.
+  6. **Solo para ti · coste de las ejecuciones**: las 4 últimas ejecuciones del workflow (fecha, región, duración, minutos facturables y coste) y la media y el total de todo el periodo. Sale de la API de GitHub Actions (`src/carreras/costs.py`): cada job se redondea hacia arriba al minuto y se multiplica por la tarifa del runner (`ACTIONS_USD_PER_MINUTE`, por defecto 0,006 USD/min). Con el repositorio público GitHub no cobra nada: la cifra es lo que costaría en uno privado. La región se lee del `run-name` del workflow.
 - Las novedades suman todas las ejecuciones de la región de los últimos 7 días, para no perder las de una ejecución manual entre semana.
 - HTML pensado para clientes de correo (tablas y estilos en línea) y versión en texto plano con el mismo contenido.
 - Destinatario en un secret (`NOTIFY_EMAIL`).
