@@ -60,6 +60,8 @@ Los cron van en UTC, así que en verano se lanzan una hora más tarde (07:00 y 1
 4. Envía el email semanal de esa región (uno para Madrid y otro para Barcelona) y guarda una vista previa como artefacto (`email-preview`).
 5. Si alguna fuente ha fallado, los datos de las demás se publican igual, el email lo cuenta y el workflow termina en rojo para que se vea.
 
+Las regiones comparten `data/` y `site/`, así que nunca corren dos a la vez: si lanzas Madrid mientras corre Barcelona, Madrid espera en cola y empieza desde los datos que Barcelona acaba de subir. GitHub solo mantiene **una** ejecución en espera: si lanzas una tercera mientras tanto, se cancela la que esperaba. Si aun así los datos cambian durante una ejecución, esta se para antes de publicar (la web se queda como estaba) y basta con volver a lanzarla.
+
 ### Puesta en marcha (una sola vez)
 
 1. **Rama principal:** GitHub solo lanza los workflows programados desde la rama por defecto, y el entorno `github-pages` solo despliega desde ella. Hay que fusionar este trabajo en `main`.
