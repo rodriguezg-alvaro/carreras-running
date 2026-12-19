@@ -9,7 +9,7 @@ comunidad-de-madrid:
   municipalities_file: config/municipios/es-madrid.csv   # INE, 1/1/2026, 179 municipios
   sources:
     sportmaniacs: { province: "Madrid" }                 # filtro en local por addressRegion (JSON-LD)
-    running_life: { path: "calendario-carreras/espana/madrid" }
+    running_life: { path: "calendario-carreras/espana/madrid", details: true }   # details: abre cada ficha (web oficial)
     gotrail:      { path: "calendario-montana/espana/madrid" }   # subconjunto de running.life: solo para marcar tipo trail
     ayto_madrid_pdf: { pdf_file: "data/manual/ayto-madrid/calendario.pdf" }  # descarga manual: madrid.es bloquea IPs de nube
     correrjuntos: { region_name: "Comunidad de Madrid" }  # baja prioridad: confirmación de fechas

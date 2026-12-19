@@ -24,7 +24,7 @@ python scripts/check_sources.py
 
 - [x] 1. Esqueleto, modelos, `config/regions.yaml` y municipios del INE (179)
 - [x] 2. Verificación de fuentes
-- [ ] 3. Adaptadores
+- [ ] 3. Adaptadores: running.life, GoTrail y Sportmaniacs hechos; faltan PDF del Ayuntamiento y Correrjuntos
 - [ ] 4. Normalización, validación geográfica, filtro y deduplicación
 - [ ] 5. CSV maestro, Excel y JSON
 - [ ] 6. Web

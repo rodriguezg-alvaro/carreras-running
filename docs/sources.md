@@ -96,3 +96,22 @@
 ## Estimación de cobertura
 - Con running.life + Sportmaniacs + PDF del Ayuntamiento + Correrjuntos se cubren ~390 carreras antes de filtrar distancia (4,5–42,5 km) y deduplicar.
 - Hueco principal: carreras que solo están en RockTheSport/Finishers. Se medirá en la auditoría de cobertura (paso 8), comparando a mano con Finishers.
+
+## Adaptadores implementados (paso 3)
+
+Primera ejecución real: **19/12/2026**, `python -m carreras.pipeline --region comunidad-de-madrid` (~7 min, casi todo por abrir las fichas de running.life a 1 petición/s).
+
+| Fuente | Adaptador | Peticiones | Carreras | Notas |
+|---|---|---|---|---|
+| running.life | `sources/running_life.py` (`RunningLifeAdapter`) | 20 listados + 385 fichas | 385 | 306 tienen alguna distancia entre 4,5 y 42,5 km; 65 sin distancia en el listado |
+| GoTrail | mismo módulo (`GoTrailAdapter`) | 6 listados | 114 | Las 114 están en running.life: solo sirve para marcar `trail` |
+| Sportmaniacs | `sources/sportmaniacs.py` | 15 listados + 6 fichas | 6 | 4 son carreras a pie y ya están en running.life; las otras 2 son natación y patinaje |
+
+### Lo aprendido al implementar
+- **running.life**: las tarjetas no traen el año. Se deduce con el día de la semana (`infer_date`) y, si la página trae JSON-LD para esa carrera, se usa su `startDate`. Los eventos de varios días se muestran como `19-20` / `sá - do`. Con `details: true` se abre cada ficha para sacar la web oficial (`offers.url` del JSON-LD): solo 101 de 385 la tienen.
+- **Sportmaniacs**: cuando una carrera no tiene inscripciones, su JSON-LD trae una coma colgando (JSON inválido). El lector de JSON-LD la tolera. Cuando no hay moneda, `price: "0.00"` no es un precio y no se guarda.
+- **Pedanías**: running.life usa núcleos de población que no son municipios del INE (Alalpardo, Mataelpino, Cerceda, Lozoyuela, La Berzosa). En el paso 4 hará falta una tabla de alias (núcleo → municipio) para no descartarlas.
+- **Deportes que no son carrera a pie**: natación, patinaje, triatlón, obstáculos... Se filtrarán en la normalización (paso 4) por palabras clave y por la etiqueta de tipo.
+
+### Pistas para el inventario de plataformas (paso 8)
+Dominios de las 101 webs oficiales que enlaza running.life: youevent.es (32), web.rockthesport.com (27), deporticket.com (27), inscripcionesdeportivas.timinglap.com (6), iberikatrail.es (2), ccnorte.com (2) y otros con una sola carrera. **Youevent** y **Timinglap** no estaban en la lista de la SPEC: conviene verificarlas.

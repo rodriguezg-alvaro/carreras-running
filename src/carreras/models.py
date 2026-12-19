@@ -61,6 +61,9 @@ class RegionQuery(BaseModel):
     country: str = Field(min_length=2, max_length=2)  # ISO-3166-1 alfa-2
     name: str
     params: dict[str, Any] = Field(default_factory=dict)
+    # Nombres de municipios de la región normalizados con geo.normalize_place.
+    # Opcional: algunos adaptadores lo usan para no abrir fichas de otras regiones.
+    municipalities: frozenset[str] = frozenset()
 
     @field_validator("country")
     @classmethod

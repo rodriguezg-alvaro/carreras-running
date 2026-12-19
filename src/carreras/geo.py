@@ -40,6 +40,10 @@ class Municipalities:
     def __len__(self) -> int:
         return len({r["ine_code"] for r in self._by_key.values()})
 
+    def normalized_names(self) -> frozenset[str]:
+        """Todas las variantes de nombre normalizadas (para RegionQuery.municipalities)."""
+        return frozenset(self._by_key)
+
     def match(self, name: str | None) -> dict[str, str] | None:
         """Devuelve la fila del municipio o None si no pertenece a la región."""
         if not name:

@@ -20,12 +20,13 @@ class RegionConfig:
     municipalities_file: Path
     sources: dict[str, dict]
 
-    def query_for(self, source_id: str) -> RegionQuery:
+    def query_for(self, source_id: str, municipalities: frozenset[str] = frozenset()) -> RegionQuery:
         return RegionQuery(
             region_id=self.region_id,
             country=self.country,
             name=self.name,
             params=dict(self.sources.get(source_id) or {}),
+            municipalities=municipalities,
         )
 
 
