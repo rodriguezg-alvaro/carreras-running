@@ -5312,5 +5312,48 @@
     "detail": ""
    }
   ]
+ },
+ {
+  "fecha": "2026-12-19",
+  "region_id": "provincia-de-barcelona",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 6,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 908,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 485,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 234,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 10,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 733,
+   "ninguna distancia entre 4.5 y 42.5 km": 44,
+   "no es carrera a pie": 14,
+   "ya celebrada": 7
+  },
+  "tras_deduplicar": 461,
+  "nuevas": 0,
+  "actualizadas": 461,
+  "total_maestro": 461,
+  "publicadas": 817,
+  "cambios": []
  }
 ]
