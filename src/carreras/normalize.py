@@ -9,9 +9,10 @@ from __future__ import annotations
 
 import re
 import unicodedata
-from datetime import date, datetime
+from datetime import date
+from urllib.parse import urlsplit
 
-from carreras.models import Race, RaceType, RawRace, RegistrationStatus
+from carreras.models import Race, RaceStatus, RaceType, RawRace, RegistrationStatus
 
 MARATHON_KM = 42.195
 HALF_KM = 21.0975
@@ -257,6 +258,28 @@ def registration_status(text: str | None) -> RegistrationStatus:
     return REGISTRATION_MAP.get(key, RegistrationStatus.DESCONOCIDO)
 
 
+# Plataformas de inscripción: un enlace a ellas es la inscripción, no la web oficial.
+REGISTRATION_DOMAINS = (
+    "sportmaniacs.com", "rockthesport.com", "deporticket.com", "youevent.es", "timinglap.com",
+    "eventsthinker.com", "toprun.es", "mychip.es", "cronochip.com", "runrunsports.com",
+    "e3pd.com", "inscripcionesdeportivas", "kavval.com",
+)
+
+
+def is_registration_url(url: str | None) -> bool:
+    if not url:
+        return False
+    host = urlsplit(url).netloc.lower()
+    return any(d in host for d in REGISTRATION_DOMAINS)
+
+
+def split_urls(official: str | None, registration: str | None) -> tuple[str | None, str | None]:
+    """(url_oficial, url_inscripcion) moviendo a inscripción lo que lo sea."""
+    if is_registration_url(official):
+        return None, registration or official
+    return official, registration
+
+
 # --------------------------------------------------------------------------- nombres
 
 ROMAN = r"(?=[mdclxvi])m{0,3}(?:cm|cd|d?c{0,3})(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,3})"
@@ -316,6 +339,10 @@ def to_race(
             notes.append("distancia deducida del nombre")
     distances = merge_distances(distances)
     pmin, pmax = prices_for(raw)
+    official_url, registration_url = split_urls(raw.official_url, raw.registration_url)
+    event_status = str(raw.extra.get("event_status") or "")
+    if event_status in ("EventPostponed", "EventRescheduled"):
+        notes.append("aplazada según la fuente")
 
     return Race(
         race_id=race_id(raw.name, start, municipality),
@@ -337,12 +364,13 @@ def to_race(
         precio_max=pmax,
         moneda=(raw.currency or default_currency) if pmin is not None else default_currency,
         inscripcion_estado=registration_status(raw.registration_status_text),
-        url_oficial=raw.official_url,
-        url_inscripcion=raw.registration_url,
+        url_oficial=official_url,
+        url_inscripcion=registration_url,
         fecha_confirmada=raw.date_confirmed if raw.date_confirmed is not None else True,
         fuentes=[raw.source],
         urls_fuente=[raw.source_url],
         primera_vez_visto=seen_on,
         ultima_vez_visto=seen_on,
+        estado=RaceStatus.CANCELADA if event_status == "EventCancelled" else RaceStatus.ACTIVA,
         notas="; ".join(notes) or None,
     )

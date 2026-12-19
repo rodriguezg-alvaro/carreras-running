@@ -1,0 +1,2024 @@
+[
+ {
+  "fecha": "2026-12-19",
+  "region_id": "comunidad-de-madrid",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 6,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 385,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 114,
+    "error": null
+   },
+   "ayto_madrid_pdf": {
+    "estado": "sin_adaptador",
+    "carreras": 0,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "sin_adaptador",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 43,
+   "ninguna distancia entre 4.5 y 42.5 km": 29
+  },
+  "tras_deduplicar": 330,
+  "nuevas": 330,
+  "actualizadas": 0,
+  "total_maestro": 330,
+  "publicadas": 330,
+  "cambios": [
+   {
+    "race_id": "navidad-arganda-rey-2026-arganda-del-rey",
+    "nombre": "Carrera Popular de Navidad - Arganda del Rey",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-san-silvestre-boadilla-2026-boadilla-del-monte",
+    "nombre": "Cross San Silvestre Boadilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navidad-loeches-2026-loeches",
+    "nombre": "Carrera de la Navidad - Loeches",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-hortaleza-2026-madrid",
+    "nombre": "San Silvestre de Hortaleza",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-san-silvestre-pedrezuela-2026-pedrezuela",
+    "nombre": "Iberika Trail San Silvestre Pedrezuela",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navidad-soto-real-2026-soto-del-real",
+    "nombre": "Carrera Popular de Navidad de Soto del Real",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-torrelodones-2026-torrelodones",
+    "nombre": "San Silvestre de Torrelodones",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navidad-tres-cantos-2026-tres-cantos",
+    "nombre": "Carrera de Navidad Tres Cantos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-algetena-2026-algete",
+    "nombre": "San Silvestre Algeteña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "villa-aranjuez-2026-aranjuez",
+    "nombre": "Carrera Popular Villa de Aranjuez",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cabrerena-2026-la-cabrera",
+    "nombre": "Carrera la Cabrereña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "papa-noel-corte-ingles-madrid-2026-madrid",
+    "nombre": "Carrera de El Corte Inglés Papá Noel",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-invierno-ciudad-poetas-2026-madrid",
+    "nombre": "Cross de Invierno Ciudad de los Poetas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "quedada-ningun-nino-sin-juguete-2026-madrid",
+    "nombre": "Quedada Ningún Niño Sin Juguete",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-pintena-2026-pinto",
+    "nombre": "San Pinteña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-lucas-villanueva-pardillo-2026-villanueva-del-pardillo",
+    "nombre": "Carrera Popular San Lucas - Villanueva del Pardillo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-villa-parla-2026-parla",
+    "nombre": "Cross Villa de Parla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legua-navidena-camarma-2026-camarma-de-esteruelas",
+    "nombre": "Legua Navideña de Camarma",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legua-perales-tajuna-2026-perales-de-tajuna",
+    "nombre": "Legua de Perales de Tajuña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "jarama-maria-villota-2026-san-sebastian-de-los-reyes",
+    "nombre": "Jarama María de Villota",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-humanes-madrid-2026-humanes-de-madrid",
+    "nombre": "San Silvestre Humanes de Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "maraton-trail-majadahonda-2026-majadahonda",
+    "nombre": "Maratón-Trail Majadahonda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-navalcarnero-2026-navalcarnero",
+    "nombre": "San Silvestre Navalcarnero",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-valdetorres-jarama-2026-valdetorres-de-jarama",
+    "nombre": "San Silvestre Valdetorres de Jarama",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-buitrago-lozoya-2026-buitrago-del-lozoya",
+    "nombre": "San Silvestre de Buitrago del Lozoya",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-villaverde-alto-2026-madrid",
+    "nombre": "San Silvestre de Villaverde Alto",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-ripense-2026-rivas-vaciamadrid",
+    "nombre": "San Ripense",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sanselvestre-san-sebastian-reyes-2026-san-sebastian-de-los-reyes",
+    "nombre": "Sanselvestre de San Sebastián de los Reyes",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-mostolena-2026-mostoles",
+    "nombre": "San Silvestre Mostoleña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-complutense-2026-alcala-de-henares",
+    "nombre": "San Silvestre Complutense",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-alcobendas-2026-alcobendas",
+    "nombre": "San Silvestre de Alcobendas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-solidaria-alpedretena-2026-alpedrete",
+    "nombre": "San Silvestre Solidaria Alpedreteña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-collado-villalba-2026-collado-villalba",
+    "nombre": "San Silvestre Collado Villalba",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-colmenar-viejo-2026-colmenar-viejo",
+    "nombre": "San Silvestre Colmenar Viejo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-cosladena-2026-coslada",
+    "nombre": "San Silvestre Cosladeña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-galapagar-2026-galapagar",
+    "nombre": "San Silvestre Galapagar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-getafe-2026-getafe",
+    "nombre": "San Silvestre de Getafe",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-rozas-2026-las-rozas-de-madrid",
+    "nombre": "San Silvestre de Las Rozas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-vallecana-2026-madrid",
+    "nombre": "Nationale-Nederlanden San Silvestre Vallecana Popular 2026",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-vicalvarena-2026-madrid",
+    "nombre": "San Silvestre Vicalvareña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-manzanares-real-2026-manzanares-el-real",
+    "nombre": "San Silvestre Manzanares el Real",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-navacerrada-2026-navacerrada",
+    "nombre": "San Silvestre - Navacerrada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "roscon-leganes-2027-leganes",
+    "nombre": "Carrera del Roscón de Leganés",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "paris-atletismo-2027-madrid",
+    "nombre": "Trofeo Paris de Atletismo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-roscon-san-fernando-henares-2027-san-fernando-de-henares",
+    "nombre": "Cross Del Roscón de San Fernando de Henares",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vuelta-pedestre-tres-cantos-2027-tres-cantos",
+    "nombre": "Vuelta Pedestre a Tres Cantos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-senderista-villa-ducal-estremera-2027-estremera",
+    "nombre": "Carrera Popular y Marcha Senderista Villa Ducal de Estremera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-sebastian-2027-torrejon-de-la-calzada",
+    "nombre": "Carrera Popular San Sebastián",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-serrucho-2027-valdeolmos-alalpardo",
+    "nombre": "Trail Del Serrucho",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-leganes-2027-leganes",
+    "nombre": "Cross de Leganés",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sanchinarro-10k-2027-madrid",
+    "nombre": "Sanchinarro 10K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-cocido-villareno-2027-villar-del-olmo",
+    "nombre": "Trail Del Cocido Villareño",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "backyard-ultra-molinos-2027-los-molinos",
+    "nombre": "Backyard Ultra Los Molinos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-solidaria-paz-alcobendas-2027-alcobendas",
+    "nombre": "Carrera y Marcha Solidaria de la Paz - Alcobendas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-getafe-2027-getafe",
+    "nombre": "Media Maratón Getafe",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-torrelaguna-2027-torrelaguna",
+    "nombre": "Iberika Trail Torrelaguna",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corre-cobo-2027-fuenlabrada",
+    "nombre": "Corre Cobo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-dale-cana-al-ela-2027-alcala-de-henares",
+    "nombre": "Carrera Marcha Dale Caña Al Ela",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-salud-mental-2027-madrid",
+    "nombre": "Carrera Solidaria por la Salud Mental",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "titan-trail-chinchon-2027-chinchon",
+    "nombre": "Titan Trail - Chinchón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "primavera-2027-madrid",
+    "nombre": "Carrera de la Primavera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-fuencarral-pardo-2027-madrid",
+    "nombre": "Media Maratón de Fuencarral - El Pardo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "we-run-ciudad-parla-2027-parla",
+    "nombre": "We Run Ciudad de Parla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ecodumad-road-2027-san-martin-de-la-vega",
+    "nombre": "Ecodumad Road",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-guadalix-sierra-2027-guadalix-de-la-sierra",
+    "nombre": "Iberika Trail Guadalix de la Sierra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corre-una-causa-madrid-2027-madrid",
+    "nombre": "Corre Por Una Causa - Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "montana-reino-patones-2027-patones",
+    "nombre": "Carrera de Montaña Reino de Patones",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "leguas-leganes-2027-leganes",
+    "nombre": "Las 2 Leguas de Leganés",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "15km-madrid-activa-2027-madrid",
+    "nombre": "15Km MetLife Madrid Activa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "construyendo-familias-2027-madrid",
+    "nombre": "Carrera Construyendo +Familias",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "villa-torrejon-10k-miguel-gomez-2027-torrejon-de-ardoz",
+    "nombre": "Villa de Torrejon 10k Miguel Gomez",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-mataelpino-2027-el-boalo",
+    "nombre": "Iberika Trail Mataelpino",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-dia-mundial-rinon-2027-madrid",
+    "nombre": "Carrera Solidaria del Día Mundial del Riñón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "fitness-race-semana-mujer-2027-madrid",
+    "nombre": "Fitness Race Semana de la Mujer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "tragamillas-2027-collado-villalba",
+    "nombre": "La Tragamillas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "hortaleza-2027-madrid",
+    "nombre": "Carrera Popular de Hortaleza",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legua-moratena-2027-morata-de-tajuna",
+    "nombre": "Legua Morateña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-natura-rivas-vaciamadrid-2027-rivas-vaciamadrid",
+    "nombre": "Trail Natura Rivas Vaciamadrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "dia-mujer-san-sebastian-reyes-2027-san-sebastian-de-los-reyes",
+    "nombre": "Carrera del Día de la Mujer de San Sebastián de los Reyes",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mujer-tres-cantos-2027-tres-cantos",
+    "nombre": "Carrera de la Mujer Tres Cantos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "tractorismo-race-2027-villamanta",
+    "nombre": "Tractorismo Race",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mujer-iguales-2027-villaviciosa-de-odon",
+    "nombre": "Carrera de la Mujer Iguales",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-guardianes-tajo-2027-fuentiduena-de-tajo",
+    "nombre": "Trail Guardianes del Tajo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "intercampus-2027-leganes",
+    "nombre": "Carrera Intercampus",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "adeso-angeles-2027-getafe",
+    "nombre": "Carrera Popular ADESO Los Ángeles",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "km-madrid-2027-madrid",
+    "nombre": "5 Km de Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ecodumad-cross-2027-san-agustin-del-guadalix",
+    "nombre": "Ecodumad Cross",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-capitan-duque-2027-valdemoro",
+    "nombre": "Carrera Solidaria \"Capitán Duque\"",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "10k-ciudad-arganda-jose-diaz-espada-2027-arganda-del-rey",
+    "nombre": "10K Ciudad de Arganda - Memorial José Díaz Espada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "madrid-medio-maraton-2027-madrid",
+    "nombre": "Madrid Medio Maratón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-cross-camarma-2027-camarma-de-esteruelas",
+    "nombre": "Trail Cross de Camarma",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-mina-plata-2027-bustarviejo",
+    "nombre": "Trail Mina de la Plata",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bomberos-madrid-2027-madrid",
+    "nombre": "Carrera Bomberos de Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-challenge-olivar-torrejon-ardoz-2027-torrejon-de-ardoz",
+    "nombre": "Cross Challenge El Olivar Torrejón de Ardoz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "alameda-trail-torres-2027-torres-de-la-alameda",
+    "nombre": "Alameda Trail Torres",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "gente-corriente-2027-madrid",
+    "nombre": "Carrera Popular Gente Corriente",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-beata-maria-ana-jesus-2027-madrid",
+    "nombre": "Carrera Solidaria Beata María Ana de Jesús",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-proyde-salle-grinon-2027-grinon",
+    "nombre": "Carrera Solidaria PROYDE La Salle Griñón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "circuito-terrasur-humanes-2027-humanes-de-madrid",
+    "nombre": "Circuito TerraSur Humanes",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-fundacion-elena-tertre-2027-las-rozas-de-madrid",
+    "nombre": "Carrera Solidaria Fundación Elena Tertre",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "madrid-marcha-contra-cancer-2027-madrid",
+    "nombre": "Carrera Madrid En Marcha Contra El Cáncer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pau-vallecas-2027-madrid",
+    "nombre": "Carrera Popular Pau de Vallecas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "stop-sanfilippo-2027-madrid",
+    "nombre": "Carrera Popular Stop Sanfilippo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-arturo-soria-plaza-2027-madrid",
+    "nombre": "Carrera Solidaria Arturo Soria Plaza",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "hemofilia-2027-madrid",
+    "nombre": "Carrera por la Hemofilia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-san-agustin-guadalix-2027-san-agustin-del-guadalix",
+    "nombre": "Iberika Trail San Agustín del Guadalix",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-fernando-henares-2027-san-fernando-de-henares",
+    "nombre": "Carrera Popular San Fernando de Henares",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "villaretrail-2027-villarejo-de-salvanes",
+    "nombre": "Villaretrail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "milla-solidaria-monte-tabor-schoenstatt-2027-madrid",
+    "nombre": "Milla Solidaria Monte Tabor Schoenstatt",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "dia-familias-fundeo-2027-madrid",
+    "nombre": "Día de las Familias por Fundeo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "colegio-alfonso-2027-san-lorenzo-de-el-escorial",
+    "nombre": "Carrera Popular Colegio Alfonso XII",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "rock-n-roll-running-series-madrid-2027-madrid",
+    "nombre": "Rock'n'Roll Running Series Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "inclusiva-fundacion-luis-orione-2027-pozuelo-de-alarcon",
+    "nombre": "Carrera Inclusiva Fundación Luis Orione",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corre-hacia-manga-2027-rivas-vaciamadrid",
+    "nombre": "Corre hacia la Manga",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-capellan-valdilecha-2027-valdilecha",
+    "nombre": "Trail del Capellán de Valdilecha",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "jornada-amazonas-2027-boadilla-del-monte",
+    "nombre": "Jornada Amazonas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "travesia-escorial-navacerrada-2027-san-lorenzo-de-el-escorial",
+    "nombre": "Travesía El Escorial Navacerrada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "xtrem-trail-molinos-2027-los-molinos",
+    "nombre": "Xtrem Trail Los Molinos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-caritas-sierra-2027-madrid",
+    "nombre": "Carrera Solidaria Cáritas Sierra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "medio-maraton-ekiden-san-isidro-miraflores-sierra-2027-miraflores-de-la-sierra",
+    "nombre": "Medio Maratón Ekiden San Isidro Miraflores de la Sierra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "efectivo-navalafuente-2027-navalafuente",
+    "nombre": "Carrera del Efectivo Navalafuente",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "maux-2027-madrid",
+    "nombre": "Carrera Maux",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "barrio-zofio-2027-madrid",
+    "nombre": "Carrera Popular Barrio Zofío",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mujer-madrid-2027-madrid",
+    "nombre": "Carrera de la Mujer - Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vuelta-casa-campo-2027-madrid",
+    "nombre": "Vuelta a la Casa de Campo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "wings-for-life-madrid-retiro-2027-madrid",
+    "nombre": "Wings for Life - Madrid El Retiro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-pedriza-2027-manzanares-el-real",
+    "nombre": "Cross de la Pedriza",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-km-frente-al-cancer-2027-san-sebastian-de-los-reyes",
+    "nombre": "Carrera Solidaria Km Frente al Cáncer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "night-run-music-illescas-2027-casarrubuelos",
+    "nombre": "Night Run Music Illescas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-isidro-comunidad-madrid-2027-torrelaguna",
+    "nombre": "Carrera San Isidro Comunidad de Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-fundacion-real-madrid-2027-madrid",
+    "nombre": "Carrera Solidaria Fundación Real Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-villa-meco-2027-meco",
+    "nombre": "Cross Villa de Meco",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-cubas-sagra-2027-cubas-de-la-sagra",
+    "nombre": "Carrera Nocturna Cubas de la Sagra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cuatro-millas-espartales-2027-alcala-de-henares",
+    "nombre": "Cuatro Millas de Espartales",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-gallo-2027-garganta-de-los-montes",
+    "nombre": "Trail Carrera del Gallo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "festival-gingerland-2027-madrid",
+    "nombre": "Festival GingerLand",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ilumina-mostoles-2027-mostoles",
+    "nombre": "Ilumina Móstoles",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "psicologia-salud-2027-pozuelo-de-alarcon",
+    "nombre": "Carrera Popular Psicología Por la Salud",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "desafio-24h-casf-2027-san-fernando-de-henares",
+    "nombre": "Desafio 24h Casf",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legua-valdaracete-2027-valdaracete",
+    "nombre": "Legua Popular de Valdaracete",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-algete-contra-cancer-2027-algete",
+    "nombre": "Marcha Algete Contra el Cáncer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "paz-2027-fuenlabrada",
+    "nombre": "Carrera por la Paz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-accion-marianista-2027-madrid",
+    "nombre": "Carrera Solidaria Acción Marianista",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "inrace-madrid-2027-madrid",
+    "nombre": "InRACE Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-solidaria-contra-cancer-pulmon-2027-madrid",
+    "nombre": "Marcha Solidaria contra el Cáncer de Pulmón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-carabanchel-2027-madrid",
+    "nombre": "Media Maratón de Carabanchel",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "urban-run-buen-pastor-2027-madrid",
+    "nombre": "Urban Run El Buen Pastor",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "esclerosis-multiple-2027-madrid",
+    "nombre": "Carrera Por La Esclerosis Múltiple",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vertical-bomberos-madrid-2027-madrid",
+    "nombre": "Carrera Vertical Bomberos de Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "maraton-joaquin-costa-2027-madrid",
+    "nombre": "Maratón Joaquín Costa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "capacidades-madrid-2027-alcobendas",
+    "nombre": "Carrera de las Capacidades - Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-club-amigos-2027-alcorcon",
+    "nombre": "Carrera Solidaria Club Amigos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-lozoyuela-2027-lozoyuela-navas-sieteiglesias",
+    "nombre": "Iberika Trail Lozoyuela",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "correr-sin-glu10-2027-madrid",
+    "nombre": "Carrera Correr SIN GLU10",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "madrid-vintage-run-2027-madrid",
+    "nombre": "Madrid Vintage Run",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-cuerda-larga-2027-miraflores-de-la-sierra",
+    "nombre": "Cross de Cuerda Larga",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ela-trail-gascones-2027-gascones",
+    "nombre": "ELA Trail Gascones",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legua-nocturna-subida-conventos-loeches-2027-loeches",
+    "nombre": "Legua Nocturna Subida a Los Conventos Loeches",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "madrid-tower-vertical-2027-madrid",
+    "nombre": "Madrid Tower Carrera Vertical",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sprint-trail-nocturno-abubillo-2027-valdelaguna",
+    "nombre": "Sprint Trail Nocturno El Abubillo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "discapacidad-capaz-apascovi-2027-collado-villalba",
+    "nombre": "Carrera por la Discapacidad Capaz Apascovi",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "kilometro-vertical-barranca-2027-navacerrada",
+    "nombre": "Kilometro Vertical de la Barranca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "backyard-aranjuez-o1r-2027-aranjuez",
+    "nombre": "Backyard Aranjuez - O1R",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "paralisis-cerebral-2027-san-sebastian-de-los-reyes",
+    "nombre": "Carrera por la Parálisis Cerebral",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-alpino-telegrafo-2027-cercedilla",
+    "nombre": "Cross Alpino del Telégrafo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "maraton-alpino-madrileno-2027-cercedilla",
+    "nombre": "Maratón Alpino Madrileño",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "contra-trata-2027-las-rozas-de-madrid",
+    "nombre": "Carrera contra la Trata",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "tres-olivos-2027-madrid",
+    "nombre": "Carrera Popular Tres Olivos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "r-og-habana-games-2027-madrid",
+    "nombre": "R-Og Habana Games",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legua-tielmes-vega-tajuna-2027-tielmes",
+    "nombre": "Legua de Tielmes Vega del Tajuña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-mujer-contra-violencia-genero-cerceda-2027-el-boalo",
+    "nombre": "Carrera y Marcha de la Mujer contra la Violencia de Género de Cerceda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-ruta-leganes-2027-leganes",
+    "nombre": "Carrera Solidaria Ruta 091 Leganés",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "guardia-real-2027-madrid",
+    "nombre": "Carrera Popular Guardia Real",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-madrid-con-ela-2027-madrid",
+    "nombre": "Carrera Solidaria Madrid con la ELA",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-juan-policia-municipal-2027-madrid",
+    "nombre": "Carrera de San Juan - Policía Municipal",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ecorun-medio-ambiente-2027-madrid",
+    "nombre": "Ecorun - La Carrera del Medio Ambiente",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-antonio-florida-2027-madrid",
+    "nombre": "Trofeo San Antonio de la Florida",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "backyard-reto-valdetorres-jarama-2027-valdetorres-de-jarama",
+    "nombre": "Backyard El Reto Valdetorres de Jarama",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "dehesa-night-cobena-2027-cobena",
+    "nombre": "Dehesa Night Cobeña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-valdemanco-2027-valdemanco",
+    "nombre": "Nocturna de Valdemanco",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "norte-vs-sur-2027-madrid",
+    "nombre": "Norte vs Sur",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-terrasur-moraleja-2027-moraleja-de-enmedio",
+    "nombre": "Cross TerraSur Moraleja",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "medio-maraton-san-lorenzo-escorial-2027-san-lorenzo-de-el-escorial",
+    "nombre": "Medio Maratón de San Lorenzo del Escorial",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-cerro-coslada-2027-coslada",
+    "nombre": "Carrera Nocturna Cerro de Coslada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "senderista-manzanares-real-2027-manzanares-el-real",
+    "nombre": "Carrera Popular y Senderista Manzanares el Real",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-nocturno-san-juan-bautista-2027-colmenar-de-oreja",
+    "nombre": "Trail Nocturno San Juan Bautista",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-ciudad-real-madrid-2027-madrid",
+    "nombre": "Carrera Nocturna Ciudad Real Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "distrito-retiro-2027-madrid",
+    "nombre": "Carrera Popular Distrito Retiro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "fiestas-barrio-getafe-norte-2027-getafe",
+    "nombre": "Carrera Fiestas del Barrio Getafe Norte",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "senderista-estremera-2027-estremera",
+    "nombre": "Carrera Popular y Senderista Estremera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-trail-running-negrales-pepelu-2027-alpedrete",
+    "nombre": "Carrera Nocturna de Trail-Running Los Negrales - Memorial Pepelu",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "miaccum-night-trail-2027-collado-mediano",
+    "nombre": "Miaccum Night Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-colmenar-viejo-2027-colmenar-viejo",
+    "nombre": "Carrera Nocturna de Colmenar Viejo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "quedada-solidaria-corre-venezuela-2027-madrid",
+    "nombre": "Quedada Solidaria Corre por Venezuela",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-lorenzo-2027-madrid",
+    "nombre": "Trofeo San Lorenzo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "villa-alalpardo-2027-valdeolmos-alalpardo",
+    "nombre": "Carrera Popular Villa de Alalpardo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "toro-run-san-sebastian-reyes-2027-san-sebastian-de-los-reyes",
+    "nombre": "Toro Run San Sebastián de los Reyes",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "villa-cerceda-2027-el-boalo",
+    "nombre": "Carrera Popular Villa de Cerceda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "fiestas-pardo-2027-madrid",
+    "nombre": "Carrera Popular Fiestas de El Pardo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "maraton-pena-botijo-2027-hoyo-de-manzanares",
+    "nombre": "Maratón Popular Peña el Botijo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "subida-virgen-espino-2027-los-molinos",
+    "nombre": "Subida a la Virgen del Espino",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navalcarnero-2027-navalcarnero",
+    "nombre": "Carrera Popular de Navalcarnero",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legua-fiestas-santorcaz-2027-santorcaz",
+    "nombre": "Legua Fiestas Santorcaz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pedestre-correbecerril-2027-becerril-de-la-sierra",
+    "nombre": "Pedestre Popular Correbecerril",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "melonera-triboost-2027-madrid",
+    "nombre": "Carrera La Melonera Triboost",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "fiestas-elipa-2027-madrid",
+    "nombre": "Carrera Popular Fiestas de La Elipa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-picota-pezuela-torres-2027-pezuela-de-las-torres",
+    "nombre": "Trail de la Picota de Pezuela de las Torres",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-tres-cantos-2027-tres-cantos",
+    "nombre": "Carrera Nocturna de Tres Cantos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cuesta-tiron-san-agustin-guadalix-2027-san-agustin-del-guadalix",
+    "nombre": "Cuesta del Tirón San Agustín del Guadalix",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-fuente-saz-contra-cancer-2027-fuente-el-saz-de-jarama",
+    "nombre": "Marcha Fuente el Saz Contra el Cáncer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pedestre-guadarrama-2027-guadarrama",
+    "nombre": "Pedestre Popular de Guadarrama",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "madrid-segovia-100k-2027-madrid",
+    "nombre": "Madrid-Segovia 100k",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-torrejon-calzada-2027-torrejon-de-la-calzada",
+    "nombre": "Carrera Nocturna Torrejón de la Calzada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legua-val-2027-alcala-de-henares",
+    "nombre": "Legua del Val",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "madrid-corre-madrid-2027-madrid",
+    "nombre": "Madrid Corre Por Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "agromadrid-2027-villarejo-de-salvanes",
+    "nombre": "Carrera Popular Agromadrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "5k-nocturnos-night-run-music-parla-2027-parla",
+    "nombre": "5K Nocturnos Night Run Music de Parla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corazon-2027-madrid",
+    "nombre": "Carrera Popular del Corazón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "desafio-vertical-semana-naval-faro-moncloa-2027-madrid",
+    "nombre": "Desafío Vertical Semana Naval - Faro de Moncloa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sagra-skyrace-2027-navalcarnero",
+    "nombre": "La Sagra Skyrace",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "villa-ciempozuelos-2027-ciempozuelos",
+    "nombre": "Carrera Popular Villa de Ciempozuelos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-ilusion-2027-collado-villalba",
+    "nombre": "Carrera Solidaria de la Ilusión",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "contra-cancer-infantil-2027-madrid",
+    "nombre": "Carrera Contra el Cáncer Infantil",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "menudos-corazones-bimbo-global-race-2027-madrid",
+    "nombre": "Carrera Menudos Corazones – Bimbo Global Race",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "tetuan-2027-madrid",
+    "nombre": "Carrera Popular de Tetuán",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cuidados-2027-madrid",
+    "nombre": "Carrera por los Cuidados",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-equinoccio-2027-majadahonda",
+    "nombre": "Carrera Solidaria Equinoccio",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "dehesas-2027-navacerrada",
+    "nombre": "Carrera de las dehesas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "gran-trail-penalara-2027-navacerrada",
+    "nombre": "Gran Trail de Peñalara",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-rector-uc3m-2027-colmenarejo",
+    "nombre": "Cross Rector UC3M",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-educacion-financiera-inclusion-2027-madrid",
+    "nombre": "Carrera Solidaria por la Educación Financiera y la Inclusión",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-dale-marcha-2027-campo-real",
+    "nombre": "Carrera Solidaria Dale Marcha",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-huevo-rodao-2027-carabana",
+    "nombre": "Trail \"Huevo Rodao\"",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-ruta-fuenlabrada-2027-fuenlabrada",
+    "nombre": "Carrera Solidaria Ruta 091 Fuenlabrada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "circuito-terrasur-avimosa-leganes-2027-leganes",
+    "nombre": "Circuito TerraSur Avimosa Leganes",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "km-ciudad-lineal-2027-madrid",
+    "nombre": "10 Km de la Ciudad Lineal",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "down-madrid-2027-madrid",
+    "nombre": "Carrera Down Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corre-nino-2027-madrid",
+    "nombre": "Carrera Popular Corre por el Niño",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "canaveral-madrid-2027-madrid",
+    "nombre": "Carrera Popular El Cañaveral Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mostoles-marcha-contra-cancer-2027-mostoles",
+    "nombre": "Carrera Móstoles en Marcha contra el Cáncer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "rivas-marcha-contra-cancer-2027-rivas-vaciamadrid",
+    "nombre": "Carrera Rivas en Marcha contra el Cáncer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corriendo-hector-valero-2027-sevilla-la-nueva",
+    "nombre": "Carrera Popular Corriendo por Héctor Valero",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "teleco-run-2027-madrid",
+    "nombre": "Teleco Run",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-nicasio-2027-leganes",
+    "nombre": "Carrera Popular de San Nicasio",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "madrid-corre-espanol-2027-madrid",
+    "nombre": "Madrid Corre en Español",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zaporra-2027-san-sebastian-de-los-reyes",
+    "nombre": "Carrera Popular de la Zaporra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vertical-torregarena-2027-alcala-de-henares",
+    "nombre": "Carrera Vertical Torregarena",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "24h-non-stop-coslada-2027-coslada",
+    "nombre": "24H Non Stop Coslada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-rozasrun-2027-las-rozas-de-madrid",
+    "nombre": "Trail Las RozasRun",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "horas-tapia-2027-madrid",
+    "nombre": "24 Horas de la Tapia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "contra-suicidio-2027-madrid",
+    "nombre": "Carrera Contra El Suicidio",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "perroton-madrid-nicka-run-2027-madrid",
+    "nombre": "Perrotón Madrid Nicka Run",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-al-yelmo-2027-manzanares-el-real",
+    "nombre": "Cross al Yelmo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "intersocial-montana-semed-2027-alpedrete",
+    "nombre": "Carrera Intersocial de Montaña de SEMED",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "arganda-rey-marcha-contra-cancer-2027-arganda-del-rey",
+    "nombre": "Carrera Arganda del Rey En Marcha Contra el Cáncer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-solidaria-asprodico-2027-colmenar-viejo",
+    "nombre": "Carrera y Marcha Solidaria Asprodico",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-fuenlabrada-2027-fuenlabrada",
+    "nombre": "Media Maratón de Fuenlabrada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "discapacidad-dedines-2027-getafe",
+    "nombre": "Carrera por la discapacidad Dedines",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "butarque-villaverde-2027-madrid",
+    "nombre": "Carrera Popular Butarque-Villaverde",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-ruta-madrid-2027-madrid",
+    "nombre": "Carrera Solidaria Ruta 091 de Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ciencia-2027-madrid",
+    "nombre": "Carrera de la Ciencia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "super-heroes-run-2027-madrid",
+    "nombre": "DC Super Heroes Run",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-mejorada-campo-contra-cancer-2027-mejorada-del-campo",
+    "nombre": "Marcha Mejorada del Campo Contra el Cáncer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-biodiversidad-2027-rivas-vaciamadrid",
+    "nombre": "Carrera Solidaria por la Biodiversidad",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "aesan-2027-madrid",
+    "nombre": "Carrera Popular AESAN",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "alcobendas-marcha-contra-cancer-2027-alcobendas",
+    "nombre": "Carrera Alcobendas En Marcha Contra el Cáncer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "logistica-2027-coslada",
+    "nombre": "Carrera de la Logistica",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "getafe-contra-cancer-2027-getafe",
+    "nombre": "Carrera Getafe Contra el Cáncer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-cabrera-2027-la-cabrera",
+    "nombre": "Iberika Trail La Cabrera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "hazvisible22q-2027-madrid",
+    "nombre": "Carrera #HazVisible22q",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-suanzes-san-blas-2027-madrid",
+    "nombre": "Cross C.A. Suanzes de San Blas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "derbi-aficiones-2027-madrid",
+    "nombre": "El Derbi de las Aficiones",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "night-run-riyadh-air-metropolitano-2027-madrid",
+    "nombre": "Night Run Riyadh Air Metropolitano",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ciudad-pozuelo-2027-pozuelo-de-alarcon",
+    "nombre": "Carrera Popular Ciudad de Pozuelo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-favor-manos-unidas-2027-torrejon-de-ardoz",
+    "nombre": "Carrera Solidaria a favor de Manos Unidas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-solidario-velilla-san-antonio-2027-velilla-de-san-antonio",
+    "nombre": "Cross Solidario Velilla de San Antonio",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legua-villanueva-perales-2027-villanueva-de-perales",
+    "nombre": "Legua Villanueva de Perales",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-refugios-2027-manzanares-el-real",
+    "nombre": "Cross 3 Refugios",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bee-backyard-trail-berrocales-2027-paracuellos-de-jarama",
+    "nombre": "Bee Backyard Trail Los Berrocales",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "villa-daganzo-2027-daganzo-de-arriba",
+    "nombre": "Carrera Popular Villa de Daganzo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "dia-ictus-2027-madrid",
+    "nombre": "Carrera Popular Día del Ictus",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marathon-campo-traves-2027-madrid",
+    "nombre": "Trofeo Marathon de Campo a Través",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-rector-nebrija-2027-hoyo-de-manzanares",
+    "nombre": "Cross Trofeo Rector Nebrija",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "moraltrail-race-2027-moralzarzal",
+    "nombre": "Moraltrail Race",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-nocturna-ciudad-mostoles-2027-mostoles",
+    "nombre": "Media Maratón Nocturna \"Ciudad de Móstoles\"",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "alcala-henares-marcha-contra-cancer-2027-alcala-de-henares",
+    "nombre": "Carrera Alcalá de Henares En Marcha Contra el Cáncer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legua-subida-al-castillo-2027-fuentiduena-de-tajo",
+    "nombre": "Legua Popular Subida al Castillo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "madrid-tambien-solidario-2027-madrid",
+    "nombre": "Carrera Popular Madrid También Solidario",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-moratalaz-2027-madrid",
+    "nombre": "Media Maratón Popular de Moratalaz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-corre-para-pararlo-2027-torrejon-de-la-calzada",
+    "nombre": "Carrera Popular Solidaria - Corre Para Pararlo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-molar-2027-el-molar",
+    "nombre": "Iberika Trail El Molar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-universitario-uax-2027-villanueva-de-la-canada",
+    "nombre": "Cross Universitario UAX",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "barbie-run-alcobendas-madrid-2027-alcobendas",
+    "nombre": "Barbie Run Alcobendas Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-jose-calasanz-2027-getafe",
+    "nombre": "Carrera San José de Calasanz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "muevete-diabetes-2027-madrid",
+    "nombre": "Carrera Muévete por la Diabetes",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-canguro-2027-madrid",
+    "nombre": "Cross Canguro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-salvar-pinar-elipa-2027-madrid",
+    "nombre": "Cross Popular Salvar el Pinar de la Elipa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ponle-freno-madrid-2027-madrid",
+    "nombre": "Ponle Freno Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zara-athleticz-speed-run-2027-madrid",
+    "nombre": "Zara Athleticz Speed Run",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "road-navalcarnero-2027-navalcarnero",
+    "nombre": "Road Navalcarnero-25",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-challenge-fresnos-torrejon-ardoz-2027-torrejon-de-ardoz",
+    "nombre": "Cross Challenge los Fresnos Torrejón de Ardoz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-alcorcon-2027-alcorcon",
+    "nombre": "Cross de Alcorcón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vuela-contra-violencia-genero-2027-madrid",
+    "nombre": "Carrera Vuela Contra la Violencia de Género",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-cerros-trincheras-2027-ciempozuelos",
+    "nombre": "Trail de los Cerros y las Trincheras",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-solidaria-cerro-marmota-2027-colmenar-viejo",
+    "nombre": "Carrera y Marcha Popular Solidaria Cerro de la Marmota",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "contra-cancer-pancreas-madrid-2027-madrid",
+    "nombre": "Carrera Contra el Cáncer de Páncreas - Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corre-segura-2027-madrid",
+    "nombre": "Carrera Corre Segura",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corre-un-mundo-sostenible-2027-madrid",
+    "nombre": "Corre por un Mundo Sostenible",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-dehesa-majadahonda-2027-majadahonda",
+    "nombre": "Cross Dehesa de Majadahonda 25",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corre-sin-resistencias-pozuelo-alarcon-2027-pozuelo-de-alarcon",
+    "nombre": "Corre sin Resistencias - Pozuelo de Alarcón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-constitucion-villaverde-2027-madrid",
+    "nombre": "Cross de la Constitución Villaverde",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "constitucion-espanola-distrito-barajas-2027-madrid",
+    "nombre": "Carrera Popular de la Constitución Española Distrito de Barajas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "akiles-2027-madrid",
+    "nombre": "Trofeo Akiles",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "guardia-solidaria-alcorcon-2027-alcorcon",
+    "nombre": "Guardia Solidaria - Alcorcón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-alcorcon-2027-alcorcon",
+    "nombre": "San Silvestre de Alcorcón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-uam-2027-madrid",
+    "nombre": "Cross UAM",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "viveiberia-virgen-loreto-2027-madrid",
+    "nombre": "Trofeo Viveiberia Virgen de Loreto",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "paracuellos-jarama-2027-paracuellos-de-jarama",
+    "nombre": "Carrera Popular Paracuellos de Jarama",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-san-silvestre-tembleca-2027-tielmes",
+    "nombre": "Trail San Silvestre Tembleca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-nacional-aniversario-alcala-patrimonio-mundial-2027-alcala-de-henares",
+    "nombre": "Cross Nacional Aniversario Alcalá Patrimonio Mundial",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "10k-alcobendas-2027-alcobendas",
+    "nombre": "10K Alcobendas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navidad-cercedilla-2027-cercedilla",
+    "nombre": "Carrera de Navidad Cercedilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navidad-zancadas-solidarias-2027-hoyo-de-manzanares",
+    "nombre": "Carrera de Navidad Zancadas Solidarias",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-inclusion-rozas-2027-las-rozas-de-madrid",
+    "nombre": "Carrera Solidaria por la Inclusión - Las Rozas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-educacion-publica-2027-madrid",
+    "nombre": "Marcha y Carrera por la Educación Pública",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "jose-cano-2027-madrid",
+    "nombre": "Trofeo Jose Cano",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-navidad-san-fernando-henares-2027-san-fernando-de-henares",
+    "nombre": "Cross de Navidad de San Fernando de Henares",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-villamantilla-2027-villamantilla",
+    "nombre": "Cross Villamantilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navidad-villanueva-canada-2027-villanueva-de-la-canada",
+    "nombre": "Carrera Navidad Villanueva de la Cañada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legua-nocturna-productos-jesus-villa-daganzo-2027-daganzo-de-arriba",
+    "nombre": "Legua Nocturna Productos Jesús Villa de Daganzo",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ]
+ }
+]

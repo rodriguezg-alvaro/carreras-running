@@ -181,3 +181,12 @@ def test_to_race_uses_description_then_name():
 def test_to_race_without_date_is_none():
     assert to_race(raw(date_text=None), municipality="M", province="P", region_id="r",
                    country="ES", seen_on=date(2026, 1, 1)) is None
+
+
+def test_registration_platform_links_go_to_registration_url():
+    from carreras.normalize import split_urls
+
+    assert split_urls("https://www.deporticket.com/web-evento/1", None) == (None, "https://www.deporticket.com/web-evento/1")
+    assert split_urls("https://web.rockthesport.com/es/event/x", "https://sm/i") == (None, "https://sm/i")
+    assert split_urls("https://iberikatrail.es/info", None) == ("https://iberikatrail.es/info", None)
+    assert split_urls(None, None) == (None, None)

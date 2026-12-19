@@ -10,8 +10,9 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import os
 import sys
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
 from datetime import date
 from pathlib import Path
 
@@ -19,6 +20,7 @@ from carreras.config import DEFAULT_CONFIG, load_region
 from carreras.geo import Municipalities
 from carreras.models import RawRace, SourceKind
 from carreras.process import format_stats, process
+from carreras.store import append_run_log, read_master, update_master, write_excel, write_json, write_master
 from carreras.sources import REGISTRY
 from carreras.sources.base import supports_country
 
@@ -87,12 +89,16 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--region", required=True)
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--only", nargs="*", help="ejecutar solo estas fuentes")
+    parser.add_argument("--data-dir", type=Path, default=Path("data"))
+    parser.add_argument("--site-data-dir", type=Path, default=Path("site/data"))
+    parser.add_argument("--no-write", action="store_true", help="no tocar el CSV ni las exportaciones")
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
+    for noisy in ("urllib3", "requests_cache", "carreras.process"):
+        logging.getLogger(noisy).setLevel(logging.WARNING)
 
-    results = run(args.region, args.config, only=args.only)
-    print(summary(results))
-
+    today = date.today()
+    results = run(args.region, args.config, raw_dir=None if args.no_write else args.data_dir / "raw", only=args.only)
     region = load_region(args.region, args.config)
     municipalities = Municipalities(region.municipalities_file, region.municipality_aliases_file)
     races, stats = process(
@@ -100,10 +106,67 @@ def main(argv: list[str] | None = None) -> int:
         region,
         municipalities,
         {r.source_id: r.kind for r in results if r.kind is not None},
+        today=today,
     )
-    print()
-    print(format_stats(stats))
+    text = [summary(results), "", format_stats(stats)]
+
+    if not args.no_write:
+        report = publish(args, region.region_id, races, results, stats, today)
+        text += [
+            "",
+            f"**Dato maestro:** {report['total_maestro']} carreras ({report['publicadas']} próximas publicadas). "
+            f"Esta ejecución: {report['nuevas']} nuevas, {report['actualizadas']} ya conocidas, "
+            f"{len(report['cambios']) - report['nuevas']} cambios relevantes.",
+        ]
+        if args.only:
+            text.append("_Ejecución parcial (--only): las ausencias no se han contado._")
+
+    out = "\n".join(text)
+    print(out)
+    summary_file = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary_file:
+        with open(summary_file, "a", encoding="utf-8") as f:
+            f.write(out + "\n")
     return 1 if any(r.status == "error" for r in results) else 0
+
+
+def publish(args, region_id, races, results, stats, today) -> dict:
+    """Actualiza data/races.csv y genera data/races.xlsx y site/data/races.json."""
+    master = args.data_dir / "races.csv"
+    runs_log = args.data_dir / "runs.json"
+    previous_runs = json.loads(runs_log.read_text(encoding="utf-8")) if runs_log.exists() else []
+    same_day = any(r["fecha"] == today.isoformat() and r["region_id"] == region_id for r in previous_runs)
+
+    stored = read_master(master)
+    stored, report = update_master(
+        stored,
+        races,
+        region_id,
+        sources_ok={r.source_id for r in results if r.status == "ok"},
+        today=today,
+        # Una ejecución parcial o repetida el mismo día no cuenta ausencias.
+        count_misses=not same_day and not args.only,
+    )
+    write_master(master, stored, today)
+    write_excel(args.data_dir / "races.xlsx", master, stored, today)
+    published = write_json(args.site_data_dir / "races.json", stored, today)
+
+    entry = {
+        "fecha": today.isoformat(),
+        "region_id": region_id,
+        "fuentes": {
+            r.source_id: {"estado": r.status, "carreras": len(r.races), "error": r.error} for r in results
+        },
+        "descartes": dict(stats.discarded),
+        "tras_deduplicar": stats.final,
+        "nuevas": report.new,
+        "actualizadas": report.updated,
+        "total_maestro": sum(1 for s in stored if s.race.region_id == region_id),
+        "publicadas": published,
+        "cambios": [asdict(c) for c in report.changes],
+    }
+    append_run_log(runs_log, entry)
+    return entry
 
 
 if __name__ == "__main__":
