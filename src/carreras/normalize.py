@@ -319,6 +319,18 @@ def race_id(name: str, start: date, municipality: str) -> str:
 # --------------------------------------------------------------------------- RawRace -> Race
 
 
+def elevations(items: list[str], distances: list[float]) -> dict[float, int]:
+    """«22 km=930» -> {22.0: 930}, solo para distancias que tiene la carrera."""
+    out: dict[float, int] = {}
+    for item in items:
+        dist_text, _, metres = item.partition("=")
+        d = parse_distance(dist_text)
+        merged = merge_distances([d]) if d is not None else []
+        if merged and merged[0] in distances and metres.strip().replace(".", "").isdigit():
+            out[merged[0]] = int(metres.strip().replace(".", ""))
+    return out
+
+
 def to_race(
     raw: RawRace,
     *,
@@ -351,6 +363,7 @@ def to_race(
             notes.append("distancia deducida del nombre")
     distances = merge_distances(distances)
     pmin, pmax = prices_for(raw)
+    elevation = elevations(raw.elevation_text, distances)
     official_url, registration_url = split_urls(raw.official_url, raw.registration_url)
     if raw.extra.get("municipio_sin_verificar"):
         notes.append("municipio sin verificar: la fuente no da el lugar")
@@ -374,6 +387,7 @@ def to_race(
         tipo=classify_type(raw),
         distancias_km=distances,
         categorias=categories(distances),
+        desnivel_positivo_m=elevation,
         precio_min=pmin,
         precio_max=pmax,
         moneda=(raw.currency or default_currency) if pmin is not None else default_currency,

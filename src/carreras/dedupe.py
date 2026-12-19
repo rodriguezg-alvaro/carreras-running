@@ -64,6 +64,21 @@ def same_race(a: Race, b: Race, threshold: int = SIMILARITY_THRESHOLD) -> bool:
     return fuzz.token_set_ratio(ka, kb) >= threshold
 
 
+SAME_DISTANCE_RATIO = 0.10
+
+
+def union_distances(lists: list[list[float]]) -> list[float]:
+    """Une las distancias de varias fuentes, en orden de prioridad. Una distancia a
+    menos de un 10 % de otra ya incluida es la misma prueba con otra cifra (10 km
+    redondeados frente a los 10,4 medidos): manda la de la fuente prioritaria."""
+    out: list[float] = []
+    for values in lists:
+        for d in values:
+            if not any(abs(d - o) < SAME_DISTANCE_RATIO * max(d, o) for o in out):
+                out.append(d)
+    return merge_distances(out)
+
+
 # Campos que se rellenan "el primero que lo tenga", en orden de prioridad.
 _FIRST_FIELDS = (
     "fecha_fin", "hora_salida", "distrito_zona", "lat", "lon", "precio_min", "precio_max",
@@ -94,13 +109,13 @@ def merge(races: list[Race], priority: Callable[[Race], int]) -> Race:
             best.inscripcion_estado,
         )
 
-    distances = merge_distances([d for r in ordered for d in r.distancias_km])
+    distances = union_distances([r.distancias_km for r in ordered])
     data["distancias_km"] = distances
     data["categorias"] = categories(distances)
     desnivel: dict[float, int] = {}
     for r in reversed(ordered):
         desnivel.update(r.desnivel_positivo_m)
-    data["desnivel_positivo_m"] = desnivel
+    data["desnivel_positivo_m"] = {k: v for k, v in desnivel.items() if k in distances}
 
     # Fecha: la confirmada gana a la prevista y la que tiene día a la de solo mes,
     # aunque venga de una fuente menos prioritaria.

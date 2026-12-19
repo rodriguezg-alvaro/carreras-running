@@ -93,7 +93,7 @@ class RawRace(BaseModel):
     lat: float | None = None
     lon: float | None = None
     distances_text: list[str] = Field(default_factory=list)  # "10 km", "21.0975", "5K"...
-    elevation_text: list[str] = Field(default_factory=list)
+    elevation_text: list[str] = Field(default_factory=list)  # "22 km=930" (distancia=metros D+)
     race_type_hint: str | None = None     # "trail", "road", "montaña"...
     price_text: list[str] = Field(default_factory=list)
     currency: str | None = None

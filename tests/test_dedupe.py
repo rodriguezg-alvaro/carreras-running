@@ -115,3 +115,11 @@ def test_merge_prefers_confirmed_day_over_expected_and_month():
     confirmed = race("Cross 3 Refugios", "sportmaniacs", day=date(2027, 11, 1))
     (merged,) = dedupe([month, expected, confirmed], prio)
     assert (merged.fecha_inicio, merged.fecha_confirmada) == (date(2027, 11, 1), True)
+
+
+def test_union_distances_prefers_priority_source_figures():
+    from carreras.dedupe import union_distances
+
+    # Youevent (inscripción) mide 10,4 y 5,5; running.life redondea a 10 y 6.
+    assert union_distances([[10.4, 5.5], [10.0, 6.0, 21.0975]]) == [5.5, 10.4, 21.0975]
+    assert union_distances([[9.0, 22.0], [10.0, 25.0]]) == [9.0, 10.0, 22.0, 25.0]

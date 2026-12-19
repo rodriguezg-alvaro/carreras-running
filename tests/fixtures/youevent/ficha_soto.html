@@ -1,0 +1,1579 @@
+<!-- fuente: https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8923 (url final: https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8923) -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>YouEvent: Información Evento</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <!--  <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+  <link rel="stylesheet" type="text/css" href="./css/style.min.css">
+       <link rel="stylesheet" type="text/css" href="./css/style_nowidget.min.css">
+       <link rel="stylesheet" type="text/css" href="./css/style_carrusel.min.css">
+  <!--[if IE]>
+      <link rel="stylesheet" type="text/css" href="./css/style_IE.min.css">
+  <![endif]-->
+  <link rel="stylesheet" type="text/css" href="./css/jquery.autocomplete.min.css">
+  <!-- Google tag (gtag.js) -->
+<!--[if lt IE 9]>
+<![endif]-->
+<!--script src="//ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script-->
+<link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/smoothness/jquery-ui.css">
+<!--[if lt IE 9]>
+<![endif]-->
+  <meta name="keywords" lang="en" content="subscription, online, on-line, sport, events, calendar, triathlon, athelism, cycling, mountaineering, spain," />
+  <meta name="keywords" lang="es" content="inscripcion, on-line, online, deportivos, eventos, calendario, triatlon, atletismo, ciclismo, montaña, españa" />
+  <meta name="description" lang="es" content="Inscripcion on-line a eventos deportivos en España, con un amplio calendario de pruebas, comprendiendo deportes como el triatlon, el atletismo, deportes de montaña, ciclismo, etc." />
+  <meta name="description" lang="en" content="Sport Events OnLine Subscription in Spain, we have a long calendar with sport event in triathlon, athletism, mountaineering, cyclism, etc." />
+  <!--script src='https://www.google.com/recaptcha/api.js'></script-->
+</head>
+  <body id=body_principal class=body_princial topmargin="0" leftmargin="0" onLoad="onLoadForm();">
+  <link rel='stylesheet' href='./css/jquery.ui.min.css'> 
+<div id="eantics"></div>
+      <center >
+      <input type=hidden id="SeInMi" value="False">
+      <input type=hidden id="SeLa" value="1">
+      <input type=hidden id="SeDe" value="">
+      <div id='fondo_gris'></div>
+      <div class=image_big id='image_big'></div>
+      <div class=video_big id='video_big'></div>
+           <table class=externa >
+                  <tr><td>
+<table align="center" class=banner_top>
+  <tr>
+    <td width="400px" height="1" >
+        <img border="0" src="img/YouEvent_ElemMarca1.png" width=242><br>
+        <span class=style16>TU PORTAL DE INSCRIPCIONES DEPORTIVAS</span>
+    </td>
+    <td width="550" align="center" valign="middle">
+        <a href="https://www.facebook.com/youevent1" target="_blank"><img border="0" src="iconos/facebook.png" style="margin:5px;"></a>
+        <a href="https://www.twitter.com/youevent1" target="_blank"><img border="0" src="iconos/twitter.png" style="margin:5px;"></a>
+    </td>
+  <td  width="250" align="right" valign="middle">
+           <FORM method="POST" action="LoginResult.asp">
+                 <table align="right" width=100% >
+                       <INPUT type='hidden' name='id_competicion' value="8923" >
+                       <tr>
+                         <td class="style2"><b>Usuario</b></td>
+                         <td align="right">
+                           <INPUT name=usuario type=text size="15">
+                         </td>
+                       </tr>
+                       <tr>
+                         <td class="style2"><b>Clave</b></td>
+                         <td align="right">
+                           <INPUT name="passcode" type=password size="15">
+                         </td>
+                       </tr>
+                       <tr>
+                         <td align="left">
+                             <a class="gris12Naranja" href="recordar_clave_usuario.asp" title='Recordar Clave/Usuario'><img border="0" src="iconos/faq.png" width="24" ></a>
+                             <a class="gris12Naranja" href="crearcuenta.asp" title='Crea tu cuenta'>Crea tu cuenta</a>
+                         </td>
+                         <td align="right">
+                             <div class='verde' style="width:90px;"><input style="width:90px;" type='submit' value='Iniciar Sesión' class='rounded' ></div>
+                         </td>
+                       </tr>
+                 </table>
+           </FORM>
+    </td>
+  </tr>
+</table>
+</td></tr>
+                  <tr><td>
+<table class="menu_top">
+    <tr>
+        <td >
+            <ul class="menuTop">
+                <li><a class="menu" href="index.asp">Inicio</a></li>
+                <li><a class="menu" href="AreaOrganizadores.asp">Organizadores</a></li>
+                <li>
+                    <a class="menu" href="comoinscribirse.asp">Cómo funciona</a>
+                    <ul class="submenuTop">
+                        <li><a class="menu" href="desinscribir_Deportista.asp">Cancelaciones</a></li>
+                    </ul>
+                </li>
+                <li><a class="menu" href="Listados.asp">Listado </a></li>
+                <li><a class="menu" href="Calendario.asp">Calendario</a></li>
+                <li><a class="menu" href="Clasificaciones.asp">Clasificaciones</a></li>
+                <li><a class="menu" href="Diploma.asp">Diplomas</a></li>
+                <li><a class="menu" href="Videos.asp">Vídeos </a></li>
+                <li><a class="menu" href="Contactar.asp">Contáctanos</a></li>
+                <!--li><a class="menu" href="Empleo.asp">Trabaja con nosotros</a></!li-->
+            </ul>
+        </td>
+        <td  align="right" valign=middle>
+            <table class="menu_top_izquierda" >
+              <tr>
+                  <td>
+    <form method=post action='/sport/Tabla_FichaEventoDeportivo.asp'>
+                 <input type=hidden name='id_competicion' value='8923'>
+          <input type=hidden name='language' value='1'>
+          <input type='image' style="margin:0 0 -10 0;" width=25 src="iconos/spanish.png">
+    </form>
+</td>
+                  <td>
+    <form method=post action='/sport/Tabla_FichaEventoDeportivo.asp'>
+                 <input type=hidden name='id_competicion' value='8923'>
+          <input type=hidden name='language' value='2'>
+          <input type='image' style="margin:0 0 -10 0;" width=25 src="iconos/british.png">
+    </form>
+</td>
+                  <td>
+    <form method=post action='/sport/Tabla_FichaEventoDeportivo.asp'>
+                 <input type=hidden name='id_competicion' value='8923'>
+          <input type=hidden name='language' value='5'>
+          <input type='image' style="margin:0 0 -10 0;" width=25 src="iconos/germany.png">
+    </form>
+</td>
+              </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+</td></tr>
+                  <tr><td align=center>
+                      <table class=ppal id="tbl_ppal">
+                             <tr>
+                               <!--<td width="25px" valign="top" align="center"><img src="../images/block-white_w25.jpg" width="25" height="12"></td>-->
+                               <td class=espaciado_blanco></td>
+                               <td class=izquierda valign="top">
+                                   <br>
+<!-- TE INTERESA -->
+<!--
+<table class=izquierda border="1" bordercolor="#ff6600">
+	<tr>
+      	<td width="200" align="center">
+            <table height="77" width="200" border="0" bordercolor="#ff6600" class=derecha>
+				<tr>
+					<td height="73" align="center" valign="middle" bgcolor="#ff6600" class="style99">Colabora con el Hospital de Segovia </td>
+                </tr>
+   	  	  </table>
+        </td>
+    </tr>
+	<tr>
+      	<td align="center">
+            <table height="277" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+                  	<td>                  		
+            			<div align="center">
+							<a href="https://youevent.es/sport/Tabla_FichaEventoSolidario.asp?id_competicion=5207"> 
+              					<img src="banners/EscalonesContraElCOVID19-01_w180.png" width="182" height="270" border="0"> 
+              				</a>
+						</div>
+					</td>
+                </tr>
+        	</table>
+        </td>
+    </tr>
+</table>
+</br>
+</br>
+-->
+<!-- END TE INTERESA -->
+<!-- PROXIMOS EVENTOS -->
+<table class=izquierda border="1" bordercolor="#ff6600" width="212">
+  <tr> 
+    <td align="center"> 
+      <table height="81" width="200" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td height="77" valign="middle" align="center" class="style8_d"> 
+            <p> Eventos Destacados</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+<!-- 
+  <tr> 
+    <td align="center"> 
+      <table height="204" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/"> 
+              <img src="banners/Cartel_Only_YouEvent_w180.png" width="180" height="184" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+ -->
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Sábado, 19 de Diciembre</span><br>
+      <span class="style1">Boadilla del Monte (Madrid)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="290" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8968"> 
+              <img src="banners/Cartel_20261219_CrossNavidenoBoadilla26_w180.png" width="180" height="270" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Sábado, 19 de Diciembre</span><br>
+      <span class="style1">Soto del Real (Madrid)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="275" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8923"> 
+              <img src="banners/Cartel_20261219_NavidadSotoDelRea26_w180.png" width="180" height="255" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Sábado, 19 de Diciembre</span><br>
+      <span class="style1">Pedrezuela (Madrid)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="273" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8326"> 
+              <img src="banners/Cartel_20271219_Pedrezuela_IBRK26_w180.png" width="180" height="253" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Domingo, 20 de Diciembre</span><br>
+	<span class="style1">Algete (Madrid)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="464" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <img src="banners/Cartel_20261220_SanSilvestreAlgetea26_w180.png" width="180" height="254" border="0"> 
+            </div>
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9004"> 
+              <img src="banners/Boton_Carrera__w180.png" width="180" height="60" border="0"> 
+              </a> </div>
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9003"> 
+              <img src="banners/Boton_Familiar__w180.png" width="180" height="60" border="0"> 
+              </a> </div>
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9050"> 
+              <img src="banners/Boton_Chupetines__w180.png" width="180" height="60" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Domingo, 20 de Diciembre</span><br>
+      <span class="style1">La Cabrera (Madrid)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="260" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8986"> 
+              <img src="banners/Cartel_20261220_LaCabrera_w180.png" width="180" height="240" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Domingo, 27 de Diciembre</span><br>
+      <span class="style1">El Casar (Guadalajara)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="297" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8985"> 
+              <img src="banners/Cartel_20261227_SANSILVESTREELCASAR26_w180.png" width="180" height="267" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Domingo, 27 de Diciembre</span><br>
+      <span class="style1">Buitrago del Lozoya (Madrid)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="275" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8976"> 
+              <img src="banners/Cartel_20261227_SanSilvestredeBuitrago_w180.png" width="180" height="255" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Miercoles, 30 de Diciembre</span><br>
+      <span class="style1">La Granja (Segovia)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="275" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8926"> 
+              <img src="banners/Cartel_20261230_SanSilvestreLaGranja26_w180.png" width="180" height="255" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Jueves, 31 de Diciembre</span><br>
+      <span class="style1">Navacerrada (Madrid)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="274" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8930"> 
+              <img src="banners/Cartel_20261231_Navacerrada_SanSilvestre26_w180.png" width="180" height="254" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Jueves, 31 de Diciembre</span><br>
+      <span class="style1">Alpedrete (Madrid)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="275" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8928"> 
+              <img src="banners/Cartel_20261231_SanSilvestreAlpedreteña26_w180.png" width="180" height="255" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Jueves, 31 de Diciembre</span><br>
+      <span class="style1">Manzanares El Real (Madrid)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="275" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8927"> 
+              <img src="banners/Cartel_20261231_SanSilvestreManzanaresElReal26_w180.png" width="180" height="255" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Jueves, 31 de Diciembre</span><br>
+	<span class="style1">Segovia (Segovia)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="533" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <img src="banners/Cartel_20261231_SanSilvestreSegoviana26_w180.png" width="180" height="253" border="0"> 
+            </div>
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8934"> 
+              <img src="banners/Boton_MENORES02_w180.png" width="180" height="60" border="0"> 
+              </a> </div>
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8931"> 
+              <img src="banners/Boton_ELITE02_w180.png" width="180" height="60" border="0"> 
+              </a> </div>
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8932"> 
+              <img src="banners/Boton_CAJON202_w180.png" width="180" height="60" border="0"> 
+              </a> </div>
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8933"> 
+              <img src="banners/Boton_CAJON302_w180.png" width="180" height="60" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Domingo, 17 de Enero</span><br>
+      <span class="style1">Estremera (Madrid)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="290" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8991"> 
+              <img src="banners/Cartel_20270117_CarreraVillaDucal27_w180.png" width="180" height="270" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Sábado, 23 de Enero</span><br>
+      <span class="style1">Loranca de Tajuña (Guadalajara)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="195" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8944"> 
+              <img src="banners/Cartel_20270123_TrailDeLoranca27_w180.png" width="180" height="175" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Domingo, 24 de Enero</span><br>
+      <span class="style1">La Granja (Segovia)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="207" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9040"> 
+              <img src="banners/Cartel_20270124_LaVuelta27_A_w180.png" width="180" height="287" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">S&aacute;bado, 30 de Enero</span><br>
+      <span class="style1">Cantimpalos (Segovia)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="275" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://www.cantimpalos.club/" target="_blank"> 
+              <img src="banners/Cartel_20270130_VegaCantimpalos_27_w180.png" width="180" height="255" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Domingo, 31 de Enero</span><br>
+      <span class="style1">Torrelaguna (Madrid)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="348" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8947"> 
+              <img src="banners/Cartel_20270131_IBKT_Torrelaguna100_w180.png" width="180" height="328" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Domingo, 14 de Febrero</span><br>
+      <span class="style1">Chinchon (Madrid)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="121" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9037"> 
+              <img src="banners/Cartel_20270214_TitalTrail27_w180.png" width="180" height="101" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+<!--
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Domingo, 14 de Febrero</span><br>
+      <span class="style1">San Martín de la Vega (Madrid)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="200" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://koronamadrid.com/" target="_blank">
+              <img src="banners/Cartel_20260214_EcoDuMad Road_w180.png" width="180" height="180" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      <span class="style1">Viernes, 11 de Junio</span><br>
+      <span class="style1">Aranjuez (Madrid)</span> </td>
+  </tr>
+  <tr> 
+    <td align="center"> 
+      <table height="200" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td> 
+            <div align="center"> <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8809"> 
+              <img src="banners/BACKYARDARANJUEZ27_w180.png" width="180" height="180" border="0"> 
+              </a> </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+ -->
+</table>
+<!-- END PROXIMOS EVENTOS -->
+                               </td>
+                               <!--<td width="25px" valign="top" align="center"><img src="../images/block-white_w25.jpg" width="25" height="12"></td>-->
+                               <td class=espaciado_blanco></td>
+                               <td align="center" valign="top" class=centro><br>
+                               <br>
+<link rel="stylesheet" type="text/css" href="./css/style_fichas.min.css">
+         <table class=centro >
+             <!------------------------------------------->
+             <!------------Nombre del Evento-------------->
+             <!------------------------------------------->
+             <tr>
+                 <td class=titulo_tabla_naranja >CARRERA POPULAR DE NAVIDAD DE SOTO DEL REAL 2026</td>
+             </tr>
+             <tr><td>
+                                        <table class=inner_izquierda_info_evento>
+                                          <tr>
+                    <td align="center">
+             <td id=botones_consulta>
+  <!--ul class="flex-container">
+      <li class="flex-item">
+        <div class="rojo"><input type="submit" value="Cerradas" class="rounded"></div>
+      </li>
+      <li class="flex-item">
+        <div class="verde"><input type="button" value="Consulta Inscripción mas texto" class="rounded" onclick="mostrarConsultaIndividual(5719,1)"></div>
+      </li>
+      <li class="flex-item">
+        <div class="verde"><input type="submit" value="Clasificaciones" class="rounded"></div>
+      </li>
+      <li class="flex-item">
+        <div class="verde"><input type="submit" value="Solicitar confirmación" title="Solicitar email de confirmacion" class="rounded"></div>
+      </li>
+  </!--ul-->
+             <td id=botones_consulta>
+               <ul class="flex-container">
+                   <li class="flex-item">
+                         <form method="post" action="inscripcion_competicion.asp" >
+                              <input type='hidden' name='interfaz_minima' value=''>
+                              <input type='hidden' name='language' value=''>
+                              <input type='hidden' name='id_competicion' value="8923" />
+                              <input type='hidden' name='id_deportista' value="" />
+                                   <div class='rojo' ><input type='submit' value='Cerradas' class='rounded' ></div>
+                        </form>
+                      </li>
+                             <li class="flex-item">
+                                <form method="post" action="listado_publico.asp">
+                                      <input type='hidden' name='interfaz_minima' value=''>
+                                      <input type='hidden' name='language' value=''>
+                                      <input type='hidden' name='id_competicion' value="8923">
+                                      <div class='verde'><input type='submit' value='Listado Evento' class='rounded' ></div>
+                                </form>
+                             </li>
+                             <li class="flex-item">
+                                    <form method="post" action="Clasificaciones.asp">
+                                      <input type='hidden' name='interfaz_minima' value=''>
+                                      <input type='hidden' name='language' value=''>
+                                      <input type='hidden' name='idEvento' value="8923">
+                                      <div class='verde'><input type='submit' value='Clasificaciones' class='rounded' ></div>
+                                </form>
+                              </li>
+                               <li class="flex-item">
+                                  <form method="post" action="enviar_email_confirmacion.asp">
+                                      <input type='hidden' name='interfaz_minima' value=''>
+                                      <input type='hidden' name='language' value=''>
+                                      <input type='hidden' name='idEvento' value="8923">
+                                      <input type='hidden' name='accion' value="inicio">
+                                      <div  class='verde'><input type='submit' value='Solicitar confirmación' title="Solicitar email de confirmacion" class='rounded' ></div>
+                                  </form>
+                                </li>
+               </ul>
+             </td>
+         </tr>
+                   </td>
+                  </tr>
+                                        </table>
+            </td></tr>
+                  <tr>
+                    <td class=titulo_tabla_naranja ><img src=".\multimedia\galeria\ImagenDeportivaCarreraPopulardeNavidaddeSotodelReal2026-0.jpg" width="600" onclick="openImagen('.\\multimedia\\galeria\\ImagenDeportivaCarreraPopulardeNavidaddeSotodelReal2026-0.jpg')" class="img4big"></td>
+                  </tr>
+             <tr><td>
+                                        <table class=inner_izquierda_info_evento>
+                                          <tr>
+                                            <td align="center">
+                                            </td>
+                                          </tr>
+                                        </table>
+            </td></tr>
+             <tr><td class=padding_info_evento>
+                     <table class=inner_info_evento>
+                            <tr>
+                                <td class=derecha_info_evento>
+                                    <center>
+                                      <table class=inner_derecha_info_evento>
+    <link rel="stylesheet" type="text/css" href="./lib/flipcountdown-master/jquery.flipcountdown.css" />
+                                        <tr>
+                                          <td colspan="2" class='titulo_info_evento'>
+  <div id='div-counter' class='flipCountDown'>
+</div></td>
+                                        </tr>
+                                          <tr>
+                                              <td colspan="2" class=titulo_info_evento>FICHA DEL EVENTO</td>
+                                          </tr>
+                                          <tr>
+                                              <td class=info_evento_izq_impar>Organiza/Promueve:</td>
+                                              <td class=info_evento_drc_impar>SERVICIO MUNICIPAL DE DEPORTES DEL AYUNTAMIENTO DE SOTO DEL REAL.</td>
+                                          </tr>
+                                          <tr>
+                                              <td class=info_evento_izq_par>Fecha del Evento:</td>
+                                              <td class=info_evento_drc_par>Sábado, 19 de Diciembre  de 2026</td>
+                                          </tr>
+                                          <tr>
+                                              <td class=info_evento_izq_impar>Lugar:</td>
+                                              <td class=info_evento_drc_impar>PLAZA DE LA VILLA.</td>
+                                          </tr>
+                                          <tr>
+                                              <td class=info_evento_izq_par>Localidad:</td>
+                                              <td class=info_evento_drc_par>SOTO DEL REAL</td>
+                                          </tr>
+                                          <tr>
+                                              <td class=info_evento_izq_impar>Provincia:</td>
+                                              <td class=info_evento_drc_impar>MADRID</td>
+                                          </tr>
+                                          <tr>
+                                              <td class=info_evento_izq_par>Actividad:</td>
+                                            <td class=info_evento_drc_par>10:00 inicio de 10K - Carrera.<br> DORSAL 0.<br> 10:00 inicio de 5K5 - Marcha Nórdica.<br> 10:00 inicio de 5K5 - Carrera.<br> 12:00 inicio de INFANTILES.<br> 12:10 inicio de ALEVINES.<br> 12:20 inicio de BENJAMINES.<br> </td>
+                                          </tr>
+                                          <tr>
+                                              <td class=info_evento_izq_impar>Distancias/Duración:</td>
+                                              <td class=info_evento_drc_impar>10K - Carrera: 10.400 m<br> DORSAL 0: Opción No participativa, solidaria con la Cruz Roka<br> 5K5 - Marcha Nórdica: 5.500 m<br> 5K5 - Carrera: 5.500 m<br> INFANTILES: 1.500 m<br> ALEVINES: 1.000 m<br> BENJAMINES: 500 m<br> </td>
+                                          </tr>
+                                          <tr>
+                                              <td class=info_evento_izq_par>Categorías:</td>
+                                              <td class=info_evento_drc_par> VTF 10K (A partir de 45 años)<br>VTM 10K (A partir de 45 años)<br>MARCHA VTF (A partir de 45 años)<br>MARCHA VTM (A partir de 45 años)<br>ABF 5K5 (A partir de 14 años)<br>ABM 5K5 (A partir de 14 años)<br>ABM 10K (De 14 a 44 años)<br>ABF 10K (De 14 a 44 años)<br>MARCHA ABS-F (De 14 a 44 años)<br>MARCHA ABS-M (De 14 a 44 años)<br>INF-F (De 10 a 13 años)<br>INF-M (De 10 a 13 años)<br>ALV-F (De 7 a 9 años)<br>ALV-M (De 7 a 9 años)<br>DORSAL 0 (A partir de 1 años)<br>BJF (De 1 a 6 años)<br>BJM (De 1 a 6 años)<br></td>
+                                          </tr>
+                                          <tr>
+                                              <td class=info_evento_izq_impar>Cuota/Importe: </td>
+                                              <td class=info_evento_drc_impar>10,4K - Carrera: 14 euros<BR>5K5 - Carrera ó Marcha Nórdica: 9 euros<BR>Carreras de Menores: 7 euros<BR>Dorsal 0 (No Participativo - Aportación Solidaria a favor de Cruz Roja): 7 euros</td>
+                                          </tr>
+                                          <tr>
+                                              <td class=info_evento_izq_par>Política de Cancelación:</td>
+                                              <td class=info_evento_drc_par>
+                                                  Al ser un evento solidario, donde la recaudación íntegra va destinado a la causa (CRUZ ROJA), las inscripciones serán definitivas, por lo que en el caso de no poder participar, no se devolverá el importe de la cuota de inscripción.
+                                                       <div align=center>
+                                                           <form action='desinscribir_deportista.asp'>
+                                                              <input type='hidden' name='id_competicion' value="8923" />
+                                                            <div class='rojo'><input type='submit' value='Cancelaciones' class='rounded' ></div>
+                                                           </form>
+                                                       </div>
+                                              </td>
+                                          </tr>
+                                          <tr>
+                                              <td class=info_evento_izq_impar>Fecha Límite Inscripción:</td>
+                                              <td class=info_evento_drc_impar>
+                                                A partir de Viernes, 23 de Octubre  de 2026 hasta el Viernes, 18 de Diciembre  de 2026
+                                              </td>
+                                          </tr>
+                                               <tr>
+                                                   <td class=info_evento_izq_par>Email Organizador:</td>
+                                                   <td class=info_evento_drc_par> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f2989f959d9f9788b2938b869ddf819d869d96979e8097939edc9781">[email&#160;protected]</a></td>
+                                               </tr>
+                                               <tr>
+                                                   <td class=info_evento_izq_impar>Teléfono Organizador:</td>
+                                                   <td class=info_evento_drc_impar> </td>
+                                               </tr>
+                                               <tr>
+                                                   <td class=info_evento_izq_par>Web Organizador:</td>
+                                                   <td class=info_evento_drc_par> <a href="https://www.ayto-sotodelreal.es" target="_blank" class="gris12Naranja">https://www.ayto-sotodelreal.es</a> </td>
+                                               </tr>
+                                               <tr>
+                                                   <td class=info_evento_izq_impar>Reglamento:</td>
+                                                   <td class=info_evento_drc_impar>
+                                                            <a class="gris12Naranja" target='_blank' href=".\multimedia\reglamentos\ReglamentoCarreraPopulardeNavidaddeSotodelReal2026.pdf">Pincha aquí</a>
+                                                   </td>
+                                               </tr>
+                                          <!------------------------------------------->
+                                          <!----------Descripción del Evento----------->
+                                          <!------------------------------------------->
+                                               <tr>
+                                                   <td colspan="2" class=titulo_info_evento>OBSERVACIONES</td>
+                                               </tr>
+                                               <tr>
+                                                   <td class=info_evento_drc_impar colspan=2>
+                                                       Tiene exclusivamente un fin solidario por lo que se donará parte de lo recaudado a la Cruz Roja.<BR><BR>No está permitida la participación con animales de compañía ni atados, ni sueltos.<BR><BR>Las pruebas no competitivas serán  las categorías Alevín y Benjamín (recibirán una medalla a todos los participantes inscritos que terminen su prueba) el resto de pruebas y categorías serán competitivas.<BR><BR>Regalo sorpresa para los 2 mejores disfraces.
+                                                   </td>
+                                               </tr>
+                                               <tr>
+                                                   <td colspan="2" class=titulo_info_evento>TIEMPO EN SOTO DEL REAL</td>
+                                               </tr>
+                                               <tr>
+                                                   <td class=info_evento_drc_impar colspan=2 style="max-width: 535px;" >
+                                                       <div align="center"><div id="c_16bed83669e1712bff2f55f413d58e2f" class="completo"></div></div>
+                                                   </td>
+                                               </tr>
+                                               <tr>
+                                                   <td colspan="2" class=titulo_info_evento>CÓMO LLEGAR A SOTO DEL REAL</td>
+                                               </tr>
+                                               <tr>
+                                                   <td class=info_evento_drc_impar colspan=2 style="max-width: 535px;">
+                                                       <div align="center"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24178.184012700178!2d-3.7973518812302824!3d40.756019885449476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4162e0c84ade63:0xea71593ed41274ce!2s28791 Soto del Real, Madrid!5e0!3m2!1ses!2ses!4v1636377801219!5m2!1ses!2ses" width="500" height="375" style="border:0;" allowfullscreen="" loading="lazy"></iframe></div>
+                                                   </td>
+                                               </tr>
+                                               <tr>
+                                                   <td colspan="2" class=titulo_info_evento>CARACTERÍSTICAS DEL EVENTO</td>
+                                               </tr>
+                                               <tr>
+                                                   <td class=info_evento_drc_impar colspan=2>
+                                                       Se establece un tiempo máximo de 1 hora y 30 minutos.<BR><BR><div align="center"><BR><STRONG>RECORRIDOS</STRONG><BR><BR><STRONG>10K4</STRONG><BR><BR><iframe frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=291061369&elevation=on&images=on&maptype=H" width="600" height="500"></iframe><div style="color:#777;font-size:11px;line-height:16px;">Powered by <a style="color:#4C8C2B;font-size:11px;line-height:16px;" target="_blank" href="https://es.wikiloc.com">Wikiloc</a></div><BR><BR><STRONG>5K5</STRONG><BR><BR><iframe frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=241476906&elevation=on&images=on&maptype=H" width="600" height="500"></iframe><div style="color:#777;font-size:11px;line-height:16px;">Powered by <a style="color:#4C8C2B;font-size:11px;line-height:16px;" target="_blank" href="https://es.wikiloc.com">Wikiloc</a></div><BR><BR><STRONG>Infantiles</STRONG><BR><BR><iframe frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=88487589&elevation=off&images=off&maptype=H" width="600" height="500"></iframe><div style="color:#777;font-size:11px;line-height:16px;">Powered by <a style="color:#4C8C2B;font-size:11px;line-height:16px;" target="_blank" href="https://es.wikiloc.com">Wikiloc</a></div><BR><BR><STRONG>Alevines</STRONG><BR><BR><iframe frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=88491056&elevation=off&images=off&maptype=H" width="600" height="500"></iframe><div style="color:#777;font-size:11px;line-height:16px;">Powered by <a style="color:#4C8C2B;font-size:11px;line-height:16px;" target="_blank" href="https://es.wikiloc.com">Wikiloc</a></div><BR><BR><STRONG>Bejamines</STRONG><BR><BR><iframe frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=88488926&elevation=off&images=off&maptype=H" width="600" height="500"></iframe><div style="color:#777;font-size:11px;line-height:16px;">Powered by <a style="color:#4C8C2B;font-size:11px;line-height:16px;" target="_blank" href="https://es.wikiloc.com">Wikiloc</a></div><BR></div>
+                                                   </td>
+                                               </tr>
+                                      </table>
+                                    </center>
+                                </td>
+                                <!--td class=izquierda_info_evento>
+                                    <center>
+                                    </center>
+                                </!--td-->
+                            </tr>
+                     </table>
+                     <div style="width: 100%;float:left; padding-top: 10px">
+    <ul class="flex-container">
+  </ul>
+                     </div>
+                     <div style="width: 100%;float:left; padding-top: 10px">
+    <ul class="flex-container">
+  </ul>
+                     </div>
+             </td></tr>
+         </table>
+                           <!------------------------------------------------------------------>
+                               </td>
+                               <td valign=top class=drc_total>
+                                   <table class=drc_total >
+                                          <tr>
+                                             <td colspan=3 class=drc_total><br><table class=izq_total>
+    <tr><td align=center >
+      <img src="img/Servired.jpg" width="40px">
+      <img src="img/Visa.png" width="40px">
+      <img src="img/VisaElectron.png" width="40px">
+      <img src="img/MasterCard.png" width="40px">
+      <img src="img/Maestro.png" width="40px">
+      <br>
+    </td></tr>
+</table></td>
+                                          </tr>
+                                          <tr>
+                                            <!--<td width="25px" valign="top" align="center"><img src="../images/block-white_w25.jpg" width="25" height="12"></td>-->
+                                            <td class=espaciado_blanco></td>
+                                             <td valign="top" class=derecha>
+                                                 <br>
+<body onLoad="MM_preloadImages('banners/Logo_InsuranceSport-2018_v2_w200_ON.jpg','multimedia/logos/Logo_InsuranceSport-2018_v2_w200_ON.jpg','multimedia/logos/Imagen_Ticket-SalaElRodajeManzanaresElReal_w200_ON.png','multimedia/logos/Logo_Espa&amp;#241;aSeMueve_ON.png')">
+<br>
+<table width="200" class=derecha>
+    <tr>
+        <td align="center" height=50px>
+            <form action="addorganizador.asp" method="post">
+              <div class=borganizador><input type=submit class=borganizador value=''></div>
+            </form>
+        </td>
+    </tr>
+    <tr>
+        <td align="center" height=50px>
+            <form action="crear_competicion_fast.asp" method="post">
+              <div class=bevento><input type=submit class=bevento  value=''></div>
+            </form>
+        </td>
+    </tr>
+    <tr>
+        <td height="10">
+        </td>
+    </tr>
+</table>
+</br>
+<!-- VENTA DE ENTRADAS -->
+<table class=izquierda border="1" bordercolor="#ff6600">
+	<tr>
+      	<td width="200" align="center" bgcolor="#FF6600">
+            <table height="77" width="200" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+               	  <td height="73" align="center" valign="middle" bgcolor="#ff6600" class="style99">Venta de Entradas</td>
+                </tr>
+   	  	  </table>
+        </td>
+    </tr>
+	<tr>
+      	<td height="135" align="center" bgcolor="#ff6600">
+            <table border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+                  	<td>
+                  		<div align="center">
+                            <a href="https://manzanareselreal.es/actualidad/sala-el-rodaje/" target="_blank" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image18','','multimedia/logos/Imagen_Ticket-SalaElRodajeManzanaresElReal_w200_ON.png',1)">
+								<img src="multimedia/logos/Imagen_Ticket-SalaElRodajeManzanaresElReal_w200_OFF.png" name="Image18" width="180" height="90" border="0" align="middle">
+							</a>
+				  		</div>
+					</td>
+                </tr>
+  		  	</table>
+		</td>
+    </tr>
+<!-- 
+<tr>
+    	<td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+      		<p class="style1">17/09/26 al 22/11/26</p></td>
+</tr>
+<tr>
+      	<td align="center" bgcolor="#ff6600">
+            <table height="272" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+                  	<td>  		
+            			<div align="center">
+							<a href="https://youevent.es/sport/Tabla_FichaEventoOcio.asp?id_competicion=8904"> 
+              					<img src="banners/EXPERIENCIASCONLOS5SENTIDOS_w180.png" width="180" height="252" border="0"> 
+              				</a>
+						</div>
+					</td>
+                </tr>
+        	</table>
+		</td>
+</tr>
+ -->
+</table>
+<!-- END VENTA DE ENTRADAS -->
+</br>
+<!-- MOTEROS --> 
+<table class=izquierda border="1" bordercolor="#ff6600">
+  <tr> 
+    <td align="center"> 
+      <table height="77" width="200" border="0" bordercolor="#ff6600" class=derecha>
+        <tr> 
+          <td height="73" valign="middle" align="center" class="style8_d"> 
+            Eventos Moteros
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+    <tr> 
+      <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+        <span class="style1">Sábado, 19 de Diciembre</span><br>
+        <span class="style1">Madrid (Madrid)</span> </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table class=derecha>
+                <tr>
+                    <td height="241">
+            		<div align="center">
+				<a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8777"> 
+              			<img src="banners/Cartel_20261219_2026PapaNoelada_w180.png" width="180" height="221" border="0"> 
+              			</a>
+			</div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr> 
+      <td align="center" bordercolor="#ff6600" bgcolor="#ff6600" class=derecha border="0"> 
+        <span class="style1">Domingo, 20 de Diciembre</span><br>
+        <span class="style1">Madrid (Madrid)</span> </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table class=derecha>
+                <tr>
+                    <td height="253">
+            		<div align="center">
+				<a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8748"> 
+              			<img src="banners/Cartel_20261220_Papanoelafa20_w180.png" width="180" height="233" border="0"> 
+              			</a>
+			</div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+<!-- LIVE YOUEVENT -->
+<table class=izquierda border="1" bordercolor="#ff6600">
+    <tr>
+        <td align="center" bgcolor="#ff6600">
+		<br>
+            <table height="180" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+							<a href="https://live.youevent.tv/" target="_blank"><img src="banners/YouEvent_ElemMarca1_LiveYE_w180.png" width="180" height="180" border="0"></a>
+                        </div>
+                    </td>
+                </tr>
+      		</table>
+	  	</td>
+    </tr>
+	<tr>
+      	<td width="200" align="center" bgcolor="#ff6600">
+            <table height="77" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+							<a href="https://live.youevent.tv/" target="_blank"><img src="img/Boton_ClasificacionEnTiempoReal.png" width="170" height="64" border="0"></a>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div align="center">
+							<a href="https://www.youtube.com/@LiveYouEvent/" target="_blank"><img src="img/Boton_VideosDeCarrera.png" width="170" height="64" border="0"></a>
+                        </div>
+                    </td>
+                </tr>
+   	  	  </table>
+        </td>
+    </tr>
+</table>
+<!-- END LIVE YOUEVENT -->
+</br>
+<!-- GESTION DE SOCIOS -->
+<table class=izquierda border="1" bordercolor="#ff6600">
+	<tr>
+      	<td width="200" align="center" bgcolor="#FF6600">
+            <table height="150" width="200" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+               	  <td height="73" align="center" valign="middle" bgcolor="#ff6600" class="style99 style103">MEMBRESÍA: Gestión de Socios<br>
+               	    Clubes y Asociaciones </td>
+                </tr>
+   	  	  </table>      </td>
+    </tr>
+	<!--
+    <tr>
+        <td align="center">
+            <table height="277" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+                    <td height="160">
+                        <div align="center">
+                            <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=5209" target="_blank">
+								<img src="banners/Cartel_GestionSociosCAColmenarViejo-20-21_w180.png" width="182" height="257" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+	-->
+</table>
+<!-- END GESTION DE SOCIOS -->
+<!--
+</br>
+-->
+<!-- VENTA DE ARTICULOS -->
+<!--
+<table class=izquierda border="1" bordercolor="#ff6600">
+    <tr>
+        <td align="center" bgcolor="#ff6600">
+            <table height="173" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=6189">
+								<img src="banners/Camiseta_CrossDeAlcobendas-2022_w180.png" width="182" height="153" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+      		</table>
+	  	</td>
+    </tr>
+	<tr>
+      	<td width="200" align="center">
+            <table height="77" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+               	  <td height="73" align="center" valign="middle" bgcolor="#ff6600" class="style99 style103">Compra tu Camiseta Oficial del Cross  de Alcobendas</td>
+                </tr>
+   	  	  </table>
+        </td>
+    </tr>
+</table>
+-->
+<!-- END VENTA DE ARTICULOS -->
+</br>
+<!-- PROYECTOS YOUEVENT -->
+<table class=izquierda border="1" bordercolor="#ff6600">
+	<tr>
+      	<td width="200" align="center" bgcolor="#FF6600">
+            <table height="77" width="200" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+               	  <td height="73" align="center" valign="middle" bgcolor="#ff6600" class="style99">Proyectos YouEvent</td>
+                </tr>
+   	  	  </table>      </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table class=derecha>
+                <tr>
+                    <td height="160">
+                        <div align="center">
+                            <a href="https://www.cantimpalos.club" target="_blank">
+								<img src="banners/Logo_DuVillaDeCantimpalos_w200.png" width="170" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+	<tr>
+        <td align="center">
+            <table height="150" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="http://www.moraltrailrunning.com" target="_blank">
+								<img src="banners/Logo-04_MoralTrail_MARCAdeAGUA.png" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+	<tr>
+        <td align="center">
+            <table height="180" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://runmadridnight.com/" target="_blank">
+								<img src="banners/RunMadridNight_ALFA_w180.png" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+<!--
+	<tr>
+        <td align="center">
+            <table height="160" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://www.cantimpalos.club/carrera-y-marcha/" target="_blank">
+								<img src="banners/Logo_PedestreVegaCantimpalos_w200.png" width="160" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table class=derecha>
+                <tr>
+                    <td>
+						<br>
+                        <div align="center">
+                            <a href="http://www.youevent.es/sport/Tabla_FichaEventoSolidario.asp?id_competicion=728" target="_blank" class="gris12Naranja"><strong>
+                            <span style="font-size: 10pt">Proyecto Solidario-Deportivo</span></strong></a>
+                      	</div>
+                        <br>
+                        <div align="center">
+                            <a href="http://www.youevent.es/sport/Tabla_FichaEventoSolidario.asp?id_competicion=728" target="_self">
+							<img src="banners/banner_raramuri-02.gif" width="180" border="0"></a>
+                        </div>
+                        <br>
+                  </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table height="190" class="derecha">
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="http://www.1km1sonrisa.com" target="_blank">
+								<img src="banners/Logo_1Km1Sonrisa_w180.png" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+-->
+</table>
+<!-- END PROYECTOS YOUEVENT -->
+</br>
+<!-- NUESTROS ORGANIZADORES -->
+<table class=izquierda border="1" bordercolor="#ff6600">
+	<tr>
+      	<td width="200" align="center" bgcolor="#FF6600">
+            <table height="77" width="200" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+           		  <td height="73" align="center" valign="middle" class="style99">Nuestros Organizadores</td>
+                </tr>
+			</table>
+		</td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table height="150" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://crosscantimpalos.com/" target="_blank">
+								<img src="banners/Logo_CrossDeCantimpalos_w180_v2.png" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+     <tr>
+        <td align="center">
+            <table height="160" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://www.fedme.es/" target="_blank">
+								<img src="banners/Logo_FEDME-2023_Firma_w180.png" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table height="150" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://fmm.es/" target="_blank">
+                            <img src="banners/FederacionMadrileñaDeMontañismo-2019.png" width="180" border="0"> </a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+     <tr>
+        <td align="center">
+            <table height="200" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://www.fclm.com/" target="_blank">
+								<img src="banners/Logo_FDMESCYL_w180.png" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table height="200" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://triatlonmadrid.org/" target="_blank">
+								<img src="banners/Banner_FMTriatlon_w180.png" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table height="200" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://iberikatrail.es/" target="_blank">
+								<img src="banners/Iberika_Config1_positivo_w180.png" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table height="200" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://circuitomtbguadalajara.com/" target="_blank">
+								<img src="banners/MTB_Guadalajara_w180.png" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table height="150" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://carreraymarchacajarural.es/" target="_blank">
+								<img src="banners/Logo_CarreraSolidaria-CajaRural-2026.png" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table height="150" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://pedestresdesegovia.blogspot.com/" target="_blank">
+								<img src="banners/banner_CarreraPedestreSegovia.jpg" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table height="150" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://koronamadrid.com/" target="_blank">
+								<img src="banners/BannerKoronaMadrid_2025_w180.png" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table height="130" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://pedrodelgado.com/la-perico" target="_blank">
+								<img src="banners/banner_LaPerico-01_w200.jpg" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table height="130" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://www.mototurismosevilla.es/" target="_blank">
+								<img src="banners/Banner_MotoristaSevilla_w180.png" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table height="130" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://www.clubmda.es/" target="_blank">
+								<img src="banners/Banner_MoturismoDeportuvoAndaluz_w180.png" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+     <tr>
+        <td align="center">
+            <table height="130" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="http://www.adsierra.es/" target="_blank">
+								<img src="banners/Cartel_ADSierra_w180.png" width="180" height="113" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+	<tr>
+        <td align="center">
+            <table height="130" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://provita.es/" target="_blank">
+								<img src="banners/Banner_Provita_w180.png" width="180" height="113" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <table height="150" class=derecha>
+                <tr>
+                    <td>
+                        <div align="center">
+                            <a href="https://cap-alcobendas.es/" target="_blank">
+								<img src="banners/Logo_CrossDeAlcobendas-2025_w180.png" width="180" border="0">
+							</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+<!-- END NUESTROS ORGANIZADORES -->
+</br>
+<!-- BEBIDA OFICIAL -->
+<!--
+<table class=izquierda border="1" bordercolor="#ff6600">
+	<tr>
+      	<td align="center" bgcolor="#FF6600">
+            <table height="77" width="200" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+					<td height="73" align="center" valign="middle" bgcolor="#ff6600" class="style99">Bebida OFICIAL</td>
+                </tr>
+   	  	  	</table>
+		</td>
+    </tr>
+	<tr>
+      	<td align="center">
+            <table height="83" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+                  	<td>
+                  		<div align="center">
+							<a href="https://www.cocacola.es/es/home/" target="_blank" onMouseOver="MM_swapImage('Image19','','multimedia/logos/Logo_CocaCola_06_ON.jpg',1)" onMouseOut="MM_swapImgRestore()"><img src="multimedia/logos/Logo_CocaCola_06_OFF.jpg" name="Image19" width="180" height="63" border="0"></a>
+						</div>
+					</td>
+                </tr>
+        	</table>
+        </td>
+    </tr>
+	<tr>
+      	<td align="center">
+            <table height="102" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+                  	<td>
+                  		<div align="center">
+							<a href="https://www.cocacola.es/powerade/es/home/" target="_blank" onMouseOver="MM_swapImage('Image20','','multimedia/logos/Logo_Powerade-TEXTO_w180_ON.jpg',1)" onMouseOut="MM_swapImgRestore()"><img src="multimedia/logos/Logo_Powerade-TEXTO_w180_OFF.jpg" name="Image20" width="180" height="82" border="0"></a>
+						</div>
+					</td>
+                </tr>
+        	</table>
+        </td>
+    </tr>
+	<tr>
+      	<td align="center">
+            <table height="98" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+                  	<td>
+                  		<div align="center">
+							<a href="https://www.cocacolaespana.es/productos-marcas/aquabona" target="_blank" onMouseOver="MM_swapImage('Image21','','multimedia/logos/Logo_Aquabona_w180_ON.jpg',1)" onMouseOut="MM_swapImgRestore()">
+								<img src="multimedia/logos/Logo_Aquabona_w180_OFF.jpg" name="Image21" width="180" height="83" border="0">
+							</a>
+						</div>
+					</td>
+                </tr>
+        	</table>
+        </td>
+    </tr>
+</table>
+-->
+<!-- END BEBIDA OFICIAL -->
+</br>
+<!-- PARTNERS -->
+<table class=izquierda border="1" bordercolor="#ff6600">
+	<tr>
+      	<td width="200" align="center">
+            <table height="77" width="200" border="0" bordercolor="#ff6600" class=derecha>
+				<tr>
+					<td height="73" align="center" valign="middle" bgcolor="#ff6600" class="style99">Partners YouEvent</td>
+                </tr>
+   	  	  </table>
+        </td>
+    </tr>
+	<tr>
+      	<td align="center">
+            <table height="83" border="0" bordercolor="#ff6600" class=derecha>
+                <tr>
+                  	<td>
+                  		<div align="center">
+                            <a href="https://insurancesport.es/" target="_blank" onMouseOver="MM_swapImage('Image22','','multimedia/logos/Logo_InsuranceSport-2018_v2_w200_ON.jpg',1)" onMouseOut="MM_swapImgRestore()">
+								<img src="multimedia/logos/Logo_InsuranceSport-2018_v2_w200_OFF.jpg" name="Image22" width="180" border="0">
+							</a>
+						</div>
+					</td>
+                </tr>
+        	</table>
+        </td>
+    </tr>
+<!--	
+	<tr>
+      	<td align="center">
+            <table height="100" class=derecha>
+                <tr>
+                  	<td>
+                  		<div align="center">
+							<a href="http://xn--espaasemueve-dhb.es/" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image23','','multimedia/logos/Logo_EspanaSeMueve_ON.png',1)">
+								<img src="multimedia/logos/Logo_EspanaSeMueve_OFF.png" alt="España se Mueve" name="Image23" width="180" border="0">
+							</a>
+						</div>
+					</td>
+                </tr>
+        	</table>
+        </td>
+    </tr>
+-->
+</table>
+<!-- END PARTNERS -->
+                                             </td>
+                                             <!--<td width="25px" valign="top" align="center"><img src="../images/block-white_w25.jpg" width="25" height="12"></td>-->
+                                             <td class=espaciado_blanco></td>
+                                          </tr>
+                                   </table>
+                               </td>
+                               </tr>
+                         </table>
+                               <tr>
+                                 <td class=linea_blanco></td><!--valign="top"><br><br></td>-->
+                               </tr>
+                               <tr>
+                                   <td valign="top">
+<table class="menu_bottom">
+    <tr>
+        <td class=menu_bottom>
+            <a href="index.asp" class=gris12naranja>Inicio</a>&nbsp;&nbsp;|&nbsp;
+            <a href="AreaOrganizadores.asp" class=gris12naranja>Area Organizadores</a>&nbsp;&nbsp;|&nbsp;
+            <a href="index.asp" class=gris12naranja>Quiénes somos</a>&nbsp;&nbsp;|&nbsp;
+            <a href="index.asp" class=gris12naranja>Anúnciate en YouEvent</a>&nbsp;&nbsp;|&nbsp;
+            <a href="Politica.asp" class=gris12naranja>Política de Privacidad</a>&nbsp;&nbsp;|&nbsp;
+            <a href="contactar.asp" class=gris12naranja>Contacto</a>&nbsp;&nbsp;|&nbsp;
+            <a href="contactar.asp" class=gris12naranja>Sugerencias</a>&nbsp;&nbsp;|&nbsp;
+        </td>
+    </tr>
+</table>
+                                   </td>
+                               </tr>
+                               <tr>
+                                 <td class=linea_blanco></td><!--valign="top"><br><br></td>-->
+                               </tr>
+                               <tr>
+                                   <td valign="top">
+                                       <table style="font-size: 9px; color: #cccccc" class=copyright>
+  <tr>
+    <td>
+    &nbsp;&nbsp;&nbsp;
+    <!--script type="text/javascript" src="https://seal.thawte.com/getthawteseal?host_name=youevent.es&amp;size=M&amp;lang=es"></script-->
+    </td>
+  </tr>
+  <tr>
+    <td vAlign="bottom" align="center" class="styleCopyright">© 2026. Todos los derechos reservados. Powered by <a class="gris12Naranja" href='http://www.culminis.es' class=verde14Gris target='_blank'>Culminis</a>.</td>
+  </tr>
+</table>
+                                   </td>
+                               </tr>
+                        </table>
+                    </td></tr>
+                    </table>
+   </center>
+</body>
+</html>
