@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo funciona carreras-running</title>
+<meta name="claude:search" content="Diagrama explicativo del proyecto carreras-running: cómo un workflow semanal de GitHub Actions recoge carreras de running de seis webs, las limpia, deduplica y guarda en un CSV maestro, y publica Excel, web y email. Incluye el mapa de carpetas del repositorio y los estados de una carrera. Es un esquema de flujo vertical por pasos, en blanco, negro y rojo bermellón.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#14110f,#f3ece8);--mute:light-dark(#6b6460,#a99f99);--red:light-dark(#e8401a,#ff5a2e);--soft:light-dark(#fff1ec,#2a1712);--line:light-dark(#e6e0dc,#33261f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,6vw,52px)}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:8px}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1000px;margin:0 auto}
+.lead{max-width:62ch;color:var(--mute);margin:12px 0 0}
+.hero{background:var(--red);color:#fff}
+.hero .lead{color:#fff;opacity:.92}
+.hero b{font-weight:600}
+/* flujo */
+.flow{display:grid;gap:0;margin-top:28px}
+.step{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:start}
+.when{font-family:"Sofia Sans Condensed",sans-serif;font-weight:800;font-size:22px;line-height:1.1;color:var(--red);padding-top:14px;text-align:right}
+.box{background:var(--soft);border-radius:14px;padding:14px 18px}
+.box h3{margin:0 0 4px;font-size:18px}
+.box p{margin:0;color:var(--mute);font-size:15px}
+.box.main{background:var(--ink);color:var(--bg)}
+.box.main p{color:var(--bg);opacity:.8}
+.arrow{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;height:34px}
+.arrow span{position:relative}
+.arrow span+span::before{content:"";position:absolute;left:28px;top:4px;bottom:10px;border-left:3px solid var(--red)}
+.arrow span+span::after{content:"";position:absolute;left:22px;bottom:2px;border:7.5px solid transparent;border-top:9px solid var(--red)}
+.arrow em{position:absolute;left:46px;top:6px;font-style:normal;font-size:13px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{background:var(--bg);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink)}
+.chips span b{color:var(--red);font-weight:600}
+.sub{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:10px}
+.sub div{background:var(--bg);border-radius:10px;padding:10px 12px;font-size:14px;color:var(--mute)}
+.sub div b{display:block;color:var(--ink);font-size:15px}
+.main .sub div{background:color-mix(in srgb,var(--bg) 12%,transparent);color:var(--bg)}
+.main .sub div b{color:var(--bg)}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.out .box{border-top:4px solid var(--red)}
+code{font-size:.92em;background:color-mix(in srgb,var(--mute) 16%,transparent);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+.main code{background:color-mix(in srgb,var(--bg) 18%,transparent)}
+@media(max-width:620px){.step,.arrow{grid-template-columns:minmax(0,1fr);gap:4px}.when{text-align:left;padding-top:0;font-size:19px}.arrow{height:30px}.arrow>span:first-child{display:none}}
+/* carpetas */
+.tree{display:grid;gap:2px;margin-top:20px}
+.row{display:grid;grid-template-columns:230px minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+.row .p{font-family:ui-monospace,Menlo,monospace;font-size:15px;font-weight:600}
+.row .p small{display:block;font-family:"Instrument Sans",sans-serif;font-weight:600;color:var(--red);font-size:13px;margin-top:2px}
+.row .d{color:var(--mute)}
+.row .d b{color:var(--ink);font-weight:600}
+@media(max-width:620px){.row{grid-template-columns:minmax(0,1fr);gap:2px}}
+/* estados */
+figure{margin:20px 0 0}
+figure svg{width:100%;height:auto;max-width:900px;display:block;color:var(--ink)}
+figcaption{color:var(--mute);font-size:14px;margin-top:8px;max-width:70ch}
+.scroll{overflow-x:auto}
+.you{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+.you div{background:var(--soft);border-radius:14px;padding:16px 18px}
+.you h3{margin:0 0 4px;font-size:18px}
+.you p{margin:0;color:var(--mute)}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <h1>Cómo funciona carreras-running</h1>
+    <p class="lead">Cada lunes, GitHub ejecuta un proceso que <b>visita seis webs de carreras</b>, se queda con las carreras de 5 km a maratón de la Comunidad de Madrid, <b>quita los duplicados</b>, guarda el resultado en un CSV y lo publica como Excel, web y email. Nadie tiene que hacer nada.</p>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap">
+    <h2>El proceso, paso a paso</h2>
+    <p class="lead">Lo que ocurre cada lunes dentro de GitHub Actions, de arriba abajo.</p>
+
+    <div class="flow">
+      <div class="step">
+        <div class="when">Lunes 05:00 UTC</div>
+        <div class="box main">
+          <h3>GitHub Actions arranca el workflow</h3>
+          <p><code>.github/workflows/weekly.yml</code> se lanza solo cada lunes (6:00 o 7:00 en Madrid), o a mano desde la pestaña Actions. GitHub presta un servidor temporal, instala el proyecto y ejecuta el pipeline.</p>
+        </div>
+      </div>
+      <div class="arrow"><span></span><span><em>lee config/regions.yaml</em></span></div>
+
+      <div class="step">
+        <div class="when">1 · Descargar</div>
+        <div class="box">
+          <h3>Un adaptador por web</h3>
+          <p>Cada adaptador (<code>src/carreras/sources/</code>) lee los listados y fichas de su web, respetando robots.txt, a 1 petición por segundo.</p>
+          <div class="chips">
+            <span>running.life <b>385</b></span><span>dorsal.pro <b>177</b></span><span>GoTrail <b>114</b></span><span>Youevent <b>34</b></span><span>Correrjuntos <b>13</b></span><span>Sportmaniacs <b>6</b></span>
+          </div>
+        </div>
+      </div>
+      <div class="arrow"><span></span><span><em>≈730 fichas en bruto (se guardan en data/raw/)</em></span></div>
+
+      <div class="step">
+        <div class="when">2 · Limpiar</div>
+        <div class="box">
+          <h3>Normalizar y filtrar</h3>
+          <p>Todo pasa a un formato común y se descarta lo que no toca.</p>
+          <div class="sub">
+            <div><b>Normalizar</b>fechas, km, precio, asfalto o trail</div>
+            <div><b>¿Es de la región?</b>municipio contra la lista del INE</div>
+            <div><b>¿Es correr?</b>fuera duatlón, natación, motos…</div>
+            <div><b>¿5 km a maratón?</b>y que no se haya celebrado ya</div>
+          </div>
+        </div>
+      </div>
+      <div class="arrow"><span></span><span><em>≈640 carreras válidas, muchas repetidas entre webs</em></span></div>
+
+      <div class="step">
+        <div class="when">3 · Unir</div>
+        <div class="box">
+          <h3>Deduplicar y aplicar tus correcciones</h3>
+          <p>Mismo municipio, fecha cercana y nombre parecido = misma carrera. Cada dato sale de la fuente más fiable (inscripción antes que agregador). Después se aplica <code>config/overrides/</code>: fusionar, excluir o añadir a mano.</p>
+        </div>
+      </div>
+      <div class="arrow"><span></span><span><em>≈356 carreras distintas</em></span></div>
+
+      <div class="step">
+        <div class="when">4 · Guardar</div>
+        <div class="box main">
+          <h3><code>data/races.csv</code>: el dato maestro</h3>
+          <p>Una carrera por fila. Reconoce las que ya conocía (aunque cambien de nombre), marca las nuevas, anota los cambios y nunca borra nada. Todo lo demás se genera a partir de este archivo.</p>
+        </div>
+      </div>
+      <div class="arrow"><span></span><span><em>commit «Datos: actualización semanal» en main</em></span></div>
+
+      <div class="step">
+        <div class="when">5 · Publicar</div>
+        <div class="out">
+          <div class="box"><h3>Excel</h3><p><code>data/races.xlsx</code>, con hoja de próximas y hoja del maestro completo.</p></div>
+          <div class="box"><h3>Web</h3><p><code>site/</code> se sube a GitHub Pages: filtros por fecha, municipio, tipo y distancia.</p></div>
+          <div class="box"><h3>Email</h3><p>Solo para ti: carreras nuevas, cambios y estado de cada fuente.</p></div>
+        </div>
+      </div>
+      <div class="arrow"><span></span><span><em>si una web falló, se publica igual con las demás</em></span></div>
+
+      <div class="step">
+        <div class="when">6 · Avisar</div>
+        <div class="box">
+          <h3>Rojo si algo falló</h3>
+          <p>La ejecución termina en rojo en la pestaña Actions y el email dice qué fuente falló. El registro de cada ejecución queda en <code>data/runs.json</code>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
+  <div class="wrap">
+    <h2>Qué hay en cada carpeta</h2>
+    <p class="lead">Ordenadas según el proceso: primero qué se configura, luego el código que trabaja y al final lo que produce.</p>
+    <div class="tree" id="tree"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>La vida de una carrera en el CSV</h2>
+    <p class="lead">Una carrera nunca se borra: cambia de estado. Solo las activas, las no verificadas y las canceladas se ven en la web.</p>
+    <figure>
+      <div class="scroll">
+      <svg viewBox="0 0 900 330" role="img" aria-label="Una carrera nueva entra activa; puede pasar a no verificada si deja de aparecer tres semanas, a cancelada, a celebrada cuando pasa su fecha o a excluida por corrección manual o por ser un duplicado." font-family="Instrument Sans, system-ui, sans-serif" font-size="15">
+        <defs>
+          <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
+        </defs>
+        <g fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="20" y="137" width="130" height="56" rx="28"/>
+          <rect x="290" y="137" width="140" height="56" rx="28" stroke="var(--red)" stroke-width="3"/>
+          <rect x="600" y="15" width="280" height="62" rx="31"/>
+          <rect x="600" y="93" width="280" height="62" rx="31"/>
+          <rect x="600" y="171" width="280" height="62" rx="31" stroke-dasharray="6 5"/>
+          <rect x="600" y="249" width="280" height="62" rx="31" stroke-dasharray="6 5"/>
+          <line x1="150" y1="165" x2="286" y2="165" marker-end="url(#ar)"/>
+          <path d="M430 152 C520 60 540 46 596 46" marker-end="url(#ar)"/>
+          <path d="M430 160 C520 128 550 124 596 124" marker-end="url(#ar)"/>
+          <path d="M430 170 C520 202 550 202 596 202" marker-end="url(#ar)"/>
+          <path d="M430 178 C520 270 540 280 596 280" marker-end="url(#ar)"/>
+        </g>
+        <g fill="currentColor" text-anchor="middle">
+          <text x="85" y="170" font-weight="600">Nueva</text>
+          <text x="360" y="170" font-weight="600" fill="var(--red)">activa</text>
+          <text x="740" y="42" font-weight="600">no verificada</text>
+          <text x="740" y="120" font-weight="600">cancelada</text>
+          <text x="740" y="198" font-weight="600">celebrada</text>
+          <text x="740" y="276" font-weight="600">excluida</text>
+          <g font-size="13" opacity=".72">
+            <text x="218" y="155">1.ª vez vista</text>
+            <text x="740" y="62">3 semanas sin aparecer</text>
+            <text x="740" y="140">la web lo anuncia</text>
+            <text x="740" y="218">pasó su fecha</text>
+            <text x="740" y="296">a mano o por duplicado</text>
+          </g>
+        </g>
+      </svg>
+      </div>
+      <figcaption>Línea continua: se ve en la web. Discontinua: solo queda en el CSV (histórico). Una no verificada vuelve a activa si reaparece en alguna web.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
+  <div class="wrap">
+    <h2>Lo que te toca a ti</h2>
+    <div class="you">
+      <div><h3>Leer el email del lunes</h3><p>Carreras nuevas, inscripciones abiertas, cambios de fecha y si alguna web ha fallado.</p></div>
+      <div><h3>Corregir lo que veas raro</h3><p>Un duplicado, una carrera de fuera o una que falta: una línea en <code>config/overrides/comunidad-de-madrid.yaml</code>.</p></div>
+      <div><h3>Mirar Actions si sale en rojo</h3><p>Normalmente es una web que ha cambiado su HTML: su adaptador necesita un ajuste.</p></div>
+    </div>
+  </div>
+</section>
+
+<script>
+{
+  const folders = [
+    [".github/workflows/", "automatización", "<b>La receta que sigue GitHub.</b> <code>weekly.yml</code> es el proceso de los lunes; <code>check-sources.yml</code> comprueba a mano si cada web responde desde GitHub."],
+    ["config/", "configuración", "<b>Lo que define una región, sin tocar código.</b> <code>regions.yaml</code>: qué webs usar y con qué parámetros. <code>municipios/</code>: los 179 municipios del INE y los alias de pedanías. <code>overrides/</code>: tus correcciones manuales."],
+    ["src/carreras/sources/", "código", "<b>Un adaptador por web</b> (running.life, dorsal.pro, Youevent…). Sabe leer el HTML de su fuente y no contiene nada de Madrid: la región le llega por configuración."],
+    ["src/carreras/", "código", "<b>Los pasos del proceso</b>, uno por archivo: <code>fetching</code> descarga, <code>normalize</code> y <code>geo</code> limpian, <code>dedupe</code> une, <code>overrides</code> aplica tus correcciones, <code>store</code> guarda CSV, Excel y JSON, <code>notify</code> envía el email y <code>pipeline</code> lo encadena todo."],
+    ["data/", "resultado", "<b>Los datos.</b> <code>races.csv</code> es el maestro; <code>races.xlsx</code> su versión Excel; <code>runs.json</code> el registro de cada ejecución; <code>raw/</code> lo que devolvió cada web en bruto; <code>audit/</code> listas para medir la cobertura."],
+    ["site/", "resultado", "<b>La web.</b> <code>index.html</code> es una sola página con filtros; <code>site/data/races.json</code> son los datos que lee."],
+    ["tests/", "control de calidad", "<b>154 pruebas automáticas</b> sobre copias guardadas de páginas reales (<code>fixtures/</code>). No necesitan internet y avisan si un cambio rompe algo."],
+    ["docs/", "documentación", "<b>El porqué de todo.</b> <code>SPEC.md</code> es la especificación; <code>sources.md</code> qué se comprobó de cada web; <code>coverage.md</code> cuántas carreras se nos escapan."],
+    ["scripts/", "utilidades", "Herramientas de desarrollo: comprobar fuentes y capturar páginas nuevas para los tests."],
+  ];
+  document.getElementById("tree").innerHTML = folders.map(([p, k, d]) =>
+    `<div class="row"><div class="p">${p}<small>${k}</small></div><div class="d">${d}</div></div>`).join("");
+}
+</script>
+</body>
+</html>
