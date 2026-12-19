@@ -1,0 +1,409 @@
+[
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/blog/maraton-madrid-guia",
+  "name": "Zurich Rock'n'Roll Maratón Madrid",
+  "date_text": "2027-04-25",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Maratón"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/blog/media-maraton-madrid-2026",
+  "name": "Movistar Medio Maratón de Madrid",
+  "date_text": "2027-04-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Media maratón"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/carrera-san-anton-madrid",
+  "name": "Carrera de San Antón Madrid",
+  "date_text": "2026-01-17",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "15",
+   "22"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "10K",
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/blog/san-silvestre-vallecana-guia",
+  "name": "San Silvestre Vallecana",
+  "date_text": "2026-12-31",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "10K"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/carrera-corte-ingles",
+  "name": "Carrera El Corte Inglés",
+  "date_text": "2026-04-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "10",
+   "18"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "10K",
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/hyatlon-madrid-2026",
+  "name": "Hyatlón Madrid 2026",
+  "date_text": "2026-10-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://www.triatlon.org",
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Circuito FETRI",
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/carrera-libertad-madrid",
+  "name": "Carrera de la Libertad Madrid",
+  "date_text": "2026-05-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "12",
+   "18"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Popular",
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/carrera-ruta-091-madrid",
+  "name": "Carrera Solidaria Ruta 091 Madrid",
+  "date_text": "2026-10-18",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": "Casa de Campo",
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "6K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "10",
+   "17"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://ruta091.es",
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Solidaria",
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/carrera-empresas-madrid",
+  "name": "Carrera de las Empresas Madrid",
+  "date_text": "2026-12-13",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5 km",
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://agencia.lastlap.com/la-carrera-de-las-empresas/",
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Popular",
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/zurich-rock-and-roll-running-series-madrid",
+  "name": "Rock'n'Roll Running Series Madrid 10K",
+  "date_text": "2026-09-20",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "20",
+   "30"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Popular",
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/carrera-ponle-freno",
+  "name": "Ponle Freno",
+  "date_text": "2026-11-29",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Popular",
+   "detail_start_date": "2026-11-15"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/carrera-mujer-madrid",
+  "name": "Carrera de la Mujer Madrid",
+  "date_text": "2026-05-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "6,4 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "14.95",
+   "16.95"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://www.carreradelamujer.com/muj-madrid",
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Popular",
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/maraton-alpino-madrileno",
+  "name": "Maratón Alpino Madrileño",
+  "date_text": "2026-06-14",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Navacerrada",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "42K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "30",
+   "50"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Trail",
+   "event_status": "EventScheduled"
+  }
+ }
+]

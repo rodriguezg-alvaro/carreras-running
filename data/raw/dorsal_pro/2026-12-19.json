@@ -1,0 +1,5271 @@
+[
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/tres-cantos/carrera-de-navidad-tres-cantos",
+  "name": "Carrera de Navidad Tres Cantos",
+  "date_text": "2026-12-19",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Tres Cantos",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/ii-carrera-de-navidad-tres-cantos-",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/pedrezuela/iberika-trail-san-silvestre-pedrezuela-10-km",
+  "name": "Iberika Trail San Silvestre Pedrezuela",
+  "date_text": "2026-12-19",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Pedrezuela",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "19.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://iberikatrail.es/info/san-silvestre-pedrezuela/inscripcion-2026",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/san-silvestre-de-hortaleza-10-km",
+  "name": "San Silvestre de Hortaleza",
+  "date_text": "2026-12-19",
+  "end_date_text": null,
+  "start_time": "11:00",
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "10.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.duatlonvaldebebas.es/web/otrasansilvestreesposible/inscripciones-2021/",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-de-papa-noel-el-corte-ingles",
+  "name": "Carrera de Papá Noel El Corte Inglés",
+  "date_text": "2026-12-20",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://lacarreradepapanoel.com",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/aranjuez/carrera-popular-villa-de-aranjuez",
+  "name": "Carrera Popular Villa de Aranjuez",
+  "date_text": "2026-12-20",
+  "end_date_text": null,
+  "start_time": "12:00",
+  "municipality": "Aranjuez",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "19.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://carrerapopulararanjuez.com/",
+  "registration_url": "https://web.rockthesport.com/es/event/42-carrera-popular-caixabank-villa-de-aranjuez",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/pinto/san-pintena-10-km",
+  "name": "San Pinteña",
+  "date_text": "2026-12-20",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Pinto",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "16.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://www.cuevakunyhebles.com",
+  "registration_url": "https://web.rockthesport.com/es/event/xiv-san-pintena-2026",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/valdetorres-de-jarama/san-silvestre-valdetorres-de-jarama",
+  "name": "San Silvestre Valdetorres de Jarama",
+  "date_text": "2026-12-26",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Valdetorres de Jarama",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://idjinscripciones.burgos.es/inscripcion/san-silvestre-valdetorres-de-jarama-2026",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/colmenar-viejo/san-silvestre-colmenar-viejo-10-km",
+  "name": "San Silvestre Colmenar Viejo",
+  "date_text": "2026-12-31",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Colmenar Viejo",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sansilvestrecolmenarviejo.com",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/alcala-de-henares/san-silvestre-complutense",
+  "name": "San Silvestre Complutense",
+  "date_text": "2026-12-31",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Alcalá de Henares",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://deporticket.com/web-evento/13959-san-silvestre-complutense",
+  "registration_url": "https://www.deporticket.com/web-evento/13959-san-silvestre-complutense",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/alcobendas/san-silvestre-de-alcobendas",
+  "name": "San Silvestre de Alcobendas",
+  "date_text": "2026-12-31",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Alcobendas",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sansilvestrealcobendas.com",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/getafe/san-silvestre-de-getafe",
+  "name": "San Silvestre de Getafe",
+  "date_text": "2026-12-31",
+  "end_date_text": null,
+  "start_time": "11:00",
+  "municipality": "Getafe",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://sansilvestregetafe.com",
+  "registration_url": "https://www.deporticket.com/web-evento/12770-xliv-san-silvestre-de-getafe",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/las-rozas-de-madrid/san-silvestre-de-las-rozas-10-km",
+  "name": "San Silvestre de Las Rozas",
+  "date_text": "2026-12-31",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "las rozas",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sansilvestredelasrozas.es",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/san-silvestre-vallecana",
+  "name": "San Silvestre Vallecana",
+  "date_text": "2026-12-31",
+  "end_date_text": null,
+  "start_time": "16:50",
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "27.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://www.sansilvestrevallecana.com/",
+  "registration_url": "https://www.sansilvestrevallecana.com/inscripcion_popular.php",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/trofeo-paris-de-atletismo-10-km",
+  "name": "Trofeo Paris de Atletismo",
+  "date_text": "2027-01-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/xxvi-trofeo-paris-de-atletismo",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/10k-sanchinarro",
+  "name": "10K Sanchinarro",
+  "date_text": "2027-01-24",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "14.80"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.rockthesport.com/es/evento/10k-5k-sanchinarro-2027/inscripcion/selecciona-tarifa",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/torrelaguna/iberika-trail-torrelaguna-26-5-km",
+  "name": "IBERIKA TRAIL - TORRELAGUNA",
+  "date_text": "2027-01",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Torrelaguna",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "26,5 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/villar-del-olmo/trail-del-cocido-villareno",
+  "name": "Trail Del Cocido Villareño",
+  "date_text": "2027-01",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Villar del Olmo",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "15 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://web.rockthesport.com/es/event/2-trail-del-cocido-villareno",
+  "registration_url": "https://www.sportradio.es/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/los-molinos/backyard-ultra-los-molinos-42-195-km",
+  "name": "Backyard Ultra Los Molinos",
+  "date_text": "2027-01",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Los Molinos",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "42 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://ccnorte.com/evento/detalle/page/1/id/3241/6-edicion-backyard-ultra-los-molinos",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/getafe/media-maraton-ciudad-de-getafe",
+  "name": "Media Maratón Ciudad de Getafe",
+  "date_text": "2027-01-31",
+  "end_date_text": null,
+  "start_time": "10:30",
+  "municipality": "Getafe",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "34.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://www.mediadegetafe.com/",
+  "registration_url": "https://inscripciones.runrunsports.com/eventos/xxvii-medio-maraton-internacional-ciudad-de-getafe",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-solidaria-por-la-salud-mental-10-km",
+  "name": "Carrera Solidaria por la Salud Mental",
+  "date_text": "2027-02-07",
+  "end_date_text": null,
+  "start_time": "09:00",
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "17.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://www.carrerasaludmental.com/",
+  "registration_url": "https://web.rockthesport.com/es/event/xiv-carrera-solidaria-por-la-salud-mental",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/alcala-de-henares/carrera-marcha-dale-cana-al-ela",
+  "name": "Carrera Marcha Dale Caña Al Ela",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Alcalá de Henares",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.deporticket.com/web-evento/12688-ii-carrera-marcha-dale-cana-al-ela",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/las-tablas/media-maraton-de-fuencarral-el-pardo",
+  "name": "Media Maratón de Fuencarral - El Pardo",
+  "date_text": "2027-02-14",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Las Tablas",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "17.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://www.mediamaratonfuencarralelpardo.com",
+  "registration_url": "https://www.mediamaratonfuencarralelpardo.com",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/medio-maraton-fuencarral-el-pardo",
+  "name": "Medio Maratón Fuencarral-El Pardo",
+  "date_text": "2027-02-14",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "17.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://www.mediamaratonfuencarralelpardo.com/",
+  "registration_url": "https://www.deporticket.com/web-evento/14123-media-maraton-de-fuencarral-el-pardo-2027",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/parla/we-run-ciudad-de-parla",
+  "name": "We Run Ciudad de Parla",
+  "date_text": "2027-02-14",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Parla",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "15.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://www.e3pd.com",
+  "registration_url": "https://eventos.e3pd.com/eventos/werun-parla-2027",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-de-la-primavera-16-km",
+  "name": "Carrera de la Primavera",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "16 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "23.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.rockthesport.com/es/evento/carrera-de-la-primavera-comunidad-de-madrid-2027-ano-de-la-cabra-2027/inscripcion/selecciona-tarifa",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/alpedrete/extrem-dura",
+  "name": "Extrem+Dura",
+  "date_text": "2027-02-16",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Alpedrete",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "410 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://ccnorte.com/evento/detalle/page/1/id/3339/extremdura",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/parla/corre-cobo-10-km",
+  "name": "Corre Cobo",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Parla",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/corre-cobo-2026",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/lago-de-la-casa-de-campo/corre-por-una-causa-madrid-10-km",
+  "name": "Corre Por Una Causa - Madrid",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.entreculturas.org/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/patones/carrera-de-montana-reino-de-patones-12-km",
+  "name": "Carrera de Montaña Reino de Patones",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Patones",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://carreraspopulares.com/carrera/carrera-de-montana-reino-de-patones",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/15km-metlife-madrid-activa",
+  "name": "15Km MetLife Madrid Activa",
+  "date_text": "2027-02-28",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "15 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.madrid15km.es/web-evento/13860-15km-metlife-madrid-activa",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-familiar-fesd-colegio-ntra-sra-de-loreto",
+  "name": "Carrera Familiar Fesd - Colegio Ntra. Sra. De Loreto",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "3 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.sportradio.es/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/san-sebastian-de-los-reyes/cross-de-sanse",
+  "name": "Cross de Sanse",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "sanse",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.forevent.es",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/pinto/marcha-pinto-contra-el-cancer-infantil",
+  "name": "Marcha Pinto Contra El Cáncer Infantil",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Pinto",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "3 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/iv-marcha-pinto-contra-el-cancer-infantil",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/media-maraton-de-latina-madrid",
+  "name": "Media Maratón de Latina - Madrid",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://mediamaratonlatina.com/",
+  "registration_url": "https://mediamaratonlatina.com/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/robledo-de-chavela/trail-running-del-cocido-13-km",
+  "name": "Trail del Cocido",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Robledo de Chavela",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://running.life/en/event/trail-running-del-cocido",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-solidaria-del-dia-mundial-del-rinon",
+  "name": "Carrera Solidaria del Día Mundial del Riñón",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://running.life/en/event/carrera-solidaria-del-dia-mundial-del-rinon",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/iberika-trail-mataelpino-20-29-km",
+  "name": "IBERIKA TRAIL - MataElPino",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "mataelpino",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "20,29 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/rivas-vaciamadrid/trail-natura-rivas-vaciamadrid-14-km",
+  "name": "Trail Natura Rivas Vaciamadrid",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Rivas-Vaciamadrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "14 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.rivastrailnatura.com",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/arroyo-del-fresno/carrera-construyendo-familias-10-km",
+  "name": "Carrera Construyendo +Familias",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Arroyo del Fresno",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://grupopinilla.com/carrera-arroyo-fresno/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/collado-villalba/la-tragamillas-21-097-km",
+  "name": "La Tragamillas",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Collado Villalba",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "21 km",
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.latragamillas.es",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/leganes/las-2-leguas-de-leganes",
+  "name": "Las 2 Leguas de Leganés",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Leganés",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.las2leguas.com/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/morata-de-tajuna/legua-moratena",
+  "name": "Legua Morateña",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Morata de Tajuña",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/1765962152",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/villamanta/tractorismo-race-12-km",
+  "name": "Tractorismo Race",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Villamanta",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://tractorismorunner.com",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/torrejon-de-ardoz/villa-de-torrejon-10k-miguel-gomez",
+  "name": "Villa de Torrejon 10k Miguel Gomez",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Torrejón de Ardoz",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "11.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://inscripcionesdeportivas.timinglap.com/inscripcion/viii-villa-de-torrejon-10k-miguel-gomez/",
+  "registration_url": "https://inscripcionesdeportivas.timinglap.com/inscripcion/viii-villa-de-torrejon-10k-miguel-gomez",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/fuentiduena-de-tajo/trail-guardianes-del-tajo-10-km",
+  "name": "Trail Guardianes del Tajo",
+  "date_text": "2027-03-14",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Fuentidueña de Tajo",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8939",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/guadalix-de-la-sierra/iberika-trail-guadalix-de-la-sierra-12-5-km",
+  "name": "IBERIKA TRAIL - GUADALIX DE LA SIERRA",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Guadalix de la Sierra",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12,5 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-del-agua",
+  "name": "Carrera del Agua",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.esmadrid.com/agenda/carrera-agua",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/leganes/carrera-intercampus-10-km",
+  "name": "Carrera Intercampus",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Leganés",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://intercampus.uc3m.es/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/caldas-de-reyes/trail-laxe-dos-bolos-19-7-km",
+  "name": "Trail Laxe Dos Bolos",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Caldas de Reyes",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "19,7 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/5-km-de-madrid",
+  "name": "5 Km de Madrid",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://running.life/en/event/5-km-de-madrid",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/madrid-medio-maraton",
+  "name": "Movistar Madrid Medio Maratón",
+  "date_text": "2027-04-04",
+  "end_date_text": null,
+  "start_time": "09:15",
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "69.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://www.mediomaratonmadrid.es/",
+  "registration_url": "https://www.mediomaratonmadrid.es/web-evento/13064-movistar-madrid-medio-maraton-2027",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/ambite/trail-el-caballero-de-ambite-14-km",
+  "name": "Trail El Caballero de Ambite",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Ambite",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "14 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/v-trail-el-caballero-de-ambite",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-bomberos-de-madrid",
+  "name": "Carrera Bomberos de Madrid",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://www.carrerabomberosmadrid.es/",
+  "registration_url": "https://www.deporticket.com/web-evento/12545-xiv-carrera-bomberos-de-madrid",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/mejorada-del-campo/carrera-de-primavera-de-mejorada-del-campo-10-km",
+  "name": "Carrera de Primavera de Mejorada del Campo",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Mejorada del Campo",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/san-agustin-del-guadalix/iberika-trail-san-agustin-del-guadalix-10-km",
+  "name": "IBERIKA TRAIL - SAN AGUSTIN DEL GUADALIX",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "San Agustín del Guadalix",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/torres-de-la-alameda/alameda-trail-torres-13-km",
+  "name": "Alameda Trail Torres",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Torres de la Alameda",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://alamedatrail.com/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-madrid-en-marcha-contra-el-cancer-5-km",
+  "name": "Carrera Madrid En Marcha Contra El Cáncer",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5 km",
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://running.life/en/event/carrera-madrid-en-marcha-contra-el-cancer",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-popular-stop-sanfilippo-10-km",
+  "name": "Carrera Popular Stop Sanfilippo",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/xiii-carrera-popular-stop-sanfilippo",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-por-la-hemofilia-4-km",
+  "name": "Carrera por la Hemofilia",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "4 km",
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/en/races/viii-carrera-por-la-hemofilia-2026",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/humanes-de-madrid/circuito-terrasur-humanes",
+  "name": "Circuito TerraSur Humanes",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Humanes de Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/villarejo-de-salvanes/villaretrail-homenaje-al-atleta-antonio-cerezo",
+  "name": "Villaretrail Homenaje al Atleta Antonio Cerezo",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Villarejo de Salvanés",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-inclusiva-fundacion-luis-orione",
+  "name": "Carrera Inclusiva Fundación Luis Orione",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/valdilecha/trail-del-capellan-de-valdilecha",
+  "name": "Trail del Capellán de Valdilecha",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Valdilecha",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/bustarviejo/trail-mina-de-la-plata-14-km",
+  "name": "Trail Mina de la Plata",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Bustarviejo",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "14 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/rock-n-roll-madrid-maraton",
+  "name": "Zurich Rock 'n' Roll Running Series Madrid - Maratón",
+  "date_text": "2027-04-25",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "120.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://rocknrollmadridrun.com/",
+  "registration_url": "https://www.rockthesport.com/es/evento/zurich-rock-n-roll-running-series-madrid-2027",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/rock-n-roll-madrid-media-maraton",
+  "name": "Zurich Rock 'n' Roll Running Series Madrid - Media Maratón",
+  "date_text": "2027-04-25",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "80.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://rocknrollmadridrun.com/",
+  "registration_url": "https://www.rockthesport.com/es/evento/zurich-rock-n-roll-running-series-madrid-2027",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/el-escorial/carrera-solidaria-caritas-sierra-10-km",
+  "name": "Carrera Solidaria Cáritas Sierra",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "El Escorial",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/viii-carrera-solidaria-caritas-sierra",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/san-agustin-del-guadalix/madrid-spartan-trifecta-weekend-10-km",
+  "name": "Madrid Spartan Trifecta Weekend",
+  "date_text": "2027-05-08",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://spartan.com/en/race/detail/11052/overview",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/manzanares-el-real/cross-de-la-pedriza",
+  "name": "Cross de la Pedriza",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Manzanares el Real",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "25 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/vuelta-a-la-casa-de-campo-17-km",
+  "name": "Vuelta a la Casa de Campo",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "16,5 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://www.vueltacasadecampo.com/",
+  "registration_url": "https://www.vueltacasadecampo.com/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-de-la-mujer-madrid",
+  "name": "Carrera de la Mujer Central Lechera Asturiana Madrid",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "15.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://www.carreradelamujer.com/muj-madrid",
+  "registration_url": "https://www.carreradelamujer.com/muj-madrid",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/buitrago-del-lozoya/100-kilometros-en-24-horas-100-km",
+  "name": "100 Kilómetros en 24 Horas",
+  "date_text": "2027-05-22",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Buitrago del Lozoya",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "100 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://100km24horas.es",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/mostoles/ilumina-mostoles-10-km",
+  "name": "Ilumina Móstoles",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Móstoles",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://iluminamostoles.com/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/lozoyuela-navas-sieteiglesias/iberika-trail-lozoyuela-11-km",
+  "name": "Iberika Trail Lozoyuela",
+  "date_text": "2027-05-23",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "lozoyuela",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8951",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/inrace-madrid-10-km",
+  "name": "InRACE Madrid",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/algete/marcha-algete-contra-el-cancer",
+  "name": "Marcha Algete contra el Cáncer",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Algete",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/zarzalejo/trail-running-de-la-lentejada-10-km",
+  "name": "Trail Running de La Lentejada",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Zarzalejo",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.circuito4desafios.com/traildelalentejada",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/lago-de-la-casa-de-campo/carrera-por-la-esclerosis-multiple-10-km",
+  "name": "Carrera Por La Esclerosis Múltiple",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Lago de la Casa de Campo",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://eventsthinker.com/esclerosismultiple/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/miraflores-de-la-sierra/cross-de-cuerda-larga",
+  "name": "Cross de Cuerda Larga",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Miraflores de la Sierra",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "26 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/madrid-vintage-run-by-totalenergies",
+  "name": "Madrid Vintage Run by TotalEnergies",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/gascones/ela-trail-solidario-de-gascones-15-km",
+  "name": "ELA Trail Solidario de Gascones",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Gascones",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "15 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/navacerrada/kilometro-vertical-de-la-barranca",
+  "name": "Kilómetro Vertical de la Barranca",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Navacerrada",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "7 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/aranjuez/backyard-aranjuez-o1r",
+  "name": "Backyard Aranjuez - O1R",
+  "date_text": "2027-06-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Aranjuez",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://onlyonerace.es",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cercedilla/cross-alpino-del-telegrafo",
+  "name": "Cross Alpino del Telégrafo",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cercedilla",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cercedilla/maraton-alpino-madrileno",
+  "name": "Maratón Alpino Madrileño",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cercedilla",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "42,195 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/valdetorres-de-jarama/backyard-el-reto-valdetorres-de-jarama-20-km",
+  "name": "Backyard El Reto Valdetorres de Jarama",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Valdetorres de Jarama",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "20 km",
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "55.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripciones.river2time.com/inscripcion/ii-backyard-el-reto-valdetorres-de-jarama/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-correr-sin-glu10-10-km",
+  "name": "Carrera Correr SIN GLU10",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/valdemanco/iberika-trail-valdemanco-11-4-km",
+  "name": "IBERIKA TRAIL - VALDEMANCO",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Valdemanco",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11,4 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/valdemanco/nocturna-de-valdemanco-11-km",
+  "name": "Nocturna de Valdemanco",
+  "date_text": "2027-06-19",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Valdemanco",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8952",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/klm-carrera-norte-vs-sur",
+  "name": "KLM Carrera Norte vs Sur",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/manzanares-el-real/run-madrid-night-manzanares",
+  "name": "Run Madrid Night - Manzanares",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Manzanares el Real",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/colmenar-de-oreja/trail-nocturno-san-juan-bautista",
+  "name": "Trail Nocturno San Juan Bautista",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Colmenar de Oreja",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-popular-guardia-real",
+  "name": "Carrera Popular Guardia Real",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/alpedrete/carrera-nocturna-de-trail-running-los-negrales-memorial-pepelu-17-km",
+  "name": "Carrera Nocturna de Trail Running Los Negrales - Memorial Pepelu",
+  "date_text": "2027-07-16",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Alpedrete",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "17 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8783",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/trofeo-san-lorenzo-de-lavapies",
+  "name": "Trofeo San Lorenzo de Lavapiés",
+  "date_text": "2027-07",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/chinchon/5k-chinchon-solidaria",
+  "name": "5K Chinchón Solidaria",
+  "date_text": "2027-08",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Chinchón",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/beer-night-trail-de-navas-del-marques",
+  "name": "Beer Night Trail de Navas del Marqués",
+  "date_text": "2027-08",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/miraflores-de-la-sierra/beer-night-trail-de-miraflores-de-la-sierra",
+  "name": "Beer Night Trail de Miraflores de La Sierra",
+  "date_text": "2027-08",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Miraflores de la Sierra",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "9,5 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/san-sebastian-de-los-reyes/toro-run-san-sebastian-de-los-reyes-10-km",
+  "name": "Toro Run San Sebastián de los Reyes",
+  "date_text": "2027-08",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "San Sebastián de los Reyes",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/nuevo-baztan/carrera-churrigueresca",
+  "name": "Carrera Churrigueresca",
+  "date_text": "2027-08",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Nuevo Baztán",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/san-martin-de-valdeiglesias/carrera-popular-luis-miguel-martin-berlanas",
+  "name": "Carrera Popular Luís Miguel Martín Berlanas",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "San Martín de Valdeiglesias",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripciones.runrunsports.com/eventos/xiv-carrera-popular-luis-miguel-martin-berlanas",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/navalcarnero/carrera-popular-navalcarnero",
+  "name": "Carrera Popular Navalcarnero",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Navalcarnero",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "6,4 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/los-molinos/subida-a-la-virgen-del-espino",
+  "name": "Subida a la Virgen del Espino",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Los Molinos",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-vertical-de-abantos",
+  "name": "Carrera Vertical de Abantos",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "4,18 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://carreraverticalabantos.es/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/brunete/we-run-brunete",
+  "name": "We Run Brunete",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Brunete",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/tres-cantos/carrera-nocturna-de-tres-cantos",
+  "name": "Carrera Nocturna de Tres Cantos",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Tres Cantos",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/humanes-de-madrid/carrera-popular-de-humanes-de-madrid",
+  "name": "Carrera Popular de Humanes de Madrid",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Humanes de Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/torrejon-de-la-calzada/carrera-nocturna-torrejon-de-la-calzada",
+  "name": "Carrera Nocturna Torrejón de la Calzada",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Torrejón de la Calzada",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/manzanares-el-real/madrid-segovia-100k-102-km",
+  "name": "Madrid-Segovia 100k",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "102 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.100kmadridsegovia.com/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/fuente-el-saz-de-jarama/marcha-fuente-el-saz-contra-el-cancer",
+  "name": "Marcha Fuente el Saz Contra el Cáncer",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Fuente el Saz de Jarama",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/ibercaja-madrid-corre-por-madrid",
+  "name": "Ibercaja Madrid Corre por Madrid",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/parla/5k-nocturnos-parla",
+  "name": "5k Nocturnos Parla",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Parla",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-popular-del-corazon",
+  "name": "Carrera Popular del Corazón",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/cross-popular-cerro-almodovar",
+  "name": "Cross Popular Cerro Almodóvar",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-menudos-corazones-10-km",
+  "name": "Carrera Menudos Corazones",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cercedilla/carrera-por-montana-las-dehesas-15-km",
+  "name": "Carrera por Montaña Las Dehesas",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cercedilla",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "15 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-down-madrid-10-km",
+  "name": "Carrera Down Madrid",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/fuenlabrada/carrera-solidaria-ruta-091-fuenlabrada",
+  "name": "Carrera Solidaria Ruta 091 Fuenlabrada",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Fuenlabrada",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/aranjuez/trail-aranjuez-el-peluca-11-km",
+  "name": "Trail Aranjuez el Peluca",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Aranjuez",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/navacerrada/gran-trail-penalara-104-km",
+  "name": "Gran Trail de Peñalara",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Navacerrada",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "104 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://grantrailgtp.com/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/24-horas-de-la-tapia",
+  "name": "24 Horas de la Tapia",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "16 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://trimad.org/wp-content/uploads/2026/08/24h-de-la-tapia-2.026.pdf",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/coslada/24h-non-stop-coslada",
+  "name": "24H Non Stop Coslada",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Coslada",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://carreraspopulares.com/carrera/24h-non-stop-coslada",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/alcala-de-henares/carrera-vertical-torregarena",
+  "name": "Carrera Vertical Torregarena",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Alcalá de Henares",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripcionesdeportivas.timinglap.com/inscripcion/vi-carrera-vertical-torregarena-cruz-roja-corredor-norte",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/manzanares-el-real/cross-al-yelmo",
+  "name": "Cross al Yelmo",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Manzanares el Real",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "16 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8514",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/alcala-de-henares/cross-universidad-de-alcala",
+  "name": "Cross Universidad de Alcalá",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Alcalá de Henares",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.deporticket.com/web-evento/13977-cross-uah-2026",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/las-rozas-de-madrid/trail-las-rozasrun-10-km",
+  "name": "Trail Las RozasRun",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Las Rozas de Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://mmxe.tyrproducciones.com",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/arganda-del-rey/carrera-arganda-del-rey-en-marcha-contra-el-cancer",
+  "name": "Carrera Arganda del Rey en Marcha contra el Cáncer",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Arganda del Rey",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://madridenmarchacontraelcancer.org/project/x-carrera-arganda-del-rey-en-marcha-contra-el-cancer/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-contra-el-suicidio-10-km",
+  "name": "Carrera Contra El Suicidio",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/v-carrera-contra-el-suicidio",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-de-la-ciencia-madrid",
+  "name": "Carrera de la Ciencia",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://www.carreradelaciencia.com",
+  "registration_url": "https://www.carreradelaciencia.com",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/alpedrete/carrera-intersocial-de-montana-de-semed",
+  "name": "Carrera Intersocial de Montaña de SEMED",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Alpedrete",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8883",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-popular-butarque-villaverde",
+  "name": "Carrera Popular Butarque – Villaverde",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.butarque.es/carrera/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/getafe/carrera-por-la-discapacidad-dedines-10-km",
+  "name": "Carrera por la discapacidad Dedines",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Getafe",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.deporticket.com/web-evento/13906-xiv-carrera-por-la-discapacidad-dedines",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/rivas-vaciamadrid/carrera-solidaria-por-la-biodiversidad-10-km",
+  "name": "Carrera Solidaria por la Biodiversidad",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Rivas-Vaciamadrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/v-carrera-solidaria-por-la-biodiversidad",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-solidaria-ruta-091-de-madrid",
+  "name": "Carrera Solidaria Ruta 091 de Madrid",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://ruta091.es/carrera/carrera-solidaria-ruta-091-madrid-2026",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/colmenar-viejo/carrera-y-marcha-solidaria-asprodico-10-km",
+  "name": "Carrera y Marcha Solidaria Asprodico",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Colmenar Viejo",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8810",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/dc-super-heroes-run",
+  "name": "DC Super Heroes Run",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.dcsuperheroesrun.com",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/fuenlabrada/media-maraton-de-fuenlabrada-10-km",
+  "name": "Media Maratón de Fuenlabrada",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Fuenlabrada",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.deporticket.com/web-evento/13728-xxviii-media-maraton-y-xv-10-km-de-fuenlabrada",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/10-km-de-carabanchel-del-alto-al-bajo",
+  "name": "10 km de Carabanchel Del Alto al Bajo",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://deporticket.com/web-evento/13230-10-km-de-carabanchel-del-alto-al-bajo",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-hazvisible22q-10-km",
+  "name": "Carrera #HazVisible22q",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://22q.es/contenido/56-VI-carrera-hazvisible22q.html",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/coslada/carrera-de-la-logistica",
+  "name": "Carrera de la Logistica",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Coslada",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://carreraspopulares.com/carrera/carrera-de-la-logistica",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/getafe/carrera-getafe-contra-el-cancer",
+  "name": "Carrera Getafe Contra el Cáncer",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Getafe",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://madridenmarchacontraelcancer.org/project/vi-carrera-getafe-en-marcha-contra-el-cancer",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/pozuelo-de-alarcon/carrera-popular-ciudad-de-pozuelo-10-km",
+  "name": "Carrera Popular Ciudad de Pozuelo",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Pozuelo de Alarcón",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/13-carrera-popular-ciudad-de-pozuelo",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-popular-dia-del-ictus-10-km",
+  "name": "Carrera Popular Día del Ictus",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://carrerapopulardiadelictus.es",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/torrejon-de-ardoz/carrera-solidaria-a-favor-de-manos-unidas",
+  "name": "Carrera Solidaria a favor de Manos Unidas",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Torrejón de Ardoz",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://deporticket.com/web-evento/13734-14a-carrera-solidaria-a-favor-de-manos-unidas",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/velilla-de-san-antonio/cross-solidario-velilla-de-san-antonio-10-km",
+  "name": "Cross Solidario Velilla de San Antonio",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Velilla de San Antonio",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://avaibooksports.com/inscripcion/viii-cross-solidario-velilla-de-san-antonio",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/el-derbi-de-las-aficiones",
+  "name": "El Derbi de las Aficiones",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://derbidelasaficiones.com",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/la-cabrera/iberika-trail-la-cabrera-16-km",
+  "name": "Iberika Trail La Cabrera",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "La Cabrera",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "16 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://iberikatrail.es/info/la-cabrera/programa-horarios-2026",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/villanueva-de-perales/legua-villanueva-de-perales",
+  "name": "Legua Villanueva de Perales",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Villanueva de Perales",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://leguadevillanuevadeperales.com",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/night-run-riyadh-air-metropolitano",
+  "name": "Night Run Riyadh Air Metropolitano",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://circuitonightrun.com",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/paracuellos-de-jarama/bee-backyard-trail-los-berrocales",
+  "name": "Bee Backyard Trail Los Berrocales",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Paracuellos de Jarama",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/2026-bee-backyard-trail-los-berrocales",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/manzanares-el-real/cross-3-refugios-11-km",
+  "name": "Cross 3 Refugios",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Manzanares el Real",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/xxxv-cross-3-refugios",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/moralzarzal/moraltrail-race-10-km",
+  "name": "Moraltrail Race",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Moralzarzal",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://moraltrailrunning.com",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/daganzo-de-arriba/carrera-popular-villa-de-daganzo-10-km",
+  "name": "Carrera Popular Villa de Daganzo",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Daganzo de Arriba",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripcionesdeportivas.timinglap.com/inscripcion/26-carrera-popular-villa-de-daganzo",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/media-maraton-popular-de-moratalaz",
+  "name": "Media Maratón Popular de Moratalaz",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.deporticket.com/web-evento/13304-49a-media-maraton-de-moratalaz",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/trofeo-marathon-de-campo-a-traves-6-km",
+  "name": "Trofeo Marathon de Campo a Través",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "6 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://deporticket.com/web-evento/14076-67o-trofeo-marathon-de-campo-a-traves",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/el-molar/iberika-trail-el-molar-12-km",
+  "name": "Iberika Trail El Molar",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "El Molar",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8325",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-muevete-por-la-diabetes-10-km",
+  "name": "Carrera Muévete por la Diabetes",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://mueveteporladiabetes.org",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-popular-madrid-tambien-solidario-10-km",
+  "name": "Carrera Popular Madrid También Solidario",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/15-carrera-popular-madrid-tambien-solidario",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/pinto/carrera-popular-running-pinto-10-km",
+  "name": "Carrera Popular Running Pinto",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Pinto",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/carrera-popular-5km-y-10-km-running-pinto",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/fuentiduena-de-tajo/legua-popular-subida-al-castillo",
+  "name": "Legua Popular Subida al Castillo",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Fuentidueña de Tajo",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/xxviii-legua-popular-subida-al-castillo",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/ponle-freno-madrid-10-km",
+  "name": "Ponle Freno Madrid",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/ponle-freno-madrid-2026",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/alcobendas/barbie-run-alcobendas-madrid-10-km",
+  "name": "Barbie Run Alcobendas Madrid",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Alcobendas",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://asdeporte.com/evento/barbie-run-madrid-2026-a2h",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-contra-el-cancer-de-pancreas-madrid-10-km",
+  "name": "Carrera Contra el Cáncer de Páncreas - Madrid",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://carreracancerpancreas.es/carrera-madrid",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-corre-segura",
+  "name": "Carrera Corre Segura",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://deporticket.com/web-evento/13685-ii-carrera-corre-segura",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/torrejon-de-la-calzada/carrera-popular-solidaria-corre-para-pararlo",
+  "name": "Carrera Popular Solidaria - Corre Para Pararlo",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Torrejón de la Calzada",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/vii-carrera-contra-la-violencia-de-genero-corre-para-pararlo",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-tecnocasa-vuela-contra-la-violencia-de-genero-10-km",
+  "name": "Carrera Tecnocasa Vuela - Contra la Violencia de Género",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://eventsthinker.com/vuela",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/colmenar-viejo/carrera-y-marcha-popular-solidaria-cerro-de-la-marmota-10-km",
+  "name": "Carrera y Marcha Popular Solidaria Cerro de la Marmota",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Colmenar Viejo",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8805",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/corre-por-un-mundo-sostenible-10-km",
+  "name": "Corre por un Mundo Sostenible",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://correporunmundosostenible.es",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/corre-sin-resistencias",
+  "name": "Corre sin Resistencias",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/corre-sin-resistencias-26",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/ciempozuelos/trail-de-los-cerros-y-las-trincheras-11-km",
+  "name": "Trail de los Cerros y las Trincheras",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Ciempozuelos",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8905",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/zara-athleticz-speed-run",
+  "name": "Zara Athleticz Speed Run",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://speedrun.es",
+  "registration_url": "https://speedrun.es",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-popular-de-la-constitucion-espanola-distrito-de-barajas",
+  "name": "Carrera Popular de la Constitución Española Distrito de Barajas",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://carreradelaconstitucion.es",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/trofeo-akiles-10-km",
+  "name": "Trofeo Akiles",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/xlv-trofeo-akiles",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/paracuellos-de-jarama/carrera-popular-paracuellos-de-jarama-10-km",
+  "name": "Carrera Popular Paracuellos de Jarama",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Paracuellos de Jarama",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://deporticket.com/web-evento/12544-xx-carrera-popular-paracuellos-de-jarama",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/tielmes/trail-san-silvestre-tembleca",
+  "name": "Trail San Silvestre Tembleca",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Tielmes",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/iv-trail-san-silvestre-tembleca-",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/madrid/carrera-de-las-empresas-madrid-10-km",
+  "name": "Carrera de las Empresas Madrid",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://www.carreradelasempresas.com/",
+  "registration_url": "https://www.carreradelasempresas.com/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/villanueva-de-la-canada/carrera-navidad-villanueva-de-la-canada-10-km",
+  "name": "Carrera Navidad Villanueva de la Cañada",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Villanueva de la Cañada",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/1789575263",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ }
+]

@@ -2061,5 +2061,366 @@
   "total_maestro": 330,
   "publicadas": 330,
   "cambios": []
+ },
+ {
+  "fecha": "2026-12-19",
+  "region_id": "comunidad-de-madrid",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 6,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 34,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 385,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 114,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 177,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 13,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 45,
+   "ninguna distancia entre 4.5 y 42.5 km": 39,
+   "municipio fuera de la región": 1,
+   "ya celebrada": 9
+  },
+  "tras_deduplicar": 360,
+  "nuevas": 30,
+  "actualizadas": 330,
+  "total_maestro": 360,
+  "publicadas": 360,
+  "cambios": [
+   {
+    "race_id": "navidad-cabrera-2026-la-cabrera",
+    "nombre": "III CARRERA DE NAVIDAD DE LA CABRERA",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-pintena-2026-pinto",
+    "nombre": "San Pinteña",
+    "kind": "fecha_confirmada",
+    "detail": "2026-12-20"
+   },
+   {
+    "race_id": "san-silvestre-buitrago-lozoya-2026-buitrago-del-lozoya",
+    "nombre": "San Silvestre de Buitrago del Lozoya",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-complutense-2026-alcala-de-henares",
+    "nombre": "San Silvestre Complutense",
+    "kind": "fecha_confirmada",
+    "detail": "2026-12-31"
+   },
+   {
+    "race_id": "san-silvestre-solidaria-alpedretena-2026-alpedrete",
+    "nombre": "San Silvestre Solidaria Alpedreteña",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-navacerrada-2026-navacerrada",
+    "nombre": "San Silvestre - Navacerrada",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-senderista-villa-ducal-estremera-2027-estremera",
+    "nombre": "Carrera Popular y Marcha Senderista Villa Ducal de Estremera",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-solidaria-paz-alcobendas-2027-alcobendas",
+    "nombre": "Carrera y Marcha Solidaria de la Paz - Alcobendas",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-torrelaguna-2027-torrelaguna",
+    "nombre": "Iberika Trail Torrelaguna",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-latina-madrid-2027-madrid",
+    "nombre": "Media Maratón de Latina - Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corre-cobo-2027-parla",
+    "nombre": "Corre Cobo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-cocido-2027-robledo-de-chavela",
+    "nombre": "Trail del Cocido",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-sanse-2027-san-sebastian-de-los-reyes",
+    "nombre": "Cross de Sanse",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "titan-trail-chinchon-2027-chinchon",
+    "nombre": "Titan Trail - Chinchón",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-guadalix-sierra-2027-guadalix-de-la-sierra",
+    "nombre": "Iberika Trail Guadalix de la Sierra",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "villaretrail-2027-villarejo-de-salvanes",
+    "nombre": "IX VILLARETRAIL",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-18 → 2027-02-21 (confirmada)"
+   },
+   {
+    "race_id": "villaretrail-2027-villarejo-de-salvanes",
+    "nombre": "IX VILLARETRAIL",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "agua-2027-madrid",
+    "nombre": "Carrera del Agua",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-mataelpino-2027-el-boalo",
+    "nombre": "Iberika Trail Mataelpino",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-caballero-ambite-2027-ambite",
+    "nombre": "Trail El Caballero de Ambite",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "inclusiva-fundacion-luis-orione-2027-madrid",
+    "nombre": "Carrera Inclusiva Fundación Luis Orione",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "primavera-mejorada-campo-2027-mejorada-del-campo",
+    "nombre": "Carrera de Primavera de Mejorada del Campo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-san-agustin-guadalix-2027-san-agustin-del-guadalix",
+    "nombre": "Iberika Trail San Agustín del Guadalix",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "villaretrail-2027-villarejo-de-salvanes-2",
+    "nombre": "Villaretrail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-caritas-sierra-2027-el-escorial",
+    "nombre": "Carrera Solidaria Cáritas Sierra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-lentejada-2027-zarzalejo",
+    "nombre": "Trail Running de La Lentejada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "xtrem-trail-molinos-2027-los-molinos",
+    "nombre": "Xtrem Trail Los Molinos",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-lozoyuela-2027-lozoyuela-navas-sieteiglesias",
+    "nombre": "Iberika Trail Lozoyuela",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-30 → 2027-05-23"
+   },
+   {
+    "race_id": "iberika-trail-lozoyuela-2027-lozoyuela-navas-sieteiglesias",
+    "nombre": "Iberika Trail Lozoyuela",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-lozoyuela-2027-lozoyuela-navas-sieteiglesias-2",
+    "nombre": "Iberika Trail Lozoyuela",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run-madrid-night-manzanares-2027-manzanares-el-real",
+    "nombre": "Run Madrid Night - Manzanares",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ela-trail-gascones-2027-gascones",
+    "nombre": "ELA Trail Gascones",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "backyard-aranjuez-o1r-2027-aranjuez",
+    "nombre": "Backyard Aranjuez - O1R",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-valdemanco-2027-valdemanco",
+    "nombre": "Nocturna de Valdemanco",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "5k-chinchon-solidaria-2027-chinchon",
+    "nombre": "5K Chinchón Solidaria",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "beer-night-trail-navas-marques-2027-madrid",
+    "nombre": "Beer Night Trail de Navas del Marqués",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "beer-night-trail-miraflores-sierra-2027-miraflores-de-la-sierra",
+    "nombre": "Beer Night Trail de Miraflores de La Sierra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "churrigueresca-2027-nuevo-baztan",
+    "nombre": "Carrera Churrigueresca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "we-run-brunete-2027-brunete",
+    "nombre": "We Run Brunete",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "humanes-madrid-2027-humanes-de-madrid",
+    "nombre": "Carrera Popular de Humanes de Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-cerro-almodovar-2027-madrid",
+    "nombre": "Cross Popular Cerro Almodóvar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "luis-miguel-martin-berlanas-2027-san-martin-de-valdeiglesias",
+    "nombre": "Carrera Popular Luís Miguel Martín Berlanas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "montana-dehesas-2027-cercedilla",
+    "nombre": "40ª EDICIÓN CARRERA POR MONTAÑA LAS DEHESAS",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-universidad-alcala-2027-alcala-de-henares",
+    "nombre": "Cross Universidad de Alcalá",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-aranjuez-peluca-2027-aranjuez",
+    "nombre": "Trail Aranjuez el Peluca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "km-carabanchel-alto-al-bajo-2027-madrid",
+    "nombre": "10 km de Carabanchel Del Alto al Bajo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-cabrera-2027-la-cabrera",
+    "nombre": "Iberika Trail La Cabrera",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "corre-sin-resistencias-2027-madrid",
+    "nombre": "Corre sin Resistencias",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pinto-2027-pinto",
+    "nombre": "Carrera Popular Running Pinto",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-molar-2027-el-molar",
+    "nombre": "Iberika Trail El Molar",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "empresas-madrid-2027-madrid",
+    "nombre": "Carrera de las Empresas Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "iberika-trail-pedrezuela-2027-pedrezuela",
+    "nombre": "IBERIKA TRAIL - PEDREZUELA 2027",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ]
  }
 ]
