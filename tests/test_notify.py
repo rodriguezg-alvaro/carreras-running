@@ -150,3 +150,9 @@ def test_cli_dry_run_and_stale(tmp_path, monkeypatch):
     for k in ("SMTP_USER", "SMTP_PASSWORD", "NOTIFY_EMAIL"):
         monkeypatch.delenv(k, raising=False)
     assert notify.main(args) == 1
+
+
+def test_month_only_race_line():
+    line = notify.race_line(race("m", "Cross de Sanse", date(2027, 2, 1), fecha_precision="mes",
+                                 fecha_confirmada=False))
+    assert line["fecha"] == "febrero 2027 (sin día)"

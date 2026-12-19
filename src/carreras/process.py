@@ -92,7 +92,7 @@ def _process_one(
     if race is None:
         stats.discard("sin fecha", raw)
         return None
-    if (race.fecha_fin or race.fecha_inicio) < today:
+    if race.ultimo_dia() < today:
         stats.discard("ya celebrada", raw)
         return None
     if race.distancias_km and not in_scope(race.distancias_km):

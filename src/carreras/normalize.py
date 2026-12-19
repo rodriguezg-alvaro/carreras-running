@@ -49,6 +49,14 @@ SPANISH_MONTHS = {
 }
 
 
+def parse_month(text: str | None) -> date | None:
+    """Fecha con solo año y mes ("2027-01"): devuelve el día 1 de ese mes."""
+    m = re.fullmatch(r"(\d{4})-(\d{2})", (text or "").strip())
+    if not m or not 1 <= int(m[2]) <= 12:
+        return None
+    return date(int(m[1]), int(m[2]), 1)
+
+
 def parse_date(text: str | None) -> date | None:
     """ISO ("2026-12-20", "2027-01-03T11:00:00.0000000") o "20 dic 2026"."""
     if not text:
@@ -183,7 +191,7 @@ TRAIL_HINTS = {"trail", "montana", "mountain"}
 NOT_RUNNING = re.compile(
     r"\b(natacion|swim|open water|aguas abiertas|patinaje|patines|roller|triatlon|triathlon|duatlon|"
     r"duathlon|ducross|acuatlon|aquatlon|aquathlon|aquarun|swimrun|swim run|ciclismo|btt|mtb|gravel|"
-    r"bike|bici|marcha nordica|nordic walking|obstaculos|spartan|hyrox|deka|padel|pickleball)\b"
+    r"bike|bici|marcha nordica|nordic walking|obstaculos|spartan|hyrox|hyatlon|deka|padel|pickleball)\b"
 )
 NOT_RUNNING_HINTS = {"obstaculos", "triathlon", "swimbike", "nordic", "walking"}
 
@@ -287,7 +295,7 @@ ROMAN = r"(?=[mdclxvi])m{0,3}(?:cm|cd|d?c{0,3})(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,
 NOISE_WORDS = {
     "carrera", "popular", "edicion", "ed", "trofeo", "memorial", "de", "del", "la", "el", "los",
     "las", "y", "en", "a", "por", "nationale", "nederlanden", "nn", "movistar", "zurich", "edp",
-    "mapfre", "asics", "adidas", "nike", "powerade", "ibercaja", "toyota", "metlife",
+    "mapfre", "running", "series", "asics", "adidas", "nike", "powerade", "ibercaja", "toyota", "metlife",
 }
 
 
@@ -311,6 +319,18 @@ def race_id(name: str, start: date, municipality: str) -> str:
 # --------------------------------------------------------------------------- RawRace -> Race
 
 
+def elevations(items: list[str], distances: list[float]) -> dict[float, int]:
+    """«22 km=930» -> {22.0: 930}, solo para distancias que tiene la carrera."""
+    out: dict[float, int] = {}
+    for item in items:
+        dist_text, _, metres = item.partition("=")
+        d = parse_distance(dist_text)
+        merged = merge_distances([d]) if d is not None else []
+        if merged and merged[0] in distances and metres.strip().replace(".", "").isdigit():
+            out[merged[0]] = int(metres.strip().replace(".", ""))
+    return out
+
+
 def to_race(
     raw: RawRace,
     *,
@@ -323,6 +343,10 @@ def to_race(
 ) -> Race | None:
     """Convierte una RawRace ya validada geográficamente. None si no hay fecha."""
     start = parse_date(raw.date_text)
+    precision = "dia"
+    if start is None:
+        start = parse_month(raw.date_text)
+        precision = "mes"
     if start is None:
         return None
     end = parse_date(raw.end_date_text)
@@ -339,7 +363,10 @@ def to_race(
             notes.append("distancia deducida del nombre")
     distances = merge_distances(distances)
     pmin, pmax = prices_for(raw)
+    elevation = elevations(raw.elevation_text, distances)
     official_url, registration_url = split_urls(raw.official_url, raw.registration_url)
+    if raw.extra.get("municipio_sin_verificar"):
+        notes.append("municipio sin verificar: la fuente no da el lugar")
     event_status = str(raw.extra.get("event_status") or "")
     if event_status in ("EventPostponed", "EventRescheduled"):
         notes.append("aplazada según la fuente")
@@ -360,13 +387,15 @@ def to_race(
         tipo=classify_type(raw),
         distancias_km=distances,
         categorias=categories(distances),
+        desnivel_positivo_m=elevation,
         precio_min=pmin,
         precio_max=pmax,
         moneda=(raw.currency or default_currency) if pmin is not None else default_currency,
         inscripcion_estado=registration_status(raw.registration_status_text),
         url_oficial=official_url,
         url_inscripcion=registration_url,
-        fecha_confirmada=raw.date_confirmed if raw.date_confirmed is not None else True,
+        fecha_confirmada=(raw.date_confirmed if raw.date_confirmed is not None else True) and precision == "dia",
+        fecha_precision=precision,
         fuentes=[raw.source],
         urls_fuente=[raw.source_url],
         primera_vez_visto=seen_on,

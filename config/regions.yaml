@@ -10,10 +10,13 @@ comunidad-de-madrid:
   municipality_aliases_file: config/municipios/es-madrid-alias.csv  # núcleos y pedanías -> municipio
   sources:
     sportmaniacs: { province: "Madrid" }                 # filtro en local por addressRegion (JSON-LD)
+    youevent:     { province_id: 650 }                    # id de la provincia en el calendario; solo carreras a pie
     running_life: { path: "calendario-carreras/espana/madrid", details: true }   # details: abre cada ficha (web oficial)
     gotrail:      { path: "calendario-montana/espana/madrid" }   # subconjunto de running.life: solo para marcar tipo trail
-    ayto_madrid_pdf: { pdf_file: "data/manual/ayto-madrid/calendario.pdf" }  # descarga manual: madrid.es bloquea IPs de nube
-    correrjuntos: { region_name: "Comunidad de Madrid" }  # baja prioridad: confirmación de fechas
+    # ayto_madrid_pdf: descartada (19/12/2026). madrid.es bloquea la nube y el único PDF
+    # publicado (datos.madrid.es) es de la temporada 2025. Ver docs/sources.md.
+    dorsal_pro:   { province: "madrid" }                  # agregador; lugar poco fiable (ver docs/sources.md)
+    correrjuntos: { province: "Madrid" }                  # editorial: grandes carreras; filtro en local por data-province
     # Descartadas o bloqueadas (ver docs/sources.md):
     # finishers:    sus CGU (art. 13.4) prohíben el scraping y crear calendarios con sus datos
     # rockthesport: su aviso legal prohíbe la extracción; el listado sale de /api/ (robots.txt lo prohíbe)

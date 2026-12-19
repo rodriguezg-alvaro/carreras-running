@@ -2,9 +2,10 @@
 
 from __future__ import annotations
 
+import calendar
 from datetime import date
 from enum import StrEnum
-from typing import Any
+from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
@@ -92,7 +93,7 @@ class RawRace(BaseModel):
     lat: float | None = None
     lon: float | None = None
     distances_text: list[str] = Field(default_factory=list)  # "10 km", "21.0975", "5K"...
-    elevation_text: list[str] = Field(default_factory=list)
+    elevation_text: list[str] = Field(default_factory=list)  # "22 km=930" (distancia=metros D+)
     race_type_hint: str | None = None     # "trail", "road", "montaña"...
     price_text: list[str] = Field(default_factory=list)
     currency: str | None = None
@@ -129,12 +130,23 @@ class Race(BaseModel):
     url_oficial: str | None = None
     url_inscripcion: str | None = None
     fecha_confirmada: bool = True
+    # "mes": la fuente solo da el mes (fecha_inicio es el día 1); nunca se inventa el día.
+    fecha_precision: Literal["dia", "mes"] = "dia"
     fuentes: list[str] = Field(default_factory=list)
     urls_fuente: list[str] = Field(default_factory=list)
     primera_vez_visto: date
     ultima_vez_visto: date
     estado: RaceStatus = RaceStatus.ACTIVA
     notas: str | None = None
+
+    def ultimo_dia(self) -> date:
+        """Último día en que puede celebrarse (fin, o fin de mes si solo se conoce el mes)."""
+        if self.fecha_fin:
+            return self.fecha_fin
+        if self.fecha_precision == "mes":
+            last = calendar.monthrange(self.fecha_inicio.year, self.fecha_inicio.month)[1]
+            return self.fecha_inicio.replace(day=last)
+        return self.fecha_inicio
 
     @property
     def es_nueva(self) -> bool:

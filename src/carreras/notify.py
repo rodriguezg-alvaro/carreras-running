@@ -42,6 +42,7 @@ MAX_NEW_IN_EMAIL = 100  # la primera ejecución trae todas como nuevas: el resto
 CHANGE_LABELS = {
     "fecha_cambiada": "Fecha cambiada",
     "fecha_confirmada": "Fecha confirmada",
+    "fecha_concretada": "Ya tiene día (antes solo el mes)",
     "inscripcion_abierta": "Inscripción abierta",
     "no_verificada": "Ya no aparece en las fuentes (no verificada)",
     "reaparece": "Vuelve a aparecer",
@@ -55,6 +56,8 @@ SOURCE_STATES = {
     "pais_no_soportado": "— país no soportado",
 }
 WEEKDAYS = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
+MONTHS_LONG = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+               "septiembre", "octubre", "noviembre", "diciembre"]
 MONTHS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 
 
@@ -112,7 +115,9 @@ def best_url(race: Race) -> str | None:
 
 def race_line(race: Race) -> dict[str, str]:
     when = fmt_date(race.fecha_inicio)
-    if not race.fecha_confirmada:
+    if race.fecha_precision == "mes":
+        when = f"{MONTHS_LONG[race.fecha_inicio.month - 1]} {race.fecha_inicio.year} (sin día)"
+    elif not race.fecha_confirmada:
         when += " (prevista)"
     return {
         "nombre": race.nombre,

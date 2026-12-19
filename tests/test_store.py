@@ -160,3 +160,19 @@ def test_excel_export(published):
     assert ws["A3"].value == "NUEVA" and ws["A2"].value is None
     assert ws["Q2"].hyperlink.target == "https://oficial.example"
     assert wb["Dato maestro"].max_row == 4
+
+
+def test_month_only_race_round_trip_past_and_day_announced(tmp_path):
+    month = race(day=date(2027, 3, 1), fecha_precision="mes", fecha_confirmada=False)
+    path = tmp_path / "races.csv"
+    write_master(path, [StoredRace(month, 0)], D0)
+    assert read_master(path)[0].race.fecha_precision == "mes"
+    # Sigue siendo futura hasta que acaba el mes.
+    stored, _ = run([], [month], date(2027, 3, 20))
+    assert stored[0].race.estado != RaceStatus.CELEBRADA
+    # Cuando la fuente publica el día se avisa como «fecha_concretada».
+    stored, _ = run([], [month], D0)
+    day = race(day=date(2027, 3, 14))
+    stored, rep = run(stored, [day], D0 + timedelta(days=7))
+    assert [c.kind for c in rep.changes] == ["fecha_concretada"]
+    assert stored[0].race.fecha_precision == "dia"

@@ -82,13 +82,23 @@ Deja `email-preview/email.txt` y `email-preview/email.html`. Para enviarlo de ve
 set -a && . ./.env && set +a && python -m carreras.notify --region comunidad-de-madrid
 ```
 
+## Auditoría de cobertura
+
+`data/audit/*.csv` son listas de referencia (de otras webs o hechas a mano) con las columnas `nombre, fecha, municipio, url, nota`. Para compararlas con el dato maestro y con lo que devolvieron las fuentes:
+
+```bash
+python -m carreras.audit --region comunidad-de-madrid data/audit/*.csv
+```
+
+Resultados y recomendaciones en `docs/coverage.md`.
+
 ## Estado
 
 - [x] 1. Esqueleto, modelos, `config/regions.yaml` y municipios del INE (179)
 - [x] 2. Verificación de fuentes
-- [ ] 3. Adaptadores: running.life, GoTrail y Sportmaniacs hechos; faltan PDF del Ayuntamiento y Correrjuntos
+- [x] 3. Adaptadores: running.life, GoTrail, Sportmaniacs, Correrjuntos, dorsal.pro y Youevent (el PDF del Ayuntamiento se descarta: no hay calendario vigente)
 - [x] 4. Normalización, validación geográfica, filtro y deduplicación
 - [x] 5. CSV maestro, Excel y JSON
 - [x] 6. Web (`site/index.html`)
 - [x] 7. Workflow semanal y email (`.github/workflows/weekly.yml`, `src/carreras/notify.py`)
-- [ ] 8. Auditoría de cobertura
+- [x] 8. Auditoría de cobertura (`docs/coverage.md`): cobertura estimada del 80–90 %
