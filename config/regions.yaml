@@ -8,6 +8,7 @@ comunidad-de-madrid:
   name: Comunidad de Madrid
   municipalities_file: config/municipios/es-madrid.csv   # INE, 1/1/2026, 179 municipios
   municipality_aliases_file: config/municipios/es-madrid-alias.csv  # núcleos y pedanías -> municipio
+  overrides_file: config/overrides/comunidad-de-madrid.yaml           # correcciones manuales
   sources:
     sportmaniacs: { province: "Madrid" }                 # filtro en local por addressRegion (JSON-LD)
     youevent:     { province_id: 650 }                    # id de la provincia en el calendario; solo carreras a pie
