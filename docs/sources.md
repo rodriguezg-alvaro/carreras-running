@@ -86,7 +86,7 @@
 - `https://eventsthinker.com` reinicia la conexión TLS (`Connection reset by peer`); `http://` redirige a HTTPS. Sus carreras se inscriben en RockTheSport y aparecen en el PDF del Ayuntamiento y en running.life.
 
 ### Otras plataformas (#9)
-- Toprun, MyChip, Cronochip y RunRunSports responden 200 y su robots.txt no las bloquea por completo. Se verificarán a fondo en el inventario del paso 8, priorizándolas según cuántas `url_inscripcion` apunten a cada una.
+- Toprun, MyChip, Cronochip y RunRunSports responden 200 y su robots.txt no las bloquea por completo. Verificadas en el paso 8: ninguna aporta carreras de Madrid (ver la tabla al final).
 
 ## Sobre GitHub Actions
 - Los bloqueos de Ahotu, Deporticket y madrid.es son de CDN anti-bot (Cloudflare/Akamai) y afectan a IPs de centro de datos, así que **lo esperable es que GitHub Actions también quede bloqueado**. No se ha comprobado si el bloqueo depende del User-Agent porque eso exigiría hacerse pasar por un navegador.
@@ -95,7 +95,7 @@
 
 ## Estimación de cobertura
 - Con running.life + Sportmaniacs + PDF del Ayuntamiento + Correrjuntos se cubren ~390 carreras antes de filtrar distancia (4,5–42,5 km) y deduplicar.
-- Hueco principal: carreras que solo están en RockTheSport/Finishers. Se medirá en la auditoría de cobertura (paso 8), comparando a mano con Finishers.
+- Medida en la auditoría del paso 8: entre el 80 y el 90 % de las carreras de la región (ver `docs/coverage.md`).
 
 ## Adaptadores implementados (paso 3)
 
@@ -132,3 +132,19 @@ Dominios de las 101 webs oficiales que enlaza running.life: youevent.es (32), we
 Descartes: 43 por no ser carreras a pie (duatlón, triatlón, natación, patinaje, obstáculos, swimrun…) y 29 porque ninguna de sus distancias está entre 4,5 y 42,5 km (millas, infantiles, ultras). Ninguna se descartó por municipio gracias a la tabla de alias de pedanías (`config/municipios/es-madrid-alias.csv`).
 
 **Tras deduplicar quedan 330 carreras** en 101 municipios: 230 de asfalto, 93 de trail y 7 sin clasificar; 102 aparecen en más de una fuente y 24 no tienen distancia conocida (marcadas "sin distancia: revisar"; no se descartan).
+
+## Fuentes verificadas en la auditoría (paso 8, 19/12/2026)
+
+| Fuente | Acceso desde la nube | robots.txt | Términos | Madrid | Conclusión |
+|---|---|---|---|---|---|
+| **dorsal.pro** | OK | Permite todo salvo `/api`, `/admin`, `/cuenta` | Sin cláusula contra la extracción (titular SOPA LAB SL) | Página `/carreras/provincia/madrid` con 175 carreras en HTML | **Candidata a adaptador** (ver `docs/coverage.md`) |
+| **Youevent** | OK | No tiene (404) | La política de privacidad no menciona la extracción | `Calendario.asp`: tabla con nombre, localidad, provincia y deporte; paginada por JavaScript | Viable, pero en la muestra no aporta nada que no tengamos (14/14) |
+| **ClubRunning** | OK | `Crawl-delay: 5`, permite el calendario | Aviso legal: prohíbe reproducir los contenidos «con fines comerciales» sin autorización | `/calendario/?provincia=Madrid` | Dudosa: el proyecto no es comercial, pero conviene pedir permiso antes |
+| Trotealo | OK | Prohíbe los listados filtrados (`?provincia=`, `?mes=`…) | No revisados | Fichas sueltas | Descartada: el listado por provincia está prohibido |
+| carreraspopulares.com | OK | Permite todo | No revisados | Listado de Madrid | Pendiente de revisar términos |
+| Timinglap | OK | Permite las fichas | — | El listado exige iniciar sesión | Descartada como fuente (solo fichas sueltas) |
+| Toprun | OK | Permite todo | — | App Angular centrada en la Comunidad Valenciana | Descartada: no aporta Madrid |
+| Cronochip | OK | Permite todo | — | Cronometrador andaluz, sin calendario de Madrid | Descartada |
+| RunRunSports | OK | Permite todo | — | Plataforma para organizadores, sin calendario de Madrid en portada | Descartada |
+| MyChip | OK | No tiene (404) | — | App de una sola página sin listado en HTML | Descartada |
+| Federación de Atletismo de Madrid | **403 (Cloudflare)** | Señales de contenido | — | Calendario de carreras populares | Bloqueada desde la nube; útil como referencia manual |
