@@ -29,13 +29,22 @@ def normalize_place(name: str) -> str:
 class Municipalities:
     """Lista de municipios de una región, cargada del CSV de config/municipios/."""
 
-    def __init__(self, path: Path) -> None:
+    def __init__(self, path: Path, aliases_path: Path | None = None) -> None:
         self._by_key: dict[str, dict[str, str]] = {}
+        by_code: dict[str, dict[str, str]] = {}
         with path.open(encoding="utf-8", newline="") as f:
             for row in csv.DictReader(f):
+                by_code[row["ine_code"]] = row
                 for col in ("nombre", "nombre_ine"):
                     if row.get(col):
                         self._by_key[normalize_place(row[col])] = row
+        # Núcleos de población y pedanías que las fuentes usan como si fueran municipios.
+        if aliases_path is not None and aliases_path.exists():
+            with aliases_path.open(encoding="utf-8", newline="") as f:
+                for row in csv.DictReader(f):
+                    if row["ine_code"] not in by_code:
+                        raise ValueError(f"Alias {row['alias']!r}: código INE desconocido {row['ine_code']}")
+                    self._by_key.setdefault(normalize_place(row["alias"]), by_code[row["ine_code"]])
 
     def __len__(self) -> int:
         return len({r["ine_code"] for r in self._by_key.values()})

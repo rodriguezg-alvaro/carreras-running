@@ -4,7 +4,7 @@
   "source_url": "https://gotrail.run/es/carrera/iberika-trail-san-silvestre-pedrezuela",
   "name": "Iberika Trail San Silvestre Pedrezuela",
   "date_text": "2026-12-19",
-  "end_date_text": "2026-12-19",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Pedrezuela",
   "district": null,
@@ -24,7 +24,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Carrera de montaña en Pedrezuela con recorridos de 9 y 22 kilómetros y desniveles de 330 y 930 metros, con salida y meta en la Plaza de la Constitución.",
    "event_status": "EventScheduled"
@@ -35,7 +35,7 @@
   "source_url": "https://gotrail.run/es/carrera/carrera-popular-de-navidad-de-soto-del-real",
   "name": "Carrera Popular de Navidad de Soto del Real",
   "date_text": "2026-12-19",
-  "end_date_text": "2026-12-19",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Soto del Real",
   "district": null,
@@ -55,7 +55,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Carrera solidaria en Soto del Real el 19 de diciembre de 2026 con pruebas de 10,4 km, 5,5 km y categorías infantiles a beneficio de Cruz Roja.",
    "event_status": "EventScheduled"
@@ -66,7 +66,7 @@
   "source_url": "https://gotrail.run/es/carrera/cross-san-silvestre-boadilla",
   "name": "Cross San Silvestre Boadilla",
   "date_text": "2026-12-19",
-  "end_date_text": "2026-12-19",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Boadilla del Monte",
   "district": null,
@@ -87,7 +87,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Cross en Boadilla del Monte el 19 de diciembre de 2026 con distancias de 6,5 km a 800 m para categorías adultas e infantiles.",
    "event_status": "EventScheduled"
@@ -98,7 +98,7 @@
   "source_url": "https://gotrail.run/es/carrera/carrera-popular-san-lucas-villanueva-del-pardillo",
   "name": "Carrera Popular San Lucas - Villanueva del Pardillo",
   "date_text": "2026-12-20",
-  "end_date_text": "2026-12-20",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Villanueva del Pardillo",
   "district": null,
@@ -118,7 +118,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Carrera popular solidaria en Villanueva del Pardillo con recorridos de 6 y 11 km a beneficio de Afaprodis.",
    "event_status": "EventScheduled"
@@ -129,7 +129,7 @@
   "source_url": "https://gotrail.run/es/carrera/carrera-la-cabrerena",
   "name": "Carrera la Cabrereña",
   "date_text": "2026-12-20",
-  "end_date_text": "2026-12-20",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "La Cabrera",
   "district": null,
@@ -148,7 +148,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "III Carrera La Cabrereña en La Cabrera el 20 de diciembre de 2026 con carrera de 5,6 km, andarines y pruebas infantiles solidarias.",
    "event_status": "EventScheduled"
@@ -159,7 +159,7 @@
   "source_url": "https://gotrail.run/es/carrera/cross-de-invierno-ciudad-de-los-poetas",
   "name": "Cross de Invierno Ciudad de los Poetas",
   "date_text": "2026-12-20",
-  "end_date_text": "2026-12-20",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Madrid",
   "district": null,
@@ -179,7 +179,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Cross de invierno en Madrid el 20 de diciembre de 2026 con pruebas de 3.250 m y 6.500 m para categorías mayores y menores y con inscripción gratuita.",
    "event_status": "EventScheduled"
@@ -190,7 +190,7 @@
   "source_url": "https://gotrail.run/es/carrera/cross-villa-de-parla",
   "name": "Cross Villa de Parla",
   "date_text": "2026-12-22",
-  "end_date_text": "2026-12-22",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Parla",
   "district": null,
@@ -207,7 +207,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Evento de campo a través en Parla el 22 de diciembre de 2026 con carreras por edades y inscripción general de 4,00 €.",
    "event_status": "EventScheduled"
@@ -218,7 +218,7 @@
   "source_url": "https://gotrail.run/es/carrera/maraton-trail-majadahonda",
   "name": "Maratón-Trail Majadahonda",
   "date_text": "2026-12-26",
-  "end_date_text": "2026-12-26",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Majadahonda",
   "district": null,
@@ -240,7 +240,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Prueba en Majadahonda el 26 de diciembre de 2026 con distancias de 10 km, 21 km, 31 km y 42 km en modalidades individual y por relevos.",
    "event_status": "EventScheduled"
@@ -251,7 +251,7 @@
   "source_url": "https://gotrail.run/es/carrera/cross-solidario-san-silvestre-san-agustin-del-guadalix",
   "name": "Cross Solidario San Silvestre - San Agustín del Guadalix",
   "date_text": "2026-12-27",
-  "end_date_text": "2026-12-27",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "San Agustín del Guadalix",
   "district": null,
@@ -270,7 +270,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Cross Solidario San Silvestre en San Agustín del Guadalix, 27 dic 2026; carreras por edades desde chupetines hasta veteranos, inscripción gratuita y recogida de..",
    "event_status": "EventScheduled"
@@ -281,7 +281,7 @@
   "source_url": "https://gotrail.run/es/carrera/san-silvestre-manzanares-el-real",
   "name": "San Silvestre Manzanares el Real",
   "date_text": "2026-12-31",
-  "end_date_text": "2026-12-31",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Manzanares el Real",
   "district": null,
@@ -301,7 +301,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Prueba el 31 de diciembre de 2026 en Manzanares el Real con un trail de 16 km y carreras urbanas e infantiles para todas las edades.",
    "event_status": "EventScheduled"
@@ -312,7 +312,7 @@
   "source_url": "https://gotrail.run/es/carrera/carrera-popular-de-los-reyes-magos",
   "name": "Carrera Popular de los Reyes Magos",
   "date_text": "2027-01-03",
-  "end_date_text": "2027-01-03",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Madrid",
   "district": null,
@@ -331,7 +331,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Carrera de obstáculos no competitiva de 3 km en Madrid para familias y niños desde los 5 años, con chocolate y roscón en la meta.",
    "event_status": "EventScheduled"
@@ -342,7 +342,7 @@
   "source_url": "https://gotrail.run/es/carrera/cross-del-roscon-de-san-fernando-de-henares",
   "name": "Cross Del Roscón de San Fernando de Henares",
   "date_text": "2027-01-10",
-  "end_date_text": "2027-01-10",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "San Fernando de Henares",
   "district": null,
@@ -361,7 +361,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Cross de San Fernando de Henares el 10 de enero de 2027 en Paseo de los Chopos; 4,5 km, carrera inclusiva y pruebas infantiles.",
    "event_status": "EventScheduled"
@@ -372,7 +372,7 @@
   "source_url": "https://gotrail.run/es/carrera/trail-del-serrucho",
   "name": "Trail Del Serrucho",
   "date_text": "2027-01-17",
-  "end_date_text": "2027-01-17",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Alalpardo",
   "district": null,
@@ -392,7 +392,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Carrera de montaña en Alalpardo con recorridos de 14K y 25K, superficie mayoritariamente de tierra, avituallamientos y cronometraje con chip.",
    "event_status": "EventScheduled"
@@ -403,7 +403,7 @@
   "source_url": "https://gotrail.run/es/carrera/trail-del-cocido-villareno",
   "name": "Trail Del Cocido Villareño",
   "date_text": "2027-01-24",
-  "end_date_text": "2027-01-24",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Villar del Olmo",
   "district": null,
@@ -422,7 +422,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "III Trail del Cocido Villareño en Villar del Olmo: carrera de trail de aproximadamente 16 km y 345 m de desnivel positivo dentro del circuito Tierras del Tajuña..",
    "event_status": "EventScheduled"
@@ -450,7 +450,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -458,7 +458,7 @@
   "source_url": "https://gotrail.run/es/carrera/backyard-ultra-los-molinos",
   "name": "Backyard Ultra Los Molinos",
   "date_text": "2027-01-30",
-  "end_date_text": "2027-01-30",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Los Molinos",
   "district": null,
@@ -478,7 +478,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Backyard Ultra en Los Molinos: vueltas de 6,706 km cada hora en un circuito señalizado con 110+ m de desnivel por vuelta hasta que quede un solo corredor.",
    "event_status": "EventScheduled"
@@ -489,7 +489,7 @@
   "source_url": "https://gotrail.run/es/carrera/iberika-trail-torrelaguna",
   "name": "Iberika Trail Torrelaguna",
   "date_text": "2027-01-31",
-  "end_date_text": "2027-01-31",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Torrelaguna",
   "district": null,
@@ -510,7 +510,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Trail y senderismo en Torrelaguna el 31 de enero de 2027 con cuatro recorridos de entre 6 y 25 kilómetros y desnivel acumulado indicado para cada distancia.",
    "event_status": "EventScheduled"
@@ -521,7 +521,7 @@
   "source_url": "https://gotrail.run/es/carrera/titan-trail-chinchon",
   "name": "Titan Trail - Chinchón",
   "date_text": "2027-02-14",
-  "end_date_text": "2027-02-14",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Chinchón",
   "district": null,
@@ -541,7 +541,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Evento de trail en Chinchón el 14 de febrero de 2027 con recorridos de 17 km (700 m D+) y 10 km (300 m D+), plazas limitadas.",
    "event_status": "EventScheduled"
@@ -571,7 +571,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "EXTREM+DURA es una carrera de 410 kilómetros por etapas entre Alpedrete y La Parra, del 16 al 20 de febrero de 2027, con plazas limitadas a 50 y navegación por..",
    "event_status": "EventScheduled"
@@ -582,7 +582,7 @@
   "source_url": "https://gotrail.run/es/carrera/iberika-trail-guadalix-de-la-sierra",
   "name": "Iberika Trail Guadalix de la Sierra",
   "date_text": "2027-02-21",
-  "end_date_text": "2027-02-21",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Guadalix de la Sierra",
   "district": null,
@@ -603,7 +603,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Trail en Guadalix de la Sierra el 21 de febrero de 2027 con recorridos de 28 km, 12,5 km, 6,42 km y marcha senderista; tarifas y seguro incluidos.",
    "event_status": "EventScheduled"
@@ -633,7 +633,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -641,7 +641,7 @@
   "source_url": "https://gotrail.run/es/carrera/carrera-de-montana-reino-de-patones",
   "name": "Carrera de Montaña Reino de Patones",
   "date_text": "2027-02-27",
-  "end_date_text": "2027-02-27",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Patones",
   "district": null,
@@ -661,7 +661,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Carrera de montaña en Patones con cuatro distancias, controles horarios, avituallamientos señalados, premios por categorías y bolsa del corredor con camiseta y..",
    "event_status": "EventScheduled"
@@ -672,7 +672,7 @@
   "source_url": "https://gotrail.run/es/carrera/las-2-leguas-de-leganes",
   "name": "Las 2 Leguas de Leganés",
   "date_text": "2027-02-28",
-  "end_date_text": "2027-02-28",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Leganés",
   "district": null,
@@ -691,7 +691,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Carrera de aproximadamente 11,7 km en Leganés el 28 de febrero de 2027, con recorrido mixto, la Cuesta Rompecorazones y opción de Dorsal Cero solidario.",
    "event_status": "EventScheduled"
@@ -702,7 +702,7 @@
   "source_url": "https://gotrail.run/es/carrera/iberika-trail-mataelpino",
   "name": "Iberika Trail Mataelpino",
   "date_text": "2027-03-06",
-  "end_date_text": "2027-03-06",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Mataelpino",
   "district": null,
@@ -723,7 +723,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Trail en Mataelpino con recorridos de 22 km, 9 km, 4,5 km y marcha senderista; incluye avituallamiento, chip y categorías por edad.",
    "event_status": "EventScheduled"
@@ -734,7 +734,7 @@
   "source_url": "https://gotrail.run/es/carrera/trail-natura-rivas-vaciamadrid",
   "name": "Trail Natura Rivas Vaciamadrid",
   "date_text": "2027-03-07",
-  "end_date_text": "2027-03-07",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Rivas-Vaciamadrid",
   "district": null,
@@ -755,7 +755,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Trail en Rivas Vaciamadrid el 7 de marzo de 2027 por pinares y cortados con recorridos de 7K, 14K y 21K y avituallamientos.",
    "event_status": "EventScheduled"
@@ -787,7 +787,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -795,7 +795,7 @@
   "source_url": "https://gotrail.run/es/carrera/trail-guardianes-del-tajo",
   "name": "Trail Guardianes del Tajo",
   "date_text": "2027-03-14",
-  "end_date_text": "2027-03-14",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Fuentidueña de Tajo",
   "district": null,
@@ -815,7 +815,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Evento de trail en Fuentidueña de Tajo con tres recorridos (900 m, 10 km, 20 km) entre ribera, senderos y subida final al castillo.",
    "event_status": "EventScheduled"
@@ -845,7 +845,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -870,7 +870,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -878,7 +878,7 @@
   "source_url": "https://gotrail.run/es/carrera/trail-mina-de-la-plata",
   "name": "Trail Mina de la Plata",
   "date_text": "2027-04-11",
-  "end_date_text": "2027-04-11",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Bustarviejo",
   "district": null,
@@ -900,7 +900,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Trail en Bustarviejo Madrid con cuatro distancias de 3 a 20 km el 11 de abril de 2027 y categorías desde los 13 años.",
    "event_status": "EventScheduled"
@@ -933,7 +933,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Alameda Trail Torres celebrará su octava edición del 16 al 18 de abril de 2027 con cinco distancias de trail en Torres de la Alameda, incluida una nueva Ultra d..",
    "event_status": "EventScheduled"
@@ -961,7 +961,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -969,7 +969,7 @@
   "source_url": "https://gotrail.run/es/carrera/iberika-trail-san-agustin-del-guadalix",
   "name": "Iberika Trail San Agustín del Guadalix",
   "date_text": "2027-04-18",
-  "end_date_text": "2027-04-18",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "San Agustín del Guadalix",
   "district": null,
@@ -989,7 +989,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Carreras de montaña en San Agustín del Guadalix el 18 de abril de 2027 con recorridos de 9,5 km y 17 km, opciones de Fast-Trail y senderismo, inscripciones abie..",
    "event_status": "EventScheduled"
@@ -1019,7 +1019,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1046,7 +1046,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1073,7 +1073,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1100,7 +1100,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1129,7 +1129,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Fin de semana Spartan en San Agustín del Guadalix con Sprint 5 km, Super 10 km, Beast 21 km y carrera infantil; terreno técnico y cruces de agua.",
    "event_status": "EventScheduled"
@@ -1140,7 +1140,7 @@
   "source_url": "https://gotrail.run/es/carrera/xtrem-trail-los-molinos",
   "name": "Xtrem Trail Los Molinos",
   "date_text": "2027-05-08",
-  "end_date_text": "2027-05-08",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Los Molinos",
   "district": null,
@@ -1161,7 +1161,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Trail en Los Molinos el sábado 8 de mayo con tres recorridos de 45, 23 y 14 kilómetros por montaña.",
    "event_status": "EventScheduled"
@@ -1189,7 +1189,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1197,7 +1197,7 @@
   "source_url": "https://gotrail.run/es/carrera/vuelta-a-la-casa-de-campo",
   "name": "Vuelta a la Casa de Campo",
   "date_text": "2027-05-09",
-  "end_date_text": "2027-05-09",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Madrid",
   "district": null,
@@ -1217,7 +1217,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Carrera trail en la Casa de Campo de Madrid el 9 de mayo de 2027, con distancias de 16,5 km y 5 km y salida junto al Lago.",
    "event_status": "EventScheduled"
@@ -1250,7 +1250,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1275,7 +1275,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1300,7 +1300,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1328,7 +1328,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1356,7 +1356,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1381,7 +1381,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Tres días de senderismo en la Sierra Norte de Madrid con nueve rutas guiadas, actividades temáticas y un desafío de 100 km en 24 horas, con producto local y cam..",
    "event_status": "EventScheduled"
@@ -1409,7 +1409,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Prueba no competitiva para recorrer 100 km a pie en un máximo de 24 horas, con varias modalidades y participación individual o por equipos en la Sierra Norte de..",
    "event_status": "EventScheduled"
@@ -1437,7 +1437,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1445,7 +1445,7 @@
   "source_url": "https://gotrail.run/es/carrera/iberika-trail-lozoyuela",
   "name": "Iberika Trail Lozoyuela",
   "date_text": "2027-05-30",
-  "end_date_text": "2027-05-30",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Lozoyuela",
   "district": null,
@@ -1465,7 +1465,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Carrera por montaña en Lozoyuela con opciones de 25 km, 11 km y marcha senderista; controles con avituallamientos y fichaje obligatorio.",
    "event_status": "EventScheduled"
@@ -1495,7 +1495,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1524,7 +1524,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Carrera de obstáculos en Colmenar Viejo los días 5 y 6 de junio con recorridos de 3, 6 y 10 km, barro, de 15 a 25 obstáculos y servicios en el village.",
    "event_status": "EventScheduled"
@@ -1535,7 +1535,7 @@
   "source_url": "https://gotrail.run/es/carrera/ela-trail-gascones",
   "name": "ELA Trail Gascones",
   "date_text": "2027-06-05",
-  "end_date_text": "2027-06-05",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Gascones",
   "district": null,
@@ -1555,7 +1555,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Carrera por montaña solidaria en Gascones a favor de adELA Madrid con recorridos de 22 km, 15 km, 7 km y prueba infantil.",
    "event_status": "EventScheduled"
@@ -1585,7 +1585,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1610,7 +1610,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1639,7 +1639,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1667,7 +1667,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Backyard Aranjuez propone un circuito circular de aproximadamente 6,7 km en entorno natural con modalidades Backyard Ultra, relevos 3x8 y un Challenge de 4 vuel..",
    "event_status": "EventScheduled"
@@ -1698,7 +1698,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1706,7 +1706,7 @@
   "source_url": "https://gotrail.run/es/carrera/cross-alpino-del-telegrafo",
   "name": "Cross Alpino del Telégrafo",
   "date_text": "2027-06-12",
-  "end_date_text": "2027-06-12",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Cercedilla",
   "district": null,
@@ -1725,7 +1725,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "El evento Cross Alpino del Telégrafo tendrá lugar en Cercedilla el sábado 12 de junio de 2027. Puedes correr 19 kilómetros.",
    "event_status": "EventScheduled"
@@ -1756,7 +1756,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "El evento Maratón Alpino Madrileño tendrá lugar en Cercedilla del sábado 12 de junio de 2027 al domingo 13 de junio de 2027. Puedes correr entre 19 y 44 kilómet..",
    "event_status": "EventScheduled"
@@ -1767,7 +1767,7 @@
   "source_url": "https://gotrail.run/es/carrera/backyard-el-reto-valdetorres-de-jarama",
   "name": "Backyard El Reto Valdetorres de Jarama",
   "date_text": "2027-06-18",
-  "end_date_text": "2027-06-18",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Valdetorres de Jarama",
   "district": null,
@@ -1786,7 +1786,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Evento de running de larga distancia en Valdetorres de Jarama organizado por Club Running Valdetorres con inscripción abierta entre el 1 ene y el 13 jun 2027.",
    "event_status": "EventScheduled"
@@ -1797,7 +1797,7 @@
   "source_url": "https://gotrail.run/es/carrera/nocturna-de-valdemanco",
   "name": "Nocturna de Valdemanco",
   "date_text": "2027-06-19",
-  "end_date_text": "2027-06-19",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Valdemanco",
   "district": null,
@@ -1817,7 +1817,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Evento nocturno en Valdemanco organizado por IBERIKA TRAIL con recorridos de 16,5 km, 11,4 km y una marcha de 4,5 km; cuotas y categorías por edad.",
    "event_status": "EventScheduled"
@@ -1845,7 +1845,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1872,7 +1872,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1899,7 +1899,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1926,7 +1926,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -1934,7 +1934,7 @@
   "source_url": "https://gotrail.run/es/carrera/carrera-nocturna-de-trail-running-los-negrales-memorial-pepelu",
   "name": "Carrera Nocturna de Trail-Running Los Negrales - Memorial Pepelu",
   "date_text": "2027-07-16",
-  "end_date_text": "2027-07-16",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Alpedrete",
   "district": null,
@@ -1954,7 +1954,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Carrera nocturna de trail running en Los Negrales, Alpedrete, con recorridos de 17K y 7K, salida y llegada en el polideportivo y frontal obligatorio.",
    "event_status": "EventScheduled"
@@ -1985,7 +1985,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2012,7 +2012,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2040,7 +2040,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2067,7 +2067,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2097,7 +2097,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2126,7 +2126,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2151,7 +2151,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2159,7 +2159,7 @@
   "source_url": "https://gotrail.run/es/carrera/carrera-de-las-dehesas",
   "name": "Carrera de las dehesas",
   "date_text": "2027-09-26",
-  "end_date_text": "2027-09-26",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Navacerrada",
   "district": null,
@@ -2180,7 +2180,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Carrera por montaña en Cercedilla con recorridos de 29 km, 15,2 km y pruebas infantiles en el Parque Nacional Sierra de Guadarrama.",
    "event_status": "EventScheduled"
@@ -2191,7 +2191,7 @@
   "source_url": "https://gotrail.run/es/carrera/desafio-madrid",
   "name": "Desafío Madrid",
   "date_text": "2027-09-26",
-  "end_date_text": "2027-09-26",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Madrid",
   "district": null,
@@ -2211,7 +2211,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Desafío de obstáculos en Madrid el 26 de septiembre de 2027, con recorridos de 6 y 10 kilómetros y modalidad Élite individual.",
    "event_status": "EventScheduled"
@@ -2243,7 +2243,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Fin de semana de ultra trail en la Sierra de Guadarrama con cuatro pruebas, de 11 km a 104 km, del 1 al 3 de octubre de 2027.",
    "event_status": "EventScheduled"
@@ -2273,7 +2273,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2300,7 +2300,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2325,7 +2325,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2353,7 +2353,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2382,7 +2382,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2410,7 +2410,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2435,7 +2435,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2465,7 +2465,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2492,7 +2492,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2520,7 +2520,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2548,7 +2548,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2556,7 +2556,7 @@
   "source_url": "https://gotrail.run/es/carrera/iberika-trail-la-cabrera",
   "name": "Iberika Trail La Cabrera",
   "date_text": "2027-10-24",
-  "end_date_text": "2027-10-24",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "La Cabrera",
   "district": null,
@@ -2576,7 +2576,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Trail en La Cabrera el 24 de octubre de 2027 con recorridos de 23,5 km y 15,7 km, inscripciones con cuotas y opción de senderismo.",
    "event_status": "EventScheduled"
@@ -2607,7 +2607,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2632,7 +2632,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2659,7 +2659,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2686,7 +2686,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2716,7 +2716,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2724,7 +2724,7 @@
   "source_url": "https://gotrail.run/es/carrera/moraltrail-race",
   "name": "Moraltrail Race",
   "date_text": "2027-11-13",
-  "end_date_text": "2027-11-13",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "Moralzarzal",
   "district": null,
@@ -2744,7 +2744,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Carrera por montaña en Moralzarzal el 13 de noviembre con recorridos de 9 km y 17 km, camiseta y comida incluidos.",
    "event_status": "EventScheduled"
@@ -2774,7 +2774,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2782,7 +2782,7 @@
   "source_url": "https://gotrail.run/es/carrera/iberika-trail-el-molar",
   "name": "Iberika Trail El Molar",
   "date_text": "2027-11-20",
-  "end_date_text": "2027-11-20",
+  "end_date_text": null,
   "start_time": null,
   "municipality": "El Molar",
   "district": null,
@@ -2803,7 +2803,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": true,
   "extra": {
    "description": "Prueba de trail en El Molar con tres distancias, opciones de marcha senderista y categorías por edad, con inscripción abierta hasta el 19 de noviembre de 2027.",
    "event_status": "EventScheduled"
@@ -2833,7 +2833,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2862,7 +2862,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2889,7 +2889,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2917,7 +2917,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2946,7 +2946,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -2974,7 +2974,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -3002,7 +3002,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -3029,7 +3029,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -3056,7 +3056,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -3083,7 +3083,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -3110,7 +3110,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -3137,7 +3137,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -3164,7 +3164,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -3193,7 +3193,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -3222,7 +3222,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -3249,7 +3249,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  },
  {
@@ -3276,7 +3276,7 @@
   "registration_status_text": null,
   "official_url": null,
   "registration_url": null,
-  "date_confirmed": null,
+  "date_confirmed": false,
   "extra": {}
  }
 ]

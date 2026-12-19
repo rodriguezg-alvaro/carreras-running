@@ -17,7 +17,8 @@ from pathlib import Path
 
 from carreras.config import DEFAULT_CONFIG, load_region
 from carreras.geo import Municipalities
-from carreras.models import RawRace
+from carreras.models import RawRace, SourceKind
+from carreras.process import format_stats, process
 from carreras.sources import REGISTRY
 from carreras.sources.base import supports_country
 
@@ -30,6 +31,7 @@ class SourceResult:
     status: str  # ok | error | sin_adaptador | pais_no_soportado
     races: list[RawRace] = field(default_factory=list)
     error: str | None = None
+    kind: SourceKind | None = None
 
 
 def save_raw(source_id: str, races: list[RawRace], raw_dir: Path | None) -> None:
@@ -47,7 +49,7 @@ def run(
     only: list[str] | None = None,
 ) -> list[SourceResult]:
     region = load_region(region_id, config_path)
-    municipalities = Municipalities(region.municipalities_file)
+    municipalities = Municipalities(region.municipalities_file, region.municipality_aliases_file)
     log.info("Región %s (%s): %d municipios", region.name, region.country, len(municipalities))
 
     results: list[SourceResult] = []
@@ -66,7 +68,7 @@ def run(
             query = region.query_for(source_id, municipalities.normalized_names())
             races = list(adapter.fetch(query))
             save_raw(source_id, races, raw_dir)
-            results.append(SourceResult(source_id, "ok", races))
+            results.append(SourceResult(source_id, "ok", races, kind=adapter.kind))
         except Exception as exc:  # una fuente caída no para el proceso
             log.exception("Fuente %s ha fallado", source_id)
             results.append(SourceResult(source_id, "error", error=f"{type(exc).__name__}: {exc}"))
@@ -90,6 +92,17 @@ def main(argv: list[str] | None = None) -> int:
 
     results = run(args.region, args.config, only=args.only)
     print(summary(results))
+
+    region = load_region(args.region, args.config)
+    municipalities = Municipalities(region.municipalities_file, region.municipality_aliases_file)
+    races, stats = process(
+        {r.source_id: r.races for r in results if r.status == "ok"},
+        region,
+        municipalities,
+        {r.source_id: r.kind for r in results if r.kind is not None},
+    )
+    print()
+    print(format_stats(stats))
     return 1 if any(r.status == "error" for r in results) else 0
 
 

@@ -47,6 +47,20 @@ def test_detail_adds_official_url(adapter):
     race = adapter.parse_listing(fixture("running_life/listado_p1.html"))[1]
     adapter.enrich_from_detail(race, fixture("running_life/detalle.html"))
     assert race.official_url == "https://iberikatrail.es/info/san-silvestre-pedrezuela/programa-horarios-2026"
+    assert race.date_text == "2026-12-19"
+
+
+def test_expected_date_is_not_confirmed_and_detail_does_not_override_it(adapter):
+    # "Cross de Leganés 2027: se espera el 24 de enero": fecha atenuada en el
+    # listado; la ficha trae la edición anterior (25/01/2026).
+    races = adapter.parse_listing(fixture("running_life/listado_estimada.html"))
+    leganes = next(r for r in races if r.name == "Cross de Leganés")
+    assert leganes.date_text == "2027-01-24"
+    assert leganes.date_confirmed is False
+    adapter.enrich_from_detail(leganes, fixture("running_life/detalle_estimada.html"))
+    assert leganes.date_text == "2027-01-24"
+    assert leganes.extra["detail_start_date"] == "2026-01-25"
+    assert sum(not r.date_confirmed for r in races) == 1  # solo esa está atenuada en la página
 
 
 def test_fetch_paginates_and_stops_on_repeated_page():

@@ -115,3 +115,20 @@ Primera ejecución real: **19/12/2026**, `python -m carreras.pipeline --region c
 
 ### Pistas para el inventario de plataformas (paso 8)
 Dominios de las 101 webs oficiales que enlaza running.life: youevent.es (32), web.rockthesport.com (27), deporticket.com (27), inscripcionesdeportivas.timinglap.com (6), iberikatrail.es (2), ccnorte.com (2) y otros con una sola carrera. **Youevent** y **Timinglap** no estaban en la lista de la SPEC: conviene verificarlas.
+
+### Fechas de running.life: confirmadas y esperadas (descubierto en el paso 4)
+- Cuando la próxima edición no tiene fecha oficial, running.life muestra en el listado la fecha **esperada** con estilo atenuado (`event-calendar-muted`), y la ficha se titula "…2027: se espera el 24 de enero". El JSON-LD de esa ficha trae la fecha de la **edición anterior** (25/01/2026).
+- Por eso la fecha sale siempre de la tarjeta del listado, una tarjeta atenuada se guarda con `fecha_confirmada = false` y la fecha de la ficha nunca sustituye a la del listado (si difiere, queda en `extra.detail_start_date`).
+- El 19/12/2026, **231 de las 330 carreras** tenían fecha esperada y no confirmada.
+
+## Resultado tras normalizar y deduplicar (paso 4, 19/12/2026)
+
+| Fuente | Recibidas | Válidas |
+|---|---|---|
+| Sportmaniacs | 6 | 4 |
+| running.life | 385 | 329 |
+| GoTrail | 114 | 100 |
+
+Descartes: 43 por no ser carreras a pie (duatlón, triatlón, natación, patinaje, obstáculos, swimrun…) y 29 porque ninguna de sus distancias está entre 4,5 y 42,5 km (millas, infantiles, ultras). Ninguna se descartó por municipio gracias a la tabla de alias de pedanías (`config/municipios/es-madrid-alias.csv`).
+
+**Tras deduplicar quedan 330 carreras** en 101 municipios: 230 de asfalto, 93 de trail y 7 sin clasificar; 102 aparecen en más de una fuente y 24 no tienen distancia conocida (marcadas "sin distancia: revisar"; no se descartan).

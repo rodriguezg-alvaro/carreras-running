@@ -154,7 +154,9 @@ class PoliteClient:
         for attempt in range(self.retries + 1):
             from_cache = False
             try:
-                self._throttle(host)
+                cache = getattr(self.session, "cache", None)
+                if cache is None or not cache.contains(url=url):
+                    self._throttle(host)  # lo que sale de la caché no toca el servidor
                 r = self.session.get(url, timeout=self.timeout_s, **kwargs)
                 from_cache = getattr(r, "from_cache", False)
                 if r.status_code in (429, 500, 502, 503, 504) and attempt < self.retries:

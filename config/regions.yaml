@@ -7,6 +7,7 @@ comunidad-de-madrid:
   country: ES
   name: Comunidad de Madrid
   municipalities_file: config/municipios/es-madrid.csv   # INE, 1/1/2026, 179 municipios
+  municipality_aliases_file: config/municipios/es-madrid-alias.csv  # núcleos y pedanías -> municipio
   sources:
     sportmaniacs: { province: "Madrid" }                 # filtro en local por addressRegion (JSON-LD)
     running_life: { path: "calendario-carreras/espana/madrid", details: true }   # details: abre cada ficha (web oficial)

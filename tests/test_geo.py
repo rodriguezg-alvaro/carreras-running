@@ -39,3 +39,12 @@ def test_municipality_outside_region(madrid):
 def test_normalize_place():
     assert normalize_place("Rubio (El)") == "el rubio"
     assert normalize_place("  San Lorenzo de El Escorial ") == "san lorenzo de el escorial"
+
+
+def test_aliases_map_to_municipality():
+    m = Municipalities(MADRID, Path("config/municipios/es-madrid-alias.csv"))
+    assert len(m) == 179
+    assert m.match("Cerceda")["nombre"] == "El Boalo"
+    assert m.match("Alalpardo")["ine_code"] == "28162"
+    assert m.match("La Berzosa")["nombre"] == "Hoyo de Manzanares"
+    assert m.match("Madrid")["ine_code"] == "28079"

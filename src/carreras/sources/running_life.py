@@ -138,11 +138,16 @@ class LivewireCalendarAdapter:
                     if key in cls:
                         race_type = value
 
+        # La fecha sale de la tarjeta: el JSON-LD (y la ficha) pueden traer la de
+        # la edición anterior cuando la próxima aún no está confirmada.
+        # Fecha atenuada (event-calendar-muted) = "se espera el...", sin confirmar.
+        cal_node = card.css_first(".event-calendar")
+        muted = "event-calendar-muted" in ((cal_node.attributes.get("class") if cal_node else "") or "")
         cal = [text(n) for n in card.css(".event-calendar div div")]
         ev = ld.get(url, {})
-        date_text, end_date_text = ev.get("startDate"), ev.get("endDate")
-        if not date_text and len(cal) >= 2:
-            date_text, end_date_text = self._card_dates(cal)
+        date_text, end_date_text = self._card_dates(cal) if len(cal) >= 2 else (None, None)
+        if not date_text and not muted:
+            date_text, end_date_text = ev.get("startDate"), ev.get("endDate")
         if not date_text:
             log.warning("%s: sin fecha en %s", self.id, url)
             return None
@@ -157,6 +162,7 @@ class LivewireCalendarAdapter:
             region=region,
             distances_text=distances,
             race_type_hint=race_type,
+            date_confirmed=not muted,
         )
         self._apply_ld(race, ev)
         return race
@@ -204,11 +210,15 @@ class LivewireCalendarAdapter:
             race.official_url = offers["url"]
 
     def enrich_from_detail(self, race: RawRace, html: str) -> None:
-        """Completa con la ficha: web oficial (offers.url), coordenadas y fechas exactas."""
+        """Completa con la ficha: web oficial (offers.url) y coordenadas.
+
+        Las fechas de la ficha no se usan: si la próxima edición no está
+        confirmada, son las de la edición anterior.
+        """
         for obj in json_ld(HTMLParser(html)):
             if obj.get("@type") == "SportsEvent":
-                race.date_text = obj.get("startDate") or race.date_text
-                race.end_date_text = obj.get("endDate") or race.end_date_text
+                if obj.get("startDate") and obj["startDate"][:10] != (race.date_text or "")[:10]:
+                    race.extra["detail_start_date"] = obj["startDate"]
                 self._apply_ld(race, obj)
                 break
 
