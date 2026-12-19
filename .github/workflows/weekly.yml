@@ -51,7 +51,12 @@ jobs:
       run_date: ${{ steps.today.outputs.date }}
       pipeline_ok: ${{ steps.pipeline.outputs.ok }}
     steps:
+      # La punta de la rama al empezar el job, no el commit que disparó el workflow: si esta
+      # ejecución ha esperado en cola a otra (concurrency), tiene que partir de los datos que
+      # la otra acaba de subir. Si no, publicaría datos viejos y chocaría al hacer push.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -85,7 +90,12 @@ jobs:
 
       - name: Commit de los datos
         id: commit
+        # Los ficheros de datos son generados: no se pueden fusionar con los de otra
+        # ejecución. Si mientras tanto alguien ha subido cambios a data/ o site/data/, se
+        # para aquí (y no se publica nada) en vez de dejar marcas de conflicto en la web.
+        # Si los cambios son de código, se rebasa encima y se sube.
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/ site/data/
@@ -93,16 +103,35 @@ jobs:
             echo "Sin cambios en los datos"
           else
             git commit -q -m "Datos: actualización semanal de $REGION $(date -u +%d/%m/%Y)"
+            pushed=false
             for i in 1 2 3; do
-              git pull --rebase -q origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && break
-              sleep $((i * 10))
+              if git push -q origin "HEAD:$GITHUB_REF_NAME"; then pushed=true; break; fi
+              git fetch -q origin "$GITHUB_REF_NAME"
+              if [ -n "$(git diff --name-only HEAD~1...FETCH_HEAD -- data site/data)" ]; then
+                echo "::error::Otra ejecución ha cambiado los datos mientras tanto. Vuelve a lanzar esta región cuando acabe."
+                exit 1
+              fi
+              git rebase -q FETCH_HEAD || { git rebase --abort; echo "::error::No se ha podido rebasar"; exit 1; }
+              sleep $((i * 5))
             done
+            if [ "$pushed" != true ]; then
+              echo "::error::No se han podido subir los datos"
+              exit 1
+            fi
           fi
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Preparar la web
-        # El Excel no se versiona dentro de site/: se copia al publicar.
-        run: cp data/races.xlsx site/data/races.xlsx
+        # El Excel no se versiona dentro de site/: se copia al publicar. Antes, una última
+        # comprobación: nunca se publica un JSON roto ni ficheros con marcas de conflicto.
+        run: |
+          set -euo pipefail
+          python -c "import json; d = json.load(open('site/data/races.json')); assert d['carreras'], 'sin carreras'"
+          if grep -rIl --exclude-dir=raw -e '^<<<<<<< ' -e '^>>>>>>> ' data site; then
+            echo "::error::Hay marcas de conflicto en los datos"
+            exit 1
+          fi
+          cp data/races.xlsx site/data/races.xlsx
 
       - uses: actions/configure-pages@v5
 
