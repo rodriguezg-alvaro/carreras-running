@@ -1,0 +1,8 @@
+"""Adaptadores de fuentes. Un fichero por fuente; se registran con @register."""
+
+from carreras.sources.base import REGISTRY, SourceAdapter, register
+
+# Importar los módulos registra sus adaptadores.
+from carreras.sources import running_life, sportmaniacs  # noqa: E402,F401
+
+__all__ = ["REGISTRY", "SourceAdapter", "register"]

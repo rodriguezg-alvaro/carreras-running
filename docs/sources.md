@@ -1,0 +1,134 @@
+# Verificación de fuentes
+
+> Paso 2 del orden de construcción (SPEC §13). Comprobado el **18/12/2026** desde un
+> entorno en la nube (IP de centro de datos), con el User-Agent del proyecto
+> `carreras-running/0.1 (+https://github.com/rodriguezg-alvaro/carreras-running)`
+> y siempre a ~1 petición/s. **No se ha usado ningún User-Agent de navegador ni se
+> ha intentado saltar ningún bloqueo.**
+>
+> Para repetir la prueba de accesibilidad desde los runners de GitHub Actions:
+> workflow **"Comprobar fuentes"** (`.github/workflows/check-sources.yml`, se lanza a mano),
+> o en local `python scripts/check_sources.py`.
+
+## Resumen
+
+| # | Fuente | Acceso desde la nube | robots.txt | Términos de uso | Formato | Filtro por región | Carreras Madrid | Veredicto |
+|---|---|---|---|---|---|---|---|---|
+| 4 | **running.life** | ✅ 200 | ✅ permite listados y `?page=` | ✅ sin cláusula anti-scraping | HTML (Livewire) + JSON-LD parcial | ✅ URL por región | **385** | **Viable – prioridad 1** |
+| 4 | GoTrail.run | ✅ 200 | ✅ | ✅ (misma empresa) | igual que running.life | ✅ | 114 (todas en running.life) | Viable, pero redundante: solo para marcar `trail` |
+| 1 | **Sportmaniacs** | ✅ 200 | ⚠️ el filtro de provincia (`/es/app/…`) está prohibido; listado y fichas permitidos | ✅ sin cláusula anti-scraping | HTML estático + JSON-LD `SportsEvent` en la ficha | ❌ (filtramos en local) | 6 de 176 | **Viable** |
+| 3 | **Ayto. Madrid (PDF)** | ❌ 403 Akamai (incluso robots.txt) | — (inaccesible) | Datos públicos | PDF anual | Solo la capital | no medible desde aquí | **Viable con descarga manual** |
+| 10 | Correrjuntos | ✅ 200 | ✅ (solo `/api/`, `/supabase/`) | ✅ sin cláusula anti-scraping | HTML (Next.js) | ❌ (58 en toda España) | ~9 | Viable, baja prioridad |
+| 12 | RFEA | ✅ 200 | ✅ | No revisados a fondo | HTML + PDF | Por campeonato | Pocas | Viable, baja prioridad (validación) |
+| 11 | carrerasdemontana.com | ⚠️ HTML: 403 "Checking your browser"; RSS: ✅ | ✅ permite todo | No revisados | RSS (WordPress) | ❌ texto libre | ~8/año | Opcional vía RSS, baja prioridad |
+| 2 | Finishers | ✅ 200 | ✅ (prohíbe solo filtros por query) | ❌ **CGU art. 13.4 prohíben scraping y crear calendarios** | `__NEXT_DATA__` | ✅ | 38 | **Descartada** |
+| 6 | RockTheSport | ✅ 200 | ⚠️ el listado se carga de `/api/` (prohibido) | ❌ **Aviso legal prohíbe la extracción** | SPA + JSON-LD por ficha | ❌ | ? (3.428 eventos en sitemap, todos los deportes) | **Descartada** (pedir permiso) |
+| 5 | Ahotu | ❌ 403 reto Cloudflare (incluso robots.txt) | — | — | — | — | — | **Bloqueada** |
+| 7 | Deporticket | ❌ 403 reto Cloudflare | ✅ (bloquea bots de IA, no a nosotros) | — | — | — | — | **Bloqueada** |
+| 8 | Eventsthinker | ❌ conexión reiniciada (HTTPS) | — | — | — | — | — | **Bloqueada**; inscribe vía RockTheSport |
+| — | datos.madrid.es | ✅ 200 | ✅ | Datos abiertos | XML | Solo la capital | 3 | Confirmado casi vacío: no usar |
+
+## Detalle por fuente
+
+### running.life — viable (prioridad 1)
+- **URL:** `https://running.life/calendario-carreras/espana/madrid` (y `?page=N`, 20 tarjetas por página; 20 páginas → 385 carreras únicas, del 19/12/2026 a noviembre de 2027, en ~60 municipios).
+- **robots.txt:** solo prohíbe `?period=`, `/xx/map/`, `/demo-` y `/go/`. La paginación está permitida.
+- **Términos:** la web solo publica política de privacidad y "about"; no hay términos con prohibición de extracción. Sus datos de lugares derivan de OpenStreetMap (ODbL).
+- **Formato:** HTML servidor (Laravel Livewire). Cada tarjeta trae nombre, fecha, municipio + comunidad (`Pedrezuela, Comunidad de Madrid`), y **distancias** (`<a class="label-distance">10 km</a>`). Hay un JSON-LD `ItemList` de `SportsEvent` con geo, pero **solo cubre parte de las tarjetas**: el adaptador debe leer las tarjetas HTML y usar el JSON-LD como complemento.
+- **Región:** el slug de región va en la URL → parámetro `path` en `regions.yaml`. Internacional (el mismo sitio cubre muchos países).
+- **Ojo:** la SPEC decía que running.life devolvía error con acceso automático; desde aquí y con nuestro UA funciona.
+
+### GoTrail.run — viable pero redundante
+- Misma plataforma que running.life (mismo robots.txt y maquetación). `https://gotrail.run/calendario-montana/espana/madrid`: 114 carreras, **las 114 también están en running.life** (mismo slug).
+- Propuesta: mismo adaptador parametrizado por dominio; usarlo solo para marcar `tipo = trail` en las carreras que aparecen aquí.
+
+### Sportmaniacs — viable
+- **Listado:** `https://sportmaniacs.com/es/races?page=N` (15 páginas, 176 próximas carreras de toda España). Cada tarjeta trae nombre, fecha (`<time datetime>`) y municipio, pero no provincia.
+- **Filtro por provincia:** es un formulario POST a `/es/app/search-races-by-form`, y `/es/app` está **prohibido en robots.txt**. Los parámetros GET (`?province=28`…) se ignoran. Solución: recorrer las 15 páginas, preseleccionar por municipio de la región y abrir solo esas fichas.
+- **Ficha:** `/es/races/<slug>` redirige a `/es/services/inscription/<slug>`, con JSON-LD `SportsEvent`: `startDate`, `addressLocality`, **`addressRegion` (provincia)** y `offers` con precio. Las distancias están en el texto de la ficha ("7km", "0.2km"...).
+- **Términos:** aviso legal de CRONO CHIP S.L. (también es Cronochip, fuente #9) centrado en datos personales; sin cláusula sobre extracción.
+- **Cobertura Madrid:** solo 6 candidatas hoy (incluye una de natación y una de patinaje que habrá que filtrar). Aporta poco volumen pero buen dato de inscripción y precio.
+- **Ambigüedad:** municipio con el mismo nombre en otra provincia ("Rubio (El)" es de Sevilla) → confirmar con `addressRegion` de la ficha.
+
+### Ayuntamiento de Madrid (PDF) — viable con descarga manual
+- `www.madrid.es` y `sede.madrid.es` devuelven **403 de Akamai a todo**, incluido robots.txt, desde la nube. Es muy probable que pase lo mismo en GitHub Actions (IPs de Azure). La búsqueda web encontró el PDF de 2025 (`/UnidadesDescentralizadas/Deportes/Promocionales/Promocionales 2025/calendarioCarreras/Ficheros/calendarioCarreras.pdf`); el de 2027 aún no parece publicado.
+- **Propuesta:** como el PDF es **anual**, descargarlo a mano cuando salga y guardarlo en `data/manual/ayto-madrid/`. El adaptador lo lee del disco con pdfplumber (`pdf_file` en `regions.yaml`). Si el workflow de Actions demuestra que sí accede, se automatiza la descarga.
+- `datos.madrid.es` sí es accesible, pero el XML "Agenda próximas carreras" solo tiene 3 entradas: confirma lo que decía la SPEC.
+
+### Correrjuntos — viable, baja prioridad
+- `https://www.correrjuntos.com/carreras`: 58 carreras de toda España (~9 en Madrid). Ficha con fecha, distancia, precio, participantes y un aviso explícito cuando la fecha del año siguiente no está anunciada → útil para `fecha_confirmada`.
+- robots.txt solo prohíbe `/api/` y `/supabase/` para `*`. Términos de uso: regulan la app, sin cláusula de extracción.
+
+### RFEA — viable, baja prioridad
+- Ahora es `atletismorfea.es` (rfea.es redirige). `/calendario` accesible; hay PDFs de calendario. Solo carreras homologadas: sirve para validar, no para cobertura.
+
+### carrerasdemontana.com (FMM) — opcional
+- La portada devuelve un reto "Checking your browser" (403) a nuestro UA, pero robots.txt lo permite todo y el **RSS `/feed/` responde 200**. Si se integra, vía RSS. Texto libre y ~8 pruebas/año.
+
+### Finishers — descartada por términos de uso
+- Técnicamente sería la más fácil (`__NEXT_DATA__` con 38 eventos estructurados en Madrid, coordenadas, disciplina y estado `confirmed`/`tba`), pero sus **CGU** (`legal.finishers.com/finishers/cgu`, art. 13) dicen:
+  - 13.4: prohibido "extraire, copier, collecter ou indexer les contenus ou les données de la Plateforme au moyen de robots, crawlers, scrapers…" y "constituer, d'enrichir ou d'exploiter une base de données, un calendrier, un comparateur… à partir de ces contenus".
+  - 13.3: se oponen expresamente a la minería de textos y datos.
+- Según CLAUDE.md ("si una fuente lo prohíbe, no se usa"), **queda fuera**. Se puede usar a mano para la auditoría de cobertura (paso 8) o pedirles permiso.
+
+### RockTheSport — descartada (salvo permiso)
+- La web pública es `web.rockthesport.com`. El listado `/es/allEvents` se pinta en el navegador a partir de `/api/`, **prohibido en robots.txt**. Las fichas (`/es/event/<slug>`) sí están permitidas y tienen JSON-LD `SportsEvent` con lugar, geo, precio y estado, y el sitemap lista 3.428 eventos de todos los deportes.
+- Pero su **aviso legal** (`/es/documentation/legal-notice`, Nuonet Gestión S.L.) prohíbe "la extracción y uso de elementos del sitio" y toda reproducción fuera del uso privado sin autorización escrita.
+- **Propuesta:** no usar. Pedirles permiso por escrito (gestionan el Maratón de Madrid y las carreras de Eventsthinker, así que valdría la pena). Mientras tanto, esas carreras llegan vía running.life.
+
+### Ahotu — bloqueada
+- Toda la web, robots.txt incluido, responde **403 con reto gestionado de Cloudflare** (`cf-mitigated: challenge`). Sin ejecutar JavaScript no hay acceso, y saltarlo va contra las buenas prácticas del proyecto. No se pudieron leer sus términos. Para la expansión internacional, preguntar por una API o acuerdo.
+
+### Deporticket — bloqueada
+- 403 con reto de Cloudflare en portada y sitemap. Su robots.txt (que sí se pudo leer) bloquea GPTBot, ClaudeBot, CCBot, etc., y permite el resto.
+
+### Eventsthinker — bloqueada / irrelevante
+- `https://eventsthinker.com` reinicia la conexión TLS (`Connection reset by peer`); `http://` redirige a HTTPS. Sus carreras se inscriben en RockTheSport y aparecen en el PDF del Ayuntamiento y en running.life.
+
+### Otras plataformas (#9)
+- Toprun, MyChip, Cronochip y RunRunSports responden 200 y su robots.txt no las bloquea por completo. Se verificarán a fondo en el inventario del paso 8, priorizándolas según cuántas `url_inscripcion` apunten a cada una.
+
+## Sobre GitHub Actions
+- Los bloqueos de Ahotu, Deporticket y madrid.es son de CDN anti-bot (Cloudflare/Akamai) y afectan a IPs de centro de datos, así que **lo esperable es que GitHub Actions también quede bloqueado**. No se ha comprobado si el bloqueo depende del User-Agent porque eso exigiría hacerse pasar por un navegador.
+- Las fuentes viables (running.life, Sportmaniacs, Correrjuntos, RFEA) respondieron sin problema desde la nube.
+- Confirmación definitiva: lanzar el workflow "Comprobar fuentes" y comparar con esta tabla.
+
+## Estimación de cobertura
+- Con running.life + Sportmaniacs + PDF del Ayuntamiento + Correrjuntos se cubren ~390 carreras antes de filtrar distancia (4,5–42,5 km) y deduplicar.
+- Hueco principal: carreras que solo están en RockTheSport/Finishers. Se medirá en la auditoría de cobertura (paso 8), comparando a mano con Finishers.
+
+## Adaptadores implementados (paso 3)
+
+Primera ejecución real: **19/12/2026**, `python -m carreras.pipeline --region comunidad-de-madrid` (~7 min, casi todo por abrir las fichas de running.life a 1 petición/s).
+
+| Fuente | Adaptador | Peticiones | Carreras | Notas |
+|---|---|---|---|---|
+| running.life | `sources/running_life.py` (`RunningLifeAdapter`) | 20 listados + 385 fichas | 385 | 306 tienen alguna distancia entre 4,5 y 42,5 km; 65 sin distancia en el listado |
+| GoTrail | mismo módulo (`GoTrailAdapter`) | 6 listados | 114 | Las 114 están en running.life: solo sirve para marcar `trail` |
+| Sportmaniacs | `sources/sportmaniacs.py` | 15 listados + 6 fichas | 6 | 4 son carreras a pie y ya están en running.life; las otras 2 son natación y patinaje |
+
+### Lo aprendido al implementar
+- **running.life**: las tarjetas no traen el año. Se deduce con el día de la semana (`infer_date`) y, si la página trae JSON-LD para esa carrera, se usa su `startDate`. Los eventos de varios días se muestran como `19-20` / `sá - do`. Con `details: true` se abre cada ficha para sacar la web oficial (`offers.url` del JSON-LD): solo 101 de 385 la tienen.
+- **Sportmaniacs**: cuando una carrera no tiene inscripciones, su JSON-LD trae una coma colgando (JSON inválido). El lector de JSON-LD la tolera. Cuando no hay moneda, `price: "0.00"` no es un precio y no se guarda.
+- **Pedanías**: running.life usa núcleos de población que no son municipios del INE (Alalpardo, Mataelpino, Cerceda, Lozoyuela, La Berzosa). En el paso 4 hará falta una tabla de alias (núcleo → municipio) para no descartarlas.
+- **Deportes que no son carrera a pie**: natación, patinaje, triatlón, obstáculos... Se filtrarán en la normalización (paso 4) por palabras clave y por la etiqueta de tipo.
+
+### Pistas para el inventario de plataformas (paso 8)
+Dominios de las 101 webs oficiales que enlaza running.life: youevent.es (32), web.rockthesport.com (27), deporticket.com (27), inscripcionesdeportivas.timinglap.com (6), iberikatrail.es (2), ccnorte.com (2) y otros con una sola carrera. **Youevent** y **Timinglap** no estaban en la lista de la SPEC: conviene verificarlas.
+
+### Fechas de running.life: confirmadas y esperadas (descubierto en el paso 4)
+- Cuando la próxima edición no tiene fecha oficial, running.life muestra en el listado la fecha **esperada** con estilo atenuado (`event-calendar-muted`), y la ficha se titula "…2027: se espera el 24 de enero". El JSON-LD de esa ficha trae la fecha de la **edición anterior** (25/01/2026).
+- Por eso la fecha sale siempre de la tarjeta del listado, una tarjeta atenuada se guarda con `fecha_confirmada = false` y la fecha de la ficha nunca sustituye a la del listado (si difiere, queda en `extra.detail_start_date`).
+- El 19/12/2026, **231 de las 330 carreras** tenían fecha esperada y no confirmada.
+
+## Resultado tras normalizar y deduplicar (paso 4, 19/12/2026)
+
+| Fuente | Recibidas | Válidas |
+|---|---|---|
+| Sportmaniacs | 6 | 4 |
+| running.life | 385 | 329 |
+| GoTrail | 114 | 100 |
+
+Descartes: 43 por no ser carreras a pie (duatlón, triatlón, natación, patinaje, obstáculos, swimrun…) y 29 porque ninguna de sus distancias está entre 4,5 y 42,5 km (millas, infantiles, ultras). Ninguna se descartó por municipio gracias a la tabla de alias de pedanías (`config/municipios/es-madrid-alias.csv`).
+
+**Tras deduplicar quedan 330 carreras** en 101 municipios: 230 de asfalto, 93 de trail y 7 sin clasificar; 102 aparecen en más de una fuente y 24 no tienen distancia conocida (marcadas "sin distancia: revisar"; no se descartan).

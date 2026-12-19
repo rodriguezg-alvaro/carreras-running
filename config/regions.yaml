@@ -1,0 +1,22 @@
+# Regiones: qué fuentes usar y con qué parámetros.
+# Los adaptadores (src/carreras/sources/) no saben nada de ninguna región:
+# todo lo que depende de ella llega desde aquí a través de RegionQuery.
+# Estado de cada fuente y motivos de descarte: docs/sources.md
+
+comunidad-de-madrid:
+  country: ES
+  name: Comunidad de Madrid
+  municipalities_file: config/municipios/es-madrid.csv   # INE, 1/1/2026, 179 municipios
+  municipality_aliases_file: config/municipios/es-madrid-alias.csv  # núcleos y pedanías -> municipio
+  sources:
+    sportmaniacs: { province: "Madrid" }                 # filtro en local por addressRegion (JSON-LD)
+    running_life: { path: "calendario-carreras/espana/madrid", details: true }   # details: abre cada ficha (web oficial)
+    gotrail:      { path: "calendario-montana/espana/madrid" }   # subconjunto de running.life: solo para marcar tipo trail
+    ayto_madrid_pdf: { pdf_file: "data/manual/ayto-madrid/calendario.pdf" }  # descarga manual: madrid.es bloquea IPs de nube
+    correrjuntos: { region_name: "Comunidad de Madrid" }  # baja prioridad: confirmación de fechas
+    # Descartadas o bloqueadas (ver docs/sources.md):
+    # finishers:    sus CGU (art. 13.4) prohíben el scraping y crear calendarios con sus datos
+    # rockthesport: su aviso legal prohíbe la extracción; el listado sale de /api/ (robots.txt lo prohíbe)
+    # ahotu:        Cloudflare devuelve un reto JS (403) incluso para robots.txt
+    # deporticket:  Cloudflare devuelve un reto JS (403)
+    # eventsthinker: conexión reiniciada; inscribe a través de RockTheSport

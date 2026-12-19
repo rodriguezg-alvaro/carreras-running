@@ -1,0 +1,152 @@
+import json
+from datetime import date
+
+import pytest
+
+from carreras import notify
+from carreras.models import Race, RaceStatus
+from carreras.notify import Email, NotifyError, SmtpSettings, build_email, last_run
+
+
+def race(race_id, nombre, fecha, **kw):
+    base = dict(
+        race_id=race_id, nombre=nombre, fecha_inicio=fecha, municipio="Aranjuez", provincia="Madrid",
+        region_id="comunidad-de-madrid", pais="ES", distancias_km=[10.0, 21.0975],
+        primera_vez_visto=date(2026, 12, 21), ultima_vez_visto=date(2026, 12, 21),
+    )
+    base.update(kw)
+    return Race(**base)
+
+
+RUN = {
+    "fecha": "2026-12-21",
+    "region_id": "comunidad-de-madrid",
+    "fuentes": {
+        "running_life": {"estado": "ok", "carreras": 385, "error": None},
+        "ahotu": {"estado": "error", "carreras": 0, "error": "BlockedBySite: 403 en https://x"},
+        "correrjuntos": {"estado": "sin_adaptador", "carreras": 0, "error": None},
+    },
+    "tras_deduplicar": 3, "publicadas": 3, "total_maestro": 4,
+    "cambios": [
+        {"race_id": "b", "nombre": "Media <Aranjuez>", "kind": "nueva", "detail": ""},
+        {"race_id": "a", "nombre": "10K Aranjuez", "kind": "nueva", "detail": ""},
+        {"race_id": "c", "nombre": "Trail Rascafría", "kind": "fecha_cambiada", "detail": "2027-01-10 → 2027-01-17"},
+        {"race_id": "d", "nombre": "Cross Viejo", "kind": "no_verificada", "detail": ""},
+    ],
+}
+RACES = [
+    race("a", "10K Aranjuez", date(2027, 1, 10), precio_min=12.0, precio_max=15.0,
+         url_inscripcion="https://inscripcion.example/a"),
+    race("b", "Media <Aranjuez>", date(2027, 1, 3), fecha_confirmada=False, urls_fuente=["https://running.life/b"]),
+    race("c", "Trail Rascafría", date(2027, 1, 17)),
+    race("d", "Cross Viejo", date(2027, 2, 1), estado=RaceStatus.NO_VERIFICADA),
+]
+
+
+def test_subject_and_order():
+    email = build_email(RUN, RACES, "Comunidad de Madrid", "https://site.example/")
+    assert email.subject == "🏃 2 carreras nuevas en Comunidad de Madrid · semana 21/12"
+    # ordenadas por fecha: la media (3 ene) antes que el 10K (10 ene)
+    assert email.text.index("Media <Aranjuez>") < email.text.index("10K Aranjuez")
+    assert "dom 3 ene 2027 (prevista)" in email.text
+    assert "10 km, media" in email.text
+    assert "12–15€" in email.text
+    assert "https://inscripcion.example/a" in email.text
+    assert "Fecha cambiada: Trail Rascafría (2027-01-10 → 2027-01-17)" in email.text
+    assert "Ya no aparece en las fuentes" in email.text
+    assert "ahotu: ⛔ bloqueada" in email.text
+    assert "running_life: ✅ ok · 385 carreras" in email.text
+    assert "Web y Excel: https://site.example/" in email.text
+
+
+def test_html_escapes_names():
+    email = build_email(RUN, RACES, "Comunidad de Madrid")
+    assert "Media &lt;Aranjuez&gt;" in email.html
+    assert "<Aranjuez>" not in email.html
+    assert 'href="https://inscripcion.example/a"' in email.html
+
+
+def test_singular_and_empty_week():
+    run = {**RUN, "cambios": [RUN["cambios"][1]]}
+    assert build_email(run, RACES, "Comunidad de Madrid").subject.startswith("🏃 1 carrera nueva en")
+    empty = build_email({**RUN, "cambios": []}, RACES, "Comunidad de Madrid")
+    assert empty.subject.startswith("🏃 0 carreras nuevas")
+    assert "Esta semana no hay carreras nuevas." in empty.text
+    assert "Sin cambios relevantes." in empty.text
+
+
+def test_truncates_long_lists():
+    email = build_email(RUN, RACES, "Comunidad de Madrid", "https://site.example/", max_new=1)
+    assert "CARRERAS NUEVAS (2)" in email.text
+    assert "… y 1 más en https://site.example/" in email.text
+    assert "10K Aranjuez —" not in email.text
+
+
+def test_last_run_picks_region(tmp_path):
+    path = tmp_path / "runs.json"
+    path.write_text(json.dumps([RUN, {**RUN, "region_id": "otra"}, {**RUN, "fecha": "2026-12-28"}]))
+    assert last_run(path, "comunidad-de-madrid")["fecha"] == "2026-12-28"
+    with pytest.raises(NotifyError):
+        last_run(path, "no-existe")
+    with pytest.raises(NotifyError):
+        last_run(tmp_path / "nada.json", "comunidad-de-madrid")
+
+
+def test_settings_from_env():
+    with pytest.raises(NotifyError, match="SMTP_PASSWORD, NOTIFY_EMAIL"):
+        SmtpSettings.from_env({"SMTP_USER": "yo@example.com"})
+    s = SmtpSettings.from_env({"SMTP_USER": "yo@example.com", "SMTP_PASSWORD": "x", "NOTIFY_EMAIL": "a@example.com"})
+    assert (s.host, s.port, s.sender) == ("smtp.gmail.com", 465, "yo@example.com")
+
+
+class FakeSMTP:
+    sent = []
+
+    def __init__(self, host, port, **kw):
+        self.host, self.port, self.calls = host, port, []
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc):
+        return False
+
+    def starttls(self, context=None):
+        self.calls.append("starttls")
+
+    def login(self, user, password):
+        self.calls.append(("login", user))
+
+    def send_message(self, msg):
+        FakeSMTP.sent.append((self, msg))
+
+
+@pytest.mark.parametrize("port,cls_name,tls", [(465, "SMTP_SSL", False), (587, "SMTP", True)])
+def test_send(monkeypatch, port, cls_name, tls):
+    FakeSMTP.sent = []
+    monkeypatch.setattr(notify.smtplib, cls_name, FakeSMTP)
+    settings = SmtpSettings("smtp.example", port, "user", "pw", "from@example.com", "to@example.com")
+    notify.send(Email("Asunto ñ", "texto", "<p>html</p>"), settings)
+    smtp, msg = FakeSMTP.sent[0]
+    assert ("starttls" in smtp.calls) is tls
+    assert ("login", "user") in smtp.calls
+    assert msg["To"] == "to@example.com" and msg["Subject"] == "Asunto ñ"
+    assert msg.get_body(("html",)).get_content().strip() == "<p>html</p>"
+
+
+def test_cli_dry_run_and_stale(tmp_path, monkeypatch):
+    from carreras.store import StoredRace, write_master
+
+    data = tmp_path / "data"
+    data.mkdir()
+    (data / "runs.json").write_text(json.dumps([RUN]))
+    write_master(data / "races.csv", [StoredRace(r) for r in RACES], date(2026, 12, 21))
+    preview = tmp_path / "preview"
+    args = ["--region", "comunidad-de-madrid", "--data-dir", str(data), "--preview-dir", str(preview)]
+    assert notify.main(args + ["--dry-run"]) == 0
+    assert (preview / "email.txt").read_text().startswith("Asunto: 🏃 2 carreras nuevas")
+    assert notify.main(args + ["--dry-run", "--require-date", "2026-12-28"]) == 1
+    # sin secretos no envía y falla de forma controlada
+    for k in ("SMTP_USER", "SMTP_PASSWORD", "NOTIFY_EMAIL"):
+        monkeypatch.delenv(k, raising=False)
+    assert notify.main(args) == 1
