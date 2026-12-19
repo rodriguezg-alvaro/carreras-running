@@ -1,0 +1,35 @@
+# Newsletter pública
+
+Cualquiera puede apuntarse desde la web para recibir cada semana las carreras nuevas de su región.
+
+## Dónde están los datos
+
+- **Los emails se guardan en [Buttondown](https://buttondown.com)**, nunca en este repositorio: es público y serían datos personales.
+- La web solo tiene un formulario que envía el email a Buttondown. GitHub Pages no guarda nada.
+- Cada suscriptor lleva su región en el campo `metadata.region` (el formulario lo rellena según la región que esté viendo). El envío de cada región se filtra por ese campo.
+- Buttondown se encarga de la doble confirmación (*double opt-in*), del enlace de baja en cada email y del registro del consentimiento.
+
+Se eligió Buttondown porque su API está incluida en el plan gratuito (hasta 100 suscriptores, a fecha de diciembre de 2026). Las etiquetas (*tags*) son de pago, por eso la región va en `metadata` y no en una etiqueta.
+
+## Puesta en marcha (una sola vez)
+
+1. **Crear la cuenta** en Buttondown. El nombre de usuario aparece en la URL pública de la newsletter (`buttondown.com/<usuario>`).
+2. En Settings, comprobar que la **doble confirmación** está activada, y poner el nombre y la dirección de respuesta de la newsletter. Las solicitudes de acceso o borrado llegan respondiendo a un email.
+3. **Activar el formulario de la web**: en `site/index.html`, poner el usuario en `NEWSLETTER_USERNAME`. Mientras esté vacío, el formulario sale desactivado con el texto «Muy pronto». El nombre de usuario no es secreto.
+4. Comprobar en Settings → Embedding que la dirección del formulario es `https://buttondown.com/api/emails/embed-subscribe/<usuario>` y que el campo del email se llama `email`. Es lo que usa la web; si Buttondown muestra otra cosa, hay que cambiarla en `setupNewsletter()`.
+5. **Clave de la API**: crearla en Buttondown (Settings → API) y guardarla en GitHub como *secret* `BUTTONDOWN_API_KEY` (Settings → Secrets and variables → Actions). Nunca en el repositorio.
+6. **Modo de envío**: por defecto el workflow crea cada newsletter como **borrador** en Buttondown, para revisarla y enviarla a mano. Cuando todo esté bien, crear la *variable* `NEWSLETTER_STATUS` = `about_to_send` y se enviará sola cada lunes.
+
+## Cómo funciona cada semana
+
+En el job «Email semanal» de `weekly.yml`, después del email al propietario:
+
+- `python -m carreras.newsletter --region <región>` junta las carreras nuevas y activas de esa región de los últimos 7 días (las mismas que el email del propietario), agrupadas por mes, como mucho 60 y el resto en la web.
+- Si no hay ninguna, no se crea nada.
+- Crea el email en Buttondown con la API (`POST /v1/emails`, versión fijada `2026-11-10`), filtrado a `subscriber.metadata.region = <región>`.
+- Cada email lleva un `slug` por región y semana (`comunidad-de-madrid-2026-s51`). Si el workflow se relanza la misma semana, Buttondown rechaza el duplicado y el paso falla sin enviar dos veces. Ese paso tiene `continue-on-error`: no tumba el email del propietario.
+- La vista previa en Markdown se sube con el artefacto `email-preview` de cada ejecución.
+
+## Privacidad
+
+La política está en `site/privacidad.html`. El formulario exige marcar la casilla de consentimiento. Si cambia el proveedor o los datos que se guardan, hay que actualizar esa página.
