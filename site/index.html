@@ -149,7 +149,7 @@
       </div>
     </form>
     <div class="filters-foot">
-      <span class="muted">Las fechas <span class="badge b-warn">prevista</span> son las esperadas para la próxima edición: aún no están confirmadas.</span>
+      <span class="muted">Las fechas <span class="badge b-warn">prevista</span> son las esperadas para la próxima edición: aún no están confirmadas. Las marcadas <span class="badge b-warn">sin día</span> solo tienen el mes.</span>
       <button type="button" class="btn secondary" id="reset">Quitar filtros</button>
     </div>
   </details>
@@ -171,8 +171,9 @@
 const CATS = ["5K", "6–9K", "10K", "11–20K", "Media", "22–41K", "Maratón"];
 const TIPO = { asfalto: ["Asfalto", "b-road"], trail: ["Trail", "b-trail"], mixto: ["Mixto", "b-road"], desconocido: ["Sin clasificar", "b-unk"] };
 const INSC = { abierta: "Abierta", proximamente: "Próximamente", cerrada: "Cerrada", agotada: "Agotada", desconocido: "" };
-const SOURCE_NAMES = { running_life: "running.life", gotrail: "GoTrail", sportmaniacs: "Sportmaniacs", ayto_madrid_pdf: "Ayto. de Madrid", correrjuntos: "Correrjuntos" };
+const SOURCE_NAMES = { running_life: "running.life", gotrail: "GoTrail", sportmaniacs: "Sportmaniacs", ayto_madrid_pdf: "Ayto. de Madrid", correrjuntos: "Correrjuntos", dorsal_pro: "dorsal.pro" };
 const fmtDay = new Intl.DateTimeFormat("es-ES", { weekday: "short", day: "numeric", month: "short" });
+const fmtMonthShort = new Intl.DateTimeFormat("es-ES", { month: "short", year: "numeric" });
 const fmtMonth = new Intl.DateTimeFormat("es-ES", { month: "long", year: "numeric" });
 const fmtLong = new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "long", year: "numeric" });
 
@@ -233,7 +234,7 @@ function filtered() {
   const onlyNew = $("nuevas").checked, onlyOpen = $("abierta").checked, onlyConf = $("confirmada").checked;
   return RACES.filter((r) =>
     (!q || fold(r.nombre).includes(q) || fold(r.municipio).includes(q)) &&
-    (!from || (r.fecha_fin || r.fecha_inicio) >= from) &&
+    (!from || lastDay(r) >= from) &&
     (!to || r.fecha_inicio <= to) &&
     (!muni || r.municipio === muni) &&
     (!tipo || r.tipo === tipo) &&
@@ -244,12 +245,22 @@ function filtered() {
   );
 }
 
+function lastDay(r) {
+  if (r.fecha_fin) return r.fecha_fin;
+  if (r.fecha_precision !== "mes") return r.fecha_inicio;
+  const d = toDate(r.fecha_inicio);
+  const last = new Date(d.getFullYear(), d.getMonth() + 1, 0);
+  return `${last.getFullYear()}-${String(last.getMonth() + 1).padStart(2, "0")}-${String(last.getDate()).padStart(2, "0")}`;
+}
+
 function raceRow(r) {
   const start = toDate(r.fecha_inicio);
-  const dateCell = el("td", { class: "date" }, fmtDay.format(start),
+  const monthOnly = r.fecha_precision === "mes";
+  const dateCell = el("td", { class: "date" }, monthOnly ? fmtMonthShort.format(start) : fmtDay.format(start),
     r.fecha_fin ? el("small", {}, "al " + fmtDay.format(toDate(r.fecha_fin))) : null,
     r.hora_salida ? el("small", {}, r.hora_salida) : null,
-    !r.fecha_confirmada ? el("small", {}, el("span", { class: "badge b-warn", title: "Fecha esperada, aún sin confirmar" }, "prevista")) : null);
+    monthOnly ? el("small", {}, el("span", { class: "badge b-warn", title: "Solo se conoce el mes de la próxima edición" }, "sin día"))
+      : !r.fecha_confirmada ? el("small", {}, el("span", { class: "badge b-warn", title: "Fecha esperada, aún sin confirmar" }, "prevista")) : null);
 
   const mainUrl = r.url_oficial || r.url_inscripcion || r.urls_fuente[0];
   const sources = r.fuentes.map((s, i) => link(r.urls_fuente[i] || "", SOURCE_NAMES[s] || s));

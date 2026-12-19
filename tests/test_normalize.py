@@ -190,3 +190,12 @@ def test_registration_platform_links_go_to_registration_url():
     assert split_urls("https://web.rockthesport.com/es/event/x", "https://sm/i") == (None, "https://sm/i")
     assert split_urls("https://iberikatrail.es/info", None) == ("https://iberikatrail.es/info", None)
     assert split_urls(None, None) == (None, None)
+
+
+def test_to_race_with_month_only_date():
+    kw = dict(municipality="Leganés", province="Madrid", region_id="r", country="ES", seen_on=date(2026, 12, 19))
+    r = to_race(raw(date_text="2027-03", distances_text=["10 km"]), **kw)
+    assert (r.fecha_inicio, r.fecha_precision, r.fecha_confirmada) == (date(2027, 3, 1), "mes", False)
+    assert r.ultimo_dia() == date(2027, 3, 31)
+    flagged = to_race(raw(extra={"municipio_sin_verificar": True}), **kw)
+    assert "municipio sin verificar" in flagged.notas

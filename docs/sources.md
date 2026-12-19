@@ -108,6 +108,7 @@ Primera ejecución real: **19/12/2026**, `python -m carreras.pipeline --region c
 | GoTrail | mismo módulo (`GoTrailAdapter`) | 6 listados | 114 | Las 114 están en running.life: solo sirve para marcar `trail` |
 | Sportmaniacs | `sources/sportmaniacs.py` | 15 listados + 6 fichas | 6 | 4 son carreras a pie y ya están en running.life; las otras 2 son natación y patinaje |
 | Correrjuntos | `sources/correrjuntos.py` | 1 listado + 10 fichas | 13 | Añadido el 19/12/2026. 10 son ediciones ya celebradas y 2 no tienen fecha concreta. Las 3 válidas (Maratón y Medio Maratón de Madrid, San Silvestre Vallecana) ya estaban en running.life |
+| dorsal.pro | `sources/dorsal_pro.py` | 1 listado + 177 fichas | 177 | Añadido el 19/12/2026. 168 válidas; 145 solo tienen el mes («por confirmar»). Tras deduplicar quedan 28 carreras que no tenía ninguna otra fuente |
 
 **Correrjuntos.** Es una web editorial: `/carreras` es una sola página con 69 tarjetas de varios países, con `data-countries` y `data-province`, así que el filtro por región se hace en local. Muchas fichas siguen mostrando la edición celebrada, de modo que la fecha sale siempre de la tarjeta; de la ficha (JSON-LD `SportsEvent`) solo se toman el municipio, el precio y la web oficial, y solo si su fecha coincide con la de la tarjeta. Las guías del blog (`/blog/...`) no tienen JSON-LD y no se abren. Aporta poco: confirma fechas y, cuando la edición coincide, precio y web oficial de las grandes carreras. Para que el Maratón se fusionara hubo que ignorar «running» y «series» al comparar nombres («Zurich Rock'n'Roll Maratón Madrid» frente a «Rock'n'Roll Running Series Madrid»).
 
@@ -137,11 +138,17 @@ Descartes: 43 por no ser carreras a pie (duatlón, triatlón, natación, patinaj
 
 **Tras deduplicar quedan 330 carreras** en 101 municipios: 230 de asfalto, 93 de trail y 7 sin clasificar; 102 aparecen en más de una fuente y 24 no tienen distancia conocida (marcadas "sin distancia: revisar"; no se descartan).
 
+**dorsal.pro.** Agregador con una página por provincia (`/carreras/provincia/{province}`), agrupada en secciones por mes (`<section id="2027-03">`). Cada fila trae día o «Por confirmar», nombre, municipio, tipo y distancia. Se abren todas las fichas (JSON-LD `SportsEvent`) para la provincia, la hora de salida, el estado, el precio y los enlaces de inscripción y oficial que no son de dorsal.pro. Comprobado el 19/12/2026: robots.txt solo prohíbe `/api`, `/admin` y `/cuenta`, y sus términos no prohíben la extracción. Lo aprendido:
+- **Fechas de solo mes.** Las ediciones «por confirmar» solo tienen el mes. Se guardan como `fecha_precision = mes` (día 1 del mes, sin confirmar), la web y el email las muestran como «feb 2027 · sin día» y no pasan a `celebrada` hasta que acaba el mes. Cuando otra fuente da el día, ese día gana, y si la propia carrera pasa de mes a día se avisa como «Ya tiene día».
+- **Deduplicación con fechas imprecisas.** Muchas coincidían con running.life con el mismo nombre pero en el mes de al lado (Las 2 Leguas de Leganés: marzo frente al 28 de febrero previsto). Ahora, si una fecha es solo de mes o prevista, se admiten hasta 15 días de margen siempre que los nombres sean casi idénticos (≥95). Al fusionar, la fecha confirmada gana a la prevista.
+- **Municipio.** Cuando no sabe dónde es una carrera, dorsal.pro pone la capital y el recinto vacío. En ese caso se busca un municipio de la región en el nombre (Iberika Trail MataElPino → El Boalo) y, si no aparece, la carrera se marca «municipio sin verificar». También usa barrios de Madrid (Las Tablas, Arroyo del Fresno, Casa de Campo) como municipios: están en la tabla de equivalencias.
+- **Fallo conocido:** «Beer Night Trail de Navas del Marqués» (Ávila) entra como Madrid, marcada «municipio sin verificar»: dorsal.pro la lista en la provincia de Madrid y no hay forma genérica de detectarlo.
+
 ## Fuentes verificadas en la auditoría (paso 8, 19/12/2026)
 
 | Fuente | Acceso desde la nube | robots.txt | Términos | Madrid | Conclusión |
 |---|---|---|---|---|---|
-| **dorsal.pro** | OK | Permite todo salvo `/api`, `/admin`, `/cuenta` | Sin cláusula contra la extracción (titular SOPA LAB SL) | Página `/carreras/provincia/madrid` con 175 carreras en HTML | **Candidata a adaptador** (ver `docs/coverage.md`) |
+| **dorsal.pro** | OK | Permite todo salvo `/api`, `/admin`, `/cuenta` | Sin cláusula contra la extracción (titular SOPA LAB SL) | Página `/carreras/provincia/madrid` con 175 carreras en HTML | **Adaptador hecho** (ver arriba) |
 | **Youevent** | OK | No tiene (404) | La política de privacidad no menciona la extracción | `Calendario.asp`: tabla con nombre, localidad, provincia y deporte; paginada por JavaScript | Viable, pero en la muestra no aporta nada que no tengamos (14/14) |
 | **ClubRunning** | OK | `Crawl-delay: 5`, permite el calendario | Aviso legal: prohíbe reproducir los contenidos «con fines comerciales» sin autorización | `/calendario/?provincia=Madrid` | Dudosa: el proyecto no es comercial, pero conviene pedir permiso antes |
 | Trotealo | OK | Prohíbe los listados filtrados (`?provincia=`, `?mes=`…) | No revisados | Fichas sueltas | Descartada: el listado por provincia está prohibido |
