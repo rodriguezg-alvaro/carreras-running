@@ -1,0 +1,174 @@
+name: Actualización semanal
+
+# Cada lunes a las 06:00 de Madrid en invierno (05:00 UTC; en verano serán las 07:00)
+# y a mano desde la pestaña Actions. Pasos (SPEC §10): pipeline → commit de data/ y
+# site/data/ → publicar en GitHub Pages → email al propietario.
+on:
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+    inputs:
+      send_email:
+        description: "Enviar el email semanal"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: weekly-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  REGION: comunidad-de-madrid
+  PYTHON_VERSION: "3.12"
+
+jobs:
+  update:
+    name: Recopilar carreras
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    outputs:
+      sha: ${{ steps.commit.outputs.sha }}
+      run_date: ${{ steps.today.outputs.date }}
+      pipeline_ok: ${{ steps.pipeline.outputs.ok }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+
+      - name: Instalar
+        run: pip install -e .
+
+      - name: Ejecutar el pipeline
+        id: pipeline
+        # Termina con código 1 si alguna fuente ha fallado; aun así se publican los datos
+        # de las demás y el email cuenta qué ha fallado. El job se marca en rojo al final.
+        run: |
+          if python -m carreras.pipeline --region "$REGION"; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::Alguna fuente ha fallado: revisa el resumen"
+          fi
+
+      - name: Comprobar que hay datos de hoy
+        id: today
+        run: |
+          last=$(python -c "import json; print(json.load(open('data/runs.json'))[-1]['fecha'])")
+          echo "date=$last" >> "$GITHUB_OUTPUT"
+          if [ "$last" != "$(date -u +%F)" ]; then
+            echo "::error::La última ejecución registrada es del $last: el pipeline no ha escrito datos hoy"
+            exit 1
+          fi
+
+      - name: Commit de los datos
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ site/data/
+          if git diff --cached --quiet; then
+            echo "Sin cambios en los datos"
+          else
+            git commit -q -m "Datos: actualización semanal $(date -u +%d/%m/%Y)"
+            for i in 1 2 3; do
+              git pull --rebase -q origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && break
+              sleep $((i * 10))
+            done
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Preparar la web
+        # El Excel no se versiona dentro de site/: se copia al publicar.
+        run: cp data/races.xlsx site/data/races.xlsx
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    name: Publicar en GitHub Pages
+    needs: update
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  notify:
+    name: Email semanal
+    needs: [update, deploy]
+    # Se envía aunque falle la publicación: así el email avisa igualmente.
+    if: >-
+      always() && needs.update.result == 'success' &&
+      (github.event_name == 'schedule' || inputs.send_email)
+    runs-on: ubuntu-latest
+    env:
+      SMTP_HOST: ${{ secrets.SMTP_HOST }}
+      SMTP_PORT: ${{ secrets.SMTP_PORT }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+      SMTP_FROM: ${{ secrets.SMTP_FROM }}
+      NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+      SITE_URL: ${{ vars.SITE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.update.outputs.sha }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+
+      - name: Instalar
+        run: pip install -e .
+
+      - name: URL de la web
+        if: env.SITE_URL == ''
+        run: |
+          owner="${GITHUB_REPOSITORY%%/*}"
+          echo "SITE_URL=https://${owner,,}.github.io/${GITHUB_REPOSITORY#*/}/" >> "$GITHUB_ENV"
+
+      - name: Vista previa del email
+        run: python -m carreras.notify --region "$REGION" --dry-run --preview-dir email-preview
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: email-preview
+          path: email-preview/
+          retention-days: 30
+
+      - name: Enviar
+        if: env.SMTP_USER != '' && env.SMTP_PASSWORD != '' && env.NOTIFY_EMAIL != ''
+        run: python -m carreras.notify --region "$REGION" --require-date "${{ needs.update.outputs.run_date }}"
+
+      - name: Aviso si faltan secretos
+        if: env.SMTP_USER == '' || env.SMTP_PASSWORD == '' || env.NOTIFY_EMAIL == ''
+        run: echo "::warning::No se envía el email porque faltan los secrets SMTP_USER, SMTP_PASSWORD o NOTIFY_EMAIL"
+
+  status:
+    name: Estado de las fuentes
+    needs: [update, notify]
+    if: always() && needs.update.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fallar si alguna fuente ha fallado
+        if: needs.update.outputs.pipeline_ok != 'true'
+        run: |
+          echo "::error::Alguna fuente ha fallado esta semana (ver el resumen del job «Recopilar carreras»)"
+          exit 1

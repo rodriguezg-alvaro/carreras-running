@@ -42,6 +42,46 @@ cp data/races.xlsx site/data/ && python -m http.server 8000 -d site
 
 Una carrera se reconoce de una semana a otra aunque la fuente cambie su nombre: primero por la URL de la fuente (si las fechas están a menos de 120 días; running.life reutiliza la URL en cada edición), luego por `race_id` y, si no, con las reglas de deduplicación. Una ejecución parcial (`--only`) o repetida el mismo día no cuenta ausencias.
 
+## Automatización semanal
+
+El workflow «Actualización semanal» (`.github/workflows/weekly.yml`) se lanza cada lunes a las 05:00 UTC (06:00 en Madrid en invierno, 07:00 en verano) y también a mano desde la pestaña *Actions*. Hace esto:
+
+1. Ejecuta el pipeline y escribe el resumen de cada fuente en el *job summary*.
+2. Hace commit de `data/` y `site/data/` si han cambiado.
+3. Copia `data/races.xlsx` a `site/` y publica la web en GitHub Pages.
+4. Envía el email semanal y guarda una vista previa como artefacto (`email-preview`).
+5. Si alguna fuente ha fallado, los datos de las demás se publican igual, el email lo cuenta y el workflow termina en rojo para que se vea.
+
+### Puesta en marcha (una sola vez)
+
+1. **Rama principal:** GitHub solo lanza los workflows programados desde la rama por defecto, y el entorno `github-pages` solo despliega desde ella. Hay que fusionar este trabajo en `main`.
+2. **Pages:** *Settings → Pages → Build and deployment → Source: GitHub Actions*.
+3. **Permisos:** *Settings → Actions → General → Workflow permissions: Read and write* (el workflow hace commit de los datos).
+4. **Secrets** (*Settings → Secrets and variables → Actions*), nunca en el repositorio:
+
+| Secret | Valor |
+|---|---|
+| `SMTP_USER` | Gmail: tu dirección. Resend: `resend` |
+| `SMTP_PASSWORD` | Gmail: una [contraseña de aplicación](https://myaccount.google.com/apppasswords) (requiere verificación en dos pasos). Resend: la API key |
+| `NOTIFY_EMAIL` | Destinatario del email |
+| `SMTP_HOST` | Opcional. Por defecto `smtp.gmail.com`; Resend: `smtp.resend.com` |
+| `SMTP_PORT` | Opcional. Por defecto `465` (SSL); `587` usa STARTTLS |
+| `SMTP_FROM` | Opcional. Remitente; por defecto `SMTP_USER`. Con Resend, una dirección de un dominio verificado |
+
+Sin estos secrets el workflow funciona igual, pero no envía el email (deja un aviso y la vista previa). La URL de la web del email se calcula sola; si usas un dominio propio, créala como *variable* `SITE_URL`.
+
+Para probar el email en local sin enviarlo:
+
+```bash
+python -m carreras.notify --region comunidad-de-madrid --dry-run
+```
+
+Deja `email-preview/email.txt` y `email-preview/email.html`. Para enviarlo de verdad, pon las variables anteriores en un `.env` local (ignorado por git):
+
+```bash
+set -a && . ./.env && set +a && python -m carreras.notify --region comunidad-de-madrid
+```
+
 ## Estado
 
 - [x] 1. Esqueleto, modelos, `config/regions.yaml` y municipios del INE (179)
@@ -50,5 +90,5 @@ Una carrera se reconoce de una semana a otra aunque la fuente cambie su nombre: 
 - [x] 4. Normalización, validación geográfica, filtro y deduplicación
 - [x] 5. CSV maestro, Excel y JSON
 - [x] 6. Web (`site/index.html`)
-- [ ] 7. Workflow semanal y email
+- [x] 7. Workflow semanal y email (`.github/workflows/weekly.yml`, `src/carreras/notify.py`)
 - [ ] 8. Auditoría de cobertura
