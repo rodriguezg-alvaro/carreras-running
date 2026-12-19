@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T10:48:11+00:00",
+ "generado": "2026-12-19T11:40:57+00:00",
  "fecha_datos": "2026-12-19",
  "total": 986,
  "nuevas": 986,
@@ -15,8 +15,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.306446,
-   "lon": -3.447906,
+   "lat": 40.3064463,
+   "lon": -3.4479063,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -99,8 +99,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.412279,
-   "lon": -3.88877,
+   "lat": 40.4122794,
+   "lon": -3.8887699,
    "tipo": "trail",
    "distancias_km": [
     0.8,
@@ -148,8 +148,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.383482,
-   "lon": -3.41703,
+   "lat": 40.3834821,
+   "lon": -3.4170301,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -189,8 +189,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -206,7 +206,7 @@
    "moneda": "EUR",
    "inscripcion_estado": "desconocido",
    "url_oficial": null,
-   "url_inscripcion": "https://web.rockthesport.com/es/event/xi-san-silvestre-de-hortaleza-2026",
+   "url_inscripcion": "https://sportmaniacs.com/en/races/xi-san-silvestre-de-hortaleza",
    "fecha_confirmada": true,
    "fecha_precision": "dia",
    "fuentes": [
@@ -234,8 +234,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3191342,
-   "lon": -6.0684709,
+   "lat": 37.319134,
+   "lon": -6.068471,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -277,7 +277,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.744654,
-   "lon": -3.602787,
+   "lon": -3.6027866,
    "tipo": "trail",
    "distancias_km": [
     9.0,
@@ -290,8 +290,8 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "9": 330,
-    "22": 930
+    "22": 930,
+    "9": 330
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -316,7 +316,7 @@
    "primera_vez_visto": "2026-12-19",
    "ultima_vez_visto": "2026-12-19",
    "estado": "activa",
-   "notas": null,
+   "notas": "distancias sacadas de la descripción",
    "es_nueva": true
   },
   {
@@ -371,8 +371,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.754379,
-   "lon": -3.783217,
+   "lat": 40.7543795,
+   "lon": -3.7832172,
    "tipo": "asfalto",
    "distancias_km": [
     5.5,
@@ -418,8 +418,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.576608,
-   "lon": -3.929365,
+   "lat": 40.5766078,
+   "lon": -3.9293646,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -460,7 +460,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.600727,
-   "lon": -3.707975,
+   "lon": -3.7079745,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -504,8 +504,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3952677,
-   "lon": -6.1419402,
+   "lat": 37.395268,
+   "lon": -6.14194,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -545,8 +545,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.596462,
-   "lon": -3.501645,
+   "lat": 40.5964617,
+   "lon": -3.5016452,
    "tipo": "asfalto",
    "distancias_km": [
     7.5
@@ -590,8 +590,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.8730224,
-   "lon": -6.0815246,
+   "lat": 37.873022,
+   "lon": -6.081525,
    "tipo": "trail",
    "distancias_km": [
     14.0
@@ -635,8 +635,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.030502,
-   "lon": -3.604053,
+   "lat": 40.0305018,
+   "lon": -3.6040527,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -811,7 +811,7 @@
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
    "lat": 37.353777,
-   "lon": -4.9909478,
+   "lon": -4.990948,
    "tipo": "asfalto",
    "distancias_km": [
     0.1,
@@ -857,8 +857,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.865589,
-   "lon": -3.615448,
+   "lat": 40.8655887,
+   "lon": -3.6154482,
    "tipo": "asfalto",
    "distancias_km": [
     0.2,
@@ -906,8 +906,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -951,8 +951,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -997,8 +997,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -1089,8 +1089,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.237505,
-   "lon": -3.696772,
+   "lat": 40.2375052,
+   "lon": -3.6967718,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -1347,8 +1347,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -1388,8 +1388,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.489821,
-   "lon": -3.961535,
+   "lat": 40.4898209,
+   "lon": -3.9615348,
    "tipo": "trail",
    "distancias_km": [
     6.0,
@@ -1472,8 +1472,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.547411,
-   "lon": -3.376685,
+   "lat": 40.5474107,
+   "lon": -3.3766851,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -1513,8 +1513,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.23241,
-   "lon": -3.351486,
+   "lat": 40.2324096,
+   "lon": -3.3514863,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -1554,8 +1554,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.558967,
-   "lon": -3.626198,
+   "lat": 40.5589672,
+   "lon": -3.6261976,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -1639,8 +1639,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3800349,
-   "lon": -6.1328179,
+   "lat": 37.380035,
+   "lon": -6.132818,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -1717,8 +1717,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.4632976,
-   "lon": -5.3440635,
+   "lat": 37.463298,
+   "lon": -5.344063,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -1758,8 +1758,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.259617,
-   "lon": -3.820959,
+   "lat": 40.2596169,
+   "lon": -3.8209585,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -1799,8 +1799,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.473759,
-   "lon": -3.868312,
+   "lat": 40.4737586,
+   "lon": -3.8683123,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -1888,7 +1888,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.285599,
-   "lon": -4.016653,
+   "lon": -4.0166526,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -2013,8 +2013,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.695518,
-   "lon": -3.512981,
+   "lat": 40.6955184,
+   "lon": -3.5129811,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -2056,8 +2056,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3396769,
-   "lon": -5.8418054,
+   "lat": 37.339677,
+   "lon": -5.841805,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -2143,7 +2143,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.989823,
-   "lon": -3.638311,
+   "lon": -3.6383114,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -2271,8 +2271,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.6741826,
-   "lon": -5.9898676,
+   "lat": 37.674183,
+   "lon": -5.989868,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -2314,8 +2314,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2865803,
-   "lon": -5.9242391,
+   "lat": 37.28658,
+   "lon": -5.924239,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -2355,8 +2355,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 36.8527976,
-   "lon": -6.0385235,
+   "lat": 36.852798,
+   "lon": -6.038524,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -2402,8 +2402,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3606485,
-   "lon": -4.8478124,
+   "lat": 37.360649,
+   "lon": -4.847812,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -2443,8 +2443,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3544458,
-   "lon": -5.2227526,
+   "lat": 37.354446,
+   "lon": -5.222753,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -2485,8 +2485,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 36.9197889,
-   "lon": -6.0758624,
+   "lat": 36.919789,
+   "lon": -6.075862,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -2526,8 +2526,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -2567,8 +2567,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.1211901,
-   "lon": -5.4541928,
+   "lat": 37.12119,
+   "lon": -5.454193,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -2608,7 +2608,7 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2888304,
+   "lat": 37.28883,
    "lon": -5.494823,
    "tipo": "asfalto",
    "distancias_km": [
@@ -2692,8 +2692,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.351906,
-   "lon": -3.535733,
+   "lat": 40.3519065,
+   "lon": -3.5357334,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -2734,8 +2734,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.558967,
-   "lon": -3.626198,
+   "lat": 40.5589672,
+   "lon": -3.6261976,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -2861,8 +2861,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     0.25,
@@ -3083,8 +3083,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.323213,
-   "lon": -3.867629,
+   "lat": 40.3232129,
+   "lon": -3.8676291,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -3124,8 +3124,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.48439,
-   "lon": -3.368802,
+   "lat": 40.4843898,
+   "lon": -3.3688023,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -3167,8 +3167,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.537251,
-   "lon": -3.637224,
+   "lat": 40.5372512,
+   "lon": -3.6372245,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -3212,7 +3212,7 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.662163,
+   "lat": 40.6621635,
    "lon": -4.031169,
    "tipo": "asfalto",
    "distancias_km": [
@@ -3430,8 +3430,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5964819,
-   "lon": -5.2111132,
+   "lat": 37.596482,
+   "lon": -5.211113,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -3471,8 +3471,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.630877,
-   "lon": -4.00556,
+   "lat": 40.6308775,
+   "lon": -4.0055605,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -3512,8 +3512,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.662648,
-   "lon": -3.771046,
+   "lat": 40.6626481,
+   "lon": -3.7710457,
    "tipo": "asfalto",
    "distancias_km": [
     6.0,
@@ -3557,8 +3557,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.426046,
-   "lon": -3.565165,
+   "lat": 40.4260459,
+   "lon": -3.5651646,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -3598,8 +3598,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.576838,
-   "lon": -4.005803,
+   "lat": 40.5768377,
+   "lon": -4.0058027,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -3641,8 +3641,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.30825,
-   "lon": -3.732393,
+   "lat": 40.3082504,
+   "lon": -3.7323934,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -3725,8 +3725,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.493533,
-   "lon": -3.875792,
+   "lat": 40.4935329,
+   "lon": -3.8757916,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -3770,8 +3770,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -3817,8 +3817,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -3899,8 +3899,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.726286,
-   "lon": -3.864689,
+   "lat": 40.7262858,
+   "lon": -3.8646893,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -3944,8 +3944,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.728566,
-   "lon": -4.014637,
+   "lat": 40.7285661,
+   "lon": -4.0146372,
    "tipo": "asfalto",
    "distancias_km": [
     5.5
@@ -4408,8 +4408,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.7102676,
-   "lon": -5.3453537,
+   "lat": 37.710268,
+   "lon": -5.345354,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -4534,8 +4534,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5414656,
-   "lon": -5.0826742,
+   "lat": 37.541466,
+   "lon": -5.082674,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -4575,8 +4575,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.331951,
-   "lon": -3.768654,
+   "lat": 40.3319506,
+   "lon": -3.7686545,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -4661,8 +4661,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5187353,
-   "lon": -5.9812748,
+   "lat": 37.518735,
+   "lon": -5.981275,
    "tipo": "trail",
    "distancias_km": [
     21.0975
@@ -4749,8 +4749,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -4889,8 +4889,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.425604,
-   "lon": -3.531872,
+   "lat": 40.4256038,
+   "lon": -3.5318722,
    "tipo": "trail",
    "distancias_km": [
     5.0
@@ -5066,7 +5066,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.600727,
-   "lon": -3.707975,
+   "lon": -3.7079745,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -5110,8 +5110,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3396769,
-   "lon": -5.8418054,
+   "lat": 37.339677,
+   "lon": -5.841805,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -5241,8 +5241,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.9330547,
-   "lon": -5.7596539,
+   "lat": 37.933055,
+   "lon": -5.759654,
    "tipo": "trail",
    "distancias_km": [
     13.0,
@@ -5329,8 +5329,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.183392,
-   "lon": -3.10801,
+   "lat": 40.1833919,
+   "lon": -3.1080097,
    "tipo": "asfalto",
    "distancias_km": [
     5.8
@@ -5372,7 +5372,7 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2694065,
+   "lat": 37.269407,
    "lon": -6.063133,
    "tipo": "trail",
    "distancias_km": [
@@ -5506,8 +5506,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.201698,
-   "lon": -3.79991,
+   "lat": 40.2016981,
+   "lon": -3.7999099,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -5549,8 +5549,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.629496,
-   "lon": -3.475042,
+   "lat": 40.6294963,
+   "lon": -3.4750422,
    "tipo": "trail",
    "distancias_km": [
     14.0,
@@ -5594,8 +5594,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5414656,
-   "lon": -5.0826742,
+   "lat": 37.541466,
+   "lon": -5.082674,
    "tipo": "asfalto",
    "distancias_km": [
     26.0
@@ -5723,8 +5723,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.4872681,
-   "lon": -5.9816424,
+   "lat": 37.487268,
+   "lon": -5.981642,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -5766,8 +5766,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.9332489,
-   "lon": -5.4655542,
+   "lat": 37.933249,
+   "lon": -5.465554,
    "tipo": "trail",
    "distancias_km": [
     14.0,
@@ -5814,8 +5814,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.331951,
-   "lon": -3.768654,
+   "lat": 40.3319506,
+   "lon": -3.7686545,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -5853,8 +5853,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -5985,8 +5985,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.336129,
-   "lon": -3.236052,
+   "lat": 40.3361286,
+   "lon": -3.2360518,
    "tipo": "trail",
    "distancias_km": [
     16.0
@@ -6030,8 +6030,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3047112,
-   "lon": -6.2495425,
+   "lat": 37.304711,
+   "lon": -6.249542,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -6124,8 +6124,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.710268,
-   "lon": -4.075715,
+   "lat": 40.7102684,
+   "lon": -4.0757151,
    "tipo": "trail",
    "distancias_km": [
     7.0,
@@ -6172,8 +6172,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.537251,
-   "lon": -3.637224,
+   "lat": 40.5372512,
+   "lon": -3.6372245,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -6215,8 +6215,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2593351,
-   "lon": -5.5434222,
+   "lat": 37.259335,
+   "lon": -5.543422,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -6355,8 +6355,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2865803,
-   "lon": -5.9242391,
+   "lat": 37.28658,
+   "lon": -5.924239,
    "tipo": "asfalto",
    "distancias_km": [
     20.097
@@ -6398,8 +6398,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.30825,
-   "lon": -3.732393,
+   "lat": 40.3082504,
+   "lon": -3.7323934,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -6441,8 +6441,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3870837,
-   "lon": -6.2017649,
+   "lat": 37.387084,
+   "lon": -6.201765,
    "tipo": "asfalto",
    "distancias_km": [
     15.0,
@@ -6579,8 +6579,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.827522,
-   "lon": -3.539527,
+   "lat": 40.8275222,
+   "lon": -3.5395265,
    "tipo": "trail",
    "distancias_km": [
     6.2,
@@ -6592,9 +6592,9 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
+    "25.3": 1258,
     "6.2": 199,
-    "9": 300,
-    "25.3": 1258
+    "9": 300
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -6965,8 +6965,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.290206,
-   "lon": -3.803548,
+   "lat": 40.2902056,
+   "lon": -3.8035477,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -7100,8 +7100,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.48439,
-   "lon": -3.368802,
+   "lat": 40.4843898,
+   "lon": -3.3688023,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -7143,8 +7143,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3696888,
-   "lon": -6.3292537,
+   "lat": 37.369689,
+   "lon": -6.329254,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -7186,8 +7186,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2865803,
-   "lon": -5.9242391,
+   "lat": 37.28658,
+   "lon": -5.924239,
    "tipo": "asfalto",
    "distancias_km": [
     7.0
@@ -7227,8 +7227,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -7442,8 +7442,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.140267,
-   "lon": -3.422169,
+   "lat": 40.1402665,
+   "lon": -3.4221687,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -7454,8 +7454,8 @@
     "11–20K"
    ],
    "desnivel_positivo_m": {
-    "10": 300,
-    "17": 700
+    "17": 700,
+    "10": 300
    },
    "precio_min": 15.0,
    "precio_max": 25.0,
@@ -7529,8 +7529,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2223653,
-   "lon": -5.3141714,
+   "lat": 37.222365,
+   "lon": -5.314171,
    "tipo": "trail",
    "distancias_km": [
     16.0,
@@ -7574,8 +7574,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -7621,8 +7621,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -7665,8 +7665,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3740447,
-   "lon": -5.7484139,
+   "lat": 37.374045,
+   "lon": -5.748414,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -7745,8 +7745,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.210305,
-   "lon": -3.578738,
+   "lat": 40.2103049,
+   "lon": -3.5787384,
    "tipo": "asfalto",
    "distancias_km": [
     2.5,
@@ -7832,8 +7832,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -7873,8 +7873,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5414656,
-   "lon": -5.0826742,
+   "lat": 37.541466,
+   "lon": -5.082674,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -7917,8 +7917,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.4872681,
-   "lon": -5.9816424,
+   "lat": 37.487268,
+   "lon": -5.981642,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -8040,8 +8040,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -8088,8 +8088,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.6158112,
-   "lon": -5.6681456,
+   "lat": 37.615811,
+   "lon": -5.668146,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -8230,8 +8230,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.786001,
-   "lon": -3.69529,
+   "lat": 40.7860007,
+   "lon": -3.6952896,
    "tipo": "trail",
    "distancias_km": [
     6.42,
@@ -8244,9 +8244,9 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "6.42": 52,
+    "28": 884,
     "12.5": 195,
-    "28": 884
+    "6.42": 52
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -8324,8 +8324,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.1003391,
-   "lon": -4.9857496,
+   "lat": 37.100339,
+   "lon": -4.98575,
    "tipo": "asfalto",
    "distancias_km": [
     9.0,
@@ -8369,8 +8369,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -8386,8 +8386,8 @@
    "moneda": "EUR",
    "inscripcion_estado": "desconocido",
    "url_oficial": null,
-   "url_inscripcion": "https://www.entreculturas.org/",
-   "fecha_confirmada": false,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/corre-por-una-causa-madrid-2027",
+   "fecha_confirmada": true,
    "fecha_precision": "dia",
    "fuentes": [
     "running_life",
@@ -8600,8 +8600,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -8645,8 +8645,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -8725,7 +8725,7 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.168149,
+   "lat": 40.1681485,
    "lon": -3.275967,
    "tipo": "trail",
    "distancias_km": [
@@ -8774,8 +8774,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.854959,
-   "lon": -3.484908,
+   "lat": 40.8549585,
+   "lon": -3.4849081,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -8962,7 +8962,7 @@
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
    "lat": 37.780393,
-   "lon": -5.3895778,
+   "lon": -5.389578,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -9002,8 +9002,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.331951,
-   "lon": -3.768654,
+   "lat": 40.3319506,
+   "lon": -3.7686545,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -9049,8 +9049,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     15.0
@@ -9092,8 +9092,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -9272,8 +9272,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -9444,8 +9444,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.456755,
-   "lon": -3.475497,
+   "lat": 40.4567552,
+   "lon": -3.4754967,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -9818,8 +9818,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.73551,
-   "lon": -3.945338,
+   "lat": 40.7355099,
+   "lon": -3.9453377,
    "tipo": "trail",
    "distancias_km": [
     4.5,
@@ -9833,9 +9833,9 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
+    "22": 1300,
     "4.5": 150,
-    "9": 300,
-    "22": 1300
+    "9": 300
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -9874,8 +9874,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -9917,8 +9917,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -10211,8 +10211,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.6109062,
-   "lon": -5.8235168,
+   "lat": 37.610906,
+   "lon": -5.823517,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -10304,8 +10304,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.630877,
-   "lon": -4.00556,
+   "lat": 40.6308775,
+   "lon": -4.0055605,
    "tipo": "asfalto",
    "distancias_km": [
     11.0,
@@ -10349,8 +10349,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2865803,
-   "lon": -5.9242391,
+   "lat": 37.28658,
+   "lon": -5.924239,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -10390,8 +10390,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3606485,
-   "lon": -4.8478124,
+   "lat": 37.360649,
+   "lon": -4.847812,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -10433,8 +10433,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3566551,
-   "lon": -6.2773395,
+   "lat": 37.356655,
+   "lon": -6.27734,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -10477,7 +10477,7 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2694065,
+   "lat": 37.269407,
    "lon": -6.063133,
    "tipo": "asfalto",
    "distancias_km": [
@@ -10522,8 +10522,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -10541,7 +10541,7 @@
    "moneda": "EUR",
    "inscripcion_estado": "desconocido",
    "url_oficial": null,
-   "url_inscripcion": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/15k-hortaleza-xvi-carrera-popular-hortaleza",
    "fecha_confirmada": true,
    "fecha_precision": "dia",
    "fuentes": [
@@ -10567,8 +10567,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.229902,
-   "lon": -3.437215,
+   "lat": 40.2299024,
+   "lon": -3.4372149,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -10655,8 +10655,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.351906,
-   "lon": -3.535733,
+   "lat": 40.3519065,
+   "lon": -3.5357334,
    "tipo": "trail",
    "distancias_km": [
     7.0,
@@ -10704,8 +10704,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.558967,
-   "lon": -3.626198,
+   "lat": 40.5589672,
+   "lon": -3.6261976,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -10874,8 +10874,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -10916,7 +10916,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.600727,
-   "lon": -3.707975,
+   "lon": -3.7079745,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -10956,8 +10956,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.1848134,
-   "lon": -5.7795147,
+   "lat": 37.184813,
+   "lon": -5.779515,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -10997,8 +10997,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.298604,
-   "lon": -4.109166,
+   "lat": 40.2986037,
+   "lon": -4.1091663,
    "tipo": "trail",
    "distancias_km": [
     4.0,
@@ -11046,8 +11046,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.362681,
-   "lon": -3.913911,
+   "lat": 40.3626807,
+   "lon": -3.9139109,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -11356,8 +11356,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2938317,
-   "lon": -4.7626868,
+   "lat": 37.293832,
+   "lon": -4.762687,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -11395,8 +11395,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.118897,
-   "lon": -3.161652,
+   "lat": 40.1188967,
+   "lon": -3.1616515,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -11483,8 +11483,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.4872681,
-   "lon": -5.9816424,
+   "lat": 37.487268,
+   "lon": -5.981642,
    "tipo": "asfalto",
    "distancias_km": [
     11.0
@@ -11575,8 +11575,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.331951,
-   "lon": -3.768654,
+   "lat": 40.3319506,
+   "lon": -3.7686545,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -11621,7 +11621,7 @@
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
    "lat": 36.994066,
-   "lon": -5.5709169,
+   "lon": -5.570917,
    "tipo": "trail",
    "distancias_km": [
     16.0,
@@ -11700,6 +11700,47 @@
    "ultima_vez_visto": "2026-12-19",
    "estado": "activa",
    "notas": "municipio sin verificar: la fuente no da el lugar",
+   "es_nueva": true
+  },
+  {
+   "race_id": "solidaria-capitan-duque-2027-valdemoro",
+   "nombre": "Carrera Solidaria \"Capitán Duque\"",
+   "fecha_inicio": "2027-03-14",
+   "fecha_fin": null,
+   "hora_salida": null,
+   "municipio": "Valdemoro",
+   "distrito_zona": null,
+   "provincia": "Madrid",
+   "region_id": "comunidad-de-madrid",
+   "pais": "ES",
+   "lat": 40.1912403,
+   "lon": -3.6740182,
+   "tipo": "asfalto",
+   "distancias_km": [
+    10.0
+   ],
+   "categorias": [
+    "10K"
+   ],
+   "desnivel_positivo_m": {},
+   "precio_min": null,
+   "precio_max": null,
+   "moneda": "EUR",
+   "inscripcion_estado": "desconocido",
+   "url_oficial": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/xix-carrera-solidaria-capitan-duque",
+   "fecha_confirmada": true,
+   "fecha_precision": "dia",
+   "fuentes": [
+    "running_life"
+   ],
+   "urls_fuente": [
+    "https://running.life/es/carrera/carrera-solidaria-capitan-duque"
+   ],
+   "primera_vez_visto": "2026-12-19",
+   "ultima_vez_visto": "2026-12-19",
+   "estado": "activa",
+   "notas": null,
    "es_nueva": true
   },
   {
@@ -11842,8 +11883,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.30825,
-   "lon": -3.732393,
+   "lat": 40.3082504,
+   "lon": -3.7323934,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -11885,8 +11926,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -11927,7 +11968,7 @@
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
    "lat": 37.401173,
-   "lon": -6.0321884,
+   "lon": -6.032188,
    "tipo": "trail",
    "distancias_km": [
     16.0
@@ -11969,8 +12010,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -12145,7 +12186,7 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.4183764,
+   "lat": 37.418376,
    "lon": -6.111619,
    "tipo": "asfalto",
    "distancias_km": [
@@ -12186,8 +12227,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.678847,
-   "lon": -3.616306,
+   "lat": 40.6788466,
+   "lon": -3.6163061,
    "tipo": "desconocido",
    "distancias_km": [],
    "categorias": [],
@@ -12210,47 +12251,6 @@
    "ultima_vez_visto": "2026-12-19",
    "estado": "activa",
    "notas": "sin distancia: revisar",
-   "es_nueva": true
-  },
-  {
-   "race_id": "solidaria-capitan-duque-2027-valdemoro",
-   "nombre": "Carrera Solidaria \"Capitán Duque\"",
-   "fecha_inicio": "2027-03-21",
-   "fecha_fin": null,
-   "hora_salida": null,
-   "municipio": "Valdemoro",
-   "distrito_zona": null,
-   "provincia": "Madrid",
-   "region_id": "comunidad-de-madrid",
-   "pais": "ES",
-   "lat": 40.19124,
-   "lon": -3.674018,
-   "tipo": "asfalto",
-   "distancias_km": [
-    10.0
-   ],
-   "categorias": [
-    "10K"
-   ],
-   "desnivel_positivo_m": {},
-   "precio_min": null,
-   "precio_max": null,
-   "moneda": "EUR",
-   "inscripcion_estado": "desconocido",
-   "url_oficial": null,
-   "url_inscripcion": null,
-   "fecha_confirmada": false,
-   "fecha_precision": "dia",
-   "fuentes": [
-    "running_life"
-   ],
-   "urls_fuente": [
-    "https://running.life/es/carrera/carrera-solidaria-capitan-duque"
-   ],
-   "primera_vez_visto": "2026-12-19",
-   "ultima_vez_visto": "2026-12-19",
-   "estado": "activa",
-   "notas": null,
    "es_nueva": true
   },
   {
@@ -12447,8 +12447,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.306446,
-   "lon": -3.447906,
+   "lat": 40.3064463,
+   "lon": -3.4479063,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -13170,8 +13170,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -13348,8 +13348,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.547411,
-   "lon": -3.376685,
+   "lat": 40.5474107,
+   "lon": -3.3766851,
    "tipo": "trail",
    "distancias_km": [
     9.0
@@ -13613,8 +13613,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3722503,
-   "lon": -6.0701344,
+   "lat": 37.37225,
+   "lon": -6.070134,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -13659,7 +13659,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.857568,
-   "lon": -3.709243,
+   "lon": -3.7092432,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -13672,9 +13672,9 @@
     "11–20K"
    ],
    "desnivel_positivo_m": {
-    "8": 450,
+    "20": 1150,
     "14": 850,
-    "20": 1150
+    "8": 450
    },
    "precio_min": 16.0,
    "precio_max": 32.0,
@@ -13923,8 +13923,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -14009,8 +14009,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2373642,
-   "lon": -5.1033081,
+   "lat": 37.237364,
+   "lon": -5.103308,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -14101,8 +14101,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -14146,8 +14146,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.456755,
-   "lon": -3.475497,
+   "lat": 40.4567552,
+   "lon": -3.4754967,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -14185,8 +14185,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3681512,
-   "lon": -6.1566754,
+   "lat": 37.368151,
+   "lon": -6.156675,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -14360,8 +14360,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.405471,
-   "lon": -3.361564,
+   "lat": 40.4054714,
+   "lon": -3.3615643,
    "tipo": "trail",
    "distancias_km": [
     13.0,
@@ -14452,8 +14452,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -14493,8 +14493,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -14706,7 +14706,7 @@
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
    "lat": 37.339834,
-   "lon": -6.1381188,
+   "lon": -6.138119,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -14840,8 +14840,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.0793653,
-   "lon": -5.6337983,
+   "lat": 37.079365,
+   "lon": -5.633798,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -14881,7 +14881,7 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.214607,
+   "lat": 40.2146067,
    "lon": -3.856943,
    "tipo": "asfalto",
    "distancias_km": [
@@ -14924,8 +14924,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.259617,
-   "lon": -3.820959,
+   "lat": 40.2596169,
+   "lon": -3.8209585,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -14971,8 +14971,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.493533,
-   "lon": -3.875792,
+   "lat": 40.4935329,
+   "lon": -3.8757916,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -15014,8 +15014,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -15059,8 +15059,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -15102,8 +15102,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -15147,8 +15147,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -15190,8 +15190,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -15238,8 +15238,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.678847,
-   "lon": -3.616306,
+   "lat": 40.6788466,
+   "lon": -3.6163061,
    "tipo": "trail",
    "distancias_km": [
     9.5,
@@ -15290,8 +15290,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.425604,
-   "lon": -3.531872,
+   "lat": 40.4256038,
+   "lon": -3.5318722,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -15418,8 +15418,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -15510,8 +15510,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -15551,8 +15551,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -15588,8 +15588,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.593239,
-   "lon": -4.147575,
+   "lat": 40.5932386,
+   "lon": -4.1475748,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -15630,8 +15630,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3396769,
-   "lon": -5.8418054,
+   "lat": 37.339677,
+   "lon": -5.841805,
    "tipo": "trail",
    "distancias_km": [
     14.0,
@@ -15722,8 +15722,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3696888,
-   "lon": -6.3292537,
+   "lat": 37.369689,
+   "lon": -6.329254,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -15856,8 +15856,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2223653,
-   "lon": -5.3141714,
+   "lat": 37.222365,
+   "lon": -5.314171,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -15897,8 +15897,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975,
@@ -16075,8 +16075,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.447527,
-   "lon": -3.807415,
+   "lat": 40.4475272,
+   "lon": -3.8074152,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -16116,8 +16116,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.351906,
-   "lon": -3.535733,
+   "lat": 40.3519065,
+   "lon": -3.5357334,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -16157,8 +16157,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.293784,
-   "lon": -3.302386,
+   "lat": 40.2937839,
+   "lon": -3.3023856,
    "tipo": "trail",
    "distancias_km": [
     10.0
@@ -16294,8 +16294,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3271048,
-   "lon": -5.4162096,
+   "lat": 37.327105,
+   "lon": -5.41621,
    "tipo": "asfalto",
    "distancias_km": [
     9.0,
@@ -16597,8 +16597,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.412279,
-   "lon": -3.88877,
+   "lat": 40.4122794,
+   "lon": -3.8887699,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -16634,8 +16634,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.593239,
-   "lon": -4.147575,
+   "lat": 40.5932386,
+   "lon": -4.1475748,
    "tipo": "trail",
    "distancias_km": [
     42.195
@@ -16726,8 +16726,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.710268,
-   "lon": -4.075715,
+   "lat": 40.7102684,
+   "lon": -4.0757151,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -16777,8 +16777,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -16814,8 +16814,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.811426,
-   "lon": -3.765785,
+   "lat": 40.8114262,
+   "lon": -3.7657848,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -16855,8 +16855,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.823341,
-   "lon": -3.674844,
+   "lat": 40.8233408,
+   "lon": -3.6748439,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -16940,8 +16940,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2249556,
-   "lon": -4.8957161,
+   "lat": 37.224956,
+   "lon": -4.895716,
    "tipo": "asfalto",
    "distancias_km": [
     7.0
@@ -17149,8 +17149,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3722503,
-   "lon": -6.0701344,
+   "lat": 37.37225,
+   "lon": -6.070134,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -17407,8 +17407,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -17450,8 +17450,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -17493,8 +17493,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -17536,8 +17536,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -17583,8 +17583,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -17620,8 +17620,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.726286,
-   "lon": -3.864689,
+   "lat": 40.7262858,
+   "lon": -3.8646893,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -17670,8 +17670,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.558967,
-   "lon": -3.626198,
+   "lat": 40.5589672,
+   "lon": -3.6261976,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -17761,8 +17761,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -17901,8 +17901,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.170936,
-   "lon": -3.831818,
+   "lat": 40.1709362,
+   "lon": -3.8318182,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -18135,8 +18135,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.827522,
-   "lon": -3.539527,
+   "lat": 40.8275222,
+   "lon": -3.5395265,
    "tipo": "asfalto",
    "distancias_km": [
     13.0
@@ -18520,8 +18520,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -18563,8 +18563,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.553947,
-   "lon": -3.3263,
+   "lat": 40.5539468,
+   "lon": -3.3263003,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -18849,8 +18849,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.191057,
-   "lon": -3.8372,
+   "lat": 40.1910568,
+   "lon": -3.8372005,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -18890,7 +18890,7 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2888304,
+   "lat": 37.28883,
    "lon": -5.494823,
    "tipo": "asfalto",
    "distancias_km": [
@@ -18931,8 +18931,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.48439,
-   "lon": -3.368802,
+   "lat": 40.4843898,
+   "lon": -3.3688023,
    "tipo": "trail",
    "distancias_km": [
     4.0,
@@ -18975,8 +18975,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.922045,
-   "lon": -3.685778,
+   "lat": 40.9220447,
+   "lon": -3.6857781,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -19057,8 +19057,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -19103,8 +19103,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.323213,
-   "lon": -3.867629,
+   "lat": 40.3232129,
+   "lon": -3.8676291,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -19193,8 +19193,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.447527,
-   "lon": -3.807415,
+   "lat": 40.4475272,
+   "lon": -3.8074152,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -19234,8 +19234,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.425604,
-   "lon": -3.531872,
+   "lat": 40.4256038,
+   "lon": -3.5318722,
    "tipo": "desconocido",
    "distancias_km": [],
    "categorias": [],
@@ -19273,8 +19273,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.210645,
-   "lon": -3.194631,
+   "lat": 40.2106451,
+   "lon": -3.1946311,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -19355,8 +19355,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.596462,
-   "lon": -3.501645,
+   "lat": 40.5964617,
+   "lon": -3.5016452,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -19441,8 +19441,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2865803,
-   "lon": -5.9242391,
+   "lat": 37.28658,
+   "lon": -5.924239,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -19529,8 +19529,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.290206,
-   "lon": -3.803548,
+   "lat": 40.2902056,
+   "lon": -3.8035477,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -19572,8 +19572,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.927044,
-   "lon": -3.61835,
+   "lat": 40.9270441,
+   "lon": -3.6183504,
    "tipo": "trail",
    "distancias_km": [
     11.0,
@@ -19584,8 +19584,8 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "11": 400,
-    "25": 1100
+    "25": 1100,
+    "11": 400
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -19624,8 +19624,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -19667,8 +19667,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -19712,8 +19712,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -19754,8 +19754,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0,
@@ -19797,8 +19797,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -19924,8 +19924,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3740447,
-   "lon": -5.7484139,
+   "lat": 37.374045,
+   "lon": -5.748414,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -19965,8 +19965,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.1211901,
-   "lon": -5.4541928,
+   "lat": 37.12119,
+   "lon": -5.454193,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -20051,8 +20051,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -20096,8 +20096,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -20135,8 +20135,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     42.195
@@ -20176,8 +20176,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2373642,
-   "lon": -5.1033081,
+   "lat": 37.237364,
+   "lon": -5.103308,
    "tipo": "asfalto",
    "distancias_km": [
     8.0,
@@ -20301,8 +20301,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.537251,
-   "lon": -3.637224,
+   "lat": 40.5372512,
+   "lon": -3.6372245,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -20342,8 +20342,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.346845,
-   "lon": -3.827844,
+   "lat": 40.3468454,
+   "lon": -3.8278443,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -20594,8 +20594,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -20639,8 +20639,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -20682,8 +20682,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.811426,
-   "lon": -3.765785,
+   "lat": 40.8114262,
+   "lon": -3.7657848,
    "tipo": "trail",
    "distancias_km": [
     26.0
@@ -20728,7 +20728,7 @@
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
    "lat": 37.375855,
-   "lon": -6.0450059,
+   "lon": -6.045006,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -21062,8 +21062,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 41.018268,
-   "lon": -3.641731,
+   "lat": 41.0182682,
+   "lon": -3.6417313,
    "tipo": "trail",
    "distancias_km": [
     7.0,
@@ -21076,9 +21076,9 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "7": 220,
+    "22": 650,
     "15": 460,
-    "22": 650
+    "7": 220
    },
    "precio_min": null,
    "precio_max": null,
@@ -21117,8 +21117,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.383482,
-   "lon": -3.41703,
+   "lat": 40.3834821,
+   "lon": -3.4170301,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -21158,8 +21158,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.1584636,
-   "lon": -5.9244808,
+   "lat": 37.158464,
+   "lon": -5.924481,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -21321,8 +21321,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.161685,
-   "lon": -3.367864,
+   "lat": 40.1616853,
+   "lon": -3.3678641,
    "tipo": "trail",
    "distancias_km": [
     13.0
@@ -21364,8 +21364,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5414656,
-   "lon": -5.0826742,
+   "lat": 37.541466,
+   "lon": -5.082674,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -21448,8 +21448,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.630877,
-   "lon": -4.00556,
+   "lat": 40.6308775,
+   "lon": -4.0055605,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -21534,8 +21534,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.728566,
-   "lon": -4.014637,
+   "lat": 40.7285661,
+   "lon": -4.0146372,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -21703,8 +21703,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -21740,8 +21740,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3396769,
-   "lon": -5.8418054,
+   "lat": 37.339677,
+   "lon": -5.841805,
    "tipo": "asfalto",
    "distancias_km": [
     7.0
@@ -21781,8 +21781,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.030502,
-   "lon": -3.604053,
+   "lat": 40.0305018,
+   "lon": -3.6040527,
    "tipo": "trail",
    "distancias_km": [
     6.7,
@@ -21831,8 +21831,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 36.9726642,
-   "lon": -5.4404374,
+   "lat": 36.972664,
+   "lon": -5.440437,
    "tipo": "asfalto",
    "distancias_km": [
     12.0
@@ -21872,8 +21872,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3034383,
-   "lon": -6.2986857,
+   "lat": 37.303438,
+   "lon": -6.298686,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -21913,8 +21913,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.558967,
-   "lon": -3.626198,
+   "lat": 40.5589672,
+   "lon": -3.6261976,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -22001,8 +22001,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -22083,8 +22083,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.74065,
-   "lon": -4.056849,
+   "lat": 40.7406497,
+   "lon": -4.0568488,
    "tipo": "trail",
    "distancias_km": [
     19.0
@@ -22128,8 +22128,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.74065,
-   "lon": -4.056849,
+   "lat": 40.7406497,
+   "lon": -4.0568488,
    "tipo": "trail",
    "distancias_km": [
     19.0,
@@ -22174,8 +22174,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2865803,
-   "lon": -5.9242391,
+   "lat": 37.28658,
+   "lon": -5.924239,
    "tipo": "trail",
    "distancias_km": [
     7.0
@@ -22260,8 +22260,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3544458,
-   "lon": -5.2227526,
+   "lat": 37.354446,
+   "lon": -5.222753,
    "tipo": "asfalto",
    "distancias_km": [
     9.0
@@ -22301,8 +22301,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.493533,
-   "lon": -3.875792,
+   "lat": 40.4935329,
+   "lon": -3.8757916,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -22346,8 +22346,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -22387,8 +22387,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     16.0
@@ -22428,8 +22428,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.24757,
-   "lon": -3.312454,
+   "lat": 40.2475704,
+   "lon": -3.3124535,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -22469,8 +22469,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.697488,
-   "lon": -3.932296,
+   "lat": 40.6974885,
+   "lon": -3.9322959,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -22510,8 +22510,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.331951,
-   "lon": -3.768654,
+   "lat": 40.3319506,
+   "lon": -3.7686545,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -22551,8 +22551,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -22594,8 +22594,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -22635,8 +22635,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -22676,8 +22676,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -22719,8 +22719,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -22850,8 +22850,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2882628,
-   "lon": -6.0533598,
+   "lat": 37.288263,
+   "lon": -6.05336,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -22891,8 +22891,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.695518,
-   "lon": -3.512981,
+   "lat": 40.6955184,
+   "lon": -3.5129811,
    "tipo": "asfalto",
    "distancias_km": [
     7.0,
@@ -22975,8 +22975,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.568339,
-   "lon": -3.504075,
+   "lat": 40.5683393,
+   "lon": -3.5040753,
    "tipo": "trail",
    "distancias_km": [
     8.0
@@ -23059,8 +23059,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5429955,
-   "lon": -6.0568552,
+   "lat": 37.542996,
+   "lon": -6.056855,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -23104,8 +23104,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 36.9802873,
-   "lon": -5.9383291,
+   "lat": 36.980287,
+   "lon": -5.938329,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -23233,8 +23233,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.872299,
-   "lon": -3.662958,
+   "lat": 40.8722993,
+   "lon": -3.6629577,
    "tipo": "trail",
    "distancias_km": [
     11.4,
@@ -23244,8 +23244,8 @@
     "11–20K"
    ],
    "desnivel_positivo_m": {
-    "11.4": 569,
-    "16.5": 959
+    "16.5": 959,
+    "11.4": 569
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -23326,8 +23326,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -23369,8 +23369,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.259619,
-   "lon": -3.860678,
+   "lat": 40.2596189,
+   "lon": -3.8606776,
    "tipo": "trail",
    "distancias_km": [
     6.0
@@ -23494,8 +23494,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.593239,
-   "lon": -4.147575,
+   "lat": 40.5932386,
+   "lon": -4.1475748,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -23577,8 +23577,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3592432,
-   "lon": -6.0343054,
+   "lat": 37.359243,
+   "lon": -6.034305,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -23661,8 +23661,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.426046,
-   "lon": -3.565165,
+   "lat": 40.4260459,
+   "lon": -3.5651646,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -23703,8 +23703,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.726286,
-   "lon": -3.864689,
+   "lat": 40.7262858,
+   "lon": -3.8646893,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -23785,7 +23785,7 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.109882,
+   "lat": 40.1098823,
    "lon": -3.39055,
    "tipo": "trail",
    "distancias_km": [
@@ -23830,8 +23830,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2865803,
-   "lon": -5.9242391,
+   "lat": 37.28658,
+   "lon": -5.924239,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -23867,8 +23867,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     13.0
@@ -23908,8 +23908,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -24032,8 +24032,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.30825,
-   "lon": -3.732393,
+   "lat": 40.3082504,
+   "lon": -3.7323934,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -24237,8 +24237,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2938317,
-   "lon": -4.7626868,
+   "lat": 37.293832,
+   "lon": -4.762687,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -24451,8 +24451,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.183392,
-   "lon": -3.10801,
+   "lat": 40.1833919,
+   "lon": -3.1080097,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -24492,8 +24492,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3873487,
-   "lon": -6.0780749,
+   "lat": 37.387349,
+   "lon": -6.078075,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -24533,7 +24533,7 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.662163,
+   "lat": 40.6621635,
    "lon": -4.031169,
    "tipo": "trail",
    "distancias_km": [
@@ -24619,8 +24619,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.692731,
-   "lon": -4.026726,
+   "lat": 40.6927311,
+   "lon": -4.0267258,
    "tipo": "trail",
    "distancias_km": [
     7.0,
@@ -24664,8 +24664,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.662648,
-   "lon": -3.771046,
+   "lat": 40.6626481,
+   "lon": -3.7710457,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -24791,8 +24791,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -24834,8 +24834,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3527667,
-   "lon": -6.1964585,
+   "lat": 37.352767,
+   "lon": -6.196459,
    "tipo": "asfalto",
    "distancias_km": [
     9.0
@@ -24913,7 +24913,7 @@
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
    "lat": 36.994066,
-   "lon": -5.5709169,
+   "lon": -5.570917,
    "tipo": "trail",
    "distancias_km": [
     8.0
@@ -24955,8 +24955,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 36.9726642,
-   "lon": -5.4404374,
+   "lat": 36.972664,
+   "lon": -5.440437,
    "tipo": "trail",
    "distancias_km": [
     11.0,
@@ -25001,8 +25001,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -25085,8 +25085,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3681512,
-   "lon": -6.1566754,
+   "lat": 37.368151,
+   "lon": -6.156675,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -25126,8 +25126,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.9939919,
-   "lon": -5.6526965,
+   "lat": 37.993992,
+   "lon": -5.652697,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -25333,8 +25333,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3952677,
-   "lon": -6.1419402,
+   "lat": 37.395268,
+   "lon": -6.14194,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -25419,8 +25419,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.629496,
-   "lon": -3.475042,
+   "lat": 40.6294963,
+   "lon": -3.4750422,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -25548,8 +25548,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.558967,
-   "lon": -3.626198,
+   "lat": 40.5589672,
+   "lon": -3.6261976,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -25630,8 +25630,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.697488,
-   "lon": -3.932296,
+   "lat": 40.6974885,
+   "lon": -3.9322959,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -25673,8 +25673,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2593351,
-   "lon": -5.5434222,
+   "lat": 37.259335,
+   "lon": -5.543422,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -25718,8 +25718,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -26089,8 +26089,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.622641,
-   "lon": -3.908273,
+   "lat": 40.6226405,
+   "lon": -3.9082735,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -26170,8 +26170,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.710268,
-   "lon": -4.075715,
+   "lat": 40.7102684,
+   "lon": -4.0757151,
    "tipo": "trail",
    "distancias_km": [
     9.0,
@@ -26218,7 +26218,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.285599,
-   "lon": -4.016653,
+   "lon": -4.0166526,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -26427,8 +26427,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.472074,
-   "lon": -3.233853,
+   "lat": 40.4720739,
+   "lon": -3.2338527,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -26560,8 +26560,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.710248,
-   "lon": -3.995497,
+   "lat": 40.7102483,
+   "lon": -3.9954969,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -26640,7 +26640,7 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.6556349,
+   "lat": 37.655635,
    "lon": -5.52761,
    "tipo": "asfalto",
    "distancias_km": [
@@ -26682,8 +26682,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -26725,8 +26725,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -26943,8 +26943,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.4587461,
-   "lon": -6.0136317,
+   "lat": 37.458746,
+   "lon": -6.013632,
    "tipo": "asfalto",
    "distancias_km": [
     9.0
@@ -27068,8 +27068,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.1211901,
-   "lon": -5.4541928,
+   "lat": 37.12119,
+   "lon": -5.454193,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -27106,7 +27106,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.418973,
-   "lon": -3.176083,
+   "lon": -3.1760832,
    "tipo": "trail",
    "distancias_km": [
     10.0
@@ -27148,8 +27148,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3592432,
-   "lon": -6.0343054,
+   "lat": 37.359243,
+   "lon": -6.034305,
    "tipo": "trail",
    "distancias_km": [
     11.0
@@ -27313,7 +27313,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.600727,
-   "lon": -3.707975,
+   "lon": -3.7079745,
    "tipo": "asfalto",
    "distancias_km": [
     7.0,
@@ -27443,8 +27443,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2013385,
-   "lon": -4.7786378,
+   "lat": 37.201338,
+   "lon": -4.778638,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -27574,8 +27574,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.678847,
-   "lon": -3.616306,
+   "lat": 40.6788466,
+   "lon": -3.6163061,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -27617,8 +27617,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3886862,
-   "lon": -5.7217811,
+   "lat": 37.388686,
+   "lon": -5.721781,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -27660,8 +27660,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.4872681,
-   "lon": -5.9816424,
+   "lat": 37.487268,
+   "lon": -5.981642,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -27746,8 +27746,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.635214,
-   "lon": -3.510789,
+   "lat": 40.6352139,
+   "lon": -3.5107894,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -27789,8 +27789,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.67318,
-   "lon": -4.087553,
+   "lat": 40.6731798,
+   "lon": -4.0875528,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -27830,8 +27830,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     21.0975,
@@ -27918,8 +27918,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -27959,8 +27959,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -28000,8 +28000,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.201698,
-   "lon": -3.79991,
+   "lat": 40.2016981,
+   "lon": -3.7999099,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -28043,8 +28043,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.48439,
-   "lon": -3.368802,
+   "lat": 40.4843898,
+   "lon": -3.3688023,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -28205,8 +28205,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2865803,
-   "lon": -5.9242391,
+   "lat": 37.28658,
+   "lon": -5.924239,
    "tipo": "trail",
    "distancias_km": [
     9.0
@@ -28371,8 +28371,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -28593,7 +28593,7 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.168149,
+   "lat": 40.1681485,
    "lon": -3.275967,
    "tipo": "asfalto",
    "distancias_km": [
@@ -28677,8 +28677,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -28801,8 +28801,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -28844,8 +28844,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -28884,7 +28884,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.285599,
-   "lon": -4.016653,
+   "lon": -4.0166526,
    "tipo": "trail",
    "distancias_km": [
     16.0,
@@ -29025,9 +29025,9 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "5.5": 204,
+    "29": 1900,
     "15": 680,
-    "29": 1900
+    "5.5": 204
    },
    "precio_min": 29.0,
    "precio_max": 47.0,
@@ -29063,7 +29063,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.157955,
-   "lon": -3.619247,
+   "lon": -3.6192473,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -29103,8 +29103,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.630877,
-   "lon": -4.00556,
+   "lat": 40.6308775,
+   "lon": -4.0055605,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -29187,8 +29187,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 36.9197889,
-   "lon": -6.0758624,
+   "lat": 36.919789,
+   "lon": -6.075862,
    "tipo": "asfalto",
    "distancias_km": [
     10.0,
@@ -29275,8 +29275,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -29312,8 +29312,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -29357,8 +29357,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -29398,8 +29398,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -29441,8 +29441,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.473759,
-   "lon": -3.868312,
+   "lat": 40.4737586,
+   "lon": -3.8683123,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -29528,8 +29528,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.728566,
-   "lon": -4.014637,
+   "lat": 40.7285661,
+   "lon": -4.0146372,
    "tipo": "trail",
    "distancias_km": [
     6.0,
@@ -29787,8 +29787,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3861591,
-   "lon": -6.0550852,
+   "lat": 37.386159,
+   "lon": -6.055085,
    "tipo": "desconocido",
    "distancias_km": [
     8.0
@@ -29992,8 +29992,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.728566,
-   "lon": -4.014637,
+   "lat": 40.7285661,
+   "lon": -4.0146372,
    "tipo": "trail",
    "distancias_km": [
     11.0,
@@ -30483,8 +30483,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.56094,
-   "lon": -4.016749,
+   "lat": 40.5609399,
+   "lon": -4.0167486,
    "tipo": "trail",
    "distancias_km": [
     5.0
@@ -30526,8 +30526,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2865803,
-   "lon": -5.9242391,
+   "lat": 37.28658,
+   "lon": -5.924239,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -30612,8 +30612,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -30741,8 +30741,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5414656,
-   "lon": -5.0826742,
+   "lat": 37.541466,
+   "lon": -5.082674,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -30903,8 +30903,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.339003,
-   "lon": -3.383316,
+   "lat": 40.3390034,
+   "lon": -3.3833163,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -30945,8 +30945,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.256701,
-   "lon": -3.237623,
+   "lat": 40.2567009,
+   "lon": -3.2376227,
    "tipo": "trail",
    "distancias_km": [
     14.0
@@ -30988,8 +30988,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.290206,
-   "lon": -3.803548,
+   "lat": 40.2902056,
+   "lon": -3.8035477,
    "tipo": "asfalto",
    "distancias_km": [
     8.0,
@@ -31033,8 +31033,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.331951,
-   "lon": -3.768654,
+   "lat": 40.3319506,
+   "lon": -3.7686545,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -31119,8 +31119,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -31160,8 +31160,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -31206,8 +31206,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -31249,8 +31249,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -31331,8 +31331,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.323213,
-   "lon": -3.867629,
+   "lat": 40.3232129,
+   "lon": -3.8676291,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -31372,8 +31372,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2373642,
-   "lon": -5.1033081,
+   "lat": 37.237364,
+   "lon": -5.103308,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -31415,8 +31415,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.351906,
-   "lon": -3.535733,
+   "lat": 40.3519065,
+   "lon": -3.5357334,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -31456,8 +31456,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -31499,8 +31499,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.347334,
-   "lon": -4.027401,
+   "lat": 40.3473337,
+   "lon": -4.0274014,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -31540,8 +31540,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3098113,
-   "lon": -6.1136061,
+   "lat": 37.309811,
+   "lon": -6.113606,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -31581,8 +31581,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     7.0,
@@ -31626,8 +31626,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3396769,
-   "lon": -5.8418054,
+   "lat": 37.339677,
+   "lon": -5.841805,
    "tipo": "asfalto",
    "distancias_km": [
     8.0,
@@ -31712,8 +31712,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.331951,
-   "lon": -3.768654,
+   "lat": 40.3319506,
+   "lon": -3.7686545,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -31754,8 +31754,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -31834,8 +31834,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.558967,
-   "lon": -3.626198,
+   "lat": 40.5589672,
+   "lon": -3.6261976,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -31920,8 +31920,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.48439,
-   "lon": -3.368802,
+   "lat": 40.4843898,
+   "lon": -3.3688023,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -31961,8 +31961,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.426046,
-   "lon": -3.565165,
+   "lat": 40.4260459,
+   "lon": -3.5651646,
    "tipo": "trail",
    "distancias_km": [
     4.0,
@@ -32011,8 +32011,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.0741908,
-   "lon": -5.0976161,
+   "lat": 37.074191,
+   "lon": -5.097616,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -32056,8 +32056,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.493533,
-   "lon": -3.875792,
+   "lat": 40.4935329,
+   "lon": -3.8757916,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -32105,8 +32105,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     16.0
@@ -32150,8 +32150,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -32195,8 +32195,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -32236,8 +32236,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.726286,
-   "lon": -3.864689,
+   "lat": 40.7262858,
+   "lon": -3.8646893,
    "tipo": "trail",
    "distancias_km": [
     13.0,
@@ -32457,8 +32457,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.6158112,
-   "lon": -5.6681456,
+   "lat": 37.615811,
+   "lon": -5.668146,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -32502,7 +32502,7 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.662163,
+   "lat": 40.6621635,
    "lon": -4.031169,
    "tipo": "trail",
    "distancias_km": [
@@ -32548,8 +32548,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.306446,
-   "lon": -3.447906,
+   "lat": 40.3064463,
+   "lon": -3.4479063,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -32677,8 +32677,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.6741826,
-   "lon": -5.9898676,
+   "lat": 37.674183,
+   "lon": -5.989868,
    "tipo": "trail",
    "distancias_km": [
     24.0,
@@ -32723,8 +32723,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.662648,
-   "lon": -3.771046,
+   "lat": 40.6626481,
+   "lon": -3.7710457,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -32813,8 +32813,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.290206,
-   "lon": -3.803548,
+   "lat": 40.2902056,
+   "lon": -3.8035477,
    "tipo": "asfalto",
    "distancias_km": [
     10.0,
@@ -32858,8 +32858,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.30825,
-   "lon": -3.732393,
+   "lat": 40.3082504,
+   "lon": -3.7323934,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -32946,8 +32946,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -32989,8 +32989,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -33034,8 +33034,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -33077,8 +33077,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     7.0,
@@ -33123,7 +33123,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.396654,
-   "lon": -3.487713,
+   "lon": -3.4877129,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -33209,8 +33209,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.351906,
-   "lon": -3.535733,
+   "lat": 40.3519065,
+   "lon": -3.5357334,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -33438,8 +33438,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -33664,8 +33664,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -33754,8 +33754,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5187353,
-   "lon": -5.9812748,
+   "lat": 37.518735,
+   "lon": -5.981275,
    "tipo": "trail",
    "distancias_km": [
     7.0
@@ -33799,8 +33799,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.537251,
-   "lon": -3.637224,
+   "lat": 40.5372512,
+   "lon": -3.6372245,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -34027,8 +34027,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.426046,
-   "lon": -3.565165,
+   "lat": 40.4260459,
+   "lon": -3.5651646,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -34070,8 +34070,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.7261118,
-   "lon": -6.1772268,
+   "lat": 37.726112,
+   "lon": -6.177227,
    "tipo": "trail",
    "distancias_km": [
     13.0
@@ -34115,8 +34115,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5277916,
-   "lon": -6.1540241,
+   "lat": 37.527792,
+   "lon": -6.154024,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -34161,8 +34161,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.30825,
-   "lon": -3.732393,
+   "lat": 40.3082504,
+   "lon": -3.7323934,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -34204,8 +34204,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.865589,
-   "lon": -3.615448,
+   "lat": 40.8655887,
+   "lon": -3.6154482,
    "tipo": "trail",
    "distancias_km": [
     15.7,
@@ -34216,8 +34216,8 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "15.7": 685,
-    "23.5": 1500
+    "23.5": 1500,
+    "15.7": 685
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -34256,8 +34256,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -34301,8 +34301,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -34340,8 +34340,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -34383,8 +34383,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -34467,8 +34467,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.4185909,
-   "lon": -6.1558697,
+   "lat": 37.418591,
+   "lon": -6.15587,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -34510,8 +34510,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.447527,
-   "lon": -3.807415,
+   "lat": 40.4475272,
+   "lon": -3.8074152,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -34648,8 +34648,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -34825,7 +34825,7 @@
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
    "lat": 37.375855,
-   "lon": -6.0450059,
+   "lon": -6.045006,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -34867,8 +34867,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.456755,
-   "lon": -3.475497,
+   "lat": 40.4567552,
+   "lon": -3.4754967,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -34910,8 +34910,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.1848134,
-   "lon": -5.7795147,
+   "lat": 37.184813,
+   "lon": -5.779515,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -34955,8 +34955,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.369956,
-   "lon": -3.48645,
+   "lat": 40.3699557,
+   "lon": -3.4864498,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -35045,8 +35045,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.34535,
-   "lon": -4.102135,
+   "lat": 40.3453499,
+   "lon": -4.1021346,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -35174,8 +35174,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5486335,
-   "lon": -5.8719234,
+   "lat": 37.548634,
+   "lon": -5.871923,
    "tipo": "asfalto",
    "distancias_km": [
     9.0,
@@ -35219,8 +35219,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.726286,
-   "lon": -3.864689,
+   "lat": 40.7262858,
+   "lon": -3.8646893,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -35867,8 +35867,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2865803,
-   "lon": -5.9242391,
+   "lat": 37.28658,
+   "lon": -5.924239,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -35955,8 +35955,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.505603,
-   "lon": -3.530211,
+   "lat": 40.5056034,
+   "lon": -3.5302108,
    "tipo": "trail",
    "distancias_km": [
     7.0
@@ -36000,8 +36000,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -36125,8 +36125,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.54503,
-   "lon": -3.457408,
+   "lat": 40.5450298,
+   "lon": -3.4574079,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -36213,8 +36213,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3873487,
-   "lon": -6.0780749,
+   "lat": 37.387349,
+   "lon": -6.078075,
    "tipo": "trail",
    "distancias_km": [
     16.0
@@ -36303,8 +36303,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -36347,8 +36347,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -36576,8 +36576,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.4352111,
-   "lon": -6.0427732,
+   "lat": 37.435211,
+   "lon": -6.042773,
    "tipo": "trail",
    "distancias_km": [
     4.81,
@@ -36624,8 +36624,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     15.0
@@ -36667,8 +36667,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     7.0,
@@ -37023,8 +37023,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.676351,
-   "lon": -3.970487,
+   "lat": 40.6763507,
+   "lon": -3.9704867,
    "tipo": "trail",
    "distancias_km": [
     9.0,
@@ -37074,8 +37074,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.323213,
-   "lon": -3.867629,
+   "lat": 40.3232129,
+   "lon": -3.8676291,
    "tipo": "asfalto",
    "distancias_km": [
     10.0,
@@ -37117,8 +37117,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.48439,
-   "lon": -3.368802,
+   "lat": 40.4843898,
+   "lon": -3.3688023,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -37386,8 +37386,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.118897,
-   "lon": -3.161652,
+   "lat": 40.1188967,
+   "lon": -3.1616515,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -37431,8 +37431,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.2522579,
-   "lon": -4.9149728,
+   "lat": 37.252258,
+   "lon": -4.914973,
    "tipo": "asfalto",
    "distancias_km": [
     8.0,
@@ -37517,8 +37517,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5687413,
-   "lon": -5.4266852,
+   "lat": 37.568741,
+   "lon": -5.426685,
    "tipo": "asfalto",
    "distancias_km": [
     16.0
@@ -37560,8 +37560,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 36.9802873,
-   "lon": -5.9383291,
+   "lat": 36.980287,
+   "lon": -5.938329,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -37603,8 +37603,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -37648,8 +37648,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0,
@@ -37693,8 +37693,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3740447,
-   "lon": -5.7484139,
+   "lat": 37.374045,
+   "lon": -5.748414,
    "tipo": "asfalto",
    "distancias_km": [
     8.0,
@@ -37777,8 +37777,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3271048,
-   "lon": -5.4162096,
+   "lat": 37.327105,
+   "lon": -5.41621,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -38176,8 +38176,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -38217,8 +38217,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -38262,8 +38262,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.201698,
-   "lon": -3.79991,
+   "lat": 40.2016981,
+   "lon": -3.7999099,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -38434,8 +38434,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.73516,
-   "lon": -3.582535,
+   "lat": 40.7351603,
+   "lon": -3.5825347,
    "tipo": "trail",
    "distancias_km": [
     7.7,
@@ -38448,8 +38448,8 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "11.6": 271,
-    "22.5": 517
+    "22.5": 517,
+    "11.6": 271
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -38535,8 +38535,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.448107,
-   "lon": -3.997557,
+   "lat": 40.4481075,
+   "lon": -3.9975566,
    "tipo": "trail",
    "distancias_km": [
     6.0
@@ -38578,8 +38578,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.537251,
-   "lon": -3.637224,
+   "lat": 40.5372512,
+   "lon": -3.6372245,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -38672,8 +38672,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5191373,
-   "lon": -6.2681327,
+   "lat": 37.519137,
+   "lon": -6.268133,
    "tipo": "trail",
    "distancias_km": [
     15.0
@@ -38899,8 +38899,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.30825,
-   "lon": -3.732393,
+   "lat": 40.3082504,
+   "lon": -3.7323934,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -39032,8 +39032,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -39077,8 +39077,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     4.0,
@@ -39122,8 +39122,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     6.0
@@ -39165,8 +39165,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -39210,8 +39210,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -39303,7 +39303,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.285599,
-   "lon": -4.016653,
+   "lon": -4.0166526,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -39434,8 +39434,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.4352111,
-   "lon": -6.0427732,
+   "lat": 37.435211,
+   "lon": -6.042773,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -39477,8 +39477,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.456755,
-   "lon": -3.475497,
+   "lat": 40.4567552,
+   "lon": -3.4754967,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -39658,8 +39658,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5414656,
-   "lon": -5.0826742,
+   "lat": 37.541466,
+   "lon": -5.082674,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -39699,8 +39699,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5414656,
-   "lon": -5.0826742,
+   "lat": 37.541466,
+   "lon": -5.082674,
    "tipo": "trail",
    "distancias_km": [
     10.0
@@ -39742,8 +39742,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.346845,
-   "lon": -3.827844,
+   "lat": 40.3468454,
+   "lon": -3.8278443,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -39831,8 +39831,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -40015,7 +40015,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.157955,
-   "lon": -3.619247,
+   "lon": -3.6192473,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -40061,8 +40061,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.662648,
-   "lon": -3.771046,
+   "lat": 40.6626481,
+   "lon": -3.7710457,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -40201,8 +40201,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -40246,8 +40246,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -40289,8 +40289,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -40335,8 +40335,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.473759,
-   "lon": -3.868312,
+   "lat": 40.4737586,
+   "lon": -3.8683123,
    "tipo": "desconocido",
    "distancias_km": [],
    "categorias": [],
@@ -40372,8 +40372,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.447527,
-   "lon": -3.807415,
+   "lat": 40.4475272,
+   "lon": -3.8074152,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -40550,8 +40550,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.3890924,
-   "lon": -5.9844589,
+   "lat": 37.389092,
+   "lon": -5.984459,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -40799,7 +40799,7 @@
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
    "lat": 37.401173,
-   "lon": -6.0321884,
+   "lon": -6.032188,
    "tipo": "asfalto",
    "distancias_km": [
     7.0
@@ -40839,8 +40839,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     5.0
@@ -40923,8 +40923,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 36.8527976,
-   "lon": -6.0385235,
+   "lat": 36.852798,
+   "lon": -6.038524,
    "tipo": "asfalto",
    "distancias_km": [
     11.0
@@ -41008,8 +41008,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -41051,8 +41051,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -41096,8 +41096,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5891528,
-   "lon": -5.8742975,
+   "lat": 37.589153,
+   "lon": -5.874297,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -41137,8 +41137,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5414656,
-   "lon": -5.0826742,
+   "lat": 37.541466,
+   "lon": -5.082674,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -41268,8 +41268,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.346845,
-   "lon": -3.827844,
+   "lat": 40.3468454,
+   "lon": -3.8278443,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -41309,8 +41309,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.346845,
-   "lon": -3.827844,
+   "lat": 40.3468454,
+   "lon": -3.8278443,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -41441,8 +41441,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 36.9802873,
-   "lon": -5.9383291,
+   "lat": 36.980287,
+   "lon": -5.938329,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -41529,8 +41529,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     7.0
@@ -41572,8 +41572,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -41615,8 +41615,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.505603,
-   "lon": -3.530211,
+   "lat": 40.5056034,
+   "lon": -3.5302108,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -41660,8 +41660,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.24757,
-   "lon": -3.312454,
+   "lat": 40.2475704,
+   "lon": -3.3124535,
    "tipo": "trail",
    "distancias_km": [
     10.0
@@ -41705,8 +41705,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.48439,
-   "lon": -3.368802,
+   "lat": 40.4843898,
+   "lon": -3.3688023,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -41750,8 +41750,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.537251,
-   "lon": -3.637224,
+   "lat": 40.5372512,
+   "lon": -3.6372245,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -41920,8 +41920,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.74065,
-   "lon": -4.056849,
+   "lat": 40.7406497,
+   "lon": -4.0568488,
    "tipo": "trail",
    "distancias_km": [
     13.0
@@ -41963,8 +41963,8 @@
    "provincia": "Sevilla",
    "region_id": "provincia-de-sevilla",
    "pais": "ES",
-   "lat": 37.5277916,
-   "lon": -6.1540241,
+   "lat": 37.527792,
+   "lon": -6.154024,
    "tipo": "trail",
    "distancias_km": [
     15.0,
@@ -42010,8 +42010,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.622641,
-   "lon": -3.908273,
+   "lat": 40.6226405,
+   "lon": -3.9082735,
    "tipo": "trail",
    "distancias_km": [
     11.0
@@ -42098,8 +42098,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.493533,
-   "lon": -3.875792,
+   "lat": 40.4935329,
+   "lon": -3.8757916,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -42139,8 +42139,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -42185,8 +42185,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -42354,8 +42354,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.425604,
-   "lon": -3.531872,
+   "lat": 40.4256038,
+   "lon": -3.5318722,
    "tipo": "trail",
    "distancias_km": [
     5.0
@@ -42527,8 +42527,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.341804,
-   "lon": -4.130267,
+   "lat": 40.3418042,
+   "lon": -4.1302671,
    "tipo": "trail",
    "distancias_km": [
     8.0467
@@ -42570,8 +42570,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.448107,
-   "lon": -3.997557,
+   "lat": 40.4481075,
+   "lon": -3.9975566,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -42616,8 +42616,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.54503,
-   "lon": -3.457408,
+   "lat": 40.5450298,
+   "lon": -3.4574079,
    "tipo": "trail",
    "distancias_km": [
     6.0
@@ -42671,8 +42671,8 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "10": 350,
-    "25": 1000
+    "25": 1000,
+    "10": 350
    },
    "precio_min": 22.0,
    "precio_max": 37.0,

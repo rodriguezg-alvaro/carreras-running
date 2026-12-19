@@ -6548,5 +6548,67 @@
   "total_maestro": 169,
   "publicadas": 986,
   "cambios": []
+ },
+ {
+  "fecha": "2026-12-19",
+  "region_id": "comunidad-de-madrid",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 6,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 34,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 385,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 114,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 177,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 13,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 45,
+   "ninguna distancia entre 4.5 y 42.5 km": 39,
+   "municipio fuera de la región": 1,
+   "excluida a mano": 1,
+   "ya celebrada": 9
+  },
+  "tras_deduplicar": 356,
+  "nuevas": 0,
+  "actualizadas": 356,
+  "total_maestro": 360,
+  "publicadas": 986,
+  "cambios": [
+   {
+    "race_id": "corre-una-causa-madrid-2027-madrid",
+    "nombre": "Corre Por Una Causa - Madrid",
+    "kind": "fecha_confirmada",
+    "detail": "2027-02-21"
+   },
+   {
+    "race_id": "solidaria-capitan-duque-2027-valdemoro",
+    "nombre": "Carrera Solidaria \"Capitán Duque\"",
+    "kind": "fecha_cambiada",
+    "detail": "2027-03-21 → 2027-03-14 (confirmada)"
+   }
+  ]
  }
 ]

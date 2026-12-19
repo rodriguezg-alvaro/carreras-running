@@ -13,10 +13,7 @@
   "country": "España",
   "lat": 40.744654,
   "lon": -3.6027866,
-  "distances_text": [
-   "9 km",
-   "22 km"
-  ],
+  "distances_text": [],
   "elevation_text": [],
   "race_type_hint": "trail",
   "price_text": [],
@@ -693,7 +690,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "Carrera de aproximadamente 11,7 km en Leganés el 28 de febrero de 2027, con recorrido mixto, la Cuesta Rompecorazones y opción de Dorsal Cero solidario.",
+   "description": "Carrera solidaria de unos 11,7 km en Leganés el 28 de febrero de 2027, con recorrido urbano y de campo a través por el parque del V Centenario y el lago Butarqu..",
    "event_status": "EventScheduled"
   }
  },
@@ -1727,7 +1724,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "El evento Cross Alpino del Telégrafo tendrá lugar en Cercedilla el sábado 12 de junio de 2027. Puedes correr 19 kilómetros.",
+   "description": "Carrera por montaña de 19 km en la Sierra de Guadarrama, en Cercedilla, el 12 de junio de 2027 con 1.960 metros de desnivel acumulado.",
    "event_status": "EventScheduled"
   }
  },
@@ -1758,7 +1755,7 @@
   "registration_url": null,
   "date_confirmed": true,
   "extra": {
-   "description": "El evento Maratón Alpino Madrileño tendrá lugar en Cercedilla del sábado 12 de junio de 2027 al domingo 13 de junio de 2027. Puedes correr entre 19 y 44 kilómet..",
+   "description": "Un maratón alpino de 44 km en Cercedilla, en la Sierra de Guadarrama, con una prueba de 19 km el día anterior.",
    "event_status": "EventScheduled"
   }
  },
