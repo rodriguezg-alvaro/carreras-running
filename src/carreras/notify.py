@@ -258,7 +258,8 @@ def make_subject(region_name: str, run_date: date) -> str:
 
 def fmt_money(amount: float, currency: str = "USD") -> str:
     text = f"{amount:,.3f}" if 0 < amount < 0.1 else f"{amount:,.2f}"
-    return text.replace(",", "X").replace(".", ",").replace("X", ".") + f" {currency}"
+    text = text.replace(",", "X").replace(".", ",").replace("X", ".")
+    return f"{text} €" if currency == "EUR" else f"{text} {currency}"
 
 
 def fmt_duration(seconds: int) -> str:
@@ -285,8 +286,12 @@ def _cost_rows(report: CostReport) -> list[dict[str, str]]:
 
 def _cost_note(report: CostReport) -> str:
     rate = f"{report.usd_per_minute:g}".replace(".", ",")
-    note = (f"Minutos facturables: cada job se redondea hacia arriba al minuto. Tarifa: {rate} {report.currency}"
+    note = (f"Minutos facturables: cada job se redondea hacia arriba al minuto. Tarifa de GitHub: {rate} USD"
             f"/min (runner Linux de 2 núcleos).")
+    if report.usd_per_eur and report.fx_date:
+        fx = f"{report.usd_per_eur:g}".replace(".", ",")
+        d = date.fromisoformat(report.fx_date)
+        note += f" Pasado a euros con el cambio del BCE del {d.day:02d}/{d.month:02d}/{d.year} (1 € = {fx} USD)."
     if report.public_repo:
         note += (" El repositorio es público, así que GitHub no cobra estos minutos: el coste real es 0 y la"
                  " cifra es lo que costaría en un repositorio privado.")

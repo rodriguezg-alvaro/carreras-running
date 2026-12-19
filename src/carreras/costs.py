@@ -11,6 +11,9 @@ gratuitos del plan).
 Variables de entorno (en Actions las pone el workflow):
     GITHUB_TOKEN, GITHUB_REPOSITORY (owner/repo), GITHUB_RUN_ID (ejecución en curso)
     ACTIONS_USD_PER_MINUTE (por defecto 0.006: Linux 2 núcleos x64, tarifa de GitHub)
+
+GitHub factura en USD; el email lo muestra en euros con el tipo de cambio de referencia del BCE
+del último día publicado (una petición al XML diario del BCE). Si no se puede leer, se queda en USD.
 """
 
 from __future__ import annotations
@@ -18,17 +21,22 @@ from __future__ import annotations
 import logging
 import math
 import os
+import re
+from dataclasses import replace
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from typing import Any, Callable
 
 import requests
 
+from carreras.fetching import USER_AGENT
+
 log = logging.getLogger(__name__)
 
 API = "https://api.github.com"
 WORKFLOW_FILE = "weekly.yml"
 DEFAULT_USD_PER_MINUTE = 0.006
+ECB_DAILY_URL = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
 RUN_NAME_SEPARATOR = " · "  # run-name: "Actualización semanal · <region_id>"
 
 Getter = Callable[[str], dict[str, Any]]
@@ -58,6 +66,8 @@ class CostReport:
     public_repo: bool
     currency: str = "USD"
     errors: list[str] = field(default_factory=list)
+    usd_per_eur: float | None = None   # tipo de cambio usado (1 € = X USD), si se ha convertido
+    fx_date: str | None = None         # fecha del tipo del BCE (YYYY-MM-DD)
 
     @property
     def average_cost(self) -> float:
@@ -146,10 +156,40 @@ def collect(
     )
 
 
+def ecb_usd_rate(xml: str) -> tuple[float, str]:
+    """(USD por 1 €, fecha) del XML diario de tipos de referencia del BCE."""
+    rate = re.search(r"currency=['\"]USD['\"]\s+rate=['\"]([0-9.]+)['\"]", xml)
+    day = re.search(r"time=['\"](\d{4}-\d{2}-\d{2})['\"]", xml)
+    if not rate or not day:
+        raise ValueError("El XML del BCE no trae el tipo USD")
+    return float(rate.group(1)), day.group(1)
+
+
+def to_eur(report: CostReport, usd_per_eur: float, fx_date: str) -> CostReport:
+    """Pasa todos los importes del informe (en USD) a euros."""
+    def conv(x: float) -> float:
+        return round(x / usd_per_eur, 4)
+    return replace(
+        report,
+        recent=[replace(c, cost=conv(c.cost)) for c in report.recent],
+        total_cost=conv(report.total_cost),
+        currency="EUR",
+        usd_per_eur=usd_per_eur,
+        fx_date=fx_date,
+    )
+
+
+def fetch_ecb_rate(timeout: int = 30) -> tuple[float, str]:
+    resp = requests.get(ECB_DAILY_URL, timeout=timeout,
+                        headers={"User-Agent": USER_AGENT})
+    resp.raise_for_status()
+    return ecb_usd_rate(resp.text)
+
+
 def github_getter(token: str | None, timeout: int = 30) -> Getter:
     session = requests.Session()
     session.headers.update({"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",
-                            "User-Agent": "carreras-running"})
+                            "User-Agent": USER_AGENT})
     if token:
         session.headers["Authorization"] = f"Bearer {token}"
 
@@ -170,7 +210,12 @@ def from_env(env: dict[str, str] | None = None) -> CostReport | None:
     run_id = env.get("GITHUB_RUN_ID")
     rate = float(env.get("ACTIONS_USD_PER_MINUTE") or DEFAULT_USD_PER_MINUTE)
     try:
-        return collect(github_getter(env.get("GITHUB_TOKEN")), repo, int(run_id) if run_id else None, rate)
+        report = collect(github_getter(env.get("GITHUB_TOKEN")), repo, int(run_id) if run_id else None, rate)
     except (requests.RequestException, KeyError, ValueError) as exc:
         log.warning("No se han podido leer los costes de GitHub Actions: %s", exc)
         return CostReport([], 0, 0.0, 0, None, rate, True, errors=[str(exc)[:200]])
+    try:
+        return to_eur(report, *fetch_ecb_rate())
+    except (requests.RequestException, ValueError) as exc:
+        log.warning("Sin tipo de cambio del BCE: los costes quedan en USD (%s)", exc)
+        return report

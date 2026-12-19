@@ -229,6 +229,11 @@ def test_costs_section():
     assert "— (manual) · 15 min 00 s · 17 min · 0,10 USD" in email.text
     assert "Media de todo el periodo (10 ejecuciones desde el 21/12/2026): 0,12 USD por ejecución (20,0 min)" in email.text
     assert "coste real es 0" in email.text
+    from dataclasses import replace
+    eur = build_email(RUN, RACES, "Comunidad de Madrid",
+                      costs=replace(report, currency="EUR", usd_per_eur=1.0704, fx_date="2026-12-18"))
+    assert "0,12 € por ejecución" in eur.text
+    assert "cambio del BCE del 18/12/2026 (1 € = 1,0704 USD)" in eur.text
     assert "Solo para ti" in email.html and "Media por ejecución" in email.html
     assert email.text.index("== FUENTES ==") < email.text.index("SOLO PARA TI")
     assert "SOLO PARA TI" not in build_email(RUN, RACES, "Comunidad de Madrid").text

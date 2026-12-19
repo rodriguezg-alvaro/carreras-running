@@ -1,6 +1,6 @@
 from datetime import datetime, timezone
 
-from carreras.costs import collect, region_from_title
+from carreras.costs import collect, ecb_usd_rate, region_from_title, to_eur
 
 NOW = datetime(2026, 12, 21, 5, 30, tzinfo=timezone.utc)
 
@@ -53,3 +53,16 @@ def test_collect_recent_and_average():
 def test_region_from_title():
     assert region_from_title("Actualización semanal · provincia-de-barcelona") == "provincia-de-barcelona"
     assert region_from_title("Actualización semanal") is None
+
+
+ECB_XML = """<?xml version="1.0" encoding="UTF-8"?><gesmes:Envelope><Cube><Cube time='2026-12-18'>
+<Cube currency='JPY' rate='172.87'/><Cube currency='USD' rate='1.0704'/></Cube></Cube></gesmes:Envelope>"""
+
+
+def test_ecb_rate_and_conversion():
+    assert ecb_usd_rate(ECB_XML) == (1.0704, "2026-12-18")
+    report = to_eur(collect(fake_get, "o/r", current_run_id=3, now=NOW), *ecb_usd_rate(ECB_XML))
+    assert report.currency == "EUR" and report.fx_date == "2026-12-18"
+    assert report.recent[2].cost == round(0.072 / 1.0704, 4)
+    assert report.total_cost == round(0.084 / 1.0704, 4)
+    assert report.total_minutes == 14  # los minutos no cambian
