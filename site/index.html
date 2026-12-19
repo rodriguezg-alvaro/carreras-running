@@ -38,7 +38,25 @@
   /* Cabecera */
   .topbar { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 20px 0; border-bottom: 1px solid var(--line);
             font: 700 13px/1.2 var(--mono); letter-spacing: .04em; text-transform: uppercase; }
-  .topbar span:last-child { font-weight: 400; }
+  .topbar > span:last-child { font-weight: 400; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  /* Selector de ciudad: tres barras que abren un desplegable */
+  .cities { position: relative; }
+  .cities > summary { list-style: none; display: grid; place-items: center; width: 44px; height: 44px; margin: -12px 0 -12px -12px; cursor: pointer; border-radius: 4px; }
+  .cities > summary::-webkit-details-marker { display: none; }
+  .cities > summary svg { fill: var(--ink); stroke: var(--ink); }
+  .cities > summary:hover svg { fill: var(--accent-text); stroke: var(--accent-text); }
+  .cities .i-close, .cities[open] .i-open { display: none; }
+  .cities[open] .i-close { display: block; }
+  .cities-panel { position: absolute; z-index: 10; top: calc(100% + 18px); left: -12px; width: min(380px, calc(100vw - 2 * var(--pad))); padding: 20px; background: var(--paper);
+                  border: 1.5px solid var(--ink); border-radius: 4px; box-shadow: 6px 6px 0 var(--ink); text-transform: none; letter-spacing: 0; }
+  .cities-panel ul { list-style: none; margin: 12px 0 0; padding: 0; border-top: 1px solid var(--line); }
+  .cities-panel li a { display: grid; grid-template-columns: 18px 1fr; column-gap: 0; row-gap: 6px; padding: 14px 0; border-bottom: 1px solid var(--line); text-decoration: none;
+                       font: 800 22px/1.1 var(--sans); letter-spacing: -.02em; }
+  .cities-panel li a span { grid-column: 2; }
+  .cities-panel li a small { grid-column: 2; font: 400 12px var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+  .cities-panel li a[aria-current="page"]::before { content: ""; grid-column: 1; grid-row: 1; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); align-self: center; }
+  .cities-panel .soon { margin: 14px 0 0; font: 400 12px var(--mono); letter-spacing: .04em; color: var(--muted); text-transform: uppercase; }
   .hero { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 24px; padding: clamp(36px, 6vw, 64px) 0 clamp(28px, 4vw, 44px); border-bottom: 1px solid var(--line); }
   h1 { grid-column: span 9; margin: 0; font-weight: 900; font-size: clamp(52px, 10.5vw, 144px); line-height: .86; letter-spacing: -.045em; }
   .hero-side { grid-column: span 3; align-self: end; display: flex; flex-direction: column; gap: 16px; }
@@ -72,9 +90,6 @@
   .field input[type=date], .field select { height: 44px; padding: 0 10px; border: 1.5px solid var(--ink); border-radius: 4px; background: var(--paper); color: inherit; font: 500 15px var(--sans); width: 100%; }
   .dates { display: flex; gap: 8px; }
   .dates input { flex: 1 1 0; min-width: 0; }
-  .checks { display: flex; flex-direction: column; gap: 8px; font-size: 15px; }
-  .checks label { display: flex; gap: 10px; align-items: center; cursor: pointer; min-height: 28px; }
-  .checks input { width: 18px; height: 18px; accent-color: var(--ink); margin: 0; }
   .legend { font-size: 13px; color: var(--muted); }
   .status { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
   .count { margin: 0; font: 400 13px var(--mono); letter-spacing: .04em; text-transform: uppercase; }
@@ -148,7 +163,23 @@
 <body>
 <div class="wrap">
   <header>
-    <div class="topbar"><span>Carreras / Madrid</span><span id="meta">5K → 42K</span></div>
+    <div class="topbar">
+      <div class="brand">
+        <details class="cities" id="cities">
+          <summary aria-label="Cambiar de ciudad">
+            <svg class="i-open" aria-hidden="true" width="20" height="14" viewBox="0 0 20 14"><rect y="0" width="20" height="2"/><rect y="6" width="20" height="2"/><rect y="12" width="20" height="2"/></svg>
+            <svg class="i-close" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M1.5 1.5l13 13M14.5 1.5l-13 13" stroke-width="2.2"/></svg>
+          </summary>
+          <nav class="cities-panel" aria-label="Ciudades">
+            <span class="label">Ciudades</span>
+            <ul id="cities-list"></ul>
+            <p class="soon">Pronto, más ciudades.</p>
+          </nav>
+        </details>
+        <span>Carreras / <span id="region-short">Madrid</span></span>
+      </div>
+      <span id="meta">5K → 42K</span>
+    </div>
     <div class="hero">
       <h1>Todas las carreras.<br>Un solo sitio.</h1>
       <div class="hero-side">
@@ -190,14 +221,6 @@
           <label class="label" for="municipio">Municipio</label>
           <select id="municipio" name="municipio"><option value="">Todos</option></select>
         </div>
-        <div class="field">
-          <span class="label">Mostrar solo</span>
-          <div class="checks">
-            <label><input type="checkbox" id="nuevas" name="nuevas"> Nuevas esta semana</label>
-            <label><input type="checkbox" id="abierta" name="abierta"> Inscripción abierta</label>
-            <label><input type="checkbox" id="confirmada" name="confirmada"> Fecha confirmada</label>
-          </div>
-        </div>
       </div>
       <p class="legend">Las fechas <span class="tag warn">prevista</span> son las esperadas para la próxima edición y aún no están confirmadas. Las marcadas <span class="tag warn">sin día</span> solo tienen el mes.</p>
     </details>
@@ -218,6 +241,11 @@
 
 <script>
 "use strict";
+// Regiones publicadas. Al añadir una región en config/regions.yaml y publicar su web, se añade aquí.
+const REGIONS = [
+  { id: "comunidad-de-madrid", name: "Comunidad de Madrid", short: "Madrid", href: "./" },
+];
+const CURRENT_REGION = "comunidad-de-madrid";
 const CATS = ["5K", "6–9K", "10K", "11–20K", "Media", "22–41K", "Maratón"];
 const TIPO = { asfalto: "Asfalto", trail: "Montaña", mixto: "Mixto", desconocido: "Sin clasificar" };
 const INSC = { abierta: "Abierta", proximamente: "Próximamente", cerrada: "Cerrada", agotada: "Agotada", desconocido: "" };
@@ -268,6 +296,22 @@ function setupFilters() {
   $("clear").addEventListener("click", () => { $("filters").reset(); render(); });
 }
 
+function setupCities(total) {
+  const list = $("cities-list");
+  for (const r of REGIONS) {
+    const current = r.id === CURRENT_REGION;
+    list.append(el("li", {}, el("a", { href: r.href, "aria-current": current ? "page" : null },
+      el("span", {}, r.name), current && total ? el("small", {}, `${total} carreras`) : null)));
+  }
+  const region = REGIONS.find((r) => r.id === CURRENT_REGION);
+  if (region) $("region-short").textContent = region.short;
+  const menu = $("cities");
+  document.addEventListener("click", (e) => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary").focus(); }
+  });
+}
+
 function fold(s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
 
 function filtered() {
@@ -276,17 +320,13 @@ function filtered() {
   const from = $("from").value, to = $("to").value;
   const muni = $("municipio").value, tipo = f.elements.tipo.value;
   const cats = [...f.querySelectorAll("input[name=cat]:checked")].map((i) => i.value);
-  const onlyNew = $("nuevas").checked, onlyOpen = $("abierta").checked, onlyConf = $("confirmada").checked;
   return RACES.filter((r) =>
     (!q || fold(r.nombre).includes(q) || fold(r.municipio).includes(q)) &&
     (!from || lastDay(r) >= from) &&
     (!to || r.fecha_inicio <= to) &&
     (!muni || r.municipio === muni) &&
     (!tipo || r.tipo === tipo) &&
-    (!cats.length || r.categorias.some((c) => cats.includes(c))) &&
-    (!onlyNew || r.es_nueva) &&
-    (!onlyOpen || r.inscripcion_estado === "abierta") &&
-    (!onlyConf || r.fecha_confirmada)
+    (!cats.length || r.categorias.some((c) => cats.includes(c)))
   );
 }
 
@@ -374,6 +414,7 @@ async function main() {
     const data = await res.json();
     RACES = data.carreras;
     setupFilters();
+    setupCities(RACES.length);
     render();
     const upd = toDate(data.fecha_datos);
     $("meta").textContent = `${RACES.length} carreras · 5K → 42K · act. ${upd.toLocaleDateString("es-ES", { day: "2-digit", month: "2-digit", year: "2-digit" })}`;
