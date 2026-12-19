@@ -65,6 +65,7 @@ def card_distances(raw: str, badge: str) -> list[str]:
 @register
 class CorrerjuntosAdapter:
     id = "correrjuntos"
+    name = "CorrerJuntos"  # nombre para el email
     kind = SourceKind.EDITORIAL
     supported_countries = {"*"}  # cada tarjeta dice su país en data-countries
 

@@ -222,3 +222,12 @@ asfalto, 35 de trail). Descartes: 1345 por municipio fuera de la región (el res
 «Valdezorras» (Sevilla), «Fuente del Rey» y «Montequinto» (Dos Hermanas), «San José de la
 Rinconada» (La Rinconada). Sin asignar a propósito: «El Viso», que en running.life es El Viso
 (Córdoba) y no El Viso del Alcor.
+
+## Tipo de cambio del BCE (no es fuente de carreras)
+
+Comprobado el 19/12/2026. Solo lo usa el apartado de costes del email para pasar a euros la tarifa de GitHub Actions (en USD).
+
+- Acceso: XML público de tipos de referencia diarios, `https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml`, sin clave.
+- robots.txt: no prohíbe esa ruta (solo bloquea variantes de idioma de páginas `_content.*.html`).
+- Formato: `<Cube time='AAAA-MM-DD'>` con `<Cube currency='USD' rate='1.0704'/>` (dólares por 1 €). Se publica los días laborables hacia las 16:00 CET.
+- Uso: una petición por email enviado, con el User-Agent del proyecto. Si falla, el email muestra los costes en USD.

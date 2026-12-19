@@ -38,6 +38,7 @@ CURRENCY_SYMBOLS = {"€": "EUR", "$": "USD", "£": "GBP"}
 @register
 class SportmaniacsAdapter:
     id = "sportmaniacs"
+    name = "Sportmaniacs"  # nombre para el email
     kind = SourceKind.INSCRIPCION
     supported_countries = {"ES"}
 

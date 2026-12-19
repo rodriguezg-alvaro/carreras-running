@@ -147,6 +147,7 @@ def registration_status(lines: list[str], today: date) -> str | None:
 @register
 class YoueventAdapter:
     id = "youevent"
+    name = "YouEvent"  # nombre para el email
     kind = SourceKind.INSCRIPCION
     supported_countries = {"ES"}
 
