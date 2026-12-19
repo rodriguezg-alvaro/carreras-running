@@ -297,7 +297,7 @@ const REGION = REGIONS.find((r) => r.id === new URLSearchParams(location.search)
 const regionHref = (r) => (r === REGIONS[0] ? "./" : `./?region=${encodeURIComponent(r.id)}`);
 // Newsletter en Buttondown: el nombre de usuario de la cuenta (vacío = el formulario sale desactivado).
 // Los correos se guardan en Buttondown, nunca en este repositorio. Ver docs/newsletter.md.
-const NEWSLETTER_USERNAME = "";
+const NEWSLETTER_USERNAME = "newsletter_carreras";
 const CATS = ["5K", "6–9K", "10K", "11–20K", "Media", "22–41K", "Maratón"];
 const TIPO = { asfalto: "Asfalto", trail: "Montaña", mixto: "Mixto", desconocido: "Sin clasificar" };
 const INSC = { abierta: "Abierta", proximamente: "Próximamente", cerrada: "Cerrada", agotada: "Agotada", desconocido: "" };
