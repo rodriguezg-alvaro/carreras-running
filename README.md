@@ -30,6 +30,16 @@ python scripts/check_sources.py
 | `data/runs.json` | Registro de cada ejecución: estado de cada fuente, descartes, nuevas y cambios relevantes (para el email). |
 | `data/raw/<fuente>/<fecha>.json` | Lo que devolvió cada fuente, para auditar. |
 
+## Web
+
+`site/` es una página estática para GitHub Pages: lee `site/data/races.json` y permite filtrar por fechas, municipio, tipo, distancia, nuevas, inscripción abierta y fecha confirmada. Las fechas aún no confirmadas llevan la etiqueta «prevista». El botón «Descargar Excel» apunta a `site/data/races.xlsx`, que el workflow del paso 7 copiará desde `data/races.xlsx` al desplegar (no se versiona).
+
+Para verla en local:
+
+```bash
+cp data/races.xlsx site/data/ && python -m http.server 8000 -d site
+```
+
 Una carrera se reconoce de una semana a otra aunque la fuente cambie su nombre: primero por la URL de la fuente (si las fechas están a menos de 120 días; running.life reutiliza la URL en cada edición), luego por `race_id` y, si no, con las reglas de deduplicación. Una ejecución parcial (`--only`) o repetida el mismo día no cuenta ausencias.
 
 ## Estado
@@ -39,6 +49,6 @@ Una carrera se reconoce de una semana a otra aunque la fuente cambie su nombre: 
 - [ ] 3. Adaptadores: running.life, GoTrail y Sportmaniacs hechos; faltan PDF del Ayuntamiento y Correrjuntos
 - [x] 4. Normalización, validación geográfica, filtro y deduplicación
 - [x] 5. CSV maestro, Excel y JSON
-- [ ] 6. Web
+- [x] 6. Web (`site/index.html`)
 - [ ] 7. Workflow semanal y email
 - [ ] 8. Auditoría de cobertura

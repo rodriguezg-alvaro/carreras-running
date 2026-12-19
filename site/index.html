@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carreras de running · Comunidad de Madrid</title>
+<meta name="description" content="Todas las carreras de running de 5 km a maratón (asfalto y trail) de la Comunidad de Madrid, actualizadas cada semana.">
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --text: #1d232b; --muted: #5d6875; --line: #e2e6eb;
+    --accent: #0b5cad; --accent-soft: #e6f0fa; --new: #b3261e; --new-soft: #fdecea;
+    --trail: #2e6b30; --trail-soft: #e7f3e7; --road: #4b4f8a; --road-soft: #ecedf8;
+    --warn: #8a5a00; --warn-soft: #fff4dc; --radius: 10px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12161b; --card: #1b2128; --text: #e6e9ed; --muted: #9aa5b1; --line: #2c343d;
+      --accent: #7ab8ff; --accent-soft: #1d2e42; --new: #ff8a80; --new-soft: #3a1f1d;
+      --trail: #8fd18f; --trail-soft: #1e2f1f; --road: #b3b6ff; --road-soft: #24264a;
+      --warn: #f2c46d; --warn-soft: #3a2f17;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+  a { color: var(--accent); }
+  header { padding: 20px 16px 8px; max-width: 1200px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--accent);
+         background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; font-size: .9rem; cursor: pointer; }
+  .btn.secondary { background: transparent; color: var(--accent); }
+  main { max-width: 1200px; margin: 0 auto; padding: 8px 16px 40px; }
+
+  /* Filtros */
+  details.filters { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); margin: 12px 0; }
+  details.filters > summary { padding: 12px 16px; font-weight: 600; cursor: pointer; list-style: none; display: flex; justify-content: space-between; }
+  details.filters > summary::-webkit-details-marker { display: none; }
+  details.filters > summary::after { content: "▾"; color: var(--muted); }
+  details.filters[open] > summary::after { content: "▴"; }
+  .grid { display: grid; gap: 12px 16px; padding: 0 16px 16px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+  .field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .field > label, .field > span.label { font-size: .8rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .03em; }
+  input[type=search], input[type=date], select { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 7px 9px; width: 100%; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .row > input { flex: 1 1 140px; min-width: 0; }
+  @media (min-width: 640px) { .field.wide { grid-column: span 2; } }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip input { position: absolute; opacity: 0; pointer-events: none; }
+  .chip span { display: inline-block; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line); font-size: .85rem; cursor: pointer; user-select: none; }
+  .chip input:checked + span { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+  .chip input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .checks { display: flex; flex-direction: column; gap: 6px; }
+  .checks label { display: flex; gap: 8px; align-items: center; cursor: pointer; }
+  .filters-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 0 16px 14px; flex-wrap: wrap; }
+
+  .count { color: var(--muted); margin: 8px 2px; }
+  .count strong { color: var(--text); }
+
+  /* Tabla */
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: .78rem; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); background: var(--card); position: sticky; top: 0; z-index: 1; }
+  tr.month td { background: var(--bg); font-weight: 700; font-size: .85rem; color: var(--muted); padding: 14px 10px 6px; }
+  tr.race:hover td { background: var(--accent-soft); }
+  .date { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .date small { display: block; color: var(--muted); }
+  .name { font-weight: 600; }
+  .muted { color: var(--muted); font-size: .85rem; }
+  .badge { display: inline-block; font-size: .7rem; font-weight: 700; padding: 2px 7px; border-radius: 999px; vertical-align: 2px; margin-left: 4px; white-space: nowrap; }
+  .b-new { background: var(--new-soft); color: var(--new); }
+  .b-trail { background: var(--trail-soft); color: var(--trail); }
+  .b-road { background: var(--road-soft); color: var(--road); }
+  .b-unk { background: var(--bg); color: var(--muted); border: 1px solid var(--line); }
+  .b-warn { background: var(--warn-soft); color: var(--warn); }
+  .b-open { background: var(--trail-soft); color: var(--trail); }
+  .dist { display: flex; flex-wrap: wrap; gap: 4px; }
+  .dist span { font-size: .8rem; padding: 1px 7px; border-radius: 6px; background: var(--bg); border: 1px solid var(--line); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .dist span.out { opacity: .55; }
+  .empty { padding: 40px 16px; text-align: center; color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+  footer { max-width: 1200px; margin: 0 auto; padding: 0 16px 32px; color: var(--muted); font-size: .85rem; }
+
+  /* Móvil: cada carrera es una tarjeta */
+  @media (max-width: 760px) {
+    h1 { font-size: 1.25rem; }
+    table, thead, tbody, tr, td { display: block; }
+    table { border: none; background: transparent; }
+    thead { display: none; }
+    tr.month td { background: transparent; padding: 16px 2px 6px; border: none; }
+    tr.race { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 8px; padding: 10px 12px;
+              display: grid; grid-template-columns: auto 1fr; column-gap: 12px; }
+    tr.race td { border: none; padding: 2px 0; }
+    tr.race td.date { grid-row: 1 / span 4; text-align: center; min-width: 54px; }
+    tr.race td:not(.date) { grid-column: 2; }
+    tr.race td[data-label]:not(:empty)::before { content: attr(data-label) " · "; color: var(--muted); font-size: .8rem; }
+    tr.race td.c-name::before, tr.race td.c-dist::before { content: none !important; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Carreras de running en la Comunidad de Madrid</h1>
+  <p class="sub">De 5 km a maratón, asfalto y trail. Se actualiza cada semana.</p>
+  <div class="actions">
+    <a class="btn" href="data/races.xlsx" download>⬇ Descargar Excel</a>
+  </div>
+</header>
+
+<main>
+  <details class="filters" open>
+    <summary>Filtros</summary>
+    <form id="filters" class="grid" autocomplete="off" onsubmit="return false">
+      <div class="field">
+        <label for="q">Buscar</label>
+        <input type="search" id="q" name="q" placeholder="Nombre de la carrera">
+      </div>
+      <div class="field wide">
+        <span class="label">Fechas (desde · hasta)</span>
+        <div class="row">
+          <input type="date" id="from" name="from" aria-label="Desde">
+          <input type="date" id="to" name="to" aria-label="Hasta">
+        </div>
+      </div>
+      <div class="field">
+        <label for="municipio">Municipio</label>
+        <select id="municipio" name="municipio"><option value="">Todos</option></select>
+      </div>
+      <div class="field">
+        <label for="tipo">Tipo</label>
+        <select id="tipo" name="tipo">
+          <option value="">Todos</option>
+          <option value="asfalto">Asfalto</option>
+          <option value="trail">Trail / montaña</option>
+          <option value="mixto">Mixto</option>
+          <option value="desconocido">Sin clasificar</option>
+        </select>
+      </div>
+      <div class="field" style="grid-column: 1 / -1">
+        <span class="label">Distancia</span>
+        <div class="chips" id="cats"></div>
+      </div>
+      <div class="field">
+        <span class="label">Mostrar solo</span>
+        <div class="checks">
+          <label><input type="checkbox" id="nuevas"> Nuevas esta semana</label>
+          <label><input type="checkbox" id="abierta"> Inscripción abierta</label>
+          <label><input type="checkbox" id="confirmada"> Fecha confirmada</label>
+        </div>
+      </div>
+    </form>
+    <div class="filters-foot">
+      <span class="muted">Las fechas <span class="badge b-warn">prevista</span> son las esperadas para la próxima edición: aún no están confirmadas.</span>
+      <button type="button" class="btn secondary" id="reset">Quitar filtros</button>
+    </div>
+  </details>
+
+  <p class="count" id="count" aria-live="polite">Cargando carreras…</p>
+  <table id="table" hidden>
+    <thead>
+      <tr><th>Fecha</th><th>Carrera</th><th>Municipio</th><th>Distancias</th><th>Tipo</th><th>Inscripción</th></tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <div class="empty" id="empty" hidden>No hay carreras con estos filtros.</div>
+</main>
+
+<footer id="footer"></footer>
+
+<script>
+"use strict";
+const CATS = ["5K", "6–9K", "10K", "11–20K", "Media", "22–41K", "Maratón"];
+const TIPO = { asfalto: ["Asfalto", "b-road"], trail: ["Trail", "b-trail"], mixto: ["Mixto", "b-road"], desconocido: ["Sin clasificar", "b-unk"] };
+const INSC = { abierta: "Abierta", proximamente: "Próximamente", cerrada: "Cerrada", agotada: "Agotada", desconocido: "" };
+const SOURCE_NAMES = { running_life: "running.life", gotrail: "GoTrail", sportmaniacs: "Sportmaniacs", ayto_madrid_pdf: "Ayto. de Madrid", correrjuntos: "Correrjuntos" };
+const fmtDay = new Intl.DateTimeFormat("es-ES", { weekday: "short", day: "numeric", month: "short" });
+const fmtMonth = new Intl.DateTimeFormat("es-ES", { month: "long", year: "numeric" });
+const fmtLong = new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "long", year: "numeric" });
+
+let RACES = [];
+const $ = (id) => document.getElementById(id);
+
+function el(tag, attrs = {}, ...children) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v === null || v === undefined || v === false) continue;
+    if (k === "class") node.className = v; else node.setAttribute(k, v);
+  }
+  for (const c of children.flat()) {
+    if (c === null || c === undefined || c === "") continue;
+    node.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  }
+  return node;
+}
+// Solo se enlazan URLs http(s): los datos vienen de webs de terceros.
+function safeUrl(u) {
+  try { const url = new URL(u); return url.protocol === "https:" || url.protocol === "http:" ? url.href : null; }
+  catch { return null; }
+}
+function link(url, text) {
+  const href = safeUrl(url);
+  return href ? el("a", { href, target: "_blank", rel: "noopener noreferrer" }, text) : text;
+}
+const toDate = (iso) => new Date(iso + "T12:00:00");
+const km = (d) => (Math.abs(d - 21.0975) < 0.01 ? "21,1" : Math.abs(d - 42.195) < 0.01 ? "42,2" : String(+d.toFixed(2)).replace(".", ",")) + " km";
+
+function setupFilters() {
+  const cats = $("cats");
+  for (const c of CATS) {
+    cats.append(el("label", { class: "chip" }, el("input", { type: "checkbox", value: c, name: "cat" }), el("span", {}, c)));
+  }
+  const munis = [...new Set(RACES.map((r) => r.municipio))].sort((a, b) => a.localeCompare(b, "es"));
+  const sel = $("municipio");
+  for (const m of munis) sel.append(el("option", { value: m }, m));
+  document.querySelectorAll("#filters input, #filters select").forEach((i) => i.addEventListener("input", render));
+  $("nuevas").addEventListener("input", render);
+  $("abierta").addEventListener("input", render);
+  $("confirmada").addEventListener("input", render);
+  $("reset").addEventListener("click", () => {
+    $("filters").reset();
+    ["nuevas", "abierta", "confirmada"].forEach((id) => ($(id).checked = false));
+    render();
+  });
+  if (window.matchMedia("(max-width: 760px)").matches) document.querySelector("details.filters").open = false;
+}
+
+function fold(s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
+
+function filtered() {
+  const q = fold($("q").value.trim());
+  const from = $("from").value, to = $("to").value;
+  const muni = $("municipio").value, tipo = $("tipo").value;
+  const cats = [...document.querySelectorAll("input[name=cat]:checked")].map((i) => i.value);
+  const onlyNew = $("nuevas").checked, onlyOpen = $("abierta").checked, onlyConf = $("confirmada").checked;
+  return RACES.filter((r) =>
+    (!q || fold(r.nombre).includes(q) || fold(r.municipio).includes(q)) &&
+    (!from || (r.fecha_fin || r.fecha_inicio) >= from) &&
+    (!to || r.fecha_inicio <= to) &&
+    (!muni || r.municipio === muni) &&
+    (!tipo || r.tipo === tipo) &&
+    (!cats.length || r.categorias.some((c) => cats.includes(c))) &&
+    (!onlyNew || r.es_nueva) &&
+    (!onlyOpen || r.inscripcion_estado === "abierta") &&
+    (!onlyConf || r.fecha_confirmada)
+  );
+}
+
+function raceRow(r) {
+  const start = toDate(r.fecha_inicio);
+  const dateCell = el("td", { class: "date" }, fmtDay.format(start),
+    r.fecha_fin ? el("small", {}, "al " + fmtDay.format(toDate(r.fecha_fin))) : null,
+    r.hora_salida ? el("small", {}, r.hora_salida) : null,
+    !r.fecha_confirmada ? el("small", {}, el("span", { class: "badge b-warn", title: "Fecha esperada, aún sin confirmar" }, "prevista")) : null);
+
+  const mainUrl = r.url_oficial || r.url_inscripcion || r.urls_fuente[0];
+  const sources = r.fuentes.map((s, i) => link(r.urls_fuente[i] || "", SOURCE_NAMES[s] || s));
+  const nameCell = el("td", { class: "c-name" },
+    el("div", { class: "name" }, link(mainUrl, r.nombre),
+      r.es_nueva ? el("span", { class: "badge b-new" }, "NUEVA") : null,
+      r.estado === "no_verificada" ? el("span", { class: "badge b-warn", title: "Lleva varias semanas sin aparecer en ninguna fuente" }, "sin verificar") : null,
+      r.estado === "cancelada" ? el("span", { class: "badge b-new" }, "CANCELADA") : null),
+    el("div", { class: "muted" }, "Fuentes: ", sources.flatMap((s, i) => (i ? [", ", s] : [s]))),
+    r.notas && r.notas.includes("sin distancia") ? el("div", { class: "muted" }, "Distancia sin confirmar") : null);
+
+  const dist = el("td", { class: "c-dist", "data-label": "Distancias" },
+    r.distancias_km.length
+      ? el("div", { class: "dist" }, r.distancias_km.map((d) => el("span", { class: d >= 4.5 && d <= 42.5 ? null : "out" }, km(d))))
+      : el("span", { class: "muted" }, "¿?"));
+
+  const [tLabel, tClass] = TIPO[r.tipo] || TIPO.desconocido;
+  const insc = INSC[r.inscripcion_estado] || "";
+  const inscCell = el("td", { "data-label": "Inscripción" },
+    insc ? el("span", { class: r.inscripcion_estado === "abierta" ? "badge b-open" : "badge b-unk", style: "margin-left:0" }, insc) : null,
+    r.url_inscripcion ? el("div", {}, link(r.url_inscripcion, "Inscribirse ↗")) : (insc ? null : el("span", { class: "muted" }, "—")),
+    r.precio_min != null ? el("div", { class: "muted" }, r.precio_min === r.precio_max ? `${r.precio_min} ${r.moneda}` : `${r.precio_min}–${r.precio_max} ${r.moneda}`) : null);
+
+  return el("tr", { class: "race" }, dateCell, nameCell,
+    el("td", { "data-label": "Municipio" }, r.municipio, r.distrito_zona ? el("div", { class: "muted" }, r.distrito_zona) : null),
+    dist, el("td", { "data-label": "Tipo" }, el("span", { class: "badge " + tClass, style: "margin-left:0" }, tLabel)), inscCell);
+}
+
+function render() {
+  const list = filtered();
+  const tbody = $("rows");
+  tbody.replaceChildren();
+  let month = "";
+  const frag = document.createDocumentFragment();
+  for (const r of list) {
+    const m = r.fecha_inicio.slice(0, 7);
+    if (m !== month) {
+      month = m;
+      const label = fmtMonth.format(toDate(r.fecha_inicio));
+      frag.append(el("tr", { class: "month" }, el("td", { colspan: "6" }, label[0].toUpperCase() + label.slice(1))));
+    }
+    frag.append(raceRow(r));
+  }
+  tbody.append(frag);
+  $("table").hidden = list.length === 0;
+  $("empty").hidden = list.length !== 0;
+  const news = list.filter((r) => r.es_nueva).length;
+  $("count").replaceChildren("Mostrando ", el("strong", {}, list.length), ` de ${RACES.length} carreras`,
+    news ? ` · ${news} ${news === 1 ? "nueva" : "nuevas"}` : "");
+}
+
+async function main() {
+  try {
+    const res = await fetch("data/races.json", { cache: "no-cache" });
+    if (!res.ok) throw new Error(res.status);
+    const data = await res.json();
+    RACES = data.carreras;
+    setupFilters();
+    render();
+    $("footer").replaceChildren(
+      `Datos del ${fmtLong.format(toDate(data.fecha_datos))}. Fuentes: ${[...new Set(RACES.flatMap((r) => r.fuentes))].map((s) => SOURCE_NAMES[s] || s).join(", ")}. `,
+      "Comprueba siempre la información en la web de la carrera. ",
+      link("https://github.com/rodriguezg-alvaro/carreras-running", "Código y datos en GitHub"), ".");
+  } catch (e) {
+    $("count").textContent = "No se han podido cargar las carreras. Inténtalo de nuevo más tarde.";
+  }
+}
+main();
+</script>
+</body>
+</html>
