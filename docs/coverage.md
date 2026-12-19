@@ -18,7 +18,7 @@ Para cada carrera de referencia la herramienta dice si está en el dato maestro 
 | `youevent.csv` | Carreras de Madrid en la primera página del calendario de Youevent (hasta el 14/02/2027) | 15 |
 | `muestra-municipios.csv` | Muestra manual: búsquedas web de carreras en 11 municipios (Valdemoro, Majadahonda, Torrejón, Pozuelo, Tres Cantos, Las Rozas, Sanse, Coslada…) | 23 |
 
-**No se ha podido comparar con el PDF del Ayuntamiento de Madrid**: madrid.es bloquea las peticiones desde la nube (Akamai, 403), igual que en el paso 2. Queda pendiente para cuando el PDF se descargue a mano en `data/manual/ayto-madrid/`.
+**No hay calendario oficial con el que comparar**: el Ayuntamiento de Madrid no tiene publicado un PDF vigente (el de datos.madrid.es es de 2025) y madrid.es bloquea las peticiones desde la nube.
 
 ## Resultado
 
@@ -75,7 +75,7 @@ Toprun, MyChip, Cronochip y RunRunSports, que la SPEC proponía revisar, no tien
 ## Recomendaciones
 
 1. **Añadir dorsal.pro como fuente** (agregador, prioridad baja): robots.txt lo permite, sus términos no prohíben la extracción y es HTML sencillo. Aportaría unas 10–15 carreras de pueblos pequeños que running.life aún no tiene, y fechas de referencia para las ediciones «por confirmar». Su municipio debe pesar menos que el de running.life.
-2. **Descargar el PDF del Ayuntamiento de Madrid** a `data/manual/ayto-madrid/` y escribir su adaptador. Es la única referencia oficial y cubre la ciudad de Madrid, que concentra muchas carreras.
+2. ~~PDF del Ayuntamiento de Madrid~~: descartado, no hay calendario vigente publicado. Si aparece uno, se descarga a mano a `data/manual/ayto-madrid/` y se escribe su adaptador.
 3. **Pedir permiso a ClubRunning y a RockTheSport**. ClubRunning tenía las carreras de Valdemoro que nos faltan; RockTheSport gestiona inscripciones de muchas carreras de Madrid.
 4. **Repetir esta auditoría cada trimestre** con una muestra manual nueva: la cobertura de running.life varía según cuándo se anuncian las carreras.
 5. **Calendarios municipales**: algunos ayuntamientos (Coslada, Valdemoro) publican su calendario en PDF o en su web. No se pueden automatizar uno a uno, pero sirven para las muestras manuales.

@@ -50,10 +50,11 @@
 - **Cobertura Madrid:** solo 6 candidatas hoy (incluye una de natación y una de patinaje que habrá que filtrar). Aporta poco volumen pero buen dato de inscripción y precio.
 - **Ambigüedad:** municipio con el mismo nombre en otra provincia ("Rubio (El)" es de Sevilla) → confirmar con `addressRegion` de la ficha.
 
-### Ayuntamiento de Madrid (PDF) — viable con descarga manual
+### Ayuntamiento de Madrid (PDF) — descartada (19/12/2026)
 - `www.madrid.es` y `sede.madrid.es` devuelven **403 de Akamai a todo**, incluido robots.txt, desde la nube. Es muy probable que pase lo mismo en GitHub Actions (IPs de Azure). La búsqueda web encontró el PDF de 2025 (`/UnidadesDescentralizadas/Deportes/Promocionales/Promocionales 2025/calendarioCarreras/Ficheros/calendarioCarreras.pdf`); el de 2027 aún no parece publicado.
 - **Propuesta:** como el PDF es **anual**, descargarlo a mano cuando salga y guardarlo en `data/manual/ayto-madrid/`. El adaptador lo lee del disco con pdfplumber (`pdf_file` en `regions.yaml`). Si el workflow de Actions demuestra que sí accede, se automatiza la descarga.
 - `datos.madrid.es` sí es accesible, pero el XML "Agenda próximas carreras" solo tiene 3 entradas: confirma lo que decía la SPEC.
+- **Descartada en el paso 8.** El calendario oficial solo está en el conjunto de datos «Calendario de carreras urbanas. Temporada vigente» de datos.madrid.es (CC BY 4.0), que cubre la temporada **2025**. Su robots.txt prohíbe las descargas automáticas (`Disallow: /dataset/*/resource/*/download`), y el propietario comprobó a mano que no hay un PDF vigente. Si el Ayuntamiento publica uno nuevo, se puede retomar con descarga manual a `data/manual/ayto-madrid/`.
 
 ### Correrjuntos — viable, baja prioridad
 - `https://www.correrjuntos.com/carreras`: 58 carreras de toda España (~9 en Madrid). Ficha con fecha, distancia, precio, participantes y un aviso explícito cuando la fecha del año siguiente no está anunciada → útil para `fecha_confirmada`.
