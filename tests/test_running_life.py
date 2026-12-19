@@ -2,6 +2,7 @@ from datetime import date
 
 import pytest
 
+from carreras.geo import normalize_place
 from carreras.models import RegionQuery
 from carreras.sources._html import infer_date
 from carreras.sources.running_life import GoTrailAdapter, RunningLifeAdapter
@@ -84,6 +85,21 @@ def test_fetch_details_param_opens_each_race():
     races = list(adapter.fetch(query))
     assert len(races) == 5
     assert sum("/es/carrera/" in u for u in client.requested) == 5
+
+
+def test_fetch_details_only_for_municipalities_of_the_region():
+    client = FakeClient([(r"/es/carrera/", "running_life/detalle.html"), (r".", "running_life/listado_p20.html")])
+    adapter = RunningLifeAdapter(client=client, today=TODAY)
+    listing = adapter.parse_listing(fixture("running_life/listado_p20.html"))
+    keep = normalize_place(listing[0].municipality)
+    query = RegionQuery(
+        region_id="r", country="ES", name="R", params={"path": "x", "details": True, "max_pages": 1},
+        municipalities=frozenset({keep}),
+    )
+    races = list(adapter.fetch(query))
+    assert len(races) == 5  # se devuelven todas: la validación geográfica decide después
+    opened = sum(normalize_place(r.municipality) == keep for r in races)
+    assert sum("/es/carrera/" in u for u in client.requested) == opened < 5
 
 
 def test_gotrail_marks_everything_as_trail():

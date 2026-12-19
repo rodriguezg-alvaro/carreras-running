@@ -1,6 +1,6 @@
 # carreras-running
 
-Recopila cada semana, de forma automática, las carreras de running de 5 km a maratón (asfalto y trail) de una región y las publica en CSV/Excel, en una web de GitHub Pages y en un email semanal. El MVP cubre la Comunidad de Madrid.
+Recopila cada semana, de forma automática, las carreras de running de 5 km a maratón (asfalto y trail) de una región y las publica en CSV/Excel, en una web de GitHub Pages y en un email semanal. El MVP cubre la Comunidad de Madrid; desde el 19/12/2026 también se recopila la provincia de Barcelona.
 
 - Especificación: [`docs/SPEC.md`](docs/SPEC.md)
 - Estado de las fuentes: [`docs/sources.md`](docs/sources.md)
@@ -12,6 +12,7 @@ python3.12 -m venv .venv && . .venv/bin/activate
 pip install -e '.[dev]'
 pytest
 python -m carreras.pipeline --region comunidad-de-madrid
+python -m carreras.pipeline --region provincia-de-barcelona
 ```
 
 Para ver qué fuentes son accesibles desde la máquina actual:
@@ -28,11 +29,11 @@ python scripts/check_sources.py
 | `data/races.xlsx` | Generado del CSV. Hoja «Próximas» (filtros, enlaces y nuevas resaltadas) y hoja «Dato maestro» con el CSV completo. |
 | `site/data/races.json` | Generado del CSV para la web: solo carreras futuras. |
 | `data/runs.json` | Registro de cada ejecución: estado de cada fuente, descartes, nuevas y cambios relevantes (para el email). |
-| `data/raw/<fuente>/<fecha>.json` | Lo que devolvió cada fuente, para auditar. |
+| `data/raw/<región>/<fuente>/<fecha>.json` | Lo que devolvió cada fuente, para auditar. |
 
 ## Web
 
-`site/` es una página estática para GitHub Pages: lee `site/data/races.json` y permite filtrar por fechas, municipio, tipo, distancia, nuevas, inscripción abierta y fecha confirmada. Las fechas aún no confirmadas llevan la etiqueta «prevista». El botón «Descargar Excel» apunta a `site/data/races.xlsx`, que el workflow del paso 7 copiará desde `data/races.xlsx` al desplegar (no se versiona).
+`site/` es una página estática para GitHub Pages: lee `site/data/races.json` (todas las regiones juntas) y muestra una región cada vez, que se elige en el selector de ciudad (`?region=<id>`; sin parámetro, Madrid). Permite filtrar por fechas, municipio, tipo, distancia, nuevas, inscripción abierta y fecha confirmada. Las fechas aún no confirmadas llevan la etiqueta «prevista». El botón «Descargar Excel» apunta a `site/data/races.xlsx`, que el workflow del paso 7 copiará desde `data/races.xlsx` al desplegar (no se versiona).
 
 Para verla en local:
 
@@ -44,12 +45,19 @@ Una carrera se reconoce de una semana a otra aunque la fuente cambie su nombre: 
 
 ## Automatización semanal
 
-El workflow «Actualización semanal» (`.github/workflows/weekly.yml`) se lanza cada lunes a las 05:00 UTC (06:00 en Madrid en invierno, 07:00 en verano) y también a mano desde la pestaña *Actions*. Hace esto:
+El workflow «Actualización semanal» (`.github/workflows/weekly.yml`) se lanza cada lunes una vez por región, y también a mano desde la pestaña *Actions* (eligiendo la región):
+
+| Región | Hora (España, invierno) | Cron (UTC) |
+|---|---|---|
+| Comunidad de Madrid | 06:00 | `0 5 * * 1` |
+| Provincia de Barcelona | 09:00 | `0 8 * * 1` |
+
+Los cron van en UTC, así que en verano se lanzan una hora más tarde (07:00 y 10:00). Cada ejecución hace esto con su región:
 
 1. Ejecuta el pipeline y escribe el resumen de cada fuente en el *job summary*.
 2. Hace commit de `data/` y `site/data/` si han cambiado.
 3. Copia `data/races.xlsx` a `site/` y publica la web en GitHub Pages.
-4. Envía el email semanal y guarda una vista previa como artefacto (`email-preview`).
+4. Envía el email semanal de esa región (uno para Madrid y otro para Barcelona) y guarda una vista previa como artefacto (`email-preview`).
 5. Si alguna fuente ha fallado, los datos de las demás se publican igual, el email lo cuenta y el workflow termina en rojo para que se vea.
 
 ### Puesta en marcha (una sola vez)

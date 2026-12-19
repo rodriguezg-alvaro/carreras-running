@@ -168,3 +168,33 @@ Al fusionar con otras fuentes, ahora manda la distancia de la fuente prioritaria
 | RunRunSports | OK | Permite todo | — | Plataforma para organizadores, sin calendario de Madrid en portada | Descartada |
 | MyChip | OK | No tiene (404) | — | App de una sola página sin listado en HTML | Descartada |
 | Federación de Atletismo de Madrid | **403 (Cloudflare)** | Señales de contenido | — | Calendario de carreras populares | Bloqueada desde la nube; útil como referencia manual |
+
+## Provincia de Barcelona (19/12/2026)
+
+Segunda región (`provincia-de-barcelona`, 311 municipios del INE a 1/1/2026). Las fuentes
+son las mismas que en Madrid; solo cambia la configuración (`config/regions.yaml`).
+Comprobado desde la nube con el User-Agent del proyecto y ~1 petición/s, igual que en Madrid.
+
+| Fuente | Acceso | Filtro por región | Recibidas | Válidas | Notas |
+|---|---|---|---|---|---|
+| running.life | ✅ 200 | ⚠️ no hay página por provincia: se lee **toda Cataluña** (`espana/cataluna`, 46 páginas) | 908 | 408 | Solo se abren las fichas de los municipios de la región (el resto se descarta igual en la validación geográfica). |
+| GoTrail.run | ✅ 200 | ⚠️ igual: toda Cataluña (25 páginas) | 485 | 206 | Solo para marcar `trail`. |
+| dorsal.pro | ✅ 200 | ✅ `/carreras/provincia/barcelona` | 234 | 223 | |
+| Sportmaniacs | ✅ 200 | ❌ filtro en local (`province: "Barcelona"`) | 6 | 5 | El lugar de la tarjeta llega doblemente escapado (`d&#039;Anoia`): ahora se decodifica. |
+| Correrjuntos | ✅ 200 | ❌ filtro en local (`data-province="Barcelona"`) | 10 | 3 | |
+| Youevent | ⚠️ 500 | id de provincia 648 | 0 | 0 | **No se usa:** no tiene ninguna carrera en la provincia («No hay eventos con dichos criterios»), y con la lista vacía `paginacion=0` da un error del servidor (VBScript *Overflow*). Volver a probar más adelante. |
+
+robots.txt y términos de uso: los mismos dominios que en Madrid (ver arriba); nada nuevo que lo impida.
+
+**Tras deduplicar: 461 carreras** (278 en varias fuentes, 58 sin distancia conocida).
+Descartes: 733 por municipio fuera de la región (casi todo Girona, Tarragona y Lleida, que
+running.life y GoTrail traen con Cataluña), 44 sin ninguna distancia entre 4,5 y 42,5 km,
+14 que no son carreras a pie y 7 ya celebradas.
+
+**Nombres de municipio:** el INE escribe los artículos catalanes al final («Masnou, El»,
+«Franqueses del Vallès, Les», «Hospitalet de Llobregat, L'»); la validación geográfica ya
+reconoce `els` y `les` además de los artículos castellanos. Los nombres en castellano
+(«Villanueva y Geltrú», «Moncada y Reixach»…), los núcleos («Bellaterra», «Corró d'Avall»,
+«Torrebonica»…) y una errata de running.life («ViIassar de Mar») van en
+`config/municipios/es-barcelona-alias.csv`. Quedan sin asignar, a propósito, nombres ambiguos
+o que no son municipios: «Vallbona» (¿d'Anoia o de les Monges?), «Prats», «Pedraforca», «La Bleda».

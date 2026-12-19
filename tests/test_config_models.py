@@ -20,6 +20,20 @@ def test_query_carries_only_source_params():
     assert q.params == {"province": "Madrid"}
 
 
+def test_every_region_config_is_complete():
+    for region in load_regions().values():
+        assert region.country == "ES"
+        assert region.municipalities_file.exists(), region.region_id
+        assert region.overrides_file is None or region.overrides_file.exists(), region.region_id
+        assert region.municipality_aliases_file is None or region.municipality_aliases_file.exists()
+
+
+def test_barcelona_region_config():
+    region = load_region("provincia-de-barcelona")
+    assert region.query_for("dorsal_pro").params["province"] == "barcelona"
+    assert region.query_for("sportmaniacs").params["province"] == "Barcelona"
+
+
 def test_unknown_region():
     with pytest.raises(KeyError):
         load_region("atlantida")

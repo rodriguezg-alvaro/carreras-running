@@ -5,6 +5,8 @@ import pytest
 from carreras.geo import Municipalities, normalize_place
 
 MADRID = Path("config/municipios/es-madrid.csv")
+BARCELONA = Path("config/municipios/es-barcelona.csv")
+BARCELONA_ALIASES = Path("config/municipios/es-barcelona-alias.csv")
 
 
 @pytest.fixture(scope="module")
@@ -48,3 +50,35 @@ def test_aliases_map_to_municipality():
     assert m.match("Alalpardo")["ine_code"] == "28162"
     assert m.match("La Berzosa")["nombre"] == "Hoyo de Manzanares"
     assert m.match("Madrid")["ine_code"] == "28079"
+
+
+@pytest.fixture(scope="module")
+def barcelona() -> Municipalities:
+    return Municipalities(BARCELONA, BARCELONA_ALIASES)
+
+
+def test_barcelona_has_311_municipalities(barcelona):
+    assert len(barcelona) == 311
+
+
+@pytest.mark.parametrize(
+    ("name", "code"),
+    [
+        ("L'Hospitalet de Llobregat", "08101"),
+        ("Hospitalet de Llobregat, L'", "08101"),
+        ("El Masnou", "08118"),
+        ("Masnou, El", "08118"),
+        ("Les Franqueses del Vallès", "08086"),
+        ("Franqueses del Valles (Les)", "08086"),
+        ("Els Hostalets de Pierola", "08162"),
+        ("Sant Cugat del Vallès", "08205"),
+    ],
+)
+def test_catalan_articles(barcelona, name, code):
+    assert barcelona.match(name)["ine_code"] == code
+
+
+def test_barcelona_excludes_other_catalan_provinces(barcelona):
+    assert barcelona.match("Girona") is None
+    assert barcelona.match("Tarragona") is None
+    assert barcelona.match("Madrid") is None

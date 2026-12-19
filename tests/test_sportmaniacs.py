@@ -83,3 +83,9 @@ def test_detail_without_registrations_and_trailing_comma_json():
     assert (race.municipality, race.province, race.date_text) == ("Madrid", "Madrid", "2026-12-20")
     assert race.distances_text == []
     assert race.registration_status_text is None
+
+
+def test_card_place_html_entities_are_decoded():
+    places = [c["place"] for c in SportmaniacsAdapter.parse_listing(fixture("sportmaniacs/listado_p1.html"))]
+    assert "Sant Sadurní d'Anoia" in places
+    assert not any("&#" in p for p in places)

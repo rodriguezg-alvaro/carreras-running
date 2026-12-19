@@ -158,7 +158,8 @@ def test_excel_export(published):
     ws = wb["Próximas"]
     assert ws.max_row == 3
     assert ws["A3"].value == "NUEVA" and ws["A2"].value is None
-    assert ws["Q2"].hyperlink.target == "https://oficial.example"
+    assert ws["R2"].hyperlink.target == "https://oficial.example"
+    assert ws["I1"].value == "Provincia"
     assert wb["Dato maestro"].max_row == 4
 
 
