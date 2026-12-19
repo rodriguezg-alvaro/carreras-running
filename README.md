@@ -82,16 +82,6 @@ Deja `email-preview/email.txt` y `email-preview/email.html`. Para enviarlo de ve
 set -a && . ./.env && set +a && python -m carreras.notify --region comunidad-de-madrid
 ```
 
-## Correcciones manuales
-
-Lo que las reglas automáticas no resuelven se corrige en `config/overrides/<region>.yaml` (cada entrada con su `reason`):
-
-- **`merge`**: dos o más URLs de fuente (columna `urls_fuente` del CSV) que son la misma carrera. Manda la fuente más fiable. Si ya estaban en el CSV como filas separadas, la sobrante pasa a `excluida` con la nota «duplicado: fusionada con …» (lo mismo ocurre cuando las reglas automáticas fusionan dos filas que antes iban por separado).
-- **`exclude`**: una URL de fuente que no es de la región o no es una carrera. Si ya estaba en el CSV, pasa a `excluida` y deja de publicarse.
-- **`add`**: una carrera que no publica ninguna fuente (nombre, fecha, municipio y distancias). Pasa por los mismos filtros que el resto y aparece en la web como «añadida a mano».
-
-Los cambios se aplican en la siguiente ejecución del pipeline. El archivo de Madrid trae comentado un ejemplo de `add`.
-
 ## Auditoría de cobertura
 
 `data/audit/*.csv` son listas de referencia (de otras webs o hechas a mano) con las columnas `nombre, fecha, municipio, url, nota`. Para compararlas con el dato maestro y con lo que devolvieron las fuentes:
