@@ -82,3 +82,15 @@ def test_barcelona_excludes_other_catalan_provinces(barcelona):
     assert barcelona.match("Girona") is None
     assert barcelona.match("Tarragona") is None
     assert barcelona.match("Madrid") is None
+
+
+def test_sevilla_aliases():
+    from pathlib import Path
+
+    from carreras.geo import Municipalities
+
+    m = Municipalities(Path("config/municipios/es-sevilla.csv"), Path("config/municipios/es-sevilla-alias.csv"))
+    names = m.normalized_names()
+    for place in ("Sevilla", "Dos Hermanas", "Viso del Alcor, El", "El Cuervo", "Valdezorras", "Montequinto"):
+        assert normalize_place(place) in names, place
+    assert normalize_place("El Viso") not in names  # ambiguo: El Viso es de Córdoba

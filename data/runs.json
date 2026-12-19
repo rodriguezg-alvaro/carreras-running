@@ -5355,5 +5355,1063 @@
   "total_maestro": 461,
   "publicadas": 817,
   "cambios": []
+ },
+ {
+  "fecha": "2026-12-19",
+  "region_id": "provincia-de-sevilla",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 5,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 1137,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 432,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 74,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 3,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 16,
+   "municipio fuera de la región": 1345,
+   "no es carrera a pie": 16,
+   "ya celebrada": 2
+  },
+  "tras_deduplicar": 169,
+  "nuevas": 169,
+  "actualizadas": 0,
+  "total_maestro": 169,
+  "publicadas": 986,
+  "cambios": [
+   {
+    "race_id": "palomares-rio-2026-palomares-del-rio",
+    "nombre": "Carrera Popular Palomares Del Río",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "fran-castillo-villanueva-ariscal-2026-villanueva-del-ariscal",
+    "nombre": "Carrera Fran Castillo-Villanueva del Ariscal",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-navideno-risco-blanco-2026-almaden-de-la-plata",
+    "nombre": "Trail Navideño Risco Blanco",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navidad-rubio-2026-el-rubio",
+    "nombre": "Carrera Popular de Navidad de El Rubio 2026",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navidena-bellavista-2026-sevilla",
+    "nombre": "Carrera Navideña de Bellavista",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-sevilla-palacios-2026-sevilla",
+    "nombre": "Media Maratón Sevilla - Los Palacios",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-espartinas-2026-espartinas",
+    "nombre": "San Silvestre de Espartinas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-fuentes-andalucia-2026-fuentes-de-andalucia",
+    "nombre": "San Silvestre Fuentes de Andalucía",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-solidaria-alcala-guadaira-2026-alcala-de-guadaira",
+    "nombre": "San Silvestre Solidaria de Alcalá de Guadaíra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "clasica-castilblanco-2026-castilblanco-de-los-arroyos",
+    "nombre": "Carrera Popular Clásica de Castilblanco",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navidena-bellavista-2026-dos-hermanas",
+    "nombre": "Carrera Navideña de Bellavista",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "circuito-diputacion-sevilla-campo-traves-cuervo-2026-el-cuervo-de-sevilla",
+    "nombre": "Circuito Diputación de Sevilla de Campo a Través - El Cuervo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-herrerena-2026-herrera",
+    "nombre": "San Silvestre Herrereña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-lantejuela-2026-lantejuela",
+    "nombre": "San Silvestre - Lantejuela",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-lebrijana-lebrija-2026-lebrija",
+    "nombre": "San Silvestre Lebrijana - Lebrija",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-moron-frontera-2026-moron-de-la-frontera",
+    "nombre": "San Silvestre de Morón de la Frontera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-paraena-2026-paradas",
+    "nombre": "San Silvestre Paraeña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-sevillana-2026-sevilla",
+    "nombre": "San Silvestre Sevillana",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-canada-rosal-2026-canada-rosal",
+    "nombre": "Carrera Popular San Silvestre - Cañada Rosal",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "night-run-ramon-sanchez-pizjuan-2027-sevilla",
+    "nombre": "Night Run Ramón Sánchez-Pizjuán",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "reyes-penaflor-2027-penaflor",
+    "nombre": "Carrera Popular \"De Reyes\" Peñaflor",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-ecija-2027-ecija",
+    "nombre": "Carrera San Silvestre de Écija",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "medio-maraton-vega-guadalquivir-2027-alcala-del-rio",
+    "nombre": "Medio Maratón Vega del Guadalquivir",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "circuito-diputacion-sevilla-campo-traves-alcala-guadaira-2027-alcala-de-guadaira",
+    "nombre": "Circuito Diputación de Sevilla de Campo a Través - Alcalá de Guadaira",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-cazalla-sierra-2027-cazalla-de-la-sierra",
+    "nombre": "Trail de Cazalla de la Sierra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-cross-puebla-rio-2027-la-puebla-del-rio",
+    "nombre": "Media Maratón Cross la Puebla del Río",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ruta-carlos-2027-ecija",
+    "nombre": "Carrera Popular Ruta Carlos III",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-entreparques-rinconada-2027-la-rinconada",
+    "nombre": "Media Maratón Entreparques La Rinconada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cxm-molinos-ciudadeja-2027-las-navas-de-la-concepcion",
+    "nombre": "CxM Los Molinos del Ciudadeja",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-lince-2027-aznalcazar",
+    "nombre": "Media Del Lince",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-solidaria-cal-olivo-2027-arahal",
+    "nombre": "Media Maratón Solidaria La Cal y el Olivo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-ciudad-dos-hermanas-tierra-olivo-2027-dos-hermanas",
+    "nombre": "Media Maratón \"Tierra y Olivo\" Ciudad de Dos Hermanas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "gran-fondo-guadiamar-2027-sanlucar-la-mayor",
+    "nombre": "Gran Fondo Del Guadiamar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "parque-tamarguillo-2027-sevilla",
+    "nombre": "Carrera Popular Parque Tamarguillo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "kilometros-autismo-2027-carrion-de-los-cespedes",
+    "nombre": "Carrera Kilómetros por el Autismo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-ruta-dos-hermanas-2027-dos-hermanas",
+    "nombre": "Carrera Solidaria Ruta 091 Dos Hermanas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cxm-corbones-trail-puebla-cazalla-2027-la-puebla-de-cazalla",
+    "nombre": "CxM Corbones Trail la Puebla de Cazalla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-contra-cancer-mairena-alcor-2027-mairena-del-alcor",
+    "nombre": "Marcha Contra El Cáncer Mairena Del Alcor",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "empresas-sevilla-2027-sevilla",
+    "nombre": "Carrera de las Empresas - Sevilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-san-pablo-ecija-2027-ecija",
+    "nombre": "Cross San Pablo - Écija",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "circuito-provincial-atletismo-sevilla-2027-la-rinconada",
+    "nombre": "Circuito Provincial de Atletismo de Sevilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "5k-breakfast-run-seville-marathon-2027-sevilla",
+    "nombre": "5K Breakfast Run Zurich Seville Marathon",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-olivo-pinar-2027-alcolea-del-rio",
+    "nombre": "Trail Olivo y Pinar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ilipula-minor-2027-los-corrales",
+    "nombre": "Carrera Popular Ilípula Minor",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corre-una-causa-sevilla-2027-sevilla",
+    "nombre": "Corre Por Una Causa - Sevilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "maraton-sevilla-2027-sevilla",
+    "nombre": "Zurich Maratón de Sevilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "tagarreras-2027-la-puebla-de-los-infantes",
+    "nombre": "Carrera Popular Las Tagarreras",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "dia-andalucia-sevilla-2027-sevilla",
+    "nombre": "Carrera Popular Día de Andalucía - Sevilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cxm-sierra-gibalbin-2027-el-cuervo-de-sevilla",
+    "nombre": "CxM Sierra de Gibalbín",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "triana-remedios-torre-sevilla-2027-sevilla",
+    "nombre": "Carrera Triana-Los Remedios Torre Sevilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-huella-alex-2027-cantillana",
+    "nombre": "Carrera Solidaria la Huella de Alex",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "igualdad-dos-hermanas-2027-dos-hermanas",
+    "nombre": "Carrera por la Igualdad - Dos Hermanas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "villa-herrera-2027-herrera",
+    "nombre": "Carrera Popular Villa de Herrera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "muro-filipides-2027-huevar-del-aljarafe",
+    "nombre": "Muro de Filípides",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "igualdad-2027-la-puebla-del-rio",
+    "nombre": "Carrera por la Igualdad",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "brava-fest-2027-sevilla",
+    "nombre": "Brava Running Fest",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-utrera-2027-utrera",
+    "nombre": "Media Maratón de Utrera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-ciudad-ventippo-2027-casariche",
+    "nombre": "Cross Ciudad de Ventippo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-jose-2027-la-rinconada",
+    "nombre": "Carrera Popular San José",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cxm-fuera-pista-sierra-san-pablo-2027-montellano",
+    "nombre": "CxM Fuera de Pista Sierra de San Pablo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-santa-clara-2027-sevilla",
+    "nombre": "Carrera Popular y Solidaria Santa Clara",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "colinas-tartessos-2027-camas",
+    "nombre": "7 Colinas de los Tartessos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "tierra-olivar-villa-salteras-2027-salteras",
+    "nombre": "Carrera Popular Tierra y Olivar Villa de Salteras",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carrion-cespedes-vina-olivo-2027-carrion-de-los-cespedes",
+    "nombre": "Carrera Popular de Carrión de los Céspedes «Viña & Olivo»",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "villa-bormujos-manolo-monroy-10k-2027-bormujos",
+    "nombre": "Carrera Villa de Bormujos Memorial Manolo Monroy 10K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-calvario-dragon-2027-osuna",
+    "nombre": "Trail El Calvario del Dragón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "distrito-cerro-amate-circuito-carreras-sevilla10-2027-sevilla",
+    "nombre": "Distrito Cerro Amate - Circuito de Carreras Sevilla10",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "retirados-guardia-civil-2027-umbrete",
+    "nombre": "Carrera Retirados Guardia Civil",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bollullos-mitacion-2027-bollullos-de-la-mitacion",
+    "nombre": "Carrera Popular Bollullos de la Mitación",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "coronil-2027-el-coronil",
+    "nombre": "Carrera Popular El Coronil",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "universidad-pablo-olavide-2027-sevilla",
+    "nombre": "Carrera Popular Universidad Pablo de Olavide",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-irippo-2027-alcala-de-guadaira",
+    "nombre": "Trail Irippo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-urbano-carrion-cespedes-2027-carrion-de-los-cespedes",
+    "nombre": "Cross Urbano de Carrión de los Céspedes",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "morisca-10k-2027-la-puebla-de-cazalla",
+    "nombre": "Carrera Popular Morisca 10K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marchena-2027-marchena",
+    "nombre": "Carrera Popular de Marchena",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "deporte-amistad-2027-pedrera",
+    "nombre": "Carrera Popular del Deporte y la Amistad",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "wings-for-life-sevilla-2027-bormujos",
+    "nombre": "Wings for Life - Sevilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "parque-maria-luisa-2027-sevilla",
+    "nombre": "Carrera Parque de María Luisa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-paraena-2027-paradas",
+    "nombre": "Carrera Nocturna Paraeña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carolina-robles-corre-salud-mental-2027-dos-hermanas",
+    "nombre": "Carrera Carolina Robles “Corre Por la Salud Mental”",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-tbf-jorge-bonsor-2027-mairena-del-alcor",
+    "nombre": "Carrera Nocturna TBF Jorge Bonsor",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "verbena-pantano-solidaria-2027-moron-de-la-frontera",
+    "nombre": "Verbena El Pantano Carrera Popular Solidaria",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-osuna-ciudad-monumental-2027-osuna",
+    "nombre": "Carrera Nocturna Osuna Ciudad Monumental",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "capacidades-sevilla-2027-tomares",
+    "nombre": "Carrera de las Capacidades - Sevilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-nocturno-nocturna-valencina-2027-valencina-de-la-concepcion",
+    "nombre": "Cross Nocturno la Nocturna de Valencina",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-mistela-2027-los-palacios-y-villafranca",
+    "nombre": "Carrera Nocturna de La Mistela",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-ribera-genil-2027-ecija",
+    "nombre": "Carrera Nocturna Ribera Genil",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "esperanza-sevilla-2027-sevilla",
+    "nombre": "Carrera de la Esperanza - Sevilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-alcala-guadaira-2027-alcala-de-guadaira",
+    "nombre": "Carrera Nocturna Alcalá de Guadaíra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-nocturna-puerto-serrano-2027-coripe",
+    "nombre": "Marcha Nocturna Puerto Serrano",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-pilas-2027-pilas",
+    "nombre": "Carrera Nocturna de Pilas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-alamillo-2027-sevilla",
+    "nombre": "Carrera Nocturna Del Alamillo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "tragamillas-backyard-ultra-2027-dos-hermanas",
+    "nombre": "Tragamillas Backyard Ultra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lantejuela-2027-lantejuela",
+    "nombre": "Carrera Popular Lantejuela",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-coria-2027-coria-del-rio",
+    "nombre": "Nocturna Coria",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cxm-guillena-mountain-festival-2027-guillena",
+    "nombre": "CXM Guillena Mountain Festival",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-hogueras-san-juan-2027-las-cabezas-de-san-juan",
+    "nombre": "Carrera Nocturna Hogueras de San Juan",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-san-juan-aznalfarache-2027-san-juan-de-aznalfarache",
+    "nombre": "Carrera Nocturna San Juan de Aznalfarache",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-antonio-guzman-tacon-2027-dos-hermanas",
+    "nombre": "Carrera Nocturna Antonio Guzmán Tacón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "casariche-miguel-rios-2027-casariche",
+    "nombre": "Carrera Popular Casariche Miguel Ríos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-gines-2027-gines",
+    "nombre": "Carrera Nocturna Gines",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-nieves-benacazon-2027-benacazon",
+    "nombre": "Carrera Nocturna Las Nieves de Benacazón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-jubileos-2027-montellano",
+    "nombre": "Cross Jubileos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-coripe-2027-coripe",
+    "nombre": "Nocturna de Coripe",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-san-bartolome-2027-umbrete",
+    "nombre": "Carrera Nocturna San Bartolomé",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "valle-osa-2027-san-nicolas-del-puerto",
+    "nombre": "Carrera Popular Valle de la Osa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-san-gines-villanueva-ariscal-2027-villanueva-del-ariscal",
+    "nombre": "Carrera Nocturna San Ginés-Villanueva del Ariscal",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-cross-urbano-verdeo-2027-arahal",
+    "nombre": "Carrera Solidaria Cross Urbano El Verdeo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-paquito-2027-lebrija",
+    "nombre": "Media Maratón \"Paquito\"",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "virgen-setefilla-2027-lora-del-rio",
+    "nombre": "Carrera Popular Virgen de Setefilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-algaba-2027-la-algaba",
+    "nombre": "Carrera Nocturna de la Algaba",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vuelta-pedestre-manuel-jimenez-panal-moron-frontera-2027-moron-de-la-frontera",
+    "nombre": "Vuelta Pedestre Manuel Jiménez Panal-Morón de la Frontera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-solidario-virgen-carmen-2027-san-juan-de-aznalfarache",
+    "nombre": "Cross Popular Solidario Virgen del Carmen",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "virgen-llanos-2027-la-roda-de-andalucia",
+    "nombre": "Carrera Popular Virgen de los Llanos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-corazon-alcores-2027-el-viso-del-alcor",
+    "nombre": "Carrera Nocturna Corazón de los Alcores",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-rinconada-2027-la-rinconada",
+    "nombre": "Carrera Nocturna La Rinconada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "color-salud-mental-andalucia-2027-sevilla",
+    "nombre": "Carrera Color Salud Mental Andalucía",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "travesia-umedula-2027-sevilla",
+    "nombre": "Travesía Umédula",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-laguna-fuente-rey-2027-dos-hermanas",
+    "nombre": "Cross la Laguna de Fuente Del Rey",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-guadalquivir-circuito-carreras-sevilla10-2027-sevilla",
+    "nombre": "Nocturna del Guadalquivir - Circuito de Carreras Sevilla10",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-francisco-sanchez-falcon-2027-lebrija",
+    "nombre": "Media Maratón Francisco Sánchez Falcón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-nocturno-luis-manuel-conejero-pontes-2027-castilleja-de-la-cuesta",
+    "nombre": "Cross Nocturno Luis Manuel Conejero Pontes",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-ciudad-dos-hermanas-tierra-olivo-2027-dos-hermanas-2",
+    "nombre": "Media Maratón Ciudad de Dos Hermanas Tierra y Olivo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nervion-san-pablo-corte-ingles-2027-sevilla",
+    "nombre": "Carrera Nervión-San Pablo El Corte Inglés",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "circuito-diputacion-sevilla-campo-traves-2027-sevilla",
+    "nombre": "Circuito Diputación de Sevilla de Campo a Través",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "benemerita-virgen-pilar-2027-dos-hermanas",
+    "nombre": "Carrera la Benemérita Virgen del Pilar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ecija-ruta-monumentos-2027-ecija",
+    "nombre": "Carrera Popular Écija Ruta de los Monumentos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-villa-ducal-osuna-2027-osuna",
+    "nombre": "Media Maratón Villa Ducal de Osuna",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nervion-san-pablo-circuito-carreras-sevilla10-2027-sevilla",
+    "nombre": "Nervión - San Pablo - Circuito de Carreras Sevilla10",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-almensilla-2027-almensilla",
+    "nombre": "Carrera Nocturna de Almensilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-manuel-angel-cano-2027-alcala-de-guadaira",
+    "nombre": "Carrera Solidaria Manuel Angel Cano",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cooperativa-nuestra-senora-rosario-saucejo-sus-aldeas-2027-el-saucejo",
+    "nombre": "Cooperativa Nuestra Señora del Rosario el Saucejo y sus Aldeas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "gran-premio-atletismo-villa-alcolea-rio-2027-alcolea-del-rio",
+    "nombre": "Gran Premio Atletismo Villa de Alcolea del Río",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-turdetania-2027-castilblanco-de-los-arroyos",
+    "nombre": "Trail Turdetania",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "casco-antiguo-2027-sevilla",
+    "nombre": "Casco Antiguo 10",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "millas-ilipense-alcala-rio-2027-alcala-del-rio",
+    "nombre": "Millas Ilipense de Alcalá del Río",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cxm-ronquillo-2027-el-ronquillo",
+    "nombre": "CxM El Ronquillo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "villa-gerena-2027-gerena",
+    "nombre": "Carrera Popular Villa de Gerena",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "olivares-2027-olivares",
+    "nombre": "Carrera Popular de Olivares",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "tus-kilometros-nos-dan-vida-sevilla-2027-sevilla",
+    "nombre": "Tus Kilómetros Nos Dan Vida - Sevilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-ciudad-tomares-2027-tomares",
+    "nombre": "Carrera Popular Solidaria Ciudad de Tomares",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "paseo-consolacion-dionisio-delgado-2027-utrera",
+    "nombre": "Carrera Popular Paseo de Consolación – Memorial Dionisio Delgado",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "brenes-2027-brenes",
+    "nombre": "Carrera Popular de Brenes",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "farinato-race-umbrete-2027-umbrete",
+    "nombre": "Farinato Race Umbrete",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-crecer-con-futuro-2027-dos-hermanas",
+    "nombre": "Carrera Solidaria Crecer con Futuro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-guerreros-spatanos-2027-sevilla",
+    "nombre": "Carrera Solidaria Guerreros Spatanos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-aljarafe-2027-gines",
+    "nombre": "Cross del Aljarafe",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-internacional-italica-2027-santiponce",
+    "nombre": "Cross Internacional de Itálica",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "15k-sevilla-experience-2027-sevilla",
+    "nombre": "15K Sevilla Experience",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "muevete-2027-sevilla",
+    "nombre": "Carrera Popular Muévete",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-javier-pozo-pozo-2027-gilena",
+    "nombre": "Carrera Solidaria Memorial Javier Pozo Pozo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "chamuscaos-2027-la-campana",
+    "nombre": "Carrera Popular Los Chamuscaos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "urbana-rafael-riego-2027-las-cabezas-de-san-juan",
+    "nombre": "Carrera Urbana Rafael de Riego",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "miguel-angel-gomez-campuzano-2027-mairena-del-alcor",
+    "nombre": "Memorial Miguel Ángel Gómez Campuzano",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-marchena-paradas-2027-marchena",
+    "nombre": "Media Maratón Marchena Paradas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-diabetes-sevilla-2027-sevilla",
+    "nombre": "Carrera Solidaria por la Diabetes en Sevilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mujer-sevilla-2027-sevilla",
+    "nombre": "Carrera de la Mujer Sevilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-sierra-aznalcollar-2027-aznalcollar",
+    "nombre": "Trail Sierra de Aznalcollar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "santiponce-2027-santiponce",
+    "nombre": "Carrera Popular Santiponce",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-ruta-ecija-2027-ecija",
+    "nombre": "Carrera Solidaria Ruta 091 Écija",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-culebras-2027-ecija",
+    "nombre": "Cross Las Culebras",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "medio-maraton-sevilla-2027-sevilla",
+    "nombre": "Medio Maratón de Sevilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-sevilla-palacios-2027-sevilla",
+    "nombre": "Media Maratón Sevilla - Los Palacios",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nocturna-ciudad-camas-2027-camas",
+    "nombre": "Carrera Nocturna Ciudad de Camas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cuervo-sevilla-2027-el-cuervo-de-sevilla",
+    "nombre": "Carrera Popular de El Cuervo de Sevilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "villa-villaverde-2027-villaverde-del-rio",
+    "nombre": "Carrera Popular Villa de Villaverde",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "isla-redonda-acenuela-2027-ecija",
+    "nombre": "Carrera Popular Isla Redonda - la Aceñuela",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "circuito-diputacion-sevilla-campo-traves-cabezas-san-juan-2027-las-cabezas-de-san-juan",
+    "nombre": "Circuito Diputación de Sevilla de Campo a Través - Las Cabezas de San Juan",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-ciudad-cobre-2027-gerena",
+    "nombre": "Trail Ciudad Del Cobre",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ]
  }
 ]

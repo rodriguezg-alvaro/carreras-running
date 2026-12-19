@@ -2,6 +2,7 @@ name: Actualización semanal
 
 # Cada lunes, una ejecución por región (las horas son de España peninsular en invierno;
 # los cron van en UTC, así que en verano todo se lanza una hora más tarde):
+#   03:00 (02:00 UTC) → Provincia de Sevilla
 #   06:00 (05:00 UTC) → Comunidad de Madrid
 #   09:00 (08:00 UTC) → Provincia de Barcelona
 # Y a mano desde la pestaña Actions, eligiendo la región. Pasos (SPEC §10): pipeline →
@@ -9,6 +10,7 @@ name: Actualización semanal
 # Al añadir una región: un cron nuevo, su entrada en REGION y en las opciones de `region`.
 on:
   schedule:
+    - cron: "0 2 * * 1"
     - cron: "0 5 * * 1"
     - cron: "0 8 * * 1"
   workflow_dispatch:
@@ -19,6 +21,7 @@ on:
         options:
           - comunidad-de-madrid
           - provincia-de-barcelona
+          - provincia-de-sevilla
         default: comunidad-de-madrid
       send_email:
         description: "Enviar el email semanal"
@@ -35,7 +38,8 @@ concurrency:
 
 env:
   REGION: >-
-    ${{ github.event.schedule == '0 8 * * 1' && 'provincia-de-barcelona'
+    ${{ github.event.schedule == '0 2 * * 1' && 'provincia-de-sevilla'
+    || github.event.schedule == '0 8 * * 1' && 'provincia-de-barcelona'
     || inputs.region || 'comunidad-de-madrid' }}
   PYTHON_VERSION: "3.12"
 

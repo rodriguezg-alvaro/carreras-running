@@ -29,7 +29,7 @@ El MVP empieza por la **Comunidad de Madrid**. El diseño tiene que permitir añ
 
 **Fuera del MVP:** newsletter pública, mapa, anuncios y dominio propio.
 
-**Regiones añadidas después del MVP:** provincia de Barcelona (19/12/2026; 311 municipios, región `provincia-de-barcelona`). Mismo proceso que Madrid: CSV, Excel y web compartidos (la web elige la región en su selector) y un email propio.
+**Regiones añadidas después del MVP:** provincia de Barcelona (19/12/2026; 311 municipios, región `provincia-de-barcelona`) y provincia de Sevilla (19/12/2026; 106 municipios, región `provincia-de-sevilla`). Mismo proceso que Madrid: CSV, Excel y web compartidos (la web elige la región en su selector) y un email propio.
 
 ## 3. Arquitectura
 
@@ -235,7 +235,7 @@ carreras-running/
 ## 10. Automatización (GitHub Actions)
 
 `weekly.yml`:
-- Se lanza cada **lunes**, una vez por región: Comunidad de Madrid a las **06:00** (cron `0 5 * * 1`) y provincia de Barcelona a las **09:00** (cron `0 8 * * 1`), hora peninsular de invierno (los cron van en UTC: en verano, una hora más tarde). También a mano (`workflow_dispatch`, eligiendo la región).
+- Se lanza cada **lunes**, una vez por región: provincia de Sevilla a las **03:00** (cron `0 2 * * 1`), Comunidad de Madrid a las **06:00** (cron `0 5 * * 1`) y provincia de Barcelona a las **09:00** (cron `0 8 * * 1`), hora peninsular de invierno (los cron van en UTC: en verano, una hora más tarde). También a mano (`workflow_dispatch`, eligiendo la región).
 - Las ejecuciones no se solapan (`concurrency`): todas escriben en el mismo `data/races.csv`.
 - Pasos: instalar → ejecutar el pipeline → hacer commit de `data/` y `site/data/` si hay cambios → publicar en GitHub Pages → enviar el email.
 - El resumen de cada fuente (carreras encontradas, errores) se escribe en el *job summary* de Actions.
