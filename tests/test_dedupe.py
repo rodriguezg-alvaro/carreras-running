@@ -67,3 +67,11 @@ def test_missing_distance_note_disappears_when_another_source_has_it():
     (merged,) = dedupe([a, b], prio)
     assert merged.distancias_km == [6.0]
     assert merged.notas is None
+
+
+def test_brand_series_names_merge():
+    from carreras.dedupe import same_race
+
+    a = race("Zurich Rock'n'Roll Maratón Madrid", "correrjuntos", date(2027, 4, 25))
+    b = race("Rock'n'Roll Running Series Madrid", "running_life", date(2027, 4, 25))
+    assert same_race(a, b)

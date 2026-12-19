@@ -183,7 +183,7 @@ TRAIL_HINTS = {"trail", "montana", "mountain"}
 NOT_RUNNING = re.compile(
     r"\b(natacion|swim|open water|aguas abiertas|patinaje|patines|roller|triatlon|triathlon|duatlon|"
     r"duathlon|ducross|acuatlon|aquatlon|aquathlon|aquarun|swimrun|swim run|ciclismo|btt|mtb|gravel|"
-    r"bike|bici|marcha nordica|nordic walking|obstaculos|spartan|hyrox|deka|padel|pickleball)\b"
+    r"bike|bici|marcha nordica|nordic walking|obstaculos|spartan|hyrox|hyatlon|deka|padel|pickleball)\b"
 )
 NOT_RUNNING_HINTS = {"obstaculos", "triathlon", "swimbike", "nordic", "walking"}
 
@@ -287,7 +287,7 @@ ROMAN = r"(?=[mdclxvi])m{0,3}(?:cm|cd|d?c{0,3})(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,
 NOISE_WORDS = {
     "carrera", "popular", "edicion", "ed", "trofeo", "memorial", "de", "del", "la", "el", "los",
     "las", "y", "en", "a", "por", "nationale", "nederlanden", "nn", "movistar", "zurich", "edp",
-    "mapfre", "asics", "adidas", "nike", "powerade", "ibercaja", "toyota", "metlife",
+    "mapfre", "running", "series", "asics", "adidas", "nike", "powerade", "ibercaja", "toyota", "metlife",
 }
 
 

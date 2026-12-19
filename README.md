@@ -96,7 +96,7 @@ Resultados y recomendaciones en `docs/coverage.md`.
 
 - [x] 1. Esqueleto, modelos, `config/regions.yaml` y municipios del INE (179)
 - [x] 2. Verificación de fuentes
-- [ ] 3. Adaptadores: running.life, GoTrail y Sportmaniacs hechos; falta Correrjuntos (el PDF del Ayuntamiento se descarta: no hay calendario vigente)
+- [x] 3. Adaptadores: running.life, GoTrail, Sportmaniacs y Correrjuntos (el PDF del Ayuntamiento se descarta: no hay calendario vigente)
 - [x] 4. Normalización, validación geográfica, filtro y deduplicación
 - [x] 5. CSV maestro, Excel y JSON
 - [x] 6. Web (`site/index.html`)
