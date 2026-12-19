@@ -48,6 +48,7 @@ CHANGE_LABELS = {
     "reaparece": "Vuelve a aparecer",
     "cancelada": "Cancelada",
     "excluida": "Excluida a mano",
+    "fusionada": "Era un duplicado: fusionada con otra",
 }
 SOURCE_STATES = {
     "ok": "✅ ok",
