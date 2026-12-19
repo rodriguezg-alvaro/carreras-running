@@ -28,7 +28,7 @@ COLUMNS = [
     "race_id", "nombre", "fecha_inicio", "fecha_fin", "hora_salida", "municipio", "distrito_zona",
     "provincia", "region_id", "pais", "lat", "lon", "tipo", "distancias_km", "categorias",
     "desnivel_positivo_m", "precio_min", "precio_max", "moneda", "inscripcion_estado", "url_oficial",
-    "url_inscripcion", "fecha_confirmada", "fuentes", "urls_fuente", "primera_vez_visto",
+    "url_inscripcion", "fecha_confirmada", "fecha_precision", "fuentes", "urls_fuente", "primera_vez_visto",
     "ultima_vez_visto", "estado", "es_nueva", "notas", "ejecuciones_sin_ver",
 ]
 LIST_FIELDS = {"distancias_km", "categorias", "fuentes", "urls_fuente"}
@@ -130,6 +130,7 @@ def from_row(row: dict[str, str]) -> StoredRace:
         url_oficial=opt("url_oficial"),
         url_inscripcion=opt("url_inscripcion"),
         fecha_confirmada=row.get("fecha_confirmada", "true") == "true",
+        fecha_precision=row.get("fecha_precision") or "dia",
         fuentes=split("fuentes"),
         urls_fuente=split("urls_fuente"),
         primera_vez_visto=row["primera_vez_visto"],
@@ -166,7 +167,7 @@ def is_new(race: Race, today: date) -> bool:
 
 
 def is_past(race: Race, today: date) -> bool:
-    return (race.fecha_fin or race.fecha_inicio) < today
+    return race.ultimo_dia() < today
 
 
 def _find_match(new: Race, candidates: list[StoredRace], taken: set[int]) -> StoredRace | None:
@@ -273,7 +274,9 @@ def update_master(
 
 
 def _record_changes(old: Race, new: Race, old_misses: int, report: UpdateReport) -> None:
-    if new.fecha_inicio != old.fecha_inicio:
+    if old.fecha_precision == "mes" and new.fecha_precision == "dia":
+        report.changes.append(Change(new.race_id, new.nombre, "fecha_concretada", new.fecha_inicio.isoformat()))
+    elif new.fecha_inicio != old.fecha_inicio:
         detail = f"{old.fecha_inicio.isoformat()} → {new.fecha_inicio.isoformat()}"
         if new.fecha_confirmada and not old.fecha_confirmada:
             detail += " (confirmada)"
@@ -336,7 +339,7 @@ def _excel_row(race: Race, today: date) -> list[Any]:
         "NUEVA" if is_new(race, today) else "",
         race.fecha_inicio,
         race.fecha_fin,
-        "sí" if race.fecha_confirmada else "no",
+        "solo mes" if race.fecha_precision == "mes" else ("sí" if race.fecha_confirmada else "no"),
         race.hora_salida,
         race.nombre,
         race.municipio,
@@ -386,8 +389,9 @@ def write_excel(path: Path, master_csv: Path, races: list[StoredRace], today: da
             cell = row[c - 1]
             if cell.value:
                 cell.hyperlink, cell.font = cell.value, link
+        month_only = row[3].value == "solo mes"  # columna «Confirmada»
         for c in date_cols:
-            row[c - 1].number_format = "DD/MM/YYYY"
+            row[c - 1].number_format = "MM/YYYY" if month_only else "DD/MM/YYYY"
     for i, (_, width) in enumerate(EXCEL_COLUMNS, start=1):
         ws.column_dimensions[get_column_letter(i)].width = width
     ws.freeze_panes = "A2"

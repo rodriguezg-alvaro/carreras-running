@@ -14,7 +14,7 @@ Para cada carrera de referencia la herramienta dice si está en el dato maestro 
 
 | Lista | Qué es | Carreras |
 |---|---|---|
-| `dorsal-pro.csv` | Calendario de la provincia de Madrid de dorsal.pro, un agregador que no usamos | 175 |
+| `dorsal-pro.csv` | Calendario de la provincia de Madrid de dorsal.pro (desde el 19/12/2026 también es fuente) | 175 |
 | `youevent.csv` | Carreras de Madrid en la primera página del calendario de Youevent (hasta el 14/02/2027) | 15 |
 | `muestra-municipios.csv` | Muestra manual: búsquedas web de carreras en 11 municipios (Valdemoro, Majadahonda, Torrejón, Pozuelo, Tres Cantos, Las Rozas, Sanse, Coslada…) | 23 |
 
@@ -74,7 +74,7 @@ Toprun, MyChip, Cronochip y RunRunSports, que la SPEC proponía revisar, no tien
 
 ## Recomendaciones
 
-1. **Añadir dorsal.pro como fuente** (agregador, prioridad baja): robots.txt lo permite, sus términos no prohíben la extracción y es HTML sencillo. Aportaría unas 10–15 carreras de pueblos pequeños que running.life aún no tiene, y fechas de referencia para las ediciones «por confirmar». Su municipio debe pesar menos que el de running.life.
+1. ~~Añadir dorsal.pro como fuente~~: hecho el 19/12/2026; aporta 28 carreras que no tenía ninguna otra fuente (ver `docs/sources.md`). Motivo original (agregador, prioridad baja): robots.txt lo permite, sus términos no prohíben la extracción y es HTML sencillo. Aportaría unas 10–15 carreras de pueblos pequeños que running.life aún no tiene, y fechas de referencia para las ediciones «por confirmar». Su municipio debe pesar menos que el de running.life.
 2. ~~PDF del Ayuntamiento de Madrid~~: descartado, no hay calendario vigente publicado. Si aparece uno, se descarga a mano a `data/manual/ayto-madrid/` y se escribe su adaptador.
 3. **Pedir permiso a ClubRunning y a RockTheSport**. ClubRunning tenía las carreras de Valdemoro que nos faltan; RockTheSport gestiona inscripciones de muchas carreras de Madrid.
 4. **Repetir esta auditoría cada trimestre** con una muestra manual nueva: la cobertura de running.life varía según cuándo se anuncian las carreras.

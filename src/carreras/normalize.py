@@ -49,6 +49,14 @@ SPANISH_MONTHS = {
 }
 
 
+def parse_month(text: str | None) -> date | None:
+    """Fecha con solo año y mes ("2027-01"): devuelve el día 1 de ese mes."""
+    m = re.fullmatch(r"(\d{4})-(\d{2})", (text or "").strip())
+    if not m or not 1 <= int(m[2]) <= 12:
+        return None
+    return date(int(m[1]), int(m[2]), 1)
+
+
 def parse_date(text: str | None) -> date | None:
     """ISO ("2026-12-20", "2027-01-03T11:00:00.0000000") o "20 dic 2026"."""
     if not text:
@@ -323,6 +331,10 @@ def to_race(
 ) -> Race | None:
     """Convierte una RawRace ya validada geográficamente. None si no hay fecha."""
     start = parse_date(raw.date_text)
+    precision = "dia"
+    if start is None:
+        start = parse_month(raw.date_text)
+        precision = "mes"
     if start is None:
         return None
     end = parse_date(raw.end_date_text)
@@ -340,6 +352,8 @@ def to_race(
     distances = merge_distances(distances)
     pmin, pmax = prices_for(raw)
     official_url, registration_url = split_urls(raw.official_url, raw.registration_url)
+    if raw.extra.get("municipio_sin_verificar"):
+        notes.append("municipio sin verificar: la fuente no da el lugar")
     event_status = str(raw.extra.get("event_status") or "")
     if event_status in ("EventPostponed", "EventRescheduled"):
         notes.append("aplazada según la fuente")
@@ -366,7 +380,8 @@ def to_race(
         inscripcion_estado=registration_status(raw.registration_status_text),
         url_oficial=official_url,
         url_inscripcion=registration_url,
-        fecha_confirmada=raw.date_confirmed if raw.date_confirmed is not None else True,
+        fecha_confirmada=(raw.date_confirmed if raw.date_confirmed is not None else True) and precision == "dia",
+        fecha_precision=precision,
         fuentes=[raw.source],
         urls_fuente=[raw.source_url],
         primera_vez_visto=seen_on,
