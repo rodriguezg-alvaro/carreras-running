@@ -72,7 +72,7 @@ figcaption{color:var(--mute);font-size:14px;margin-top:8px;max-width:70ch}
 <header class="band hero">
   <div class="wrap">
     <h1>Cómo funciona carreras-running</h1>
-    <p class="lead">Cada lunes, GitHub ejecuta un proceso que <b>visita seis webs de carreras</b>, se queda con las carreras de 5 km a maratón de la Comunidad de Madrid (y, en otra ejecución, de la provincia de Barcelona), <b>quita los duplicados</b>, guarda el resultado en un CSV y lo publica como Excel, web y email. Nadie tiene que hacer nada.</p>
+    <p class="lead">Cada lunes, GitHub ejecuta un proceso que <b>visita seis webs de carreras</b>, se queda con las carreras de 5 km a maratón de la Comunidad de Madrid (y, en otras ejecuciones, de las provincias de Barcelona y Sevilla), <b>quita los duplicados</b>, guarda el resultado en un CSV y lo publica como Excel, web y email. Nadie tiene que hacer nada.</p>
   </div>
 </header>
 
@@ -83,10 +83,10 @@ figcaption{color:var(--mute);font-size:14px;margin-top:8px;max-width:70ch}
 
     <div class="flow">
       <div class="step">
-        <div class="when">Lunes 05:00 y 08:00 UTC</div>
+        <div class="when">Lunes 02:00, 05:00 y 08:00 UTC</div>
         <div class="box main">
           <h3>GitHub Actions arranca el workflow</h3>
-          <p><code>.github/workflows/weekly.yml</code> se lanza solo cada lunes, una vez por región: Comunidad de Madrid a las 6:00 y provincia de Barcelona a las 9:00 (hora peninsular de invierno; en verano, una hora más tarde), o a mano desde la pestaña Actions. GitHub presta un servidor temporal, instala el proyecto y ejecuta el pipeline.</p>
+          <p><code>.github/workflows/weekly.yml</code> se lanza solo cada lunes, una vez por región: provincia de Sevilla a las 3:00, Comunidad de Madrid a las 6:00 y provincia de Barcelona a las 9:00 (hora peninsular de invierno; en verano, una hora más tarde), o a mano desde la pestaña Actions. GitHub presta un servidor temporal, instala el proyecto y ejecuta el pipeline.</p>
         </div>
       </div>
       <div class="arrow"><span></span><span><em>lee config/regions.yaml</em></span></div>

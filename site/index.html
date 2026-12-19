@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Carreras de running · Madrid y Barcelona</title>
-<meta name="description" content="Todas las carreras de running de 5 km a maratón (asfalto y trail) de la Comunidad de Madrid y la provincia de Barcelona, actualizadas cada semana.">
+<title>Carreras de running · Madrid, Barcelona y Sevilla</title>
+<meta name="description" content="Todas las carreras de running de 5 km a maratón (asfalto y trail) de la Comunidad de Madrid y las provincias de Barcelona y Sevilla, actualizadas cada semana.">
 <meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -246,6 +246,7 @@
 const REGIONS = [
   { id: "comunidad-de-madrid", name: "Comunidad de Madrid", short: "Madrid", donde: "la Comunidad de Madrid", municipios: 179 },
   { id: "provincia-de-barcelona", name: "Provincia de Barcelona", short: "Barcelona", donde: "la provincia de Barcelona", municipios: 311 },
+  { id: "provincia-de-sevilla", name: "Provincia de Sevilla", short: "Sevilla", donde: "la provincia de Sevilla", municipios: 106 },
 ];
 const REGION = REGIONS.find((r) => r.id === new URLSearchParams(location.search).get("region")) || REGIONS[0];
 const regionHref = (r) => (r === REGIONS[0] ? "./" : `./?region=${encodeURIComponent(r.id)}`);

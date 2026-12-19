@@ -1,0 +1,307 @@
+[
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/carrera-popular-de-navidad-de-el-rubio-2026",
+  "name": "Carrera Popular de Navidad de El Rubio 2026",
+  "date_text": "2026-12-20",
+  "end_date_text": "2026-12-20",
+  "start_time": null,
+  "municipality": "Rubio (El)",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "7km",
+   "0.2km",
+   "7km",
+   "1.2km",
+   "0.3km",
+   "0.1km",
+   "0.8km",
+   "0.4km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": "cerrada",
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/carrera-popular-de-navidad-de-el-rubio-2026",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": [
+    {
+     "name": "MAYORES CARRERA POPULAR DE NAVIDAD DE EL RUBIO 2026",
+     "distance": "7km",
+     "open": false,
+     "price": "7.00",
+     "currency": null
+    },
+    {
+     "name": "CATEGORIAS MENORES CARRERA POPULAR DE NAVIDAD DE EL RUBIO 2026",
+     "distance": null,
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "CARRERA PREBENJAMIN",
+     "distance": "0.2km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "CARRERA JUVENIL A VETERANOS C",
+     "distance": "7km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "CARRERA CADETE",
+     "distance": "1.2km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "CARRERA BENJAMÍN",
+     "distance": "0.3km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "CARRERA CHUPETES",
+     "distance": "0.1km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "CARRERA INFANTIL",
+     "distance": "0.8km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "CARRERA ALEVÍN",
+     "distance": "0.4km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    }
+   ]
+  }
+ },
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/iii-carrera-ldquola-san-silvestre-ms-bestiardquo",
+  "name": "III CARRERA “LA SAN SILVESTRE MÁS BESTIA”",
+  "date_text": "2026-12-27",
+  "end_date_text": "2026-12-27",
+  "start_time": null,
+  "municipality": "Palacios y Villafranca (Los)",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "3km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "6.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/iii-carrera-ldquola-san-silvestre-ms-bestiardquo",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": [
+    {
+     "name": "III CARRERA “LA SAN SILVESTRE MÁS BESTIA” 27/12/2026 11:00",
+     "distance": "3km",
+     "open": true,
+     "price": "6.00",
+     "currency": "EUR"
+    }
+   ]
+  }
+ },
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/xxxi-san-silvestre-sevillana-2026",
+  "name": "XXXI SAN SILVESTRE SEVILLANA 2026",
+  "date_text": "2026-12-27",
+  "end_date_text": "2026-12-27",
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "1km",
+   "5km",
+   "0.25km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": "cerrada",
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/xxxi-san-silvestre-sevillana-2026",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": [
+    {
+     "name": "CARRERA INFANTIL-ALEVÍN XXXI SAN SILVESTRE SEVILLANA 27/12/2026 10:00",
+     "distance": "1km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "CARRERA 5K XXXI SAN SILVESTRE SEVILLANA 27/12/2026 10:00",
+     "distance": "5km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "CARRERA BENJAMÍN-PREBENJAMÍN XXXI SAN SILVESTRE SEVILLANA 27/12/2026 10:00",
+     "distance": "0.25km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    }
+   ]
+  }
+ },
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/xiv-media-maratn-cross-la-puebla-del-ro",
+  "name": "XIV MEDIA MARATÓN CROSS LA PUEBLA DEL RÍO",
+  "date_text": "2027-01-17",
+  "end_date_text": "2027-01-17",
+  "start_time": null,
+  "municipality": "Puebla del Río (La)",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "21.097km",
+   "21.097km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "22.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/xiv-media-maratn-cross-la-puebla-del-ro",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": [
+    {
+     "name": "Inscripción XIV Media Maratón Cross La Puebla del Río 17/01/2027 11:00",
+     "distance": "21.097km",
+     "open": true,
+     "price": "22.00",
+     "currency": "EUR"
+    },
+    {
+     "name": "INSCRIPCION PARA SOCIO CLUB CA PUEBLA XIV Media Maratón Cross La Puebla del Río",
+     "distance": "21.097km",
+     "open": false,
+     "price": "18.00",
+     "currency": null
+    }
+   ]
+  }
+ },
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/xxviii-media-maratn-ciudad-de-dos-hermanas-ldquotierra-y-olivordquo",
+  "name": "XXVIII MEDIA MARATÓN CIUDAD DE DOS HERMANAS “TIERRA Y OLIVO”",
+  "date_text": "2027-01-31",
+  "end_date_text": "2027-01-31",
+  "start_time": null,
+  "municipality": "Dos Hermanas",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "20.097km",
+   "21.095km",
+   "21.095km",
+   "21.097km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "0.00",
+   "5.00",
+   "5.00",
+   "5.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/xxviii-media-maratn-ciudad-de-dos-hermanas-ldquotierra-y-olivordquo",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": [
+    {
+     "name": "INSCRIPCIONES FINISHERS EDICIÓN 2026 XXVIII MEDIA MARATON TIERRA Y OLIVO CIUDAD DE DOS HERMANAS 31/01/2027 09:30",
+     "distance": "20.097km",
+     "open": true,
+     "price": "0.00",
+     "currency": "EUR"
+    },
+    {
+     "name": "XXVIII MEDIA MARATON TIERRA Y OLIVO CIUDAD DE DOS HERMANAS 31/01/2027 09:30",
+     "distance": "21.095km",
+     "open": true,
+     "price": "5.00",
+     "currency": "EUR"
+    },
+    {
+     "name": "INSCRIPCION COLECTIVA XXVIII MEDIA MARATON TIERRA Y OLIVO CIUDAD DE DOS HERMANAS 31/01/2027 09:30",
+     "distance": "21.095km",
+     "open": false,
+     "price": "5.00",
+     "currency": "EUR"
+    },
+    {
+     "name": "CAPITANES CARROS ASISTIDOS XXVIII MEDIA MARATON TIERRA Y OLIVO CIUDAD DE DOS HERMANAS 31/01/2027 09:30",
+     "distance": "21.097km",
+     "open": true,
+     "price": "5.00",
+     "currency": "EUR"
+    }
+   ]
+  }
+ }
+]

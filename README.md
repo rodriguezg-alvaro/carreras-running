@@ -1,6 +1,6 @@
 # carreras-running
 
-Recopila cada semana, de forma automática, las carreras de running de 5 km a maratón (asfalto y trail) de una región y las publica en CSV/Excel, en una web de GitHub Pages y en un email semanal. El MVP cubre la Comunidad de Madrid; desde el 19/12/2026 también se recopila la provincia de Barcelona.
+Recopila cada semana, de forma automática, las carreras de running de 5 km a maratón (asfalto y trail) de una región y las publica en CSV/Excel, en una web de GitHub Pages y en un email semanal. El MVP cubre la Comunidad de Madrid; desde el 19/12/2026 también se recopilan las provincias de Barcelona y Sevilla.
 
 - Especificación: [`docs/SPEC.md`](docs/SPEC.md)
 - Estado de las fuentes: [`docs/sources.md`](docs/sources.md)
@@ -13,6 +13,7 @@ pip install -e '.[dev]'
 pytest
 python -m carreras.pipeline --region comunidad-de-madrid
 python -m carreras.pipeline --region provincia-de-barcelona
+python -m carreras.pipeline --region provincia-de-sevilla
 ```
 
 Para ver qué fuentes son accesibles desde la máquina actual:
@@ -49,18 +50,19 @@ El workflow «Actualización semanal» (`.github/workflows/weekly.yml`) se lanza
 
 | Región | Hora (España, invierno) | Cron (UTC) |
 |---|---|---|
+| Provincia de Sevilla | 03:00 | `0 2 * * 1` |
 | Comunidad de Madrid | 06:00 | `0 5 * * 1` |
 | Provincia de Barcelona | 09:00 | `0 8 * * 1` |
 
-Los cron van en UTC, así que en verano se lanzan una hora más tarde (07:00 y 10:00). Cada ejecución hace esto con su región:
+Los cron van en UTC, así que en verano se lanzan una hora más tarde (04:00, 07:00 y 10:00). Cada ejecución hace esto con su región:
 
 1. Ejecuta el pipeline y escribe el resumen de cada fuente en el *job summary*.
 2. Hace commit de `data/` y `site/data/` si han cambiado.
 3. Copia `data/races.xlsx` a `site/` y publica la web en GitHub Pages.
-4. Envía el email semanal de esa región (uno para Madrid y otro para Barcelona) y guarda una vista previa como artefacto (`email-preview`).
+4. Envía el email semanal de esa región (uno para cada región) y guarda una vista previa como artefacto (`email-preview`).
 5. Si alguna fuente ha fallado, los datos de las demás se publican igual, el email lo cuenta y el workflow termina en rojo para que se vea.
 
-Las regiones comparten `data/` y `site/`, así que nunca corren dos a la vez: si lanzas Madrid mientras corre Barcelona, Madrid espera en cola y empieza desde los datos que Barcelona acaba de subir. GitHub solo mantiene **una** ejecución en espera: si lanzas una tercera mientras tanto, se cancela la que esperaba. Si aun así los datos cambian durante una ejecución, esta se para antes de publicar (la web se queda como estaba) y basta con volver a lanzarla.
+Las regiones comparten `data/` y `site/`, así que nunca corren dos a la vez: si lanzas Madrid mientras corre Barcelona, Madrid espera en cola y empieza desde los datos que Barcelona acaba de subir. GitHub solo mantiene **una** ejecución en espera: si lanzas una tercera mientras tanto, se cancela la que esperaba. Si aun así los datos cambian durante una ejecución, esta se para antes de publicar (la web se queda como estaba) y basta con volver a lanzarla. Por eso los cron de las regiones están separados tres horas; a mano, lanza las regiones de una en una.
 
 ### Puesta en marcha (una sola vez)
 

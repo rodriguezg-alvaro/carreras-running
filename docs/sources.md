@@ -198,3 +198,27 @@ reconoce `els` y `les` además de los artículos castellanos. Los nombres en cas
 «Torrebonica»…) y una errata de running.life («ViIassar de Mar») van en
 `config/municipios/es-barcelona-alias.csv`. Quedan sin asignar, a propósito, nombres ambiguos
 o que no son municipios: «Vallbona» (¿d'Anoia o de les Monges?), «Prats», «Pedraforca», «La Bleda».
+
+## Provincia de Sevilla (19/12/2026)
+
+Tercera región (`provincia-de-sevilla`, 106 municipios del INE a 1/1/2026). Mismas fuentes que
+Barcelona; solo cambia la configuración (`config/regions.yaml`). Comprobado desde la nube con el
+User-Agent del proyecto y ~1 petición/s. robots.txt y términos: los mismos dominios ya revisados.
+
+| Fuente | Acceso | Filtro por región | Recibidas | Válidas | Notas |
+|---|---|---|---|---|---|
+| running.life | ✅ 200 | ⚠️ no hay página por provincia: se lee **toda Andalucía** (`espana/andalucia`, 57 páginas) | 1137 | 156 | `espana/andalucia/sevilla` existe, pero es «cerca de Sevilla» (por distancia), no la provincia. Solo se abren las fichas de los municipios de la región. |
+| GoTrail.run | ✅ 200 | ⚠️ igual: toda Andalucía | 432 | 38 | Solo para marcar `trail`. |
+| dorsal.pro | ✅ 200 | ✅ `/carreras/provincia/sevilla` | 74 | 73 | 33 sin lugar en la ficha: municipio deducido del nombre o la capital («municipio sin verificar»). |
+| Sportmaniacs | ✅ 200 | ❌ filtro en local (`province: "Sevilla"`) | 5 | 4 | |
+| Correrjuntos | ✅ 200 | ❌ filtro en local (`data-province="Sevilla"`) | 3 | 1 | |
+| Youevent | ⚠️ 500 | id de provincia 651 | 0 | 0 | **No se usa:** «No hay eventos con dichos criterios» y, con la lista vacía, `paginacion=0` da error del servidor (igual que Barcelona). |
+
+**Tras deduplicar: 169 carreras** (82 en varias fuentes, 11 sin distancia conocida; 132 de
+asfalto, 35 de trail). Descartes: 1345 por municipio fuera de la región (el resto de Andalucía),
+16 sin ninguna distancia entre 4,5 y 42,5 km, 16 que no son carreras a pie y 2 ya celebradas.
+
+**Alias** (`config/municipios/es-sevilla-alias.csv`): «El Cuervo» (El Cuervo de Sevilla),
+«Valdezorras» (Sevilla), «Fuente del Rey» y «Montequinto» (Dos Hermanas), «San José de la
+Rinconada» (La Rinconada). Sin asignar a propósito: «El Viso», que en running.life es El Viso
+(Córdoba) y no El Viso del Alcor.

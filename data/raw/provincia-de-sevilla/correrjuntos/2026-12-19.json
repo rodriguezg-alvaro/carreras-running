@@ -1,0 +1,90 @@
+[
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/blog/maraton-sevilla-guia",
+  "name": "Zurich Maratón de Sevilla",
+  "date_text": "2027-02-21",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Maratón"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/blog/media-maraton-sevilla-2026",
+  "name": "Medio Maratón de Sevilla",
+  "date_text": "2026-12-13",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": "Andalucía",
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Media maratón"
+  }
+ },
+ {
+  "source": "correrjuntos",
+  "source_url": "https://www.correrjuntos.com/carreras/nocturna-guadalquivir-sevilla",
+  "name": "Nocturna del Guadalquivir KH-7",
+  "date_text": "2026-09-25",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": "25.000 corredores",
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "8,5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://imd.sevilla.org/programas-deportivos/carrera-nocturna-del-guadalquivir-kh7",
+  "registration_url": null,
+  "date_confirmed": null,
+  "extra": {
+   "categoria": "Popular",
+   "event_status": "EventScheduled"
+  }
+ }
+]

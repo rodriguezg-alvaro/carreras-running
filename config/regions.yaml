@@ -42,3 +42,21 @@ provincia-de-barcelona:
     gotrail:      { path: "calendario-montana/espana/cataluna" }
     dorsal_pro:   { province: "barcelona" }
     correrjuntos: { province: "Barcelona" }
+
+provincia-de-sevilla:
+  country: ES
+  name: Provincia de Sevilla
+  municipalities_file: config/municipios/es-sevilla.csv   # INE, 1/1/2026, 106 municipios
+  municipality_aliases_file: config/municipios/es-sevilla-alias.csv  # núcleos y pedanías -> municipio
+  overrides_file: config/overrides/provincia-de-sevilla.yaml          # correcciones manuales
+  sources:
+    sportmaniacs: { province: "Sevilla" }
+    # youevent (province_id 651): sin carreras en la provincia (19/12/2026, «No hay eventos
+    # con dichos criterios»); con la lista vacía su servidor responde 500. Volver a probar.
+    # running.life y GoTrail no tienen página por provincia en Andalucía (espana/andalucia/sevilla
+    # es «cerca de Sevilla», por distancia): se lee toda Andalucía y la validación geográfica
+    # deja solo la provincia. Las fichas solo se abren para los municipios de la región.
+    running_life: { path: "calendario-carreras/espana/andalucia", details: true }
+    gotrail:      { path: "calendario-montana/espana/andalucia" }
+    dorsal_pro:   { province: "sevilla" }
+    correrjuntos: { province: "Sevilla" }

@@ -1,0 +1,2200 @@
+[
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/carrera-navidena-de-bellavista",
+  "name": "Carrera Navideña de Bellavista",
+  "date_text": "2026-12-20",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripciones.tecnocrono.com/inscripcion/carrera-navidena-de-bellavista",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/almaden-de-la-plata/trail-navideno-risco-blanco",
+  "name": "Trail Navideño Risco Blanco",
+  "date_text": "2026-12-20",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Almadén de la Plata",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "14 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripciones.croniussport.es/inscripcion/trail-navideno-risco-blanco-2026",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/san-silvestre-sevillana",
+  "name": "San Silvestre Sevillana",
+  "date_text": "2026-12-27",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "15.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://www.sansilvestresevillana.com/",
+  "registration_url": "https://www.sansilvestresevillana.com/web-evento/14134-xxxi-san-silvestre-sevillana",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/ecija/carrera-popular-ruta-carlos-iii",
+  "name": "Carrera Popular Ruta Carlos III",
+  "date_text": "2027-01-17",
+  "end_date_text": null,
+  "start_time": "10:30",
+  "municipality": "Écija",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "26 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "16.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.dorsalchip.es/carrera/2027/1/17/XXXIV_CARRERA_POPULAR_RUTA_CARLOS_III.aspx",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/las-navas-de-la-concepcion/cxm-los-molinos-del-ciudadeja-14-km",
+  "name": "CxM Los Molinos del Ciudadeja",
+  "date_text": "2027-01-24",
+  "end_date_text": null,
+  "start_time": "10:10",
+  "municipality": "Las Navas de la Concepción",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "14 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "22.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://inscripciones.tecnocrono.com/inscripcion/ix-cxm-los-molinos-del-ciudadeja/",
+  "registration_url": "https://inscripciones.tecnocrono.com/inscripcion/ix-cxm-los-molinos-del-ciudadeja/",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/la-rinconada/media-maraton-entreparques-la-rinconada",
+  "name": "Media Maratón Entreparques La Rinconada",
+  "date_text": "2027-01-24",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "La Rinconada",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripciones.tecnocrono.com/inscripcion/viii-media-maraton-entreparques-la-rinconada",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/aznalcazar/media-del-lince-10-km",
+  "name": "Media del Lince",
+  "date_text": "2027-01-30",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Aznalcázar",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://medialince.com",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/night-run-ramon-sanchez-pizjuan",
+  "name": "Night Run Ramón Sánchez-Pizjuán",
+  "date_text": "2027-01",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/herbalife-night-run-ramon-sanchez-pizjuan",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/arahal/media-maraton-solidaria-la-cal-y-el-olivo",
+  "name": "Media Maratón Solidaria La Cal y el Olivo",
+  "date_text": "2027-01-31",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Arahal",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "10.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://calyolivo.blogspot.com/",
+  "registration_url": "https://calyolivo.blogspot.com/",
+  "date_confirmed": true,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/las-navas-de-la-concepcion/cxm-los-molinos-del-ciudadeja-24-km",
+  "name": "CxM Los Molinos del Ciudadeja",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Las Navas de la Concepción",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "24 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "14.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.avaibooksports.com/inscripcion/viii-cxm-los-molinos-del-ciudadeja/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sanlucar-la-mayor/gran-fondo-del-guadiamar-15-km",
+  "name": "Gran Fondo Del Guadiamar",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sanlúcar la Mayor",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "15 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://toprunner.es/evento/xiv-gran-fondo-del-guadiamar/",
+  "registration_url": "https://gesconchip.es/prueba/informacion/xiv-gran-fondo-del-guadiamar",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/carrion-de-los-cespedes/carrera-kilometros-por-el-autismo",
+  "name": "Carrera Kilómetros por el Autismo",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Carrión de los Céspedes",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "http://www.corredorespopulares.es/inscripcion/kilometros_autismo/index.php",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/los-corrales/carrera-popular-ilipula-minor",
+  "name": "Carrera Popular Ilípula Minor",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Los Corrales",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.dorsalchip.es/carrera/2026/2/8/V_Carrera_Popular_Ilipula_Minor.aspx",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/zurich-maraton-sevilla-5k-breakfast-run",
+  "name": "Zurich Maratón de Sevilla - 5K Breakfast Run",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://www.zurichmaratonsevilla.es/",
+  "registration_url": "https://www.zurichmaratonsevilla.es/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/zurich-maraton-de-sevilla",
+  "name": "Zurich Maratón de Sevilla",
+  "date_text": "2027-02-21",
+  "end_date_text": null,
+  "start_time": "08:30",
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "20.85"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://www.zurichmaratonsevilla.es",
+  "registration_url": "https://in.njuko.com/zurich-maraton-de-sevilla-20271775207620156?currentPage=select-competition",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/valdezorras/carrera-popular-parque-tamarguillo-13-km",
+  "name": "Carrera Popular Parque Tamarguillo",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Valdezorras",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.carreratamarguillo.es",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/corre-por-una-causa-sevilla-10-km",
+  "name": "Corre Por Una Causa - Sevilla",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/corre-por-una-causa-sevilla-2026",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/huevar-del-aljarafe/muro-de-filipides",
+  "name": "Muro de Filípides",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Huévar del Aljarafe",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.corredorespopulares.es/inscripcion/muro_filipides/index.php",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/alcolea-del-rio/trail-olivo-y-pinar-12-km",
+  "name": "Trail Olivo y Pinar",
+  "date_text": "2027-02",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Alcolea del Río",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "10.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.avaibooksports.com/inscripcion/v-trail-olivo-y-pinar/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/herrera/carrera-popular-villa-de-herrera",
+  "name": "Carrera Popular Villa de Herrera",
+  "date_text": "2027-03-07",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Herrera",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesconchip.es/prueba/informacion/xxxvi-carrera-popular-de-herrera",
+  "date_confirmed": true,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/montellano/cxm-fuera-de-pista-sierra-de-san-pablo-16-km",
+  "name": "CxM Fuera de Pista Sierra de San Pablo",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Montellano",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "16 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.avaibooksports.com/inscripcion/xviii-cxm-fuera-de-pista-sierra-de-san-pablo-memorial-rafa-acevedo/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/la-puebla-del-rio/carrera-por-la-igualdad",
+  "name": "Carrera por la Igualdad",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "La Puebla del Río",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://time2run.es/coria/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/cantillana/carrera-solidaria-la-huella-de-alex-12-km",
+  "name": "Carrera Solidaria la Huella de Alex",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Cantillana",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.avaibooksports.com/inscripcion/vii-carrera-solidaria-la-huella-de-alex/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/carrera-triana-los-remedios-torre-sevilla",
+  "name": "Carrera Triana-Los Remedios Torre Sevilla",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://imd.sevilla.org/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/el-cuervo-de-sevilla/cxm-sierra-de-gibalbin-14-km",
+  "name": "CxM Sierra de Gibalbín",
+  "date_text": "2027-03",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "El Cuervo de Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "14 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/carrera-cerro-amate",
+  "name": "Carrera Cerro-Amate",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://imd.sevilla.org/programas-deportivos/circuito-carreras-sevilla10",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/bormujos/carrera-popular-memorial-manolo-monroy",
+  "name": "Carrera Popular Memorial Manolo Monroy",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Bormujos",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://bormujos.es",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/bollullos-de-la-mitacion/carrera-popular-de-bollullos-de-la-mitacion",
+  "name": "Carrera Popular de Bollullos de la Mitación",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Bollullos de la Mitación",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.corredorespopulares.es/inscripcion/bollullos/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/carrera-popular-universidad-pablo-de-olavide",
+  "name": "Carrera Popular Universidad Pablo de Olavide",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.upo.es/sdupo/es/actividades/carrera-popular-upo/x-carrera-popular-universidad-pablo-de-olavide/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/carrion-de-los-cespedes/carrera-popular-de-carrion-de-los-cespedes-vina-olivo",
+  "name": "Carrera Popular de Carrión de los Céspedes «Viña & Olivo»",
+  "date_text": "2027-04",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Carrión de los Céspedes",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesconchip.es",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/marchena/carrera-popular-de-marchena",
+  "name": "Carrera Popular de Marchena",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Marchena",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://atletismofaa.es/carreraspopulares/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/carrera-parque-de-maria-luisa-coca-cola",
+  "name": "Carrera Parque de María Luisa Coca-Cola",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://imd.sevilla.org/programas-deportivos/circuito-carreras-sevilla10",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/dos-hermanas/carrera-carolina-robles",
+  "name": "Carrera Carolina Robles",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Dos Hermanas",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://doshermanas.net",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/osuna/carrera-popular-nocturna-ciudad-monumental-de-osuna",
+  "name": "Carrera Popular Nocturna Ciudad Monumental de Osuna",
+  "date_text": "2027-05",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Osuna",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/valencina-de-la-concepcion/cross-nocturno-la-nocturna-de-valencina",
+  "name": "Cross Nocturno la Nocturna de Valencina",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Valencina de la Concepción",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesconchip.es/prueba/informacion/iii-cross-nocturno-la-nocturna-de-valencina",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/fuente-del-rey/tragamillas-backyard-ultra",
+  "name": "Tragamillas Backyard Ultra",
+  "date_text": "2027-06",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Fuente del Rey",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "7 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://olarivers.com/eventos/tragamillas-backyard-ultra/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/coripe/nocturna-de-coripe",
+  "name": "Nocturna de Coripe",
+  "date_text": "2027-07",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Coripe",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "16 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/lebrija/media-maraton-paquito-10-km",
+  "name": "Media Maratón \"Paquito\"",
+  "date_text": "2027-09",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Lebrija",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/ecija/carrera-popular-ecija-ruta-de-los-monumentos",
+  "name": "Carrera Popular Écija Ruta de los Monumentos",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Écija",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/carrera-nervion-san-pablo-el-corte-ingles",
+  "name": "Carrera Nervión-San Pablo El Corte Inglés",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://imd.sevilla.org/programas-deportivos/circuito-carreras-sevilla10",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/osuna/media-maraton-villa-ducal-de-osuna",
+  "name": "Media Maratón Villa Ducal de Osuna",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Osuna",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": null,
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/alcala-de-guadaira/carrera-solidaria-manuel-angel-cano",
+  "name": "Carrera Solidaria Manuel Ángel Cano",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Alcalá de Guadaíra",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripciones.tecnocrono.com/inscripcion/vii-carrera-solidaria-manuel-angel-cano/?lang=es",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/el-saucejo/cooperativa-nuestra-senora-del-rosario-el-saucejo-y-sus-aldeas-10-km",
+  "name": "Cooperativa Nuestra Señora del Rosario el Saucejo y sus Aldeas",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "El Saucejo",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://olarivers.com/eventos/ix-cooperativa-nuestra-senora-del-rosario-el-saucejo-y-sus-aldeas",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/casco-antiguo-10-10-km",
+  "name": "Casco Antiguo 10",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://www.cruzandolameta.es/ver/casco-antiguo-caixabank-circuito-divina-seguros-de-carreras-sevilla10---2552",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/alcolea-del-rio/gran-premio-atletismo-villa-de-alcolea-del-rio",
+  "name": "Gran Premio Atletismo Villa de Alcolea del Río",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Alcolea del Río",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripciones.tecnocrono.com/inscripcion/xlvi-gran-premio-atletismo-villa-alcolea-del-rio",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/castilblanco-de-los-arroyos/trail-turdetania-24-km",
+  "name": "Trail Turdetania",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Castilblanco de los Arroyos",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "24 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripciones.tecnocrono.com/inscripcion/xvii-cxm-turdetania-trail-2026",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/mairena-del-alcor/circuito-diputacion-de-sevilla-de-campo-a-traves",
+  "name": "Circuito Diputación de Sevilla de Campo a Través",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "8 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.faalive.com/ch/2026/14547",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/olivares/carrera-popular-de-olivares",
+  "name": "Carrera Popular de Olivares",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Olivares",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripciones.tecnocrono.com/inscripcion/xxvii-carrera-popular-villa-de-olivares",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/utrera/carrera-popular-paseo-de-consolacion-memorial-dionisio-delgado-10-km",
+  "name": "Carrera Popular Paseo de Consolación – Memorial Dionisio Delgado",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Utrera",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 km",
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://corredorespopulares.es/inscripcion/paseo_consolacion/index.php",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/tomares/carrera-popular-solidaria-ciudad-de-tomares",
+  "name": "Carrera Popular Solidaria Ciudad de Tomares",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Tomares",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://gesconchip.es/prueba/informacion/xii-carrera-popular-solidaria-ciudad-de-tomares",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/gerena/carrera-popular-villa-de-gerena",
+  "name": "Carrera Popular Villa de Gerena",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Gerena",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripciones.tecnocrono.com/inscripcion/xxii-carrera-popular-villa-de-gerena",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/el-ronquillo/cxm-el-ronquillo",
+  "name": "CxM El Ronquillo",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "El Ronquillo",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "13 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripciones.tecnocrono.com/inscripcion/iv-cxm-el-ronquillo",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/dos-hermanas/media-maraton-ciudad-de-dos-hermanas-tierra-y-olivo",
+  "name": "Media Maratón Ciudad de Dos Hermanas Tierra y Olivo",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Dos Hermanas",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://doshermanas.net/actividades/xxvii-media-maraton-ciudad-de-dos-hermanas-tierra-y-olivo-2026/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/alcala-del-rio/millas-ilipense-de-alcala-del-rio",
+  "name": "Millas Ilipense de Alcalá del Río",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Alcalá del Río",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "7 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripciones.croniussport.es/inscripcion/4o-v-millas-ilipense-de-alcala-del-rio",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/tus-kilometros-nos-dan-vida-sevilla",
+  "name": "Tus Kilómetros Nos Dan Vida - Sevilla",
+  "date_text": "2027-10",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://tuskilometrosnosdanvida.org/carrera-informacion",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/dos-hermanas/carrera-solidaria-crecer-con-futuro",
+  "name": "Carrera Solidaria Crecer con Futuro",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Dos Hermanas",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://corredorespopulares.es/inscripcion/crecer_con_futuro/index.php",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/santiponce/cross-internacional-de-italica-popular-largo",
+  "name": "Cross Internacional de Itálica — Popular largo",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Santiponce",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "7,18 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://crossinternacionaldeitalica.es/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/donana-trail-marathon",
+  "name": "Doñana Trail Marathon",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "68 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://web.rockthesport.com/es/event/xiv-donana-trail-marathon-sevilla-el-rocio-2026",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/15k-sevilla-experience",
+  "name": "15K Sevilla Experience",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "15 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://15ksevillaexperience.com",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/brenes/carrera-popular-de-brenes",
+  "name": "Carrera Popular de Brenes",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Brenes",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripciones.tecnocrono.com/inscripcion/40a-carrera-popular-de-brenes",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/umbrete/farinato-race-umbrete",
+  "name": "Farinato Race Umbrete",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Umbrete",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://farinatorace.es/inscripciones-farinato-umbrete-2026",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/carrera-popular-muevete",
+  "name": "Carrera Popular Muévete",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://corredorespopulares.es/inscripcion/esclerosis/index.php",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/gines/cross-del-aljarafe",
+  "name": "Cross del Aljarafe",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Gines",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "16 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://olarivers.com/eventos/iii-cross-del-aljarafe",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/santiponce/cross-internacional-de-italica-popular-corto",
+  "name": "Cross Internacional de Itálica — Popular corto",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Santiponce",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "4,81 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://crossinternacionaldeitalica.es/",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/carrera-de-la-mujer-sevilla",
+  "name": "Carrera de la Mujer Sevilla",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://carreradelamujer.com/muj-sevilla",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/la-campana/carrera-popular-los-chamuscaos",
+  "name": "Carrera Popular Los Chamuscaos",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "La Campana",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "16 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://corredorespopulares.es/inscripcion/los_chamuscaos/index.php",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/gilena/carrera-solidaria-memorial-javier-pozo-pozo",
+  "name": "Carrera Solidaria Memorial Javier Pozo Pozo",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Gilena",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://corredorespopulares.es/inscripcion/gilena/index.php",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/marchena/media-maraton-marchena-paradas",
+  "name": "Media Maratón Marchena Paradas",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Marchena",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://corredorespopulares.es/inscripcion/media_maraton_marchena/index.php",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/mairena-del-alcor/memorial-miguel-angel-gomez-campuzano",
+  "name": "Memorial Miguel Ángel Gómez Campuzano",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Mairena del Alcor",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/en/races/xxx-memorial-miguel-ngel-gmez-campuzano",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/santiponce/carrera-popular-santiponce",
+  "name": "Carrera Popular Santiponce",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Santiponce",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10K"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://corredorespopulares.es/inscripcion/santiponce/index.php",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/sevilla/medio-maraton-de-sevilla",
+  "name": "Medio Maratón de Sevilla",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": "https://www.mediomaratondesevilla.es",
+  "registration_url": "https://www.mediomaratondesevilla.es",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/aznalcollar/trail-sierra-de-aznalcollar",
+  "name": "Trail Sierra de Aznalcóllar",
+  "date_text": "2027-11",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Aznalcóllar",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "15 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripciones.croniussport.es/inscripcion/ix-trail-sierra-de-aznalcollar",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/los-palacios-y-villafranca/media-maraton-sevilla-los-palacios",
+  "name": "Media Maratón Sevilla - Los Palacios",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "sevilla",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "media maratón"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://mediamaraton.lospalacios.org/",
+  "date_confirmed": false,
+  "extra": {
+   "event_status": "EventScheduled"
+  }
+ },
+ {
+  "source": "dorsal_pro",
+  "source_url": "https://www.dorsal.pro/carreras/gerena/trail-ciudad-del-cobre-15-km",
+  "name": "Trail Ciudad Del Cobre",
+  "date_text": "2027-12",
+  "end_date_text": null,
+  "start_time": null,
+  "municipality": "Gerena",
+  "district": null,
+  "province": "Sevilla",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "15 km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://inscripciones.croniussport.es/inscripcion/trail-ciudad-del-cobre-sierra-de-gerena",
+  "date_confirmed": false,
+  "extra": {
+   "municipio_sin_verificar": true,
+   "event_status": "EventScheduled"
+  }
+ }
+]
