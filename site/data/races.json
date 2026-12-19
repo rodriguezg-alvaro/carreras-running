@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T03:56:57+00:00",
+ "generado": "2026-12-19T09:38:03+00:00",
  "fecha_datos": "2026-12-19",
  "total": 817,
  "nuevas": 817,
@@ -15,8 +15,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.306446,
-   "lon": -3.447906,
+   "lat": 40.3064463,
+   "lon": -3.4479063,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -56,8 +56,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6769259,
-   "lon": 2.2259661,
+   "lat": 41.676926,
+   "lon": 2.225966,
    "tipo": "trail",
    "distancias_km": [
     9.0
@@ -99,8 +99,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.412279,
-   "lon": -3.88877,
+   "lat": 40.4122794,
+   "lon": -3.8887699,
    "tipo": "trail",
    "distancias_km": [
     0.8,
@@ -148,8 +148,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.383482,
-   "lon": -3.41703,
+   "lat": 40.3834821,
+   "lon": -3.4170301,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -189,8 +189,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -235,7 +235,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.744654,
-   "lon": -3.602787,
+   "lon": -3.6027866,
    "tipo": "trail",
    "distancias_km": [
     9.0,
@@ -248,8 +248,8 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "9": 330,
-    "22": 930
+    "22": 930,
+    "9": 330
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -288,8 +288,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4445879,
-   "lon": 2.2103217,
+   "lat": 41.444588,
+   "lon": 2.210322,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -329,8 +329,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.754379,
-   "lon": -3.783217,
+   "lat": 40.7543795,
+   "lon": -3.7832172,
    "tipo": "asfalto",
    "distancias_km": [
     5.5,
@@ -376,8 +376,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.576608,
-   "lon": -3.929365,
+   "lat": 40.5766078,
+   "lon": -3.9293646,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -418,7 +418,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.600727,
-   "lon": -3.707975,
+   "lon": -3.7079745,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -462,8 +462,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.596462,
-   "lon": -3.501645,
+   "lat": 40.5964617,
+   "lon": -3.5016452,
    "tipo": "asfalto",
    "distancias_km": [
     7.5
@@ -507,8 +507,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.030502,
-   "lon": -3.604053,
+   "lat": 40.0305018,
+   "lon": -3.6040527,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -552,7 +552,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -595,8 +595,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5247306,
-   "lon": 2.3671032,
+   "lat": 41.524731,
+   "lon": 2.367103,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -636,8 +636,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3573827,
-   "lon": 2.0707159,
+   "lat": 41.357383,
+   "lon": 2.070716,
    "tipo": "desconocido",
    "distancias_km": [
     2.5,
@@ -682,8 +682,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.865589,
-   "lon": -3.615448,
+   "lat": 40.8655887,
+   "lon": -3.6154482,
    "tipo": "asfalto",
    "distancias_km": [
     0.2,
@@ -731,8 +731,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -776,8 +776,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -822,8 +822,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -865,8 +865,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5523468,
-   "lon": 2.2477539,
+   "lat": 41.552347,
+   "lon": 2.247754,
    "tipo": "asfalto",
    "distancias_km": [
     0.2,
@@ -914,8 +914,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.237505,
-   "lon": -3.696772,
+   "lat": 40.2375052,
+   "lon": -3.6967718,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -1000,8 +1000,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4261755,
-   "lon": 1.7867506,
+   "lat": 41.426175,
+   "lon": 1.786751,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -1047,8 +1047,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5793715,
-   "lon": 2.5136872,
+   "lat": 41.579372,
+   "lon": 2.513687,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -1090,8 +1090,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5353285,
-   "lon": 2.1821487,
+   "lat": 41.535328,
+   "lon": 2.182149,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -1131,8 +1131,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.489821,
-   "lon": -3.961535,
+   "lat": 40.4898209,
+   "lon": -3.9615348,
    "tipo": "trail",
    "distancias_km": [
     6.0,
@@ -1215,8 +1215,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.547411,
-   "lon": -3.376685,
+   "lat": 40.5474107,
+   "lon": -3.3766851,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -1256,8 +1256,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.23241,
-   "lon": -3.351486,
+   "lat": 40.2324096,
+   "lon": -3.3514863,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -1297,8 +1297,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.558967,
-   "lon": -3.626198,
+   "lat": 40.5589672,
+   "lon": -3.6261976,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -1339,8 +1339,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4826455,
-   "lon": 2.3114706,
+   "lat": 41.482645,
+   "lon": 2.311471,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -1383,7 +1383,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.940098,
-   "lon": 2.3162571,
+   "lon": 2.316257,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -1423,8 +1423,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.259617,
-   "lon": -3.820959,
+   "lat": 40.2596169,
+   "lon": -3.8209585,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -1464,8 +1464,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.473759,
-   "lon": -3.868312,
+   "lat": 40.4737586,
+   "lon": -3.8683123,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -1513,8 +1513,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7292826,
-   "lon": 1.8225154,
+   "lat": 41.729283,
+   "lon": 1.822515,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -1553,7 +1553,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.285599,
-   "lon": -4.016653,
+   "lon": -4.0166526,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -1594,8 +1594,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.9832444,
-   "lon": 2.3098386,
+   "lat": 41.983244,
+   "lon": 2.309839,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -1635,7 +1635,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5265024,
+   "lat": 41.526502,
    "lon": 1.959412,
    "tipo": "trail",
    "distancias_km": [
@@ -1678,8 +1678,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.695518,
-   "lon": -3.512981,
+   "lat": 40.6955184,
+   "lon": -3.5129811,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -1721,8 +1721,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4493052,
-   "lon": 2.2456681,
+   "lat": 41.449305,
+   "lon": 2.245668,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -1767,7 +1767,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.989823,
-   "lon": -3.638311,
+   "lon": -3.6383114,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -1811,8 +1811,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2829335,
-   "lon": 1.7230553,
+   "lat": 41.282933,
+   "lon": 1.723055,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -1854,8 +1854,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2800161,
-   "lon": 1.9766294,
+   "lat": 41.280016,
+   "lon": 1.976629,
    "tipo": "asfalto",
    "distancias_km": [
     7.0
@@ -1895,8 +1895,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -1936,8 +1936,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5566145,
-   "lon": 2.1577616,
+   "lat": 41.556615,
+   "lon": 2.157762,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -1977,8 +1977,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.351906,
-   "lon": -3.535733,
+   "lat": 40.3519065,
+   "lon": -3.5357334,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -2019,8 +2019,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.558967,
-   "lon": -3.626198,
+   "lat": 40.5589672,
+   "lon": -3.6261976,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -2062,8 +2062,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7062899,
-   "lon": 2.4319794,
+   "lat": 41.70629,
+   "lon": 2.431979,
    "tipo": "trail",
    "distancias_km": [
     13.0
@@ -2106,7 +2106,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.742807,
-   "lon": 1.8038035,
+   "lon": 1.803803,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -2192,8 +2192,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3554261,
-   "lon": 1.9793518,
+   "lat": 41.355426,
+   "lon": 1.979352,
    "tipo": "trail",
    "distancias_km": [
     10.0
@@ -2235,8 +2235,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3461265,
-   "lon": 1.6979398,
+   "lat": 41.346126,
+   "lon": 1.69794,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -2280,7 +2280,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2151504,
+   "lat": 41.21515,
    "lon": 1.727446,
    "tipo": "asfalto",
    "distancias_km": [
@@ -2321,8 +2321,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.323213,
-   "lon": -3.867629,
+   "lat": 40.3232129,
+   "lon": -3.8676291,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -2362,8 +2362,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.48439,
-   "lon": -3.368802,
+   "lat": 40.4843898,
+   "lon": -3.3688023,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -2405,8 +2405,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.537251,
-   "lon": -3.637224,
+   "lat": 40.5372512,
+   "lon": -3.6372245,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -2450,7 +2450,7 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.662163,
+   "lat": 40.6621635,
    "lon": -4.031169,
    "tipo": "asfalto",
    "distancias_km": [
@@ -2494,8 +2494,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.8641878,
-   "lon": 1.9724179,
+   "lat": 41.864188,
+   "lon": 1.972418,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -2537,7 +2537,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -2584,8 +2584,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.1012595,
-   "lon": 1.8439221,
+   "lat": 42.101259,
+   "lon": 1.843922,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -2627,8 +2627,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6187296,
-   "lon": 2.2770506,
+   "lat": 41.61873,
+   "lon": 2.277051,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -2668,8 +2668,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.630877,
-   "lon": -4.00556,
+   "lat": 40.6308775,
+   "lon": -4.0055605,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -2709,8 +2709,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.662648,
-   "lon": -3.771046,
+   "lat": 40.6626481,
+   "lon": -3.7710457,
    "tipo": "asfalto",
    "distancias_km": [
     6.0,
@@ -2754,8 +2754,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.426046,
-   "lon": -3.565165,
+   "lat": 40.4260459,
+   "lon": -3.5651646,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -2795,8 +2795,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.576838,
-   "lon": -4.005803,
+   "lat": 40.5768377,
+   "lon": -4.0058027,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -2838,8 +2838,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.30825,
-   "lon": -3.732393,
+   "lat": 40.3082504,
+   "lon": -3.7323934,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -2881,8 +2881,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6801283,
-   "lon": 2.2832354,
+   "lat": 41.680128,
+   "lon": 2.283235,
    "tipo": "asfalto",
    "distancias_km": [
     7.0
@@ -2922,8 +2922,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.493533,
-   "lon": -3.875792,
+   "lat": 40.4935329,
+   "lon": -3.8757916,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -2967,8 +2967,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -3014,8 +3014,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -3055,8 +3055,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.0035444,
-   "lon": 2.2852014,
+   "lat": 42.003544,
+   "lon": 2.285201,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -3096,8 +3096,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.726286,
-   "lon": -3.864689,
+   "lat": 40.7262858,
+   "lon": -3.8646893,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -3141,8 +3141,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.728566,
-   "lon": -4.014637,
+   "lat": 40.7285661,
+   "lon": -4.0146372,
    "tipo": "asfalto",
    "distancias_km": [
     5.5
@@ -3225,8 +3225,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5462745,
-   "lon": 2.1086131,
+   "lat": 41.546275,
+   "lon": 2.108613,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -3270,8 +3270,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4720702,
-   "lon": 2.0865154,
+   "lat": 41.47207,
+   "lon": 2.086515,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -3311,7 +3311,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.8749392,
+   "lat": 41.874939,
    "lon": 2.28642,
    "tipo": "trail",
    "distancias_km": [
@@ -3355,8 +3355,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5702783,
-   "lon": 1.6391874,
+   "lat": 41.570278,
+   "lon": 1.639187,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -3396,8 +3396,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.9250982,
-   "lon": 2.2840953,
+   "lat": 41.925098,
+   "lon": 2.284095,
    "tipo": "trail",
    "distancias_km": [
     5.0
@@ -3439,8 +3439,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6081296,
-   "lon": 2.2396577,
+   "lat": 41.60813,
+   "lon": 2.239658,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -3480,8 +3480,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3573827,
-   "lon": 2.0707159,
+   "lat": 41.357383,
+   "lon": 2.070716,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -3524,7 +3524,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.501395,
-   "lon": 1.8141603,
+   "lon": 1.81416,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -3564,8 +3564,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4946642,
-   "lon": 2.3591531,
+   "lat": 41.494664,
+   "lon": 2.359153,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -3605,8 +3605,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6972043,
-   "lon": 2.7178464,
+   "lat": 41.697204,
+   "lon": 2.717846,
    "tipo": "trail",
    "distancias_km": [
     11.0,
@@ -3649,8 +3649,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.331951,
-   "lon": -3.768654,
+   "lat": 40.3319506,
+   "lon": -3.7686545,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -3690,7 +3690,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -3735,8 +3735,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4177165,
-   "lon": 1.9326228,
+   "lat": 41.417716,
+   "lon": 1.932623,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -3780,8 +3780,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -3825,8 +3825,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7535973,
-   "lon": 1.9062603,
+   "lat": 41.753597,
+   "lon": 1.90626,
    "tipo": "asfalto",
    "distancias_km": [
     1.0,
@@ -3873,8 +3873,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5048954,
-   "lon": 2.3458198,
+   "lat": 41.504895,
+   "lon": 2.34582,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -3920,8 +3920,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.425604,
-   "lon": -3.531872,
+   "lat": 40.4256038,
+   "lon": -3.5318722,
    "tipo": "trail",
    "distancias_km": [
     5.0
@@ -3964,7 +3964,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 42.22347,
-   "lon": 1.8919141,
+   "lon": 1.891914,
    "tipo": "trail",
    "distancias_km": [
     5.0
@@ -4006,7 +4006,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2371851,
+   "lat": 41.237185,
    "lon": 1.805886,
    "tipo": "asfalto",
    "distancias_km": [
@@ -4051,8 +4051,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3847459,
-   "lon": 1.7971611,
+   "lat": 41.384746,
+   "lon": 1.797161,
    "tipo": "trail",
    "distancias_km": [
     8.0,
@@ -4097,7 +4097,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.600727,
-   "lon": -3.707975,
+   "lon": -3.7079745,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -4141,8 +4141,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6478275,
-   "lon": 2.3123031,
+   "lat": 41.647827,
+   "lon": 2.312303,
    "tipo": "trail",
    "distancias_km": [
     5.0
@@ -4186,8 +4186,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5566145,
-   "lon": 2.1577616,
+   "lat": 41.556615,
+   "lon": 2.157762,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -4227,8 +4227,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3245953,
-   "lon": 2.0934902,
+   "lat": 41.324595,
+   "lon": 2.09349,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -4270,8 +4270,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.183392,
-   "lon": -3.10801,
+   "lat": 40.1833919,
+   "lon": -3.1080097,
    "tipo": "asfalto",
    "distancias_km": [
     5.8
@@ -4314,7 +4314,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.542551,
-   "lon": 2.2113698,
+   "lon": 2.21137,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -4358,8 +4358,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5523468,
-   "lon": 2.2477539,
+   "lat": 41.552347,
+   "lon": 2.247754,
    "tipo": "asfalto",
    "distancias_km": [
     2.5,
@@ -4402,8 +4402,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.201698,
-   "lon": -3.79991,
+   "lat": 40.2016981,
+   "lon": -3.7999099,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -4445,8 +4445,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.629496,
-   "lon": -3.475042,
+   "lat": 40.6294963,
+   "lon": -3.4750422,
    "tipo": "trail",
    "distancias_km": [
     14.0,
@@ -4490,8 +4490,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4493052,
-   "lon": 2.2456681,
+   "lat": 41.449305,
+   "lon": 2.245668,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -4529,8 +4529,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6061927,
-   "lon": 2.2870889,
+   "lat": 41.606193,
+   "lon": 2.287089,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -4576,8 +4576,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.331951,
-   "lon": -3.768654,
+   "lat": 40.3319506,
+   "lon": -3.7686545,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -4615,8 +4615,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -4701,8 +4701,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6130052,
-   "lon": 2.1359861,
+   "lat": 41.613005,
+   "lon": 2.135986,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -4747,8 +4747,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.336129,
-   "lon": -3.236052,
+   "lat": 40.3361286,
+   "lon": -3.2360518,
    "tipo": "trail",
    "distancias_km": [
     16.0
@@ -4792,7 +4792,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6289177,
+   "lat": 41.628918,
    "lon": 2.296491,
    "tipo": "asfalto",
    "distancias_km": [
@@ -4837,8 +4837,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.710268,
-   "lon": -4.075715,
+   "lat": 40.7102684,
+   "lon": -4.0757151,
    "tipo": "trail",
    "distancias_km": [
     7.0,
@@ -4885,8 +4885,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.537251,
-   "lon": -3.637224,
+   "lat": 40.5372512,
+   "lon": -3.6372245,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -4928,7 +4928,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -4973,8 +4973,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5251814,
-   "lon": 2.3939835,
+   "lat": 41.525181,
+   "lon": 2.393984,
    "tipo": "trail",
    "distancias_km": [
     9.0,
@@ -5025,8 +5025,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.30825,
-   "lon": -3.732393,
+   "lat": 40.3082504,
+   "lon": -3.7323934,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -5068,8 +5068,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4720702,
-   "lon": 2.0865154,
+   "lat": 41.47207,
+   "lon": 2.086515,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -5116,8 +5116,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6252874,
-   "lon": 2.5677848,
+   "lat": 41.625287,
+   "lon": 2.567785,
    "tipo": "trail",
    "distancias_km": [
     8.0
@@ -5161,8 +5161,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.827522,
-   "lon": -3.539527,
+   "lat": 40.8275222,
+   "lon": -3.5395265,
    "tipo": "trail",
    "distancias_km": [
     6.2,
@@ -5174,9 +5174,9 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
+    "25.3": 1258,
     "6.2": 199,
-    "9": 300,
-    "25.3": 1258
+    "9": 300
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -5215,8 +5215,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3461265,
-   "lon": 1.6979398,
+   "lat": 41.346126,
+   "lon": 1.69794,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -5506,8 +5506,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.290206,
-   "lon": -3.803548,
+   "lat": 40.2902056,
+   "lon": -3.8035477,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -5549,8 +5549,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6245101,
-   "lon": 2.6827579,
+   "lat": 41.62451,
+   "lon": 2.682758,
    "tipo": "asfalto",
    "distancias_km": [
     1.5,
@@ -5592,8 +5592,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3634661,
-   "lon": 1.7532732,
+   "lat": 41.363466,
+   "lon": 1.753273,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -5641,8 +5641,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.48439,
-   "lon": -3.368802,
+   "lat": 40.4843898,
+   "lon": -3.3688023,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -5684,8 +5684,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -5729,8 +5729,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.8271079,
-   "lon": 1.8922257,
+   "lat": 41.827108,
+   "lon": 1.892226,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -5772,8 +5772,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4445879,
-   "lon": 2.2103217,
+   "lat": 41.444588,
+   "lon": 2.210322,
    "tipo": "asfalto",
    "distancias_km": [
     10.0,
@@ -5817,7 +5817,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -5862,7 +5862,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [],
@@ -5899,8 +5899,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.140267,
-   "lon": -3.422169,
+   "lat": 40.1402665,
+   "lon": -3.4221687,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -5911,8 +5911,8 @@
     "11–20K"
    ],
    "desnivel_positivo_m": {
-    "10": 300,
-    "17": 700
+    "17": 700,
+    "10": 300
    },
    "precio_min": 15.0,
    "precio_max": 25.0,
@@ -5949,8 +5949,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3245953,
-   "lon": 2.0934902,
+   "lat": 41.324595,
+   "lon": 2.09349,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -5986,8 +5986,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -6033,8 +6033,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -6120,8 +6120,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.210305,
-   "lon": -3.578738,
+   "lat": 40.2103049,
+   "lon": -3.5787384,
    "tipo": "asfalto",
    "distancias_km": [
     2.5,
@@ -6163,7 +6163,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.910644,
-   "lon": 2.1886294,
+   "lon": 2.188629,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -6207,7 +6207,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6289177,
+   "lat": 41.628918,
    "lon": 2.296491,
    "tipo": "trail",
    "distancias_km": [
@@ -6250,8 +6250,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5381124,
-   "lon": 2.4447406,
+   "lat": 41.538112,
+   "lon": 2.444741,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -6293,7 +6293,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -6338,8 +6338,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6316583,
-   "lon": 2.1668706,
+   "lat": 41.631658,
+   "lon": 2.166871,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -6387,8 +6387,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.786001,
-   "lon": -3.69529,
+   "lat": 40.7860007,
+   "lon": -3.6952896,
    "tipo": "trail",
    "distancias_km": [
     6.42,
@@ -6401,9 +6401,9 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "6.42": 52,
+    "28": 884,
     "12.5": 195,
-    "28": 884
+    "6.42": 52
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -6442,8 +6442,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4717328,
-   "lon": 1.5323625,
+   "lat": 41.471733,
+   "lon": 1.532363,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -6481,8 +6481,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -6526,8 +6526,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5381124,
-   "lon": 2.4447406,
+   "lat": 41.538112,
+   "lon": 2.444741,
    "tipo": "trail",
    "distancias_km": [
     6.0,
@@ -6577,8 +6577,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7535973,
-   "lon": 1.9062603,
+   "lat": 41.753597,
+   "lon": 1.90626,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -6616,8 +6616,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4470241,
-   "lon": 1.9728327,
+   "lat": 41.447024,
+   "lon": 1.972833,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -6663,8 +6663,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2596829,
-   "lon": 1.7757916,
+   "lat": 41.259683,
+   "lon": 1.775792,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -6713,7 +6713,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.315296,
-   "lon": 2.0133208,
+   "lon": 2.013321,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -6749,7 +6749,7 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.168149,
+   "lat": 40.1681485,
    "lon": -3.275967,
    "tipo": "trail",
    "distancias_km": [
@@ -6798,8 +6798,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.854959,
-   "lon": -3.484908,
+   "lat": 40.8549585,
+   "lon": -3.4849081,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -6846,7 +6846,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2371851,
+   "lat": 41.237185,
    "lon": 1.805886,
    "tipo": "trail",
    "distancias_km": [
@@ -6895,8 +6895,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4493052,
-   "lon": 2.2456681,
+   "lat": 41.449305,
+   "lon": 2.245668,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -6942,8 +6942,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3573827,
-   "lon": 2.0707159,
+   "lat": 41.357383,
+   "lon": 2.070716,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -6985,8 +6985,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.331951,
-   "lon": -3.768654,
+   "lat": 40.3319506,
+   "lon": -3.7686545,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -7032,8 +7032,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     15.0
@@ -7075,8 +7075,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -7120,8 +7120,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5754747,
-   "lon": 2.4831483,
+   "lat": 41.575475,
+   "lon": 2.483148,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -7169,8 +7169,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5351317,
-   "lon": 2.0776681,
+   "lat": 41.535132,
+   "lon": 2.077668,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -7210,8 +7210,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3898442,
-   "lon": 2.0035906,
+   "lat": 41.389844,
+   "lon": 2.003591,
    "tipo": "trail",
    "distancias_km": [
     13.0,
@@ -7255,8 +7255,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5631482,
-   "lon": 2.0054917,
+   "lat": 41.563148,
+   "lon": 2.005492,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -7296,8 +7296,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5631482,
-   "lon": 2.0054917,
+   "lat": 41.563148,
+   "lon": 2.005492,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -7337,8 +7337,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5631482,
-   "lon": 2.0054917,
+   "lat": 41.563148,
+   "lon": 2.005492,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -7383,8 +7383,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.456755,
-   "lon": -3.475497,
+   "lat": 40.4567552,
+   "lon": -3.4754967,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -7426,8 +7426,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3461265,
-   "lon": 1.6979398,
+   "lat": 41.346126,
+   "lon": 1.69794,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -7675,8 +7675,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.73551,
-   "lon": -3.945338,
+   "lat": 40.7355099,
+   "lon": -3.9453377,
    "tipo": "trail",
    "distancias_km": [
     4.5,
@@ -7690,9 +7690,9 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
+    "22": 1300,
     "4.5": 150,
-    "9": 300,
-    "22": 1300
+    "9": 300
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -7731,8 +7731,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -7774,8 +7774,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -7815,8 +7815,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4493052,
-   "lon": 2.2456681,
+   "lat": 41.449305,
+   "lon": 2.245668,
    "tipo": "asfalto",
    "distancias_km": [
     5.5
@@ -7897,7 +7897,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [],
@@ -7934,8 +7934,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6769259,
-   "lon": 2.2259661,
+   "lat": 41.676926,
+   "lon": 2.225966,
    "tipo": "asfalto",
    "distancias_km": [
     8.0,
@@ -7979,8 +7979,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5247306,
-   "lon": 2.3671032,
+   "lat": 41.524731,
+   "lon": 2.367103,
    "tipo": "asfalto",
    "distancias_km": [
     8.0,
@@ -8022,8 +8022,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7250133,
-   "lon": 2.4639623,
+   "lat": 41.725013,
+   "lon": 2.463962,
    "tipo": "trail",
    "distancias_km": [
     15.0,
@@ -8068,8 +8068,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6394024,
-   "lon": 2.3591531,
+   "lat": 41.639402,
+   "lon": 2.359153,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -8113,8 +8113,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.630877,
-   "lon": -4.00556,
+   "lat": 40.6308775,
+   "lon": -4.0055605,
    "tipo": "asfalto",
    "distancias_km": [
     11.0,
@@ -8158,8 +8158,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -8203,8 +8203,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.229902,
-   "lon": -3.437215,
+   "lat": 40.2299024,
+   "lon": -3.4372149,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -8248,8 +8248,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6245101,
-   "lon": 2.6827579,
+   "lat": 41.62451,
+   "lon": 2.682758,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -8291,8 +8291,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.351906,
-   "lon": -3.535733,
+   "lat": 40.3519065,
+   "lon": -3.5357334,
    "tipo": "trail",
    "distancias_km": [
     7.0,
@@ -8340,8 +8340,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.558967,
-   "lon": -3.626198,
+   "lat": 40.5589672,
+   "lon": -3.6261976,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -8382,7 +8382,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 42.058719,
-   "lon": 2.1505496,
+   "lon": 2.15055,
    "tipo": "trail",
    "distancias_km": [
     13.0,
@@ -8428,8 +8428,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3634661,
-   "lon": 1.7532732,
+   "lat": 41.363466,
+   "lon": 1.753273,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -8465,8 +8465,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3858273,
-   "lon": 1.6116052,
+   "lat": 41.385827,
+   "lon": 1.611605,
    "tipo": "trail",
    "distancias_km": [
     24.0,
@@ -8511,7 +8511,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.600727,
-   "lon": -3.707975,
+   "lon": -3.7079745,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -8551,8 +8551,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.298604,
-   "lon": -4.109166,
+   "lat": 40.2986037,
+   "lon": -4.1091663,
    "tipo": "trail",
    "distancias_km": [
     4.0,
@@ -8600,8 +8600,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.362681,
-   "lon": -3.913911,
+   "lat": 40.3626807,
+   "lon": -3.9139109,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -8641,7 +8641,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "trail",
    "distancias_km": [
@@ -8686,7 +8686,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -8772,8 +8772,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5631482,
-   "lon": 2.0054917,
+   "lat": 41.563148,
+   "lon": 2.005492,
    "tipo": "trail",
    "distancias_km": [
     6.0,
@@ -8818,8 +8818,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.8124895,
-   "lon": 2.2348543,
+   "lat": 41.812489,
+   "lon": 2.234854,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -8865,7 +8865,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -8910,8 +8910,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.118897,
-   "lon": -3.161652,
+   "lat": 40.1188967,
+   "lon": -3.1616515,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -8959,8 +8959,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.0535683,
-   "lon": 1.7712445,
+   "lat": 42.053568,
+   "lon": 1.771245,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -8998,7 +8998,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5814805,
+   "lat": 41.58148,
    "lon": 2.32586,
    "tipo": "trail",
    "distancias_km": [
@@ -9049,8 +9049,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.331951,
-   "lon": -3.768654,
+   "lat": 40.3319506,
+   "lon": -3.7686545,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -9094,7 +9094,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5265024,
+   "lat": 41.526502,
    "lon": 1.959412,
    "tipo": "trail",
    "distancias_km": [
@@ -9141,8 +9141,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.9304373,
-   "lon": 2.2544335,
+   "lat": 41.930437,
+   "lon": 2.254434,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -9186,8 +9186,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4493052,
-   "lon": 2.2456681,
+   "lat": 41.449305,
+   "lon": 2.245668,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -9227,7 +9227,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -9270,8 +9270,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.30825,
-   "lon": -3.732393,
+   "lat": 40.3082504,
+   "lon": -3.7323934,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -9313,8 +9313,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -9358,8 +9358,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7292826,
-   "lon": 1.8225154,
+   "lat": 41.729283,
+   "lon": 1.822515,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -9399,8 +9399,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.9739422,
-   "lon": 1.8790976,
+   "lat": 41.973942,
+   "lon": 1.879098,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -9446,8 +9446,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6442798,
-   "lon": 1.5697589,
+   "lat": 41.64428,
+   "lon": 1.569759,
    "tipo": "trail",
    "distancias_km": [
     12.0
@@ -9489,8 +9489,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.678847,
-   "lon": -3.616306,
+   "lat": 40.6788466,
+   "lon": -3.6163061,
    "tipo": "desconocido",
    "distancias_km": [],
    "categorias": [],
@@ -9526,8 +9526,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.19124,
-   "lon": -3.674018,
+   "lat": 40.1912403,
+   "lon": -3.6740182,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -9567,8 +9567,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5702783,
-   "lon": 1.6391874,
+   "lat": 41.570278,
+   "lon": 1.639187,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -9612,7 +9612,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2151504,
+   "lat": 41.21515,
    "lon": 1.727446,
    "tipo": "trail",
    "distancias_km": [
@@ -9657,8 +9657,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3031408,
-   "lon": 2.0027562,
+   "lat": 41.303141,
+   "lon": 2.002756,
    "tipo": "asfalto",
    "distancias_km": [
     10.0,
@@ -9702,8 +9702,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5351317,
-   "lon": 2.0776681,
+   "lat": 41.535132,
+   "lon": 2.077668,
    "tipo": "trail",
    "distancias_km": [
     4.0,
@@ -9750,8 +9750,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.306446,
-   "lon": -3.447906,
+   "lat": 40.3064463,
+   "lon": -3.4479063,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -10245,7 +10245,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.1663939,
+   "lat": 42.166394,
    "lon": 1.884412,
    "tipo": "trail",
    "distancias_km": [
@@ -10297,8 +10297,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5716858,
-   "lon": 2.5236717,
+   "lat": 41.571686,
+   "lon": 2.523672,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -10340,8 +10340,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6939748,
-   "lon": 2.3532739,
+   "lat": 41.693975,
+   "lon": 2.353274,
    "tipo": "trail",
    "distancias_km": [
     16.0,
@@ -10387,8 +10387,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4347024,
-   "lon": 1.5910701,
+   "lat": 41.434702,
+   "lon": 1.59107,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -10432,8 +10432,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -10479,8 +10479,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4777114,
-   "lon": 1.9177343,
+   "lat": 41.477711,
+   "lon": 1.917734,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -10522,8 +10522,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5217462,
-   "lon": 1.7502311,
+   "lat": 41.521746,
+   "lon": 1.750231,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -10563,7 +10563,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -10610,8 +10610,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.547411,
-   "lon": -3.376685,
+   "lat": 40.5474107,
+   "lon": -3.3766851,
    "tipo": "trail",
    "distancias_km": [
     9.0
@@ -10653,8 +10653,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7973754,
-   "lon": 2.2222269,
+   "lat": 41.797375,
+   "lon": 2.222227,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -10696,8 +10696,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3245953,
-   "lon": 2.0934902,
+   "lat": 41.324595,
+   "lon": 2.09349,
    "tipo": "asfalto",
    "distancias_km": [
     2.5,
@@ -10738,8 +10738,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3461265,
-   "lon": 1.6979398,
+   "lat": 41.346126,
+   "lon": 1.69794,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -10785,8 +10785,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7683897,
-   "lon": 2.2513784,
+   "lat": 41.76839,
+   "lon": 2.251378,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -10830,8 +10830,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4493052,
-   "lon": 2.2456681,
+   "lat": 41.449305,
+   "lon": 2.245668,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -10876,7 +10876,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.857568,
-   "lon": -3.709243,
+   "lon": -3.7092432,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -10889,9 +10889,9 @@
     "11–20K"
    ],
    "desnivel_positivo_m": {
-    "8": 450,
+    "20": 1150,
     "14": 850,
-    "20": 1150
+    "8": 450
    },
    "precio_min": 16.0,
    "precio_max": 32.0,
@@ -10930,8 +10930,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2829335,
-   "lon": 1.7230553,
+   "lat": 41.282933,
+   "lon": 1.723055,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -10972,8 +10972,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.0120819,
-   "lon": 1.8434162,
+   "lat": 42.012082,
+   "lon": 1.843416,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -11012,7 +11012,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.482929,
-   "lon": 1.9869293,
+   "lon": 1.986929,
    "tipo": "trail",
    "distancias_km": [
     13.0,
@@ -11058,7 +11058,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7009479,
+   "lat": 41.700948,
    "lon": 1.870829,
    "tipo": "trail",
    "distancias_km": [],
@@ -11097,8 +11097,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7061422,
-   "lon": 1.5432601,
+   "lat": 41.706142,
+   "lon": 1.54326,
    "tipo": "asfalto",
    "distancias_km": [
     8.0,
@@ -11140,8 +11140,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -11183,8 +11183,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5445244,
-   "lon": 2.2670286,
+   "lat": 41.544524,
+   "lon": 2.267029,
    "tipo": "asfalto",
    "distancias_km": [
     6.0,
@@ -11226,8 +11226,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4261755,
-   "lon": 1.7867506,
+   "lat": 41.426175,
+   "lon": 1.786751,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -11273,8 +11273,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.456755,
-   "lon": -3.475497,
+   "lat": 40.4567552,
+   "lon": -3.4754967,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -11312,8 +11312,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3461265,
-   "lon": 1.6979398,
+   "lat": 41.346126,
+   "lon": 1.69794,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -11351,8 +11351,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5556586,
-   "lon": 2.3547718,
+   "lat": 41.555659,
+   "lon": 2.354772,
    "tipo": "trail",
    "distancias_km": [
     7.0,
@@ -11402,8 +11402,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4493052,
-   "lon": 2.2456681,
+   "lat": 41.449305,
+   "lon": 2.245668,
    "tipo": "asfalto",
    "distancias_km": [
     6.0,
@@ -11445,8 +11445,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.405471,
-   "lon": -3.361564,
+   "lat": 40.4054714,
+   "lon": -3.3615643,
    "tipo": "trail",
    "distancias_km": [
     13.0,
@@ -11494,8 +11494,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5531639,
-   "lon": 2.4008466,
+   "lat": 41.553164,
+   "lon": 2.400847,
    "tipo": "desconocido",
    "distancias_km": [
     7.0
@@ -11537,8 +11537,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -11578,8 +11578,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -11620,7 +11620,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.614417,
-   "lon": 2.0110604,
+   "lon": 2.01106,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -11661,7 +11661,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3458415,
+   "lat": 41.345841,
    "lon": 2.035041,
    "tipo": "trail",
    "distancias_km": [],
@@ -11700,8 +11700,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4720702,
-   "lon": 2.0865154,
+   "lat": 41.47207,
+   "lon": 2.086515,
    "tipo": "asfalto",
    "distancias_km": [
     7.0,
@@ -11745,8 +11745,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.0491614,
-   "lon": 2.2626613,
+   "lat": 42.049161,
+   "lon": 2.262661,
    "tipo": "trail",
    "distancias_km": [
     23.0
@@ -11790,7 +11790,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5309648,
+   "lat": 41.530965,
    "lon": 1.685923,
    "tipo": "trail",
    "distancias_km": [
@@ -11835,8 +11835,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3573827,
-   "lon": 2.0707159,
+   "lat": 41.357383,
+   "lon": 2.070716,
    "tipo": "asfalto",
    "distancias_km": [
     7.0,
@@ -11882,7 +11882,7 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.214607,
+   "lat": 40.2146067,
    "lon": -3.856943,
    "tipo": "asfalto",
    "distancias_km": [
@@ -11925,8 +11925,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.259617,
-   "lon": -3.820959,
+   "lat": 40.2596169,
+   "lon": -3.8209585,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -11972,8 +11972,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.493533,
-   "lon": -3.875792,
+   "lat": 40.4935329,
+   "lon": -3.8757916,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -12015,8 +12015,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -12060,8 +12060,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -12103,8 +12103,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -12148,8 +12148,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -12191,8 +12191,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -12239,8 +12239,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.678847,
-   "lon": -3.616306,
+   "lat": 40.6788466,
+   "lon": -3.6163061,
    "tipo": "trail",
    "distancias_km": [
     9.5,
@@ -12291,8 +12291,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.425604,
-   "lon": -3.531872,
+   "lat": 40.4256038,
+   "lon": -3.5318722,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -12333,7 +12333,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.42668,
-   "lon": 2.2245813,
+   "lon": 2.224581,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -12374,7 +12374,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 42.22347,
-   "lon": 1.8919141,
+   "lon": 1.891914,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -12419,8 +12419,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5132248,
-   "lon": 2.3622582,
+   "lat": 41.513225,
+   "lon": 2.362258,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -12468,8 +12468,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -12509,8 +12509,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -12546,8 +12546,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.593239,
-   "lon": -4.147575,
+   "lat": 40.5932386,
+   "lon": -4.1475748,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -12588,8 +12588,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5247306,
-   "lon": 2.3671032,
+   "lat": 41.524731,
+   "lon": 2.367103,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -12635,8 +12635,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6291032,
-   "lon": 1.8641519,
+   "lat": 41.629103,
+   "lon": 1.864152,
    "tipo": "asfalto",
    "distancias_km": [
     7.0
@@ -12676,8 +12676,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2800161,
-   "lon": 1.9766294,
+   "lat": 41.280016,
+   "lon": 1.976629,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -12723,8 +12723,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975,
@@ -12771,8 +12771,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5381124,
-   "lon": 2.4447406,
+   "lat": 41.538112,
+   "lon": 2.444741,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -12815,7 +12815,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 42.056617,
-   "lon": 1.9054599,
+   "lon": 1.90546,
    "tipo": "trail",
    "distancias_km": [
     7.0,
@@ -12860,8 +12860,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6245101,
-   "lon": 2.6827579,
+   "lat": 41.62451,
+   "lon": 2.682758,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -12901,8 +12901,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.447527,
-   "lon": -3.807415,
+   "lat": 40.4475272,
+   "lon": -3.8074152,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -12942,8 +12942,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.351906,
-   "lon": -3.535733,
+   "lat": 40.3519065,
+   "lon": -3.5357334,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -12983,8 +12983,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.293784,
-   "lon": -3.302386,
+   "lat": 40.2937839,
+   "lon": -3.3023856,
    "tipo": "trail",
    "distancias_km": [
     10.0
@@ -13028,7 +13028,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2151504,
+   "lat": 41.21515,
    "lon": 1.727446,
    "tipo": "trail",
    "distancias_km": [
@@ -13075,8 +13075,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6801283,
-   "lon": 2.2832354,
+   "lat": 41.680128,
+   "lon": 2.283235,
    "tipo": "trail",
    "distancias_km": [
     7.0,
@@ -13202,8 +13202,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4684703,
-   "lon": 2.2850483,
+   "lat": 41.46847,
+   "lon": 2.285048,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -13288,8 +13288,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6394024,
-   "lon": 2.3591531,
+   "lat": 41.639402,
+   "lon": 2.359153,
    "tipo": "asfalto",
    "distancias_km": [
     7.0,
@@ -13335,8 +13335,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3245953,
-   "lon": 2.0934902,
+   "lat": 41.324595,
+   "lon": 2.09349,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -13378,8 +13378,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.412279,
-   "lon": -3.88877,
+   "lat": 40.4122794,
+   "lon": -3.8887699,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -13415,8 +13415,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.593239,
-   "lon": -4.147575,
+   "lat": 40.5932386,
+   "lon": -4.1475748,
    "tipo": "trail",
    "distancias_km": [
     42.195
@@ -13458,8 +13458,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.1012595,
-   "lon": 1.8439221,
+   "lat": 42.101259,
+   "lon": 1.843922,
    "tipo": "trail",
    "distancias_km": [
     13.0,
@@ -13507,8 +13507,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.710268,
-   "lon": -4.075715,
+   "lat": 40.7102684,
+   "lon": -4.0757151,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -13558,8 +13558,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -13595,8 +13595,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.811426,
-   "lon": -3.765785,
+   "lat": 40.8114262,
+   "lon": -3.7657848,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -13636,8 +13636,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.823341,
-   "lon": -3.674844,
+   "lat": 40.8233408,
+   "lon": -3.6748439,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -13675,7 +13675,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.9000513,
+   "lat": 41.900051,
    "lon": 1.8784,
    "tipo": "trail",
    "distancias_km": [
@@ -13721,7 +13721,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -13805,7 +13805,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [],
@@ -13842,8 +13842,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3309748,
-   "lon": 1.9226434,
+   "lat": 41.330975,
+   "lon": 1.922643,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -13887,8 +13887,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3573827,
-   "lon": 2.0707159,
+   "lat": 41.357383,
+   "lon": 2.070716,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -13934,8 +13934,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5805938,
-   "lon": 1.7799034,
+   "lat": 41.580594,
+   "lon": 1.779903,
    "tipo": "asfalto",
    "distancias_km": [
     10.0,
@@ -13977,8 +13977,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3245953,
-   "lon": 2.0934902,
+   "lat": 41.324595,
+   "lon": 2.09349,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -14022,8 +14022,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3031408,
-   "lon": 2.0027562,
+   "lat": 41.303141,
+   "lon": 2.002756,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -14063,8 +14063,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.9458819,
-   "lon": 2.2393486,
+   "lat": 41.945882,
+   "lon": 2.239349,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -14108,8 +14108,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -14151,8 +14151,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -14194,8 +14194,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -14237,8 +14237,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -14284,8 +14284,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -14321,8 +14321,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.726286,
-   "lon": -3.864689,
+   "lat": 40.7262858,
+   "lon": -3.8646893,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -14371,8 +14371,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.558967,
-   "lon": -3.626198,
+   "lat": 40.5589672,
+   "lon": -3.6261976,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -14414,8 +14414,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7509262,
-   "lon": 1.8746239,
+   "lat": 41.750926,
+   "lon": 1.874624,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -14462,8 +14462,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6477384,
-   "lon": 2.5102008,
+   "lat": 41.647738,
+   "lon": 2.510201,
    "tipo": "trail",
    "distancias_km": [
     6.0,
@@ -14512,7 +14512,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5538813,
+   "lat": 41.553881,
    "lon": 1.952724,
    "tipo": "trail",
    "distancias_km": [
@@ -14557,8 +14557,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.170936,
-   "lon": -3.831818,
+   "lat": 40.1709362,
+   "lon": -3.8318182,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -14598,8 +14598,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7683897,
-   "lon": 2.2513784,
+   "lat": 41.76839,
+   "lon": 2.251378,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -14672,8 +14672,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.1012595,
-   "lon": 1.8439221,
+   "lat": 42.101259,
+   "lon": 1.843922,
    "tipo": "trail",
    "distancias_km": [
     5.0
@@ -14715,8 +14715,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3849334,
-   "lon": 1.7207335,
+   "lat": 41.384933,
+   "lon": 1.720733,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -14752,8 +14752,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.1119857,
-   "lon": 2.1606806,
+   "lat": 42.111986,
+   "lon": 2.160681,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -14791,8 +14791,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.827522,
-   "lon": -3.539527,
+   "lat": 40.8275222,
+   "lon": -3.5395265,
    "tipo": "asfalto",
    "distancias_km": [
     13.0
@@ -14873,7 +14873,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -14920,7 +14920,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -15006,8 +15006,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2800161,
-   "lon": 1.9766294,
+   "lat": 41.280016,
+   "lon": 1.976629,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -15043,8 +15043,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.1468742,
-   "lon": 1.8601862,
+   "lat": 42.146874,
+   "lon": 1.860186,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -15090,8 +15090,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6061927,
-   "lon": 2.2870889,
+   "lat": 41.606193,
+   "lon": 2.287089,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -15133,7 +15133,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5814805,
+   "lat": 41.58148,
    "lon": 2.32586,
    "tipo": "trail",
    "distancias_km": [
@@ -15176,8 +15176,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -15219,8 +15219,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.553947,
-   "lon": -3.3263,
+   "lat": 40.5539468,
+   "lon": -3.3263003,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -15259,7 +15259,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 42.05762,
-   "lon": 2.2386035,
+   "lon": 2.238603,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -15302,8 +15302,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4470241,
-   "lon": 1.9728327,
+   "lat": 41.447024,
+   "lon": 1.972833,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -15343,8 +15343,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3858273,
-   "lon": 1.6116052,
+   "lat": 41.385827,
+   "lon": 1.611605,
    "tipo": "trail",
    "distancias_km": [
     13.0,
@@ -15388,8 +15388,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5351317,
-   "lon": 2.0776681,
+   "lat": 41.535132,
+   "lon": 2.077668,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -15425,8 +15425,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4445879,
-   "lon": 2.2103217,
+   "lat": 41.444588,
+   "lon": 2.210322,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -15462,7 +15462,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2151504,
+   "lat": 41.21515,
    "lon": 1.727446,
    "tipo": "asfalto",
    "distancias_km": [
@@ -15505,8 +15505,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.191057,
-   "lon": -3.8372,
+   "lat": 40.1910568,
+   "lon": -3.8372005,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -15546,8 +15546,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.48439,
-   "lon": -3.368802,
+   "lat": 40.4843898,
+   "lon": -3.3688023,
    "tipo": "trail",
    "distancias_km": [
     4.0,
@@ -15590,8 +15590,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.922045,
-   "lon": -3.685778,
+   "lat": 40.9220447,
+   "lon": -3.6857781,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -15672,8 +15672,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -15718,8 +15718,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.323213,
-   "lon": -3.867629,
+   "lat": 40.3232129,
+   "lon": -3.8676291,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -15763,8 +15763,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7535973,
-   "lon": 1.9062603,
+   "lat": 41.753597,
+   "lon": 1.90626,
    "tipo": "trail",
    "distancias_km": [
     8.0,
@@ -15808,8 +15808,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.447527,
-   "lon": -3.807415,
+   "lat": 40.4475272,
+   "lon": -3.8074152,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -15849,8 +15849,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.425604,
-   "lon": -3.531872,
+   "lat": 40.4256038,
+   "lon": -3.5318722,
    "tipo": "desconocido",
    "distancias_km": [],
    "categorias": [],
@@ -15888,8 +15888,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.210645,
-   "lon": -3.194631,
+   "lat": 40.2106451,
+   "lon": -3.1946311,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -15929,8 +15929,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3461265,
-   "lon": 1.6979398,
+   "lat": 41.346126,
+   "lon": 1.69794,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -15970,8 +15970,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.596462,
-   "lon": -3.501645,
+   "lat": 40.5964617,
+   "lon": -3.5016452,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -16013,8 +16013,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4493052,
-   "lon": 2.2456681,
+   "lat": 41.449305,
+   "lon": 2.245668,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -16056,8 +16056,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3766912,
-   "lon": 2.0858115,
+   "lat": 41.376691,
+   "lon": 2.085812,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -16099,8 +16099,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.290206,
-   "lon": -3.803548,
+   "lat": 40.2902056,
+   "lon": -3.8035477,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -16142,8 +16142,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.927044,
-   "lon": -3.61835,
+   "lat": 40.9270441,
+   "lon": -3.6183504,
    "tipo": "trail",
    "distancias_km": [
     11.0,
@@ -16154,8 +16154,8 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "11": 400,
-    "25": 1100
+    "25": 1100,
+    "11": 400
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -16194,8 +16194,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -16237,8 +16237,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -16282,8 +16282,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -16324,8 +16324,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0,
@@ -16367,8 +16367,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -16410,8 +16410,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4946642,
-   "lon": 2.3591531,
+   "lat": 41.494664,
+   "lon": 2.359153,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -16453,8 +16453,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4720702,
-   "lon": 2.0865154,
+   "lat": 41.47207,
+   "lon": 2.086515,
    "tipo": "asfalto",
    "distancias_km": [
     7.0
@@ -16494,7 +16494,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -16539,8 +16539,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -16584,8 +16584,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -16623,8 +16623,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     42.195
@@ -16665,7 +16665,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.742807,
-   "lon": 1.8038035,
+   "lon": 1.803803,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -16703,7 +16703,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2151504,
+   "lat": 41.21515,
    "lon": 1.727446,
    "tipo": "asfalto",
    "distancias_km": [
@@ -16744,8 +16744,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.537251,
-   "lon": -3.637224,
+   "lat": 40.5372512,
+   "lon": -3.6372245,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -16785,8 +16785,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.346845,
-   "lon": -3.827844,
+   "lat": 40.3468454,
+   "lon": -3.8278443,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -16828,8 +16828,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5797073,
-   "lon": 2.5508683,
+   "lat": 41.579707,
+   "lon": 2.550868,
    "tipo": "trail",
    "distancias_km": [
     11.0
@@ -16873,7 +16873,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [],
@@ -16910,7 +16910,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -16951,7 +16951,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -16992,7 +16992,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "trail",
    "distancias_km": [
@@ -17037,8 +17037,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -17082,8 +17082,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -17125,8 +17125,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.811426,
-   "lon": -3.765785,
+   "lat": 40.8114262,
+   "lon": -3.7657848,
    "tipo": "trail",
    "distancias_km": [
     26.0
@@ -17170,8 +17170,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3848607,
-   "lon": 1.9317305,
+   "lat": 41.384861,
+   "lon": 1.931731,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -17218,7 +17218,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2151504,
+   "lat": 41.21515,
    "lon": 1.727446,
    "tipo": "asfalto",
    "distancias_km": [
@@ -17384,8 +17384,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5175266,
-   "lon": 1.9017802,
+   "lat": 41.517527,
+   "lon": 1.90178,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -17427,8 +17427,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 41.018268,
-   "lon": -3.641731,
+   "lat": 41.0182682,
+   "lon": -3.6417313,
    "tipo": "trail",
    "distancias_km": [
     7.0,
@@ -17441,9 +17441,9 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "7": 220,
+    "22": 650,
     "15": 460,
-    "22": 650
+    "7": 220
    },
    "precio_min": null,
    "precio_max": null,
@@ -17482,8 +17482,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.383482,
-   "lon": -3.41703,
+   "lat": 40.3834821,
+   "lon": -3.4170301,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -17560,8 +17560,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6245101,
-   "lon": 2.6827579,
+   "lat": 41.62451,
+   "lon": 2.682758,
    "tipo": "asfalto",
    "distancias_km": [
     2.0,
@@ -17602,8 +17602,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.9444493,
-   "lon": 2.0207462,
+   "lat": 41.944449,
+   "lon": 2.020746,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -17649,8 +17649,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.161685,
-   "lon": -3.367864,
+   "lat": 40.1616853,
+   "lon": -3.3678641,
    "tipo": "trail",
    "distancias_km": [
     13.0
@@ -17692,7 +17692,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -17735,8 +17735,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.630877,
-   "lon": -4.00556,
+   "lat": 40.6308775,
+   "lon": -4.0055605,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -17778,8 +17778,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7292826,
-   "lon": 1.8225154,
+   "lat": 41.729283,
+   "lon": 1.822515,
    "tipo": "trail",
    "distancias_km": [
     21.0975
@@ -17821,8 +17821,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.728566,
-   "lon": -4.014637,
+   "lat": 40.7285661,
+   "lon": -4.0146372,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -17868,8 +17868,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6684521,
-   "lon": 2.7507335,
+   "lat": 41.668452,
+   "lon": 2.750733,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -17907,8 +17907,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4720702,
-   "lon": 2.0865154,
+   "lat": 41.47207,
+   "lon": 2.086515,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -17948,8 +17948,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5353285,
-   "lon": 2.1821487,
+   "lat": 41.535328,
+   "lon": 2.182149,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -17990,8 +17990,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.030502,
-   "lon": -3.604053,
+   "lat": 40.0305018,
+   "lon": -3.6040527,
    "tipo": "trail",
    "distancias_km": [
     6.7,
@@ -18040,8 +18040,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.558967,
-   "lon": -3.626198,
+   "lat": 40.5589672,
+   "lon": -3.6261976,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -18083,8 +18083,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6897479,
-   "lon": 2.4892465,
+   "lat": 41.689748,
+   "lon": 2.489247,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -18128,7 +18128,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -18169,8 +18169,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.74065,
-   "lon": -4.056849,
+   "lat": 40.7406497,
+   "lon": -4.0568488,
    "tipo": "trail",
    "distancias_km": [
     19.0
@@ -18214,8 +18214,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.74065,
-   "lon": -4.056849,
+   "lat": 40.7406497,
+   "lon": -4.0568488,
    "tipo": "trail",
    "distancias_km": [
     19.0,
@@ -18260,8 +18260,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3245953,
-   "lon": 2.0934902,
+   "lat": 41.324595,
+   "lon": 2.09349,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -18301,8 +18301,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.493533,
-   "lon": -3.875792,
+   "lat": 40.4935329,
+   "lon": -3.8757916,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -18346,8 +18346,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -18387,8 +18387,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     16.0
@@ -18428,8 +18428,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.24757,
-   "lon": -3.312454,
+   "lat": 40.2475704,
+   "lon": -3.3124535,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -18469,8 +18469,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.697488,
-   "lon": -3.932296,
+   "lat": 40.6974885,
+   "lon": -3.9322959,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -18510,8 +18510,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.331951,
-   "lon": -3.768654,
+   "lat": 40.3319506,
+   "lon": -3.7686545,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -18551,8 +18551,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -18594,8 +18594,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -18635,8 +18635,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -18676,8 +18676,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -18719,8 +18719,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -18760,8 +18760,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5451695,
-   "lon": 1.8913371,
+   "lat": 41.54517,
+   "lon": 1.891337,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -18805,8 +18805,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5983473,
-   "lon": 1.9224359,
+   "lat": 41.598347,
+   "lon": 1.922436,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -18850,8 +18850,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.695518,
-   "lon": -3.512981,
+   "lat": 40.6955184,
+   "lon": -3.5129811,
    "tipo": "asfalto",
    "distancias_km": [
     7.0,
@@ -18897,8 +18897,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.1012595,
-   "lon": 1.8439221,
+   "lat": 42.101259,
+   "lon": 1.843922,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -18934,8 +18934,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.568339,
-   "lon": -3.504075,
+   "lat": 40.5683393,
+   "lon": -3.5040753,
    "tipo": "trail",
    "distancias_km": [
     8.0
@@ -18977,8 +18977,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3573827,
-   "lon": 2.0707159,
+   "lat": 41.357383,
+   "lon": 2.070716,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -19018,8 +19018,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6081296,
-   "lon": 2.2396577,
+   "lat": 41.60813,
+   "lon": 2.239658,
    "tipo": "trail",
    "distancias_km": [
     8.0,
@@ -19063,8 +19063,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4946642,
-   "lon": 2.3591531,
+   "lat": 41.494664,
+   "lon": 2.359153,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -19106,8 +19106,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.872299,
-   "lon": -3.662958,
+   "lat": 40.8722993,
+   "lon": -3.6629577,
    "tipo": "trail",
    "distancias_km": [
     11.4,
@@ -19117,8 +19117,8 @@
     "11–20K"
    ],
    "desnivel_positivo_m": {
-    "11.4": 569,
-    "16.5": 959
+    "16.5": 959,
+    "11.4": 569
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -19158,8 +19158,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3661865,
-   "lon": 2.1164942,
+   "lat": 41.366186,
+   "lon": 2.116494,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -19199,8 +19199,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -19242,8 +19242,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.259619,
-   "lon": -3.860678,
+   "lat": 40.2596189,
+   "lon": -3.8606776,
    "tipo": "trail",
    "distancias_km": [
     6.0
@@ -19285,8 +19285,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5048954,
-   "lon": 2.3458198,
+   "lat": 41.504895,
+   "lon": 2.34582,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -19367,8 +19367,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.593239,
-   "lon": -4.147575,
+   "lat": 40.5932386,
+   "lon": -4.1475748,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -19408,7 +19408,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3458415,
+   "lat": 41.345841,
    "lon": 2.035041,
    "tipo": "asfalto",
    "distancias_km": [
@@ -19450,8 +19450,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.0070702,
-   "lon": 2.0309926,
+   "lat": 42.00707,
+   "lon": 2.030993,
    "tipo": "trail",
    "distancias_km": [
     6.0
@@ -19493,8 +19493,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.426046,
-   "lon": -3.565165,
+   "lat": 40.4260459,
+   "lon": -3.5651646,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -19535,8 +19535,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.726286,
-   "lon": -3.864689,
+   "lat": 40.7262858,
+   "lon": -3.8646893,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -19576,8 +19576,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6134346,
-   "lon": 2.6535552,
+   "lat": 41.613435,
+   "lon": 2.653555,
    "tipo": "asfalto",
    "distancias_km": [
     13.0
@@ -19617,7 +19617,7 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.109882,
+   "lat": 40.1098823,
    "lon": -3.39055,
    "tipo": "trail",
    "distancias_km": [
@@ -19662,8 +19662,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     13.0
@@ -19703,8 +19703,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -19744,8 +19744,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6796024,
-   "lon": 1.7657482,
+   "lat": 41.679602,
+   "lon": 1.765748,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -19788,7 +19788,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "trail",
    "distancias_km": [],
@@ -19827,8 +19827,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.30825,
-   "lon": -3.732393,
+   "lat": 40.3082504,
+   "lon": -3.7323934,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -19991,8 +19991,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5523468,
-   "lon": 2.2477539,
+   "lat": 41.552347,
+   "lon": 2.247754,
    "tipo": "asfalto",
    "distancias_km": [
     14.0
@@ -20033,7 +20033,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.556869,
-   "lon": 1.6030348,
+   "lon": 1.603035,
    "tipo": "trail",
    "distancias_km": [
     6.0,
@@ -20077,7 +20077,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.693365,
-   "lon": 2.4458364,
+   "lon": 2.445836,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -20117,8 +20117,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5040814,
-   "lon": 2.3922562,
+   "lat": 41.504081,
+   "lon": 2.392256,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -20160,8 +20160,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4213871,
-   "lon": 1.9972813,
+   "lat": 41.421387,
+   "lon": 1.997281,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -20205,8 +20205,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.183392,
-   "lon": -3.10801,
+   "lat": 40.1833919,
+   "lon": -3.1080097,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -20246,7 +20246,7 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.662163,
+   "lat": 40.6621635,
    "lon": -4.031169,
    "tipo": "trail",
    "distancias_km": [
@@ -20293,8 +20293,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7325486,
-   "lon": 1.5135421,
+   "lat": 41.732549,
+   "lon": 1.513542,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -20332,8 +20332,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.692731,
-   "lon": -4.026726,
+   "lat": 40.6927311,
+   "lon": -4.0267258,
    "tipo": "trail",
    "distancias_km": [
     7.0,
@@ -20377,8 +20377,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.662648,
-   "lon": -3.771046,
+   "lat": 40.6626481,
+   "lon": -3.7710457,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -20418,8 +20418,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3849334,
-   "lon": 1.7207335,
+   "lat": 41.384933,
+   "lon": 1.720733,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -20463,7 +20463,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -20504,8 +20504,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -20547,8 +20547,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.0343553,
-   "lon": 1.8818441,
+   "lat": 42.034355,
+   "lon": 1.881844,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -20584,8 +20584,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -20627,8 +20627,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5381124,
-   "lon": 2.4447406,
+   "lat": 41.538112,
+   "lon": 2.444741,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -20709,8 +20709,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4768499,
-   "lon": 1.6118485,
+   "lat": 41.47685,
+   "lon": 1.611849,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -20883,8 +20883,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.629496,
-   "lon": -3.475042,
+   "lat": 40.6294963,
+   "lon": -3.4750422,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -20927,7 +20927,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.913607,
-   "lon": 1.6797134,
+   "lon": 1.679713,
    "tipo": "trail",
    "distancias_km": [
     8.0,
@@ -20972,7 +20972,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.482929,
-   "lon": 1.9869293,
+   "lon": 1.986929,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -21012,8 +21012,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.558967,
-   "lon": -3.626198,
+   "lat": 40.5589672,
+   "lon": -3.6261976,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -21057,8 +21057,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3461265,
-   "lon": 1.6979398,
+   "lat": 41.346126,
+   "lon": 1.69794,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -21094,8 +21094,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.697488,
-   "lon": -3.932296,
+   "lat": 40.6974885,
+   "lon": -3.9322959,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -21137,8 +21137,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -21178,8 +21178,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5839461,
-   "lon": 2.1804146,
+   "lat": 41.583946,
+   "lon": 2.180415,
    "tipo": "asfalto",
    "distancias_km": [
     7.0
@@ -21220,7 +21220,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.49845,
-   "lon": 2.1569325,
+   "lon": 2.156932,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -21467,8 +21467,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.622641,
-   "lon": -3.908273,
+   "lat": 40.6226405,
+   "lon": -3.9082735,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -21511,8 +21511,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.1012595,
-   "lon": 1.8439221,
+   "lat": 42.101259,
+   "lon": 1.843922,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -21548,8 +21548,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.710268,
-   "lon": -4.075715,
+   "lat": 40.7102684,
+   "lon": -4.0757151,
    "tipo": "trail",
    "distancias_km": [
     9.0,
@@ -21596,7 +21596,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.285599,
-   "lon": -4.016653,
+   "lon": -4.0166526,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -21639,7 +21639,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.2290105,
+   "lat": 42.229011,
    "lon": 1.735936,
    "tipo": "trail",
    "distancias_km": [
@@ -21723,8 +21723,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4445879,
-   "lon": 2.2103217,
+   "lat": 41.444588,
+   "lon": 2.210322,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -21764,8 +21764,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5353285,
-   "lon": 2.1821487,
+   "lat": 41.535328,
+   "lon": 2.182149,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -21805,8 +21805,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.472074,
-   "lon": -3.233853,
+   "lat": 40.4720739,
+   "lon": -3.2338527,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -21846,8 +21846,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5040814,
-   "lon": 2.3922562,
+   "lat": 41.504081,
+   "lon": 2.392256,
    "tipo": "trail",
    "distancias_km": [
     15.0,
@@ -21893,8 +21893,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5531639,
-   "lon": 2.4008466,
+   "lat": 41.553164,
+   "lon": 2.400847,
    "tipo": "trail",
    "distancias_km": [
     7.0,
@@ -21938,8 +21938,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.710248,
-   "lon": -3.995497,
+   "lat": 40.7102483,
+   "lon": -3.9954969,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -21981,8 +21981,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6134346,
-   "lon": 2.6535552,
+   "lat": 41.613435,
+   "lon": 2.653555,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -22018,8 +22018,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -22061,8 +22061,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -22103,8 +22103,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7292826,
-   "lon": 1.8225154,
+   "lat": 41.729283,
+   "lon": 1.822515,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -22148,8 +22148,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5462745,
-   "lon": 2.1086131,
+   "lat": 41.546275,
+   "lon": 2.108613,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -22192,7 +22192,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.465996,
-   "lon": 1.8230624,
+   "lon": 1.823062,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -22236,8 +22236,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6291032,
-   "lon": 1.8641519,
+   "lat": 41.629103,
+   "lon": 1.864152,
    "tipo": "trail",
    "distancias_km": [
     15.0
@@ -22279,8 +22279,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5037176,
-   "lon": 2.0864011,
+   "lat": 41.503718,
+   "lon": 2.086401,
    "tipo": "trail",
    "distancias_km": [
     7.0
@@ -22322,8 +22322,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6081296,
-   "lon": 2.2396577,
+   "lat": 41.60813,
+   "lon": 2.239658,
    "tipo": "asfalto",
    "distancias_km": [
     11.0
@@ -22364,7 +22364,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.418973,
-   "lon": -3.176083,
+   "lon": -3.1760832,
    "tipo": "trail",
    "distancias_km": [
     10.0
@@ -22406,8 +22406,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6681599,
-   "lon": 1.8646252,
+   "lat": 41.66816,
+   "lon": 1.864625,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -22443,8 +22443,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3677811,
-   "lon": 2.0176494,
+   "lat": 41.367781,
+   "lon": 2.017649,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -22484,7 +22484,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4779937,
+   "lat": 41.477994,
    "lon": 2.267832,
    "tipo": "trail",
    "distancias_km": [
@@ -22528,7 +22528,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.600727,
-   "lon": -3.707975,
+   "lon": -3.7079745,
    "tipo": "asfalto",
    "distancias_km": [
     7.0,
@@ -22573,7 +22573,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.315296,
-   "lon": 2.0133208,
+   "lon": 2.013321,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -22613,8 +22613,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6134346,
-   "lon": 2.6535552,
+   "lat": 41.613435,
+   "lon": 2.653555,
    "tipo": "trail",
    "distancias_km": [
     13.0,
@@ -22658,8 +22658,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.1095379,
-   "lon": 2.2082961,
+   "lat": 42.109538,
+   "lon": 2.208296,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -22703,8 +22703,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.9739422,
-   "lon": 1.8790976,
+   "lat": 41.973942,
+   "lon": 1.879098,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -22748,8 +22748,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.678847,
-   "lon": -3.616306,
+   "lat": 40.6788466,
+   "lon": -3.6163061,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -22791,8 +22791,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.8271079,
-   "lon": 1.8922257,
+   "lat": 41.827108,
+   "lon": 1.892226,
    "tipo": "trail",
    "distancias_km": [
     6.0,
@@ -22836,8 +22836,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.635214,
-   "lon": -3.510789,
+   "lat": 40.6352139,
+   "lon": -3.5107894,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -22879,8 +22879,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.67318,
-   "lon": -4.087553,
+   "lat": 40.6731798,
+   "lon": -4.0875528,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -22920,8 +22920,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     21.0975,
@@ -22967,8 +22967,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6907181,
-   "lon": 2.1653954,
+   "lat": 41.690718,
+   "lon": 2.165395,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -23008,8 +23008,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.201698,
-   "lon": -3.79991,
+   "lat": 40.2016981,
+   "lon": -3.7999099,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -23051,8 +23051,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.48439,
-   "lon": -3.368802,
+   "lat": 40.4843898,
+   "lon": -3.3688023,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -23092,8 +23092,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4493052,
-   "lon": 2.2456681,
+   "lat": 41.449305,
+   "lon": 2.245668,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -23135,7 +23135,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [],
@@ -23172,7 +23172,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -23213,8 +23213,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3245953,
-   "lon": 2.0934902,
+   "lat": 41.324595,
+   "lon": 2.09349,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -23257,7 +23257,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.940098,
-   "lon": 2.3162571,
+   "lon": 2.316257,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -23295,8 +23295,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6061927,
-   "lon": 2.2870889,
+   "lat": 41.606193,
+   "lon": 2.287089,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -23336,8 +23336,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -23379,8 +23379,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4134488,
-   "lon": 2.0182425,
+   "lat": 41.413449,
+   "lon": 2.018242,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -23423,8 +23423,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7598409,
-   "lon": 2.0144638,
+   "lat": 41.759841,
+   "lon": 2.014464,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -23467,8 +23467,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6198985,
-   "lon": 2.5997035,
+   "lat": 41.619898,
+   "lon": 2.599703,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -23513,8 +23513,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4964205,
-   "lon": 2.3218228,
+   "lat": 41.49642,
+   "lon": 2.321823,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -23558,7 +23558,7 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.168149,
+   "lat": 40.1681485,
    "lon": -3.275967,
    "tipo": "asfalto",
    "distancias_km": [
@@ -23679,8 +23679,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7006795,
-   "lon": 1.8710237,
+   "lat": 41.700679,
+   "lon": 1.871024,
    "tipo": "trail",
    "distancias_km": [
     11.0,
@@ -23725,8 +23725,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -23768,8 +23768,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -23808,7 +23808,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.285599,
-   "lon": -4.016653,
+   "lon": -4.0166526,
    "tipo": "trail",
    "distancias_km": [
     16.0,
@@ -23854,8 +23854,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.8496449,
-   "lon": 2.2273966,
+   "lat": 41.849645,
+   "lon": 2.227397,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -23895,8 +23895,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5889734,
-   "lon": 2.5803886,
+   "lat": 41.588973,
+   "lon": 2.580389,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -23949,9 +23949,9 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "5.5": 204,
+    "29": 1900,
     "15": 680,
-    "29": 1900
+    "5.5": 204
    },
    "precio_min": 29.0,
    "precio_max": 47.0,
@@ -23987,7 +23987,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.157955,
-   "lon": -3.619247,
+   "lon": -3.6192473,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -24027,8 +24027,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.630877,
-   "lon": -4.00556,
+   "lat": 40.6308775,
+   "lon": -4.0055605,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -24068,8 +24068,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5138608,
-   "lon": 2.1930919,
+   "lat": 41.513861,
+   "lon": 2.193092,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -24111,8 +24111,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3719419,
-   "lon": 1.6888257,
+   "lat": 41.371942,
+   "lon": 1.688826,
    "tipo": "trail",
    "distancias_km": [
     6.0,
@@ -24156,8 +24156,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -24193,8 +24193,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -24238,8 +24238,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -24279,8 +24279,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -24322,8 +24322,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.473759,
-   "lon": -3.868312,
+   "lat": 40.4737586,
+   "lon": -3.8683123,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -24365,8 +24365,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5281106,
-   "lon": 2.2374965,
+   "lat": 41.528111,
+   "lon": 2.237497,
    "tipo": "trail",
    "distancias_km": [
     11.0,
@@ -24409,8 +24409,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.728566,
-   "lon": -4.014637,
+   "lat": 40.7285661,
+   "lon": -4.0146372,
    "tipo": "trail",
    "distancias_km": [
     6.0,
@@ -24791,8 +24791,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.728566,
-   "lon": -4.014637,
+   "lat": 40.7285661,
+   "lon": -4.0146372,
    "tipo": "trail",
    "distancias_km": [
     11.0,
@@ -25161,7 +25161,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [],
@@ -25200,8 +25200,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.56094,
-   "lon": -4.016749,
+   "lat": 40.5609399,
+   "lon": -4.0167486,
    "tipo": "trail",
    "distancias_km": [
     5.0
@@ -25243,8 +25243,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.9458819,
-   "lon": 2.2393486,
+   "lat": 41.945882,
+   "lon": 2.239349,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -25288,8 +25288,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -25331,8 +25331,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5523468,
-   "lon": 2.2477539,
+   "lat": 41.552347,
+   "lon": 2.247754,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -25372,8 +25372,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4470241,
-   "lon": 1.9728327,
+   "lat": 41.447024,
+   "lon": 1.972833,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -25417,8 +25417,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6093683,
-   "lon": 2.5408414,
+   "lat": 41.609368,
+   "lon": 2.540841,
    "tipo": "trail",
    "distancias_km": [
     14.0,
@@ -25462,7 +25462,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [],
@@ -25499,8 +25499,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6134346,
-   "lon": 2.6535552,
+   "lat": 41.613435,
+   "lon": 2.653555,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -25536,8 +25536,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.339003,
-   "lon": -3.383316,
+   "lat": 40.3390034,
+   "lon": -3.3833163,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -25578,8 +25578,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.256701,
-   "lon": -3.237623,
+   "lat": 40.2567009,
+   "lon": -3.2376227,
    "tipo": "trail",
    "distancias_km": [
     14.0
@@ -25621,8 +25621,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.290206,
-   "lon": -3.803548,
+   "lat": 40.2902056,
+   "lon": -3.8035477,
    "tipo": "asfalto",
    "distancias_km": [
     8.0,
@@ -25666,8 +25666,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.331951,
-   "lon": -3.768654,
+   "lat": 40.3319506,
+   "lon": -3.7686545,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -25707,8 +25707,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6398992,
-   "lon": 2.4016802,
+   "lat": 41.639899,
+   "lon": 2.40168,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -25752,8 +25752,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -25793,8 +25793,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -25839,8 +25839,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -25882,8 +25882,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -25925,8 +25925,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5381124,
-   "lon": 2.4447406,
+   "lat": 41.538112,
+   "lon": 2.444741,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -25964,8 +25964,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.323213,
-   "lon": -3.867629,
+   "lat": 40.3232129,
+   "lon": -3.8676291,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -26005,8 +26005,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.351906,
-   "lon": -3.535733,
+   "lat": 40.3519065,
+   "lon": -3.5357334,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -26046,8 +26046,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.347334,
-   "lon": -4.027401,
+   "lat": 40.3473337,
+   "lon": -4.0274014,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -26087,8 +26087,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     7.0,
@@ -26132,7 +26132,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -26173,8 +26173,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.331951,
-   "lon": -3.768654,
+   "lat": 40.3319506,
+   "lon": -3.7686545,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -26215,8 +26215,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -26256,8 +26256,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6747239,
-   "lon": 1.8435319,
+   "lat": 41.674724,
+   "lon": 1.843532,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -26295,8 +26295,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.558967,
-   "lon": -3.626198,
+   "lat": 40.5589672,
+   "lon": -3.6261976,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -26340,8 +26340,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.9304373,
-   "lon": 2.2544335,
+   "lat": 41.930437,
+   "lon": 2.254434,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -26381,8 +26381,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.48439,
-   "lon": -3.368802,
+   "lat": 40.4843898,
+   "lon": -3.3688023,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -26422,8 +26422,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.426046,
-   "lon": -3.565165,
+   "lat": 40.4260459,
+   "lon": -3.5651646,
    "tipo": "trail",
    "distancias_km": [
     4.0,
@@ -26472,8 +26472,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.493533,
-   "lon": -3.875792,
+   "lat": 40.4935329,
+   "lon": -3.8757916,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -26521,8 +26521,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     16.0
@@ -26566,8 +26566,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -26611,8 +26611,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -26652,8 +26652,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.726286,
-   "lon": -3.864689,
+   "lat": 40.7262858,
+   "lon": -3.8646893,
    "tipo": "trail",
    "distancias_km": [
     13.0,
@@ -26699,7 +26699,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.383333,
-   "lon": 2.0666616,
+   "lon": 2.066662,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -26739,8 +26739,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3858273,
-   "lon": 1.6116052,
+   "lat": 41.385827,
+   "lon": 1.611605,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -26784,8 +26784,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.0999995,
-   "lon": 2.2224369,
+   "lat": 42.1,
+   "lon": 2.222437,
    "tipo": "trail",
    "distancias_km": [
     14.0,
@@ -26832,8 +26832,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6972043,
-   "lon": 2.7178464,
+   "lat": 41.697204,
+   "lon": 2.717846,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -26873,7 +26873,7 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.662163,
+   "lat": 40.6621635,
    "lon": -4.031169,
    "tipo": "trail",
    "distancias_km": [
@@ -26919,8 +26919,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.306446,
-   "lon": -3.447906,
+   "lat": 40.3064463,
+   "lon": -3.4479063,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -26962,7 +26962,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "trail",
    "distancias_km": [
@@ -27007,7 +27007,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -27048,8 +27048,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.662648,
-   "lon": -3.771046,
+   "lat": 40.6626481,
+   "lon": -3.7710457,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -27093,8 +27093,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3573827,
-   "lon": 2.0707159,
+   "lat": 41.357383,
+   "lon": 2.070716,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -27138,8 +27138,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.290206,
-   "lon": -3.803548,
+   "lat": 40.2902056,
+   "lon": -3.8035477,
    "tipo": "asfalto",
    "distancias_km": [
     10.0,
@@ -27183,8 +27183,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.30825,
-   "lon": -3.732393,
+   "lat": 40.3082504,
+   "lon": -3.7323934,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -27228,8 +27228,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5847817,
-   "lon": 1.6226538,
+   "lat": 41.584782,
+   "lon": 1.622654,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -27271,8 +27271,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -27314,8 +27314,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -27359,8 +27359,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -27402,8 +27402,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     7.0,
@@ -27448,7 +27448,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.396654,
-   "lon": -3.487713,
+   "lon": -3.4877129,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -27484,8 +27484,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6304028,
-   "lon": 1.9035146,
+   "lat": 41.630403,
+   "lon": 1.903515,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -27534,8 +27534,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.351906,
-   "lon": -3.535733,
+   "lat": 40.3519065,
+   "lon": -3.5357334,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -27579,8 +27579,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5462745,
-   "lon": 2.1086131,
+   "lat": 41.546275,
+   "lon": 2.108613,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -27622,8 +27622,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6723994,
-   "lon": 2.3999799,
+   "lat": 41.672399,
+   "lon": 2.39998,
    "tipo": "trail",
    "distancias_km": [
     15.0,
@@ -27669,8 +27669,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6796024,
-   "lon": 1.7657482,
+   "lat": 41.679602,
+   "lon": 1.765748,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -27718,8 +27718,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3898442,
-   "lon": 2.0035906,
+   "lat": 41.389844,
+   "lon": 2.003591,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -27763,8 +27763,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3888131,
-   "lon": 1.6621164,
+   "lat": 41.388813,
+   "lon": 1.662116,
    "tipo": "trail",
    "distancias_km": [
     15.0
@@ -27808,8 +27808,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7683897,
-   "lon": 2.2513784,
+   "lat": 41.76839,
+   "lon": 2.251378,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -27858,7 +27858,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -27903,8 +27903,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.2445647,
-   "lon": 1.9753088,
+   "lat": 42.244565,
+   "lon": 1.975309,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -27944,8 +27944,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -27985,8 +27985,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5190812,
-   "lon": 2.2336917,
+   "lat": 41.519081,
+   "lon": 2.233692,
    "tipo": "trail",
    "distancias_km": [
     8.0,
@@ -28034,8 +28034,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.537251,
-   "lon": -3.637224,
+   "lat": 40.5372512,
+   "lon": -3.6372245,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -28076,7 +28076,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "trail",
    "distancias_km": [
@@ -28121,8 +28121,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6769259,
-   "lon": 2.2259661,
+   "lat": 41.676926,
+   "lon": 2.225966,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -28170,8 +28170,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6187296,
-   "lon": 2.2770506,
+   "lat": 41.61873,
+   "lon": 2.277051,
    "tipo": "trail",
    "distancias_km": [
     3.2,
@@ -28215,7 +28215,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5309648,
+   "lat": 41.530965,
    "lon": 1.685923,
    "tipo": "trail",
    "distancias_km": [
@@ -28262,8 +28262,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.426046,
-   "lon": -3.565165,
+   "lat": 40.4260459,
+   "lon": -3.5651646,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -28305,8 +28305,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.30825,
-   "lon": -3.732393,
+   "lat": 40.3082504,
+   "lon": -3.7323934,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -28348,8 +28348,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.865589,
-   "lon": -3.615448,
+   "lat": 40.8655887,
+   "lon": -3.6154482,
    "tipo": "trail",
    "distancias_km": [
     15.7,
@@ -28360,8 +28360,8 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "15.7": 685,
-    "23.5": 1500
+    "23.5": 1500,
+    "15.7": 685
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -28400,8 +28400,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -28445,8 +28445,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -28484,8 +28484,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -28527,8 +28527,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -28566,8 +28566,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7292826,
-   "lon": 1.8225154,
+   "lat": 41.729283,
+   "lon": 1.822515,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -28611,8 +28611,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.447527,
-   "lon": -3.807415,
+   "lat": 40.4475272,
+   "lon": -3.8074152,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -28656,8 +28656,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6787633,
-   "lon": 2.0583576,
+   "lat": 41.678763,
+   "lon": 2.058358,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -28704,8 +28704,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6681599,
-   "lon": 1.8646252,
+   "lat": 41.66816,
+   "lon": 1.864625,
    "tipo": "trail",
    "distancias_km": [
     10.0
@@ -28749,8 +28749,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.8316368,
-   "lon": 1.7537452,
+   "lat": 41.831637,
+   "lon": 1.753745,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -28796,8 +28796,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5631482,
-   "lon": 2.0054917,
+   "lat": 41.563148,
+   "lon": 2.005492,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -28839,8 +28839,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5631482,
-   "lon": 2.0054917,
+   "lat": 41.563148,
+   "lon": 2.005492,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -28882,8 +28882,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.456755,
-   "lon": -3.475497,
+   "lat": 40.4567552,
+   "lon": -3.4754967,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -28925,8 +28925,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.369956,
-   "lon": -3.48645,
+   "lat": 40.3699557,
+   "lon": -3.4864498,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -28972,8 +28972,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.9304373,
-   "lon": 2.2544335,
+   "lat": 41.930437,
+   "lon": 2.254434,
    "tipo": "asfalto",
    "distancias_km": [
     14.0
@@ -29015,8 +29015,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.34535,
-   "lon": -4.102135,
+   "lat": 40.3453499,
+   "lon": -4.1021346,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -29060,8 +29060,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6134346,
-   "lon": 2.6535552,
+   "lat": 41.613435,
+   "lon": 2.653555,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -29101,8 +29101,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6801283,
-   "lon": 2.2832354,
+   "lat": 41.680128,
+   "lon": 2.283235,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -29144,8 +29144,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.726286,
-   "lon": -3.864689,
+   "lat": 40.7262858,
+   "lon": -3.8646893,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -29191,7 +29191,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.9000513,
+   "lat": 41.900051,
    "lon": 1.8784,
    "tipo": "trail",
    "distancias_km": [
@@ -29239,7 +29239,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.952892,
-   "lon": 2.3255518,
+   "lon": 2.325552,
    "tipo": "trail",
    "distancias_km": [
     11.0,
@@ -29367,7 +29367,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "trail",
    "distancias_km": [
@@ -29652,8 +29652,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6134346,
-   "lon": 2.6535552,
+   "lat": 41.613435,
+   "lon": 2.653555,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -29702,8 +29702,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5644495,
-   "lon": 1.8147696,
+   "lat": 41.56445,
+   "lon": 1.81477,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -29751,8 +29751,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6998359,
-   "lon": 1.9768377,
+   "lat": 41.699836,
+   "lon": 1.976838,
    "tipo": "trail",
    "distancias_km": [
     15.0
@@ -29796,8 +29796,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.505603,
-   "lon": -3.530211,
+   "lat": 40.5056034,
+   "lon": -3.5302108,
    "tipo": "trail",
    "distancias_km": [
     7.0
@@ -29841,7 +29841,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2151504,
+   "lat": 41.21515,
    "lon": 1.727446,
    "tipo": "asfalto",
    "distancias_km": [
@@ -29884,8 +29884,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5797073,
-   "lon": 2.5508683,
+   "lat": 41.579707,
+   "lon": 2.550868,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -29925,8 +29925,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.54503,
-   "lon": -3.457408,
+   "lat": 40.5450298,
+   "lon": -3.4574079,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -29970,8 +29970,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3245953,
-   "lon": 2.0934902,
+   "lat": 41.324595,
+   "lon": 2.09349,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -30013,8 +30013,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6061927,
-   "lon": 2.2870889,
+   "lat": 41.606193,
+   "lon": 2.287089,
    "tipo": "trail",
    "distancias_km": [
     10.0
@@ -30058,8 +30058,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     4.0,
@@ -30102,8 +30102,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -30150,7 +30150,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4931546,
+   "lat": 41.493155,
    "lon": 2.181871,
    "tipo": "asfalto",
    "distancias_km": [
@@ -30193,8 +30193,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7284297,
-   "lon": 1.7061442,
+   "lat": 41.72843,
+   "lon": 1.706144,
    "tipo": "trail",
    "distancias_km": [
     11.0,
@@ -30237,8 +30237,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6252874,
-   "lon": 2.5677848,
+   "lat": 41.625287,
+   "lon": 2.567785,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -30285,7 +30285,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5606948,
+   "lat": 41.560695,
    "lon": 1.523511,
    "tipo": "trail",
    "distancias_km": [
@@ -30331,8 +30331,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3847459,
-   "lon": 1.7971611,
+   "lat": 41.384746,
+   "lon": 1.797161,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -30380,7 +30380,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.8749392,
+   "lat": 41.874939,
    "lon": 2.28642,
    "tipo": "trail",
    "distancias_km": [
@@ -30427,8 +30427,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3554261,
-   "lon": 1.9793518,
+   "lat": 41.355426,
+   "lon": 1.979352,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -30466,8 +30466,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.0782101,
-   "lon": 1.8202649,
+   "lat": 42.07821,
+   "lon": 1.820265,
    "tipo": "trail",
    "distancias_km": [
     5.0
@@ -30511,8 +30511,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.0782101,
-   "lon": 1.8202649,
+   "lat": 42.07821,
+   "lon": 1.820265,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -30558,7 +30558,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "trail",
    "distancias_km": [],
@@ -30642,8 +30642,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.676351,
-   "lon": -3.970487,
+   "lat": 40.6763507,
+   "lon": -3.9704867,
    "tipo": "trail",
    "distancias_km": [
     9.0,
@@ -30693,8 +30693,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.323213,
-   "lon": -3.867629,
+   "lat": 40.3232129,
+   "lon": -3.8676291,
    "tipo": "asfalto",
    "distancias_km": [
     10.0,
@@ -30736,8 +30736,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.48439,
-   "lon": -3.368802,
+   "lat": 40.4843898,
+   "lon": -3.3688023,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -30778,7 +30778,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -30821,7 +30821,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -30866,7 +30866,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -30909,8 +30909,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6316583,
-   "lon": 2.1668706,
+   "lat": 41.631658,
+   "lon": 2.166871,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -30957,7 +30957,7 @@
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
    "lat": 41.396311,
-   "lon": 1.9589428,
+   "lon": 1.958943,
    "tipo": "trail",
    "distancias_km": [
     8.0,
@@ -31005,8 +31005,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.118897,
-   "lon": -3.161652,
+   "lat": 40.1188967,
+   "lon": -3.1616515,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -31050,8 +31050,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5847817,
-   "lon": 1.6226538,
+   "lat": 41.584782,
+   "lon": 1.622654,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -31091,8 +31091,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -31136,8 +31136,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0,
@@ -31181,8 +31181,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.0035444,
-   "lon": 2.2852014,
+   "lat": 42.003544,
+   "lon": 2.285201,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -31220,8 +31220,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5839461,
-   "lon": 2.1804146,
+   "lat": 41.583946,
+   "lon": 2.180415,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -31265,8 +31265,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5462745,
-   "lon": 2.1086131,
+   "lat": 41.546275,
+   "lon": 2.108613,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -31306,7 +31306,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3458415,
+   "lat": 41.345841,
    "lon": 2.035041,
    "tipo": "asfalto",
    "distancias_km": [
@@ -31351,8 +31351,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4720702,
-   "lon": 2.0865154,
+   "lat": 41.47207,
+   "lon": 2.086515,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -31395,8 +31395,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7062899,
-   "lon": 2.4319794,
+   "lat": 41.70629,
+   "lon": 2.431979,
    "tipo": "trail",
    "distancias_km": [
     36.0
@@ -31440,8 +31440,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.0158746,
-   "lon": 2.2381726,
+   "lat": 42.015875,
+   "lon": 2.238173,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -31488,8 +31488,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3858273,
-   "lon": 1.6116052,
+   "lat": 41.385827,
+   "lon": 1.611605,
    "tipo": "trail",
    "distancias_km": [
     13.0
@@ -31533,8 +31533,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7600578,
-   "lon": 2.2482737,
+   "lat": 41.760058,
+   "lon": 2.248274,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -31576,8 +31576,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.201698,
-   "lon": -3.79991,
+   "lat": 40.2016981,
+   "lon": -3.7999099,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -31619,8 +31619,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6394024,
-   "lon": 2.3591531,
+   "lat": 41.639402,
+   "lon": 2.359153,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -31660,8 +31660,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.1730883,
-   "lon": 1.9452014,
+   "lat": 42.173088,
+   "lon": 1.945201,
    "tipo": "trail",
    "distancias_km": [
     17.0
@@ -31705,8 +31705,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4900419,
-   "lon": 2.1396748,
+   "lat": 41.490042,
+   "lon": 2.139675,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -31748,8 +31748,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.73516,
-   "lon": -3.582535,
+   "lat": 40.7351603,
+   "lon": -3.5825347,
    "tipo": "trail",
    "distancias_km": [
     7.7,
@@ -31762,8 +31762,8 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "11.6": 271,
-    "22.5": 517
+    "22.5": 517,
+    "11.6": 271
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
@@ -31802,8 +31802,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3883146,
-   "lon": 1.5687229,
+   "lat": 41.388315,
+   "lon": 1.568723,
    "tipo": "trail",
    "distancias_km": [
     14.0,
@@ -31849,8 +31849,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.448107,
-   "lon": -3.997557,
+   "lat": 40.4481075,
+   "lon": -3.9975566,
    "tipo": "trail",
    "distancias_km": [
     6.0
@@ -31892,8 +31892,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.537251,
-   "lon": -3.637224,
+   "lat": 40.5372512,
+   "lon": -3.6372245,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -31937,8 +31937,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5531639,
-   "lon": 2.4008466,
+   "lat": 41.553164,
+   "lon": 2.400847,
    "tipo": "trail",
    "distancias_km": [
     11.0,
@@ -31986,7 +31986,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -32031,7 +32031,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "trail",
    "distancias_km": [
@@ -32076,8 +32076,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6769259,
-   "lon": 2.2259661,
+   "lat": 41.676926,
+   "lon": 2.225966,
    "tipo": "trail",
    "distancias_km": [
     15.0,
@@ -32121,8 +32121,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3573827,
-   "lon": 2.0707159,
+   "lat": 41.357383,
+   "lon": 2.070716,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -32168,8 +32168,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.30825,
-   "lon": -3.732393,
+   "lat": 40.3082504,
+   "lon": -3.7323934,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -32209,8 +32209,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7318992,
-   "lon": 2.5022418,
+   "lat": 41.731899,
+   "lon": 2.502242,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -32258,8 +32258,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5831864,
-   "lon": 2.2396577,
+   "lat": 41.583186,
+   "lon": 2.239658,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -32301,8 +32301,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -32346,8 +32346,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     4.0,
@@ -32391,8 +32391,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     6.0
@@ -32434,8 +32434,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -32479,8 +32479,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -32522,8 +32522,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7292826,
-   "lon": 1.8225154,
+   "lat": 41.729283,
+   "lon": 1.822515,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -32572,7 +32572,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.285599,
-   "lon": -4.016653,
+   "lon": -4.0166526,
    "tipo": "asfalto",
    "distancias_km": [],
    "categorias": [],
@@ -32608,8 +32608,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4946642,
-   "lon": 2.3591531,
+   "lat": 41.494664,
+   "lon": 2.359153,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -32655,8 +32655,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4445879,
-   "lon": 2.2103217,
+   "lat": 41.444588,
+   "lon": 2.210322,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -32703,8 +32703,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.456755,
-   "lon": -3.475497,
+   "lat": 40.4567552,
+   "lon": -3.4754967,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -32747,8 +32747,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6559482,
-   "lon": 1.4886485,
+   "lat": 41.655948,
+   "lon": 1.488649,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -32792,8 +32792,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.9304373,
-   "lon": 2.2544335,
+   "lat": 41.930437,
+   "lon": 2.254434,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -32837,8 +32837,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3461265,
-   "lon": 1.6979398,
+   "lat": 41.346126,
+   "lon": 1.69794,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -32884,8 +32884,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.346845,
-   "lon": -3.827844,
+   "lat": 40.3468454,
+   "lon": -3.8278443,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -32929,8 +32929,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.0120819,
-   "lon": 1.8434162,
+   "lat": 42.012082,
+   "lon": 1.843416,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -32973,8 +32973,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -33020,8 +33020,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6245101,
-   "lon": 2.6827579,
+   "lat": 41.62451,
+   "lon": 2.682758,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -33066,8 +33066,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3375882,
-   "lon": 1.9967174,
+   "lat": 41.337588,
+   "lon": 1.996717,
    "tipo": "trail",
    "distancias_km": [
     11.0
@@ -33111,7 +33111,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -33157,7 +33157,7 @@
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
    "lat": 40.157955,
-   "lon": -3.619247,
+   "lon": -3.6192473,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -33203,8 +33203,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.662648,
-   "lon": -3.771046,
+   "lat": 40.6626481,
+   "lon": -3.7710457,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -33250,8 +33250,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6061927,
-   "lon": 2.2870889,
+   "lat": 41.606193,
+   "lon": 2.287089,
    "tipo": "trail",
    "distancias_km": [
     6.0,
@@ -33299,7 +33299,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5814805,
+   "lat": 41.58148,
    "lon": 2.32586,
    "tipo": "trail",
    "distancias_km": [
@@ -33343,8 +33343,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -33388,8 +33388,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -33431,8 +33431,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -33477,8 +33477,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.473759,
-   "lon": -3.868312,
+   "lat": 40.4737586,
+   "lon": -3.8683123,
    "tipo": "desconocido",
    "distancias_km": [],
    "categorias": [],
@@ -33514,8 +33514,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.447527,
-   "lon": -3.807415,
+   "lat": 40.4475272,
+   "lon": -3.8074152,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -33555,8 +33555,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.8271079,
-   "lon": 1.8922257,
+   "lat": 41.827108,
+   "lon": 1.892226,
    "tipo": "trail",
    "distancias_km": [
     10.0,
@@ -33602,8 +33602,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3858273,
-   "lon": 1.6116052,
+   "lat": 41.385827,
+   "lon": 1.611605,
    "tipo": "trail",
    "distancias_km": [
     11.0
@@ -33645,8 +33645,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6130052,
-   "lon": 2.1359861,
+   "lat": 41.613005,
+   "lon": 2.135986,
    "tipo": "asfalto",
    "distancias_km": [
     6.0,
@@ -33692,8 +33692,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5631482,
-   "lon": 2.0054917,
+   "lat": 41.563148,
+   "lon": 2.005492,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -33856,8 +33856,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     5.0
@@ -33899,7 +33899,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -33940,8 +33940,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6398992,
-   "lon": 2.4016802,
+   "lat": 41.639899,
+   "lon": 2.40168,
    "tipo": "trail",
    "distancias_km": [
     12.0,
@@ -33984,8 +33984,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     8.0
@@ -34027,8 +34027,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -34072,8 +34072,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6455042,
-   "lon": 2.7438793,
+   "lat": 41.645504,
+   "lon": 2.743879,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -34116,8 +34116,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.7683897,
-   "lon": 2.2513784,
+   "lat": 41.76839,
+   "lon": 2.251378,
    "tipo": "trail",
    "distancias_km": [
     4.0,
@@ -34162,8 +34162,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.346845,
-   "lon": -3.827844,
+   "lat": 40.3468454,
+   "lon": -3.8278443,
    "tipo": "asfalto",
    "distancias_km": [
     5.0
@@ -34203,8 +34203,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.346845,
-   "lon": -3.827844,
+   "lat": 40.3468454,
+   "lon": -3.8278443,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -34247,8 +34247,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6394024,
-   "lon": 2.3591531,
+   "lat": 41.639402,
+   "lon": 2.359153,
    "tipo": "trail",
    "distancias_km": [
     10.0
@@ -34290,8 +34290,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6394024,
-   "lon": 2.3591531,
+   "lat": 41.639402,
+   "lon": 2.359153,
    "tipo": "trail",
    "distancias_km": [
     5.0,
@@ -34335,8 +34335,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5831864,
-   "lon": 2.2396577,
+   "lat": 41.583186,
+   "lon": 2.239658,
    "tipo": "trail",
    "distancias_km": [
     5.0
@@ -34378,8 +34378,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     7.0
@@ -34421,8 +34421,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -34464,8 +34464,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.505603,
-   "lon": -3.530211,
+   "lat": 40.5056034,
+   "lon": -3.5302108,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -34509,8 +34509,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.24757,
-   "lon": -3.312454,
+   "lat": 40.2475704,
+   "lon": -3.3124535,
    "tipo": "trail",
    "distancias_km": [
     10.0
@@ -34554,8 +34554,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.48439,
-   "lon": -3.368802,
+   "lat": 40.4843898,
+   "lon": -3.3688023,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -34599,8 +34599,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.537251,
-   "lon": -3.637224,
+   "lat": 40.5372512,
+   "lon": -3.6372245,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -34640,8 +34640,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.4919653,
-   "lon": 2.2940817,
+   "lat": 41.491965,
+   "lon": 2.294082,
    "tipo": "trail",
    "distancias_km": [],
    "categorias": [],
@@ -34679,7 +34679,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -34724,7 +34724,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3873974,
+   "lat": 41.387397,
    "lon": 2.168568,
    "tipo": "asfalto",
    "distancias_km": [
@@ -34769,8 +34769,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.74065,
-   "lon": -4.056849,
+   "lat": 40.7406497,
+   "lon": -4.0568488,
    "tipo": "trail",
    "distancias_km": [
     13.0
@@ -34812,8 +34812,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.622641,
-   "lon": -3.908273,
+   "lat": 40.6226405,
+   "lon": -3.9082735,
    "tipo": "trail",
    "distancias_km": [
     11.0
@@ -34855,8 +34855,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3661865,
-   "lon": 2.1164942,
+   "lat": 41.366186,
+   "lon": 2.116494,
    "tipo": "asfalto",
    "distancias_km": [
     5.0,
@@ -34900,8 +34900,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.493533,
-   "lon": -3.875792,
+   "lat": 40.4935329,
+   "lon": -3.8757916,
    "tipo": "asfalto",
    "distancias_km": [
     6.0
@@ -34941,8 +34941,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "trail",
    "distancias_km": [
     3.0,
@@ -34987,8 +34987,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.519069,
-   "lon": -3.775877,
+   "lat": 40.5190687,
+   "lon": -3.7758766,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -35029,8 +35029,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 42.0035444,
-   "lon": 2.2852014,
+   "lat": 42.003544,
+   "lon": 2.285201,
    "tipo": "asfalto",
    "distancias_km": [
     10.0
@@ -35070,8 +35070,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5281106,
-   "lon": 2.2374965,
+   "lat": 41.528111,
+   "lon": 2.237497,
    "tipo": "trail",
    "distancias_km": [
     25.0
@@ -35115,8 +35115,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.5381124,
-   "lon": 2.4447406,
+   "lat": 41.538112,
+   "lon": 2.444741,
    "tipo": "asfalto",
    "distancias_km": [
     21.0975
@@ -35156,8 +35156,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.425604,
-   "lon": -3.531872,
+   "lat": 40.4256038,
+   "lon": -3.5318722,
    "tipo": "trail",
    "distancias_km": [
     5.0
@@ -35199,7 +35199,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.3458415,
+   "lat": 41.345841,
    "lon": 2.035041,
    "tipo": "asfalto",
    "distancias_km": [
@@ -35241,8 +35241,8 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.6897479,
-   "lon": 2.4892465,
+   "lat": 41.689748,
+   "lon": 2.489247,
    "tipo": "trail",
    "distancias_km": [
     5.0
@@ -35284,7 +35284,7 @@
    "provincia": "Barcelona",
    "region_id": "provincia-de-barcelona",
    "pais": "ES",
-   "lat": 41.2151504,
+   "lat": 41.21515,
    "lon": 1.727446,
    "tipo": "asfalto",
    "distancias_km": [
@@ -35329,8 +35329,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.341804,
-   "lon": -4.130267,
+   "lat": 40.3418042,
+   "lon": -4.1302671,
    "tipo": "trail",
    "distancias_km": [
     8.0467
@@ -35372,8 +35372,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.448107,
-   "lon": -3.997557,
+   "lat": 40.4481075,
+   "lon": -3.9975566,
    "tipo": "asfalto",
    "distancias_km": [
     3.0,
@@ -35418,8 +35418,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.54503,
-   "lon": -3.457408,
+   "lat": 40.5450298,
+   "lon": -3.4574079,
    "tipo": "trail",
    "distancias_km": [
     6.0
@@ -35473,8 +35473,8 @@
     "22–41K"
    ],
    "desnivel_positivo_m": {
-    "10": 350,
-    "25": 1000
+    "25": 1000,
+    "10": 350
    },
    "precio_min": 22.0,
    "precio_max": 37.0,
