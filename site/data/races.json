@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-19T01:36:29+00:00",
+ "generado": "2026-12-19T02:57:20+00:00",
  "fecha_datos": "2026-12-19",
- "total": 360,
- "nuevas": 360,
+ "total": 356,
+ "nuevas": 356,
  "carreras": [
   {
    "race_id": "navidad-arganda-rey-2026-arganda-del-rey",
@@ -462,7 +462,7 @@
    "nombre": "Carrera la Cabrereña",
    "fecha_inicio": "2026-12-20",
    "fecha_fin": null,
-   "hora_salida": null,
+   "hora_salida": "11:00",
    "municipio": "La Cabrera",
    "distrito_zona": null,
    "provincia": "Madrid",
@@ -470,49 +470,6 @@
    "pais": "ES",
    "lat": 40.8655887,
    "lon": -3.6154482,
-   "tipo": "trail",
-   "distancias_km": [
-    6.0
-   ],
-   "categorias": [
-    "6–9K"
-   ],
-   "desnivel_positivo_m": {},
-   "precio_min": null,
-   "precio_max": null,
-   "moneda": "EUR",
-   "inscripcion_estado": "desconocido",
-   "url_oficial": null,
-   "url_inscripcion": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8986",
-   "fecha_confirmada": true,
-   "fecha_precision": "dia",
-   "fuentes": [
-    "running_life",
-    "gotrail"
-   ],
-   "urls_fuente": [
-    "https://running.life/es/carrera/carrera-la-cabrerena",
-    "https://gotrail.run/es/carrera/carrera-la-cabrerena"
-   ],
-   "primera_vez_visto": "2026-12-19",
-   "ultima_vez_visto": "2026-12-19",
-   "estado": "activa",
-   "notas": null,
-   "es_nueva": true
-  },
-  {
-   "race_id": "navidad-cabrera-2026-la-cabrera",
-   "nombre": "III CARRERA DE NAVIDAD DE LA CABRERA",
-   "fecha_inicio": "2026-12-20",
-   "fecha_fin": null,
-   "hora_salida": "11:00",
-   "municipio": "La Cabrera",
-   "distrito_zona": null,
-   "provincia": "Madrid",
-   "region_id": "comunidad-de-madrid",
-   "pais": "ES",
-   "lat": null,
-   "lon": null,
    "tipo": "asfalto",
    "distancias_km": [
     0.2,
@@ -534,10 +491,14 @@
    "fecha_confirmada": true,
    "fecha_precision": "dia",
    "fuentes": [
-    "youevent"
+    "youevent",
+    "running_life",
+    "gotrail"
    ],
    "urls_fuente": [
-    "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8986"
+    "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8986",
+    "https://running.life/es/carrera/carrera-la-cabrerena",
+    "https://gotrail.run/es/carrera/carrera-la-cabrerena"
    ],
    "primera_vez_visto": "2026-12-19",
    "ultima_vez_visto": "2026-12-19",
@@ -3130,7 +3091,7 @@
   },
   {
    "race_id": "villaretrail-2027-villarejo-de-salvanes",
-   "nombre": "IX VILLARETRAIL",
+   "nombre": "Villaretrail",
    "fecha_inicio": "2027-02-21",
    "fecha_fin": null,
    "hora_salida": "10:00",
@@ -3139,7 +3100,7 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.168149,
+   "lat": 40.1681485,
    "lon": -3.275967,
    "tipo": "trail",
    "distancias_km": [
@@ -3162,12 +3123,14 @@
    "fuentes": [
     "youevent",
     "running_life",
-    "gotrail"
+    "gotrail",
+    "dorsal_pro"
    ],
    "urls_fuente": [
     "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9044",
     "https://running.life/es/carrera/villaretrail",
-    "https://gotrail.run/es/carrera/villaretrail"
+    "https://gotrail.run/es/carrera/villaretrail",
+    "https://www.dorsal.pro/carreras/villarejo-de-salvanes/villaretrail-homenaje-al-atleta-antonio-cerezo"
    ],
    "primera_vez_visto": "2026-12-19",
    "ultima_vez_visto": "2026-12-19",
@@ -5173,51 +5136,6 @@
    "es_nueva": true
   },
   {
-   "race_id": "villaretrail-2027-villarejo-de-salvanes-2",
-   "nombre": "Villaretrail",
-   "fecha_inicio": "2027-04-18",
-   "fecha_fin": null,
-   "hora_salida": null,
-   "municipio": "Villarejo de Salvanés",
-   "distrito_zona": null,
-   "provincia": "Madrid",
-   "region_id": "comunidad-de-madrid",
-   "pais": "ES",
-   "lat": 40.1681485,
-   "lon": -3.275967,
-   "tipo": "trail",
-   "distancias_km": [
-    12.0
-   ],
-   "categorias": [
-    "11–20K"
-   ],
-   "desnivel_positivo_m": {},
-   "precio_min": null,
-   "precio_max": null,
-   "moneda": "EUR",
-   "inscripcion_estado": "desconocido",
-   "url_oficial": null,
-   "url_inscripcion": null,
-   "fecha_confirmada": false,
-   "fecha_precision": "dia",
-   "fuentes": [
-    "running_life",
-    "gotrail",
-    "dorsal_pro"
-   ],
-   "urls_fuente": [
-    "https://running.life/es/carrera/villaretrail",
-    "https://gotrail.run/es/carrera/villaretrail",
-    "https://www.dorsal.pro/carreras/villarejo-de-salvanes/villaretrail-homenaje-al-atleta-antonio-cerezo"
-   ],
-   "primera_vez_visto": "2026-12-19",
-   "ultima_vez_visto": "2026-12-19",
-   "estado": "activa",
-   "notas": null,
-   "es_nueva": true
-  },
-  {
    "race_id": "milla-solidaria-monte-tabor-schoenstatt-2027-madrid",
    "nombre": "Milla Solidaria Monte Tabor Schoenstatt",
    "fecha_inicio": "2027-04-23",
@@ -6751,8 +6669,8 @@
    "provincia": "Madrid",
    "region_id": "comunidad-de-madrid",
    "pais": "ES",
-   "lat": 40.927044,
-   "lon": -3.61835,
+   "lat": 40.9270441,
+   "lon": -3.6183504,
    "tipo": "trail",
    "distancias_km": [
     11.0,
@@ -7210,51 +7128,6 @@
    ],
    "urls_fuente": [
     "https://running.life/es/carrera/carrera-solidaria-club-amigos"
-   ],
-   "primera_vez_visto": "2026-12-19",
-   "ultima_vez_visto": "2026-12-19",
-   "estado": "activa",
-   "notas": null,
-   "es_nueva": true
-  },
-  {
-   "race_id": "iberika-trail-lozoyuela-2027-lozoyuela-navas-sieteiglesias-2",
-   "nombre": "Iberika Trail Lozoyuela",
-   "fecha_inicio": "2027-05-30",
-   "fecha_fin": null,
-   "hora_salida": null,
-   "municipio": "Lozoyuela-Navas-Sieteiglesias",
-   "distrito_zona": null,
-   "provincia": "Madrid",
-   "region_id": "comunidad-de-madrid",
-   "pais": "ES",
-   "lat": 40.9270441,
-   "lon": -3.6183504,
-   "tipo": "trail",
-   "distancias_km": [
-    11.0,
-    25.0
-   ],
-   "categorias": [
-    "11–20K",
-    "22–41K"
-   ],
-   "desnivel_positivo_m": {},
-   "precio_min": null,
-   "precio_max": null,
-   "moneda": "EUR",
-   "inscripcion_estado": "desconocido",
-   "url_oficial": "https://iberikatrail.es/info/lozoyuela/programa-horarios-2027",
-   "url_inscripcion": null,
-   "fecha_confirmada": true,
-   "fecha_precision": "dia",
-   "fuentes": [
-    "running_life",
-    "gotrail"
-   ],
-   "urls_fuente": [
-    "https://running.life/es/carrera/iberika-trail-lozoyuela",
-    "https://gotrail.run/es/carrera/iberika-trail-lozoyuela"
    ],
    "primera_vez_visto": "2026-12-19",
    "ultima_vez_visto": "2026-12-19",
@@ -9164,47 +9037,6 @@
    "ultima_vez_visto": "2026-12-19",
    "estado": "activa",
    "notas": null,
-   "es_nueva": true
-  },
-  {
-   "race_id": "beer-night-trail-navas-marques-2027-madrid",
-   "nombre": "Beer Night Trail de Navas del Marqués",
-   "fecha_inicio": "2027-08-01",
-   "fecha_fin": null,
-   "hora_salida": null,
-   "municipio": "Madrid",
-   "distrito_zona": null,
-   "provincia": "Madrid",
-   "region_id": "comunidad-de-madrid",
-   "pais": "ES",
-   "lat": null,
-   "lon": null,
-   "tipo": "trail",
-   "distancias_km": [
-    12.0
-   ],
-   "categorias": [
-    "11–20K"
-   ],
-   "desnivel_positivo_m": {},
-   "precio_min": null,
-   "precio_max": null,
-   "moneda": "EUR",
-   "inscripcion_estado": "desconocido",
-   "url_oficial": null,
-   "url_inscripcion": null,
-   "fecha_confirmada": false,
-   "fecha_precision": "mes",
-   "fuentes": [
-    "dorsal_pro"
-   ],
-   "urls_fuente": [
-    "https://www.dorsal.pro/carreras/madrid/beer-night-trail-de-navas-del-marques"
-   ],
-   "primera_vez_visto": "2026-12-19",
-   "ultima_vez_visto": "2026-12-19",
-   "estado": "activa",
-   "notas": "municipio sin verificar: la fuente no da el lugar",
    "es_nueva": true
   },
   {
