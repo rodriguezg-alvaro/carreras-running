@@ -5,7 +5,7 @@ import pytest
 
 from carreras import notify
 from carreras.models import Race, RaceStatus
-from carreras.notify import Email, NotifyError, SmtpSettings, build_email, last_run
+from carreras.notify import Email, NotifyError, SmtpSettings, build_email, last_run, week_changes
 
 
 def race(race_id, nombre, fecha, **kw):
@@ -52,8 +52,8 @@ def test_subject_and_order():
     assert "10 km, media" in email.text
     assert "12–15€" in email.text
     assert "https://inscripcion.example/a" in email.text
-    assert "Fecha cambiada: Trail Rascafría (2027-01-10 → 2027-01-17)" in email.text
-    assert "Ya no aparece en las fuentes" in email.text
+    assert "Fecha cambiada (1)\n- Trail Rascafría (dom 10 ene 2027 → dom 17 ene 2027)" in email.text
+    assert "Ya no aparecen en las fuentes (1)" in email.text
     assert "ahotu: ⛔ bloqueada" in email.text
     assert "running_life: ✅ ok · 385 carreras" in email.text
     assert "Web y Excel: https://site.example/" in email.text
@@ -165,3 +165,41 @@ def test_region_site_url():
     assert region_site_url("https://x.github.io/carreras-running/", "provincia-de-barcelona") == (
         "https://x.github.io/carreras-running/?region=provincia-de-barcelona"
     )
+
+
+def test_upcoming_section_lists_this_week():
+    soon = race("s", "San Silvestre Aranjuez", date(2026, 12, 24), hora_salida="18:00")
+    later = race("l", "Lejana", date(2027, 3, 1))
+    email = build_email(RUN, [*RACES, soon, later], "Comunidad de Madrid")
+    upcoming = email.text.split("== PRÓXIMOS 7 DÍAS (1) ==")[1].split("== FUENTES")[0]
+    assert "San Silvestre Aranjuez" in upcoming and "jue 24 dic 2026 18:00" in upcoming
+    assert "Lejana" not in upcoming
+    assert "San Silvestre Aranjuez" in email.html
+
+
+def test_new_races_grouped_by_month_and_excluded_hidden():
+    excluded = race("x", "No es de aquí", date(2027, 1, 5), estado=RaceStatus.EXCLUIDA)
+    run = {**RUN, "cambios": [*RUN["cambios"], {"race_id": "x", "nombre": "No es de aquí", "kind": "nueva"}]}
+    email = build_email(run, [*RACES, excluded], "Comunidad de Madrid")
+    assert email.subject.startswith("🏃 2 carreras nuevas")
+    assert "\nENERO 2027\n" in email.text
+    assert "No es de aquí" not in email.text
+
+
+def test_merged_change_shows_target_name():
+    run = {**RUN, "cambios": [{"race_id": "zz", "nombre": "10K Aranjuez bis", "kind": "fusionada", "detail": "a"}]}
+    email = build_email(run, RACES, "Comunidad de Madrid")
+    assert "- 10K Aranjuez bis (con «10K Aranjuez»)" in email.text
+
+
+def test_week_changes_merges_runs_of_last_7_days():
+    runs = [
+        {"fecha": "2026-12-10", "region_id": "comunidad-de-madrid", "cambios": [{"race_id": "old", "kind": "nueva"}]},
+        {"fecha": "2026-12-17", "region_id": "comunidad-de-madrid",
+         "cambios": [{"race_id": "a", "kind": "nueva"}, {"race_id": "c", "kind": "fecha_cambiada", "detail": "1"}]},
+        {"fecha": "2026-12-17", "region_id": "otra", "cambios": [{"race_id": "o", "kind": "nueva"}]},
+        {"fecha": "2026-12-21", "region_id": "comunidad-de-madrid",
+         "cambios": [{"race_id": "c", "kind": "fecha_cambiada", "detail": "2"}]},
+    ]
+    got = week_changes(runs, "comunidad-de-madrid", date(2026, 12, 21))
+    assert [(c["race_id"], c.get("detail")) for c in got] == [("a", None), ("c", "2")]

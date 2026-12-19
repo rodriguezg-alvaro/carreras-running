@@ -134,6 +134,68 @@ def race_line(race: Race) -> dict[str, str]:
 
 # --------------------------------------------------------------------------- composición
 
+UPCOMING_DAYS = 7      # «Próximos días»: carreras de la semana que empieza
+MAX_UPCOMING = 15
+CHANGE_GROUPS = [      # orden y aspecto de cada tipo de cambio en el email
+    ("inscripcion_abierta", "🟢", "Inscripción abierta"),
+    ("fecha_cambiada", "📅", "Fecha cambiada"),
+    ("fecha_confirmada", "✅", "Fecha confirmada"),
+    ("fecha_concretada", "📌", "Ya tiene día"),
+    ("cancelada", "🚫", "Canceladas"),
+    ("no_verificada", "❔", "Ya no aparecen en las fuentes"),
+    ("reaparece", "↩️", "Vuelven a aparecer"),
+    ("excluida", "✂️", "Excluidas a mano"),
+    ("fusionada", "🔗", "Duplicados fusionados"),
+]
+TYPE_LABELS = {"asfalto": "Asfalto", "trail": "Trail", "mixto": "Mixto"}
+REG_LABELS = {"abierta": "Inscripción abierta", "proximamente": "Inscripción próximamente",
+              "cerrada": "Inscripción cerrada", "agotada": "Dorsales agotados"}
+
+# Paleta (colores con fondo explícito para que el modo oscuro de los clientes no los invierta mal)
+C_BRAND, C_BRAND_DARK, C_ACCENT = "#0f766e", "#134e4a", "#f97316"
+C_TEXT, C_MUTED, C_LINE, C_BG, C_CARD = "#111827", "#6b7280", "#e5e7eb", "#f3f4f6", "#ffffff"
+TYPE_COLORS = {"asfalto": ("#1e3a8a", "#dbeafe"), "trail": ("#7c2d12", "#ffedd5"), "mixto": ("#4c1d95", "#ede9fe")}
+REG_COLORS = {"abierta": ("#166534", "#dcfce7"), "proximamente": ("#854d0e", "#fef9c3"),
+              "cerrada": ("#4b5563", "#f3f4f6"), "agotada": ("#991b1b", "#fee2e2")}
+
+
+def week_changes(runs: list[dict[str, Any]], region_id: str, until: date, days: int = 7) -> list[dict[str, Any]]:
+    """Cambios de todas las ejecuciones de la región en los últimos `days` días.
+
+    Si el pipeline se lanza a mano entre semana, las novedades de esa ejecución no se pierden en
+    el email del domingo. Un mismo (carrera, tipo) se cuenta una vez: gana el más reciente.
+    """
+    merged: dict[tuple[str, str], dict[str, Any]] = {}
+    for run in runs:
+        if run.get("region_id") != region_id:
+            continue
+        age = (until - date.fromisoformat(run["fecha"])).days
+        if 0 <= age < days:
+            for c in run.get("cambios", []):
+                merged.pop((c["race_id"], c["kind"]), None)
+                merged[(c["race_id"], c["kind"])] = c
+    return list(merged.values())
+
+
+def race_card(race: Race) -> dict[str, Any]:
+    """Lo que el email muestra de una carrera (los textos ya formateados)."""
+    line = race_line(race)
+    d = race.fecha_inicio
+    climbs = [f"{fmt_km(k)} +{m} m" for k, m in sorted(race.desnivel_positivo_m.items()) if m]
+    return {
+        **line,
+        "dia": "?" if race.fecha_precision == "mes" else str(d.day),
+        "mes": MONTHS[d.month - 1].upper(),
+        "semana": "" if race.fecha_precision == "mes" else WEEKDAYS[d.weekday()],
+        "hora": race.hora_salida or "",
+        "tipo": race.tipo.value,
+        "inscripcion": race.inscripcion_estado.value,
+        "distancias_lista": [fmt_km(k) for k in race.distancias_km],
+        "desnivel": " · ".join(climbs),
+        "prevista": race.fecha_precision == "dia" and not race.fecha_confirmada,
+        "mes_largo": f"{MONTHS_LONG[d.month - 1].capitalize()} {d.year}",
+    }
+
 
 def build_email(
     run: dict[str, Any],
@@ -141,30 +203,52 @@ def build_email(
     region_name: str,
     site_url: str | None = None,
     max_new: int = MAX_NEW_IN_EMAIL,
+    changes: list[dict[str, Any]] | None = None,
 ) -> Email:
     by_id = {r.race_id: r for r in races}
     run_date = date.fromisoformat(run["fecha"])
-    changes = run.get("cambios", [])
+    changes = run.get("cambios", []) if changes is None else changes
 
     new = sorted(
-        (by_id[c["race_id"]] for c in changes if c["kind"] == "nueva" and c["race_id"] in by_id),
-        key=lambda r: (r.fecha_inicio, r.nombre),
+        (by_id[c["race_id"]] for c in changes
+         if c["kind"] == "nueva" and c["race_id"] in by_id and by_id[c["race_id"]].estado == "activa"),
+        # dentro de cada mes, las que aún no tienen día van al final
+        key=lambda r: (r.fecha_inicio.year, r.fecha_inicio.month, r.fecha_precision == "mes", r.fecha_inicio, r.nombre),
     )
-    shown = [race_line(r) for r in new[:max_new]]
-    hidden = len(new) - len(shown)
-    other = [c for c in changes if c["kind"] in CHANGE_LABELS]
-    sources = run.get("fuentes", {})
+    upcoming = sorted(
+        (r for r in races
+         if r.region_id == run["region_id"] and r.estado == "activa" and r.fecha_precision == "dia"
+         and 0 <= (r.fecha_inicio - run_date).days < UPCOMING_DAYS),
+        key=lambda r: (r.fecha_inicio, r.hora_salida or "99", r.nombre),
+    )
+    groups = []
+    for kind, icon, title in CHANGE_GROUPS:
+        items = [c for c in changes if c["kind"] == kind]
+        items.sort(key=lambda c: (by_id[c["race_id"]].fecha_inicio if c["race_id"] in by_id else date.max,
+                                  c.get("nombre", "")))
+        if items:
+            groups.append({"kind": kind, "icon": icon, "title": title, "items": items})
 
+    ctx = {
+        "region": region_name,
+        "run_date": run_date,
+        "new": [race_card(r) for r in new[:max_new]],
+        "new_total": len(new),
+        "upcoming": [race_card(r) for r in upcoming[:MAX_UPCOMING]],
+        "upcoming_total": len(upcoming),
+        "groups": groups,
+        "changes_total": sum(len(g["items"]) for g in groups),
+        "by_id": by_id,
+        "sources": _source_rows(run.get("fuentes", {})),
+        "run": run,
+        "site_url": site_url,
+    }
     n = len(new)
     subject = (
         f"🏃 {n} {'carrera nueva' if n == 1 else 'carreras nuevas'} en {region_name}"
         f" · semana {run_date.day:02d}/{run_date.month:02d}"
     )
-    return Email(
-        subject=subject,
-        text=_text(run, region_name, shown, hidden, other, sources, site_url),
-        html=_html(run, region_name, shown, hidden, other, sources, site_url),
-    )
+    return Email(subject=subject, text=_text(ctx), html=_html(ctx))
 
 
 def _source_rows(sources: dict[str, Any]) -> list[tuple[str, str, str]]:
@@ -180,26 +264,108 @@ def _source_rows(sources: dict[str, Any]) -> list[tuple[str, str, str]]:
     return rows
 
 
-def _text(run, region_name, shown, hidden, other, sources, site_url) -> str:
-    out = [f"Carreras de running en {region_name} · datos del {fmt_date(date.fromisoformat(run['fecha']))}", ""]
-    out.append(f"CARRERAS NUEVAS ({len(shown) + hidden})")
-    if not shown:
-        out.append("Esta semana no hay carreras nuevas.")
-    for r in shown:
-        price = f" · {r['precio']}" if r["precio"] else ""
-        out.append(f"- {r['nombre']} — {r['fecha']} — {r['municipio']} — {r['distancias']}{price}")
+def _sources_ok(ctx) -> tuple[int, int]:
+    states = [s for _, s, _ in ctx["sources"]]
+    counted = [s for s in states if not s.startswith("—")]
+    return sum(s == SOURCE_STATES["ok"] for s in counted), len(counted)
+
+
+def _change_text(c: dict[str, Any], by_id: dict[str, Race]) -> str:
+    """Detalle legible de un cambio (fechas ISO → «dom 21 feb»)."""
+    detail = c.get("detail") or ""
+    if c["kind"] in ("fecha_cambiada", "fecha_confirmada", "fecha_concretada"):
+        def nice(token: str) -> str:
+            try:
+                d = date.fromisoformat(token)
+            except ValueError:
+                return token
+            return f"{WEEKDAYS[d.weekday()]} {d.day} {MONTHS[d.month - 1]} {d.year}"
+        detail = " ".join(nice(t) for t in detail.split(" "))
+    elif c["kind"] == "fusionada":
+        target = by_id.get(detail)
+        detail = f"con «{target.nombre}»" if target else ""
+    elif c["kind"] == "inscripcion_abierta":
+        race = by_id.get(c["race_id"])
+        detail = fmt_date(race.fecha_inicio) if race else ""
+    return detail
+
+
+def _change_name(c: dict[str, Any], by_id: dict[str, Race]) -> str:
+    name = html.escape(c["nombre"])
+    race = by_id.get(c["race_id"])
+    url = best_url(race) if race and c["kind"] != "fusionada" else None
+    if url:
+        return f'<a href="{html.escape(url, quote=True)}" style="color:{C_TEXT}">{name}</a>'
+    return name
+
+
+def _week_label(d: date) -> str:
+    start = date.fromordinal(d.toordinal() - 6)
+    if start.month == d.month:
+        return f"del {start.day} al {d.day} de {MONTHS_LONG[d.month - 1]} de {d.year}"
+    return f"del {start.day} de {MONTHS_LONG[start.month - 1]} al {d.day} de {MONTHS_LONG[d.month - 1]} de {d.year}"
+
+
+# ----------------------------------------------------------------- texto plano
+
+
+def _text(ctx) -> str:
+    run, site_url = ctx["run"], ctx["site_url"]
+    ok, total = _sources_ok(ctx)
+    out = [
+        f"CARRERAS DE RUNNING · {ctx['region'].upper()}",
+        f"Semana {_week_label(ctx['run_date'])}",
+        "",
+        f"{ctx['new_total']} nuevas · {ctx['changes_total']} cambios · {ctx['upcoming_total']} en los próximos"
+        f" {UPCOMING_DAYS} días · fuentes {ok}/{total} ok",
+        "",
+    ]
+
+    def race_txt(r: dict[str, Any]) -> list[str]:
+        bits = [r["fecha"] + (f" {r['hora']}" if r["hora"] else ""), r["municipio"], r["distancias"]]
+        if r["tipo"] in TYPE_LABELS:
+            bits.append(TYPE_LABELS[r["tipo"]].lower())
+        if r["precio"]:
+            bits.append(r["precio"])
+        if r["inscripcion"] in REG_LABELS:
+            bits.append(REG_LABELS[r["inscripcion"]].lower())
+        lines = [f"- {r['nombre']}", "  " + " · ".join(bits)]
         if r["url"]:
-            out.append(f"  {r['url']}")
+            lines.append(f"  {r['url']}")
+        return lines
+
+    out.append(f"== CARRERAS NUEVAS ({ctx['new_total']}) ==")
+    if not ctx["new"]:
+        out.append("Esta semana no hay carreras nuevas.")
+    month = None
+    for r in ctx["new"]:
+        if r["mes_largo"] != month:
+            month = r["mes_largo"]
+            out += ["", month.upper()]
+        out += race_txt(r)
+    hidden = ctx["new_total"] - len(ctx["new"])
     if hidden:
         out.append(f"… y {hidden} más" + (f" en {site_url}" if site_url else " en la web"))
-    out += ["", f"CAMBIOS ({len(other)})"]
-    if not other:
+
+    out += ["", f"== CAMBIOS ({ctx['changes_total']}) =="]
+    if not ctx["groups"]:
         out.append("Sin cambios relevantes.")
-    for c in other:
-        detail = f" ({c['detail']})" if c.get("detail") else ""
-        out.append(f"- {CHANGE_LABELS[c['kind']]}: {c['nombre']}{detail}")
-    out += ["", "FUENTES"]
-    for source_id, state, extra in _source_rows(sources):
+    for g in ctx["groups"]:
+        out.append(f"{g['title']} ({len(g['items'])})")
+        for c in g["items"]:
+            detail = _change_text(c, ctx["by_id"])
+            out.append(f"- {c['nombre']}" + (f" ({detail})" if detail else ""))
+    out.append("")
+    out.append(f"== PRÓXIMOS {UPCOMING_DAYS} DÍAS ({ctx['upcoming_total']}) ==")
+    if not ctx["upcoming"]:
+        out.append("No hay carreras en los próximos días.")
+    for r in ctx["upcoming"]:
+        out += race_txt(r)
+    if ctx["upcoming_total"] > len(ctx["upcoming"]):
+        out.append(f"… y {ctx['upcoming_total'] - len(ctx['upcoming'])} más en la web")
+
+    out += ["", "== FUENTES =="]
+    for source_id, state, extra in ctx["sources"]:
         out.append(f"- {source_id}: {state}" + (f" · {extra}" if extra else ""))
     out += [
         "",
@@ -211,61 +377,214 @@ def _text(run, region_name, shown, hidden, other, sources, site_url) -> str:
     return "\n".join(out) + "\n"
 
 
-def _html(run, region_name, shown, hidden, other, sources, site_url) -> str:
+# ----------------------------------------------------------------- HTML
+# HTML de email: tablas y estilos en línea (Gmail y Outlook ignoran <style>, flexbox y grid).
+
+FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
+
+
+def _pill(text: str, fg: str, bg: str) -> str:
+    return (f'<span style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;border-radius:999px;'
+            f'background:{bg};color:{fg};font-size:12px;line-height:16px;font-weight:600;white-space:nowrap">'
+            f'{html.escape(text)}</span>')
+
+
+def _section_title(title: str, count: int | None = None, note: str = "") -> str:
+    badge = (f' <span style="display:inline-block;min-width:20px;padding:1px 8px;border-radius:999px;'
+             f'background:{C_BRAND};color:#ffffff;font-size:13px;text-align:center">{count}</span>'
+             if count is not None else "")
+    sub = f'<div style="color:{C_MUTED};font-size:13px;margin-top:2px">{note}</div>' if note else ""
+    return (f'<tr><td style="padding:28px 24px 8px"><div style="font-size:18px;font-weight:700;color:{C_TEXT}">'
+            f'{html.escape(title)}{badge}</div>{sub}</td></tr>')
+
+
+def _race_row(r: dict[str, Any], compact: bool = False) -> str:
     e = html.escape
-    cell = 'style="padding:6px 8px;border-bottom:1px solid #e5e7eb;vertical-align:top"'
-    head = 'style="padding:6px 8px;text-align:left;background:#f3f4f6;font-size:12px;color:#4b5563"'
-    parts = [
-        '<div style="font-family:-apple-system,Segoe UI,Roboto,sans-serif;font-size:14px;color:#111827;max-width:760px">',
-        f'<h2 style="margin:0 0 4px">Carreras de running en {e(region_name)}</h2>',
-        f'<p style="margin:0 0 16px;color:#6b7280">Datos del {e(fmt_date(date.fromisoformat(run["fecha"])))}</p>',
-        f"<h3>Carreras nuevas ({len(shown) + hidden})</h3>",
-    ]
-    if shown:
-        parts.append('<table style="border-collapse:collapse;width:100%">')
-        parts.append(
-            "<tr>" + "".join(f"<th {head}>{h}</th>" for h in ("Carrera", "Fecha", "Municipio", "Distancias", "Precio"))
-            + "</tr>"
-        )
-        for r in shown:
-            name = e(r["nombre"])
-            if r["url"]:
-                name = f'<a href="{e(r["url"], quote=True)}" style="color:#0b5cad">{name}</a>'
-            parts.append(
-                f"<tr><td {cell}>{name}</td><td {cell} nowrap>{e(r['fecha'])}</td><td {cell}>{e(r['municipio'])}</td>"
-                f"<td {cell}>{e(r['distancias'])}</td><td {cell}>{e(r['precio'])}</td></tr>"
-            )
-        parts.append("</table>")
-    else:
-        parts.append("<p>Esta semana no hay carreras nuevas.</p>")
-    if hidden:
-        more = f"… y {hidden} más"
-        if site_url:
-            more += f' en <a href="{e(site_url, quote=True)}">la web</a>'
-        parts.append(f"<p>{more}</p>")
-
-    parts.append(f"<h3>Cambios ({len(other)})</h3>")
-    if other:
-        parts.append("<ul>")
-        for c in other:
-            detail = f" <span style=\"color:#6b7280\">({e(c['detail'])})</span>" if c.get("detail") else ""
-            parts.append(f"<li><b>{e(CHANGE_LABELS[c['kind']])}:</b> {e(c['nombre'])}{detail}</li>")
-        parts.append("</ul>")
-    else:
-        parts.append("<p>Sin cambios relevantes.</p>")
-
-    parts.append('<h3>Fuentes</h3><table style="border-collapse:collapse">')
-    for source_id, state, extra in _source_rows(sources):
-        parts.append(f"<tr><td {cell}>{e(source_id)}</td><td {cell}>{e(state)}</td><td {cell}>{e(extra)}</td></tr>")
-    parts.append("</table>")
-    parts.append(
-        f'<p style="color:#6b7280">Tras deduplicar: {run.get("tras_deduplicar", 0)} · publicadas en la web: '
-        f'{run.get("publicadas", 0)} · total en el dato maestro: {run.get("total_maestro", 0)}</p>'
+    name = e(r["nombre"])
+    if r["url"]:
+        name = f'<a href="{e(r["url"], quote=True)}" style="color:{C_TEXT};text-decoration:none">{name}</a>'
+    meta = [e(r["municipio"])]
+    if r["hora"]:
+        meta.append(f"{e(r['hora'])} h")
+    if r["prevista"]:
+        meta.append('<span style="color:#b45309">fecha prevista</span>')
+    if r["dia"] == "?":
+        meta.append('<span style="color:#b45309">día sin confirmar</span>')
+    chips = "".join(_pill(d, C_BRAND_DARK, "#ccfbf1") for d in r["distancias_lista"]) or _pill(
+        "distancia sin confirmar", C_MUTED, C_BG)
+    if r["tipo"] in TYPE_COLORS:
+        chips += _pill(TYPE_LABELS[r["tipo"]], *TYPE_COLORS[r["tipo"]])
+    if r["inscripcion"] in REG_COLORS and not compact:
+        chips += _pill(REG_LABELS[r["inscripcion"]], *REG_COLORS[r["inscripcion"]])
+    extra = []
+    if r["precio"]:
+        extra.append(f'<b style="color:{C_TEXT}">{e(r["precio"])}</b>')
+    if r["desnivel"] and not compact:
+        extra.append(f"⛰️ {e(r['desnivel'])}")
+    extra_html = (f'<div style="font-size:13px;color:{C_MUTED};margin-top:4px">{" · ".join(extra)}</div>'
+                  if extra else "")
+    date_box = (
+        f'<td width="56" valign="top" style="padding:12px 0 12px 0">'
+        f'<table role="presentation" cellpadding="0" cellspacing="0" width="52" style="border-collapse:separate;'
+        f'border:1px solid {C_LINE};border-radius:10px;background:#ffffff">'
+        f'<tr><td align="center" style="background:{C_ACCENT};color:#ffffff;font-size:10px;font-weight:700;'
+        f'letter-spacing:.5px;padding:2px 0;border-radius:9px 9px 0 0">{e(r["mes"])}</td></tr>'
+        f'<tr><td align="center" style="font-size:20px;font-weight:800;color:{C_TEXT};line-height:24px;'
+        f'padding-top:2px">{e(r["dia"])}</td></tr>'
+        f'<tr><td align="center" style="font-size:10px;color:{C_MUTED};padding-bottom:3px">{e(r["semana"])}'
+        f'&nbsp;</td></tr></table></td>'
     )
+    return (
+        f'<tr><td style="padding:0 24px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
+        f'style="border-bottom:1px solid {C_LINE}"><tr>{date_box}'
+        f'<td valign="top" style="padding:12px 0 12px 12px">'
+        f'<div style="font-size:15px;font-weight:700;line-height:20px">{name}</div>'
+        f'<div style="font-size:13px;color:{C_MUTED};margin:2px 0 4px">📍 {" · ".join(meta)}</div>'
+        f'<div>{chips}</div>{extra_html}</td></tr></table></td></tr>'
+    )
+
+
+def _upcoming_row(r: dict[str, Any]) -> str:
+    e = html.escape
+    name = e(r["nombre"])
+    if r["url"]:
+        name = f'<a href="{e(r["url"], quote=True)}" style="color:{C_TEXT};text-decoration:none">{name}</a>'
+    when = f"{r['semana']} {r['dia']}" + (f"<br>{e(r['hora'])}" if r["hora"] else "")
+    dists = ", ".join(r["distancias_lista"]) or "?"
+    kind = f" · {TYPE_LABELS[r['tipo']].lower()}" if r["tipo"] in TYPE_LABELS else ""
+    return (
+        f'<tr><td width="58" valign="top" style="padding:7px 8px 7px 0;border-top:1px solid {C_LINE};'
+        f'font-size:12px;font-weight:700;color:{C_ACCENT};line-height:15px;white-space:nowrap">{when}</td>'
+        f'<td valign="top" style="padding:7px 0;border-top:1px solid {C_LINE};font-size:14px;line-height:18px">'
+        f'<b>{name}</b><br><span style="font-size:12px;color:{C_MUTED}">{e(r["municipio"])} · {e(dists)}{kind}'
+        f'{" · " + e(r["precio"]) if r["precio"] else ""}</span></td></tr>'
+    )
+
+
+def _button(url: str, label: str) -> str:
+    return (f'<a href="{html.escape(url, quote=True)}" style="display:inline-block;padding:12px 22px;'
+            f'background:{C_ACCENT};color:#ffffff;border-radius:8px;font-weight:700;font-size:15px;'
+            f'text-decoration:none">{html.escape(label)}</a>')
+
+
+def _html(ctx) -> str:
+    e = html.escape
+    run, site_url = ctx["run"], ctx["site_url"]
+    ok, total = _sources_ok(ctx)
+    n_new, n_chg, n_up = ctx["new_total"], ctx["changes_total"], ctx["upcoming_total"]
+    preheader = (f"{n_new} nuevas, {n_chg} cambios y {n_up} carreras en los próximos {UPCOMING_DAYS} días"
+                 f" en {ctx['region']}.")
+
+    def kpi(value: Any, label: str, color: str = C_TEXT) -> str:
+        return (f'<td align="center" width="25%" style="padding:12px 4px;background:#ffffff;border-radius:10px">'
+                f'<div style="font-size:26px;font-weight:800;color:{color};line-height:30px">{value}</div>'
+                f'<div style="font-size:11px;color:{C_MUTED};text-transform:uppercase;letter-spacing:.4px">'
+                f'{label}</div></td>')
+
+    src_color = "#166534" if ok == total else "#b91c1c"
+    rows: list[str] = [
+        # Cabecera
+        f'<tr><td style="background:{C_BRAND};background-image:linear-gradient(135deg,{C_BRAND},{C_BRAND_DARK});'
+        f'padding:28px 24px 20px;border-radius:14px 14px 0 0">'
+        f'<div style="font-size:12px;color:#99f6e4;font-weight:700;letter-spacing:1px;text-transform:uppercase">'
+        f'🏃 Resumen semanal</div>'
+        f'<div style="font-size:26px;font-weight:800;color:#ffffff;margin-top:4px">'
+        f'Carreras en {e(ctx["region"])}</div>'
+        f'<div style="font-size:14px;color:#ccfbf1;margin-top:4px">Semana {e(_week_label(ctx["run_date"]))}</div>'
+        f'<table role="presentation" width="100%" cellpadding="0" cellspacing="6" style="margin-top:16px"><tr>'
+        f'{kpi(n_new, "nuevas", C_ACCENT)}{kpi(n_chg, "cambios")}{kpi(n_up, f"próx. {UPCOMING_DAYS} días")}'
+        f'{kpi(f"{ok}/{total}", "fuentes ok", src_color)}</tr></table></td></tr>'
+    ]
+
+    # Nuevas, agrupadas por mes
+    rows.append(_section_title("Carreras nuevas", n_new, "Han aparecido esta semana en alguna fuente."))
+    if ctx["new"]:
+        month = None
+        for r in ctx["new"]:
+            if r["mes_largo"] != month:
+                month = r["mes_largo"]
+                rows.append(f'<tr><td style="padding:14px 24px 2px;font-size:12px;font-weight:700;color:{C_BRAND};'
+                            f'text-transform:uppercase;letter-spacing:.8px">{e(month)}</td></tr>')
+            rows.append(_race_row(r))
+        hidden = n_new - len(ctx["new"])
+        if hidden:
+            more = f"… y {hidden} más"
+            if site_url:
+                more += f' en <a href="{e(site_url, quote=True)}" style="color:{C_BRAND}">la web</a>'
+            rows.append(f'<tr><td style="padding:8px 24px;color:{C_MUTED};font-size:13px">{more}</td></tr>')
+    else:
+        rows.append(f'<tr><td style="padding:4px 24px;color:{C_MUTED}">Esta semana no hay carreras nuevas.</td></tr>')
+
+    # Cambios
+    rows.append(_section_title("Cambios", n_chg))
+    if ctx["groups"]:
+        for g in ctx["groups"]:
+            items = "".join(
+                f'<tr><td style="padding:5px 0;border-top:1px solid {C_LINE};font-size:14px">'
+                f'{_change_name(c, ctx["by_id"])}'
+                + (f'<span style="color:{C_MUTED};font-size:13px"> · {e(_change_text(c, ctx["by_id"]))}</span>'
+                   if _change_text(c, ctx["by_id"]) else "")
+                + "</td></tr>"
+                for c in g["items"]
+            )
+            rows.append(
+                f'<tr><td style="padding:6px 24px"><table role="presentation" width="100%" cellpadding="0" '
+                f'cellspacing="0" style="background:{C_BG};border-radius:10px"><tr><td style="padding:10px 14px">'
+                f'<div style="font-weight:700;font-size:14px;margin-bottom:4px">{g["icon"]} {e(g["title"])} '
+                f'<span style="color:{C_MUTED};font-weight:400">({len(g["items"])})</span></div>'
+                f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{items}</table>'
+                f'</td></tr></table></td></tr>'
+            )
+    else:
+        rows.append(f'<tr><td style="padding:4px 24px;color:{C_MUTED}">Sin cambios relevantes.</td></tr>')
+
+    # Próximos días (compacto)
+    rows.append(_section_title(f"Próximos {UPCOMING_DAYS} días", n_up, "Todas las que se corren esta semana."))
+    if ctx["upcoming"]:
+        rows.append('<tr><td style="padding:4px 24px"><table role="presentation" width="100%" cellpadding="0" '
+                    'cellspacing="0">' + "".join(_upcoming_row(r) for r in ctx["upcoming"]) + "</table></td></tr>")
+        if n_up > len(ctx["upcoming"]):
+            rows.append(f'<tr><td style="padding:8px 24px;color:{C_MUTED};font-size:13px">'
+                        f'… y {n_up - len(ctx["upcoming"])} más en la web</td></tr>')
+    else:
+        rows.append(f'<tr><td style="padding:4px 24px;color:{C_MUTED}">No hay carreras en los próximos días.</td></tr>')
+
+    # Botón
     if site_url:
-        parts.append(f'<p><a href="{e(site_url, quote=True)}">Ver la web y descargar el Excel</a></p>')
-    parts.append("</div>")
-    return "\n".join(parts)
+        rows.append(f'<tr><td align="center" style="padding:28px 24px 8px">'
+                    f'{_button(site_url, "Ver todas las carreras y el Excel")}</td></tr>')
+
+    # Pie: fuentes y cifras
+    src = "".join(
+        f'<tr><td style="padding:3px 8px 3px 0;font-size:12px;color:{C_TEXT}">{e(sid)}</td>'
+        f'<td style="padding:3px 8px;font-size:12px;white-space:nowrap">{e(state)}</td>'
+        f'<td style="padding:3px 0;font-size:12px;color:{C_MUTED}">{e(extra)}</td></tr>'
+        for sid, state, extra in ctx["sources"]
+    )
+    rows.append(
+        f'<tr><td style="padding:24px 24px 28px"><div style="border-top:1px solid {C_LINE};padding-top:16px">'
+        f'<div style="font-size:12px;font-weight:700;color:{C_MUTED};text-transform:uppercase;letter-spacing:.6px;'
+        f'margin-bottom:6px">Estado de las fuentes</div>'
+        f'<table role="presentation" cellpadding="0" cellspacing="0">{src}</table>'
+        f'<div style="font-size:12px;color:{C_MUTED};margin-top:10px">Tras deduplicar: '
+        f'{run.get("tras_deduplicar", 0)} · publicadas en la web: {run.get("publicadas", 0)} · total en el dato '
+        f'maestro: {run.get("total_maestro", 0)}</div></div></td></tr>'
+    )
+
+    return (
+        '<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">'
+        '<meta name="viewport" content="width=device-width,initial-scale=1">'
+        '<meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light">'
+        f'<title>{e(ctx["region"])}</title></head>'
+        f'<body style="margin:0;padding:0;background:{C_BG}">'
+        f'<div style="display:none;max-height:0;overflow:hidden;opacity:0">{e(preheader)}</div>'
+        f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{C_BG}">'
+        f'<tr><td align="center" style="padding:20px 8px">'
+        f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;'
+        f'background:{C_CARD};border-radius:14px;font-family:{FONT};color:{C_TEXT};font-size:14px">'
+        + "\n".join(rows)
+        + '</table></td></tr></table></body></html>'
+    )
 
 
 # --------------------------------------------------------------------------- envío
@@ -347,11 +666,16 @@ def main(argv: list[str] | None = None) -> int:
 
     try:
         region = load_region(args.region, args.config)
-        run = last_run(args.data_dir / "runs.json", args.region)
+        runs_path = args.data_dir / "runs.json"
+        run = last_run(runs_path, args.region)
         if args.require_date and run["fecha"] != args.require_date:
             raise NotifyError(f"La última ejecución es del {run['fecha']}, no del {args.require_date}")
         races = [s.race for s in read_master(args.data_dir / "races.csv")]
-        email = build_email(run, races, region.name, region_site_url(args.site_url, region.region_id))
+        all_runs = json.loads(runs_path.read_text(encoding="utf-8"))
+        changes = week_changes(all_runs, args.region, date.fromisoformat(run["fecha"]))
+        email = build_email(
+            run, races, region.name, region_site_url(args.site_url, region.region_id), changes=changes
+        )
         if args.dry_run:
             args.preview_dir.mkdir(parents=True, exist_ok=True)
             (args.preview_dir / "email.txt").write_text(f"Asunto: {email.subject}\n\n{email.text}", encoding="utf-8")
