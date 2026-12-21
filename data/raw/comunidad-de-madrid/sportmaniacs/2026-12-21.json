@@ -1,0 +1,104 @@
+[
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/nationale-nederlanden-san-silvestre-vallecana-popular-2026",
+  "name": "Nationale-Nederlanden San Silvestre Vallecana Popular 2026",
+  "date_text": "2026-12-31",
+  "end_date_text": "2026-12-31",
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10km",
+   "10km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": "cerrada",
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/nationale-nederlanden-san-silvestre-vallecana-popular-2026",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": [
+    {
+     "name": "Handbike y Sillas de Atletismo",
+     "distance": "10km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "10 Km",
+     "distance": "10km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    }
+   ]
+  }
+ },
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/liga-de-maratones-de-patinaje-de-madrid-2027---primera-carrera-roller-maraton-barajas",
+  "name": "LIGA DE MARATONES DE PATINAJE DE MADRID 2027 - PRIMERA CARRERA ROLLER MARATON BARAJAS",
+  "date_text": "2027-02-07",
+  "end_date_text": "2027-02-07",
+  "start_time": null,
+  "municipality": "Madrid",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "42.17km",
+   "21km",
+   "10km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "43.00",
+   "38.00",
+   "33.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/liga-de-maratones-de-patinaje-de-madrid-2027---primera-carrera-roller-maraton-barajas",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": [
+    {
+     "name": "42K 07/02/2027 09:30",
+     "distance": "42.17km",
+     "open": true,
+     "price": "43.00",
+     "currency": "EUR"
+    },
+    {
+     "name": "21K 07/02/2027 09:00",
+     "distance": "21km",
+     "open": true,
+     "price": "38.00",
+     "currency": "EUR"
+    },
+    {
+     "name": "10K 07/02/2027 09:00",
+     "distance": "10km",
+     "open": true,
+     "price": "33.00",
+     "currency": "EUR"
+    }
+   ]
+  }
+ }
+]

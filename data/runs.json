@@ -7043,5 +7043,151 @@
     "detail": ""
    }
   ]
+ },
+ {
+  "fecha": "2026-12-21",
+  "region_id": "comunidad-de-madrid",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 27,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 384,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 110,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 177,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 13,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 44,
+   "ninguna distancia entre 4.5 y 42.5 km": 39,
+   "municipio fuera de la región": 1,
+   "excluida a mano": 1,
+   "ya celebrada": 9
+  },
+  "tras_deduplicar": 358,
+  "nuevas": 15,
+  "actualizadas": 343,
+  "total_maestro": 378,
+  "publicadas": 975,
+  "cambios": [
+   {
+    "race_id": "arbol-marcha-salud-inclusion-2027-madrid",
+    "nombre": "Carrera del Árbol y Marcha por la Salud y la Inclusión",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-fuente-saz-contra-cancer-2027-fuente-el-saz-de-jarama",
+    "nombre": "Marcha Fuente el Saz Contra el Cáncer",
+    "kind": "fecha_cambiada",
+    "detail": "2027-09-18 → 2027-09-01"
+   },
+   {
+    "race_id": "navidad-arganda-rey-2027-arganda-del-rey",
+    "nombre": "Carrera Popular de Navidad - Arganda del Rey",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-san-silvestre-boadilla-2027-boadilla-del-monte",
+    "nombre": "Cross San Silvestre Boadilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navidad-loeches-2027-loeches",
+    "nombre": "Carrera de la Navidad - Loeches",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-hortaleza-2027-madrid",
+    "nombre": "San Silvestre de Hortaleza",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navidad-soto-real-2027-soto-del-real",
+    "nombre": "Carrera Popular de Navidad de Soto del Real",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-torrelodones-2027-torrelodones",
+    "nombre": "San Silvestre de Torrelodones",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navidad-tres-cantos-2027-tres-cantos",
+    "nombre": "Carrera de Navidad Tres Cantos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-algetena-2027-algete",
+    "nombre": "San Silvestre Algeteña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "villa-aranjuez-2027-aranjuez",
+    "nombre": "Carrera Popular Villa de Aranjuez",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cabrerena-2027-la-cabrera",
+    "nombre": "Carrera la Cabrereña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corte-ingles-papa-noel-2027-madrid",
+    "nombre": "Carrera de El Corte Inglés Papá Noel",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-invierno-ciudad-poetas-2027-madrid",
+    "nombre": "Cross de Invierno Ciudad de los Poetas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "quedada-ningun-nino-sin-juguete-2027-madrid",
+    "nombre": "Quedada Ningún Niño Sin Juguete",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-pintena-2027-pinto",
+    "nombre": "San Pinteña",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ]
  }
 ]
