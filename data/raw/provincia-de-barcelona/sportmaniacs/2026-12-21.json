@@ -1,0 +1,196 @@
+[
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/cursa-de-muntanya-de-nadal-de-torrelavit-2026",
+  "name": "Cursa de muntanya de Nadal de Torrelavit 2026",
+  "date_text": "2026-12-27",
+  "end_date_text": "2026-12-27",
+  "start_time": null,
+  "municipality": "Torrelavit",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "11km",
+   "6km",
+   "4km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": "cerrada",
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/cursa-de-muntanya-de-nadal-de-torrelavit-2026",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": [
+    {
+     "name": "11KM 27/12/2026 10:00",
+     "distance": "11km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "6KM 27/12/2026 10:00",
+     "distance": "6km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    },
+    {
+     "name": "4KM 27/12/2026 04:00",
+     "distance": "4km",
+     "open": false,
+     "price": "0.00",
+     "currency": null
+    }
+   ]
+  }
+ },
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/cursa-de-nadal-5k-vila-de-masquefa-2027",
+  "name": "Cursa de Nadal 5k Vila de Masquefa 2027",
+  "date_text": "2027-01-03",
+  "end_date_text": "2027-01-03",
+  "start_time": null,
+  "municipality": "Masquefa",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": null,
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/cursa-de-nadal-5k-vila-de-masquefa-2027",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": []
+  }
+ },
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/la-navarclina-2027",
+  "name": "La Navarclina 2027",
+  "date_text": "2027-01-10",
+  "end_date_text": "2027-01-10",
+  "start_time": null,
+  "municipality": "Navarcles",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10km",
+   "5km",
+   "10km",
+   "1km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "6.00",
+   "6.00",
+   "5.00",
+   "0.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/la-navarclina-2027",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": [
+    {
+     "name": "CURSA 10K 10/01/2027 11:00",
+     "distance": "10km",
+     "open": true,
+     "price": "6.00",
+     "currency": "EUR"
+    },
+    {
+     "name": "CURSA 5K 10/01/2027 10:50",
+     "distance": "5km",
+     "open": true,
+     "price": "6.00",
+     "currency": "EUR"
+    },
+    {
+     "name": "CAMINADA 10K 10/01/2027 09:00",
+     "distance": "10km",
+     "open": true,
+     "price": "5.00",
+     "currency": "EUR"
+    },
+    {
+     "name": "CURSA INFANTIL 10/01/2027 10:15",
+     "distance": "1km",
+     "open": true,
+     "price": "0.00",
+     "currency": "EUR"
+    }
+   ]
+  }
+ },
+ {
+  "source": "sportmaniacs",
+  "source_url": "https://sportmaniacs.com/es/races/sitges-rock-trail-2027",
+  "name": "Sitges Rock Trail 2027",
+  "date_text": "2027-02-27",
+  "end_date_text": "2027-02-27",
+  "start_time": null,
+  "municipality": "Sitges",
+  "district": null,
+  "province": "Barcelona",
+  "region": null,
+  "country": "España",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "25km",
+   "12km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "29.00",
+   "22.00"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": null,
+  "registration_url": "https://sportmaniacs.com/es/services/inscription/sitges-rock-trail-2027",
+  "date_confirmed": null,
+  "extra": {
+   "subevents": [
+    {
+     "name": "Trail Rock",
+     "distance": "25km",
+     "open": true,
+     "price": "29.00",
+     "currency": "EUR"
+    },
+    {
+     "name": "Speed Rock 12 km",
+     "distance": "12km",
+     "open": true,
+     "price": "22.00",
+     "currency": "EUR"
+    }
+   ]
+  }
+ }
+]

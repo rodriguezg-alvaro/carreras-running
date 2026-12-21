@@ -7189,5 +7189,109 @@
     "detail": ""
    }
   ]
+ },
+ {
+  "fecha": "2026-12-21",
+  "region_id": "provincia-de-barcelona",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 4,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 893,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "error",
+    "carreras": 0,
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://gotrail.run/calendario-montana/espana/cataluna?page=25"
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 234,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 10,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 33,
+   "municipio fuera de la región": 460,
+   "no es carrera a pie": 8,
+   "ya celebrada": 7
+  },
+  "tras_deduplicar": 454,
+  "nuevas": 8,
+  "actualizadas": 446,
+  "total_maestro": 469,
+  "publicadas": 983,
+  "cambios": [
+   {
+    "race_id": "cursa-nadal-torrelavit-2026-torrelavit",
+    "nombre": "Cursa de muntanya de Nadal de Torrelavit 2026",
+    "kind": "fecha_confirmada",
+    "detail": "2026-12-27"
+   },
+   {
+    "race_id": "duatlo-cross-cornella-2027-cornella-de-llobregat",
+    "nombre": "Duatló Cross de Cornellà",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sagrera-2027-barcelona",
+    "nombre": "Cursa Popular de la Sagrera",
+    "kind": "fecha_cambiada",
+    "detail": "2027-12-12 → 2027-12-01"
+   },
+   {
+    "race_id": "papa-noel-barcelona-2027-sant-adria-de-besos",
+    "nombre": "Carrera de Papá Noel Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-nadal-sant-sadurni-anoia-2027-sant-sadurni-d-anoia",
+    "nombre": "Cursa de Nadal Sant Sadurní d'Anoia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-nadal-bigues-riells-fai-2027-bigues-i-riells-del-fai",
+    "nombre": "Cursa de Nadal Bigues i Riells del Fai",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nadal-santa-coloma-gramenet-2027-santa-coloma-de-gramenet",
+    "nombre": "La de Nadal - Santa Coloma de Gramenet",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-pare-noel-barcelona-2027-barcelona",
+    "nombre": "Cursa Pare Noel Barcelona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-5k-sant-vicenc-montalt-2027-sant-vicenc-de-montalt",
+    "nombre": "Cursa la 5K de Sant Vicenç de Montalt",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-antiracista-santa-perpetua-mogoda-2027-santa-perpetua-de-mogoda",
+    "nombre": "Cursa Antiracista Santa Perpètua de Mogoda",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ]
  }
 ]
