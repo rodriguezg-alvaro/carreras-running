@@ -6771,5 +6771,277 @@
     "detail": ""
    }
   ]
+ },
+ {
+  "fecha": "2026-12-21",
+  "region_id": "provincia-de-sevilla",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 4,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 120,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 423,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 74,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 3,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 5,
+   "municipio fuera de la región": 474,
+   "no es carrera a pie": 3,
+   "ya celebrada": 2
+  },
+  "tras_deduplicar": 106,
+  "nuevas": 3,
+  "actualizadas": 103,
+  "total_maestro": 172,
+  "publicadas": 959,
+  "cambios": [
+   {
+    "race_id": "kilometros-autismo-2027-carrion-de-los-cespedes",
+    "nombre": "Carrera Kilómetros por el Autismo",
+    "kind": "fecha_cambiada",
+    "detail": "2027-02-07 → 2027-02-01"
+   },
+   {
+    "race_id": "muro-filipides-2027-huevar-del-aljarafe",
+    "nombre": "Muro de Filípides",
+    "kind": "fecha_cambiada",
+    "detail": "2027-03-07 → 2027-02-01"
+   },
+   {
+    "race_id": "ilipula-minor-2027-los-corrales",
+    "nombre": "Carrera Popular Ilípula Minor",
+    "kind": "fecha_cambiada",
+    "detail": "2027-02-21 → 2027-02-01"
+   },
+   {
+    "race_id": "5k-breakfast-run-seville-marathon-2027-sevilla",
+    "nombre": "Zurich Maratón de Sevilla - 5K Breakfast Run",
+    "kind": "fecha_cambiada",
+    "detail": "2027-02-20 → 2027-02-21"
+   },
+   {
+    "race_id": "igualdad-2027-la-puebla-del-rio",
+    "nombre": "Carrera por la Igualdad",
+    "kind": "fecha_cambiada",
+    "detail": "2027-03-07 → 2027-03-01"
+   },
+   {
+    "race_id": "cxm-subida-lima-2027-el-pedroso",
+    "nombre": "CxM Subida a la Lima",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bollullos-mitacion-2027-bollullos-de-la-mitacion",
+    "nombre": "Carrera Popular de Bollullos de la Mitación",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-18 → 2027-04-01"
+   },
+   {
+    "race_id": "villa-bormujos-manolo-monroy-10k-2027-bormujos",
+    "nombre": "Carrera Popular Memorial Manolo Monroy",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-11 → 2027-04-01"
+   },
+   {
+    "race_id": "distrito-cerro-amate-circuito-carreras-sevilla10-2027-sevilla",
+    "nombre": "Carrera Cerro-Amate",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-11 → 2027-04-01"
+   },
+   {
+    "race_id": "universidad-pablo-olavide-2027-sevilla",
+    "nombre": "Carrera Popular Universidad Pablo de Olavide",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-18 → 2027-04-01"
+   },
+   {
+    "race_id": "carolina-robles-corre-salud-mental-2027-dos-hermanas",
+    "nombre": "Carrera Carolina Robles",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-23 → 2027-05-01"
+   },
+   {
+    "race_id": "marchena-2027-marchena",
+    "nombre": "Carrera Popular de Marchena",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-30 → 2027-05-01"
+   },
+   {
+    "race_id": "nocturna-osuna-ciudad-monumental-2027-osuna",
+    "nombre": "Carrera Popular Nocturna Ciudad Monumental de Osuna",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-29 → 2027-05-01"
+   },
+   {
+    "race_id": "parque-maria-luisa-2027-sevilla",
+    "nombre": "Carrera Parque de María Luisa Coca-Cola",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-09 → 2027-05-01"
+   },
+   {
+    "race_id": "solidaria-manuel-angel-cano-2027-alcala-de-guadaira",
+    "nombre": "Carrera Solidaria Manuel Ángel Cano",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-10 → 2027-10-01"
+   },
+   {
+    "race_id": "gran-premio-atletismo-villa-alcolea-rio-2027-alcolea-del-rio",
+    "nombre": "Gran Premio Atletismo Villa de Alcolea del Río",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-17 → 2027-10-01"
+   },
+   {
+    "race_id": "cooperativa-nuestra-senora-rosario-saucejo-sus-aldeas-2027-el-saucejo",
+    "nombre": "Cooperativa Nuestra Señora del Rosario el Saucejo y sus Aldeas",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-16 → 2027-10-01"
+   },
+   {
+    "race_id": "villa-gerena-2027-gerena",
+    "nombre": "Carrera Popular Villa de Gerena",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-24 → 2027-10-01"
+   },
+   {
+    "race_id": "olivares-2027-olivares",
+    "nombre": "Carrera Popular de Olivares",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-24 → 2027-10-01"
+   },
+   {
+    "race_id": "media-maraton-villa-ducal-osuna-2027-osuna",
+    "nombre": "Media Maratón Villa Ducal de Osuna",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-03 → 2027-10-01"
+   },
+   {
+    "race_id": "casco-antiguo-2027-sevilla",
+    "nombre": "Casco Antiguo 10",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-17 → 2027-10-01"
+   },
+   {
+    "race_id": "tus-kilometros-nos-dan-vida-sevilla-2027-sevilla",
+    "nombre": "Tus Kilómetros Nos Dan Vida - Sevilla",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-24 → 2027-10-01"
+   },
+   {
+    "race_id": "solidaria-ciudad-tomares-2027-tomares",
+    "nombre": "Carrera Popular Solidaria Ciudad de Tomares",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-24 → 2027-10-01"
+   },
+   {
+    "race_id": "paseo-consolacion-dionisio-delgado-2027-utrera",
+    "nombre": "Carrera Popular Paseo de Consolación – Memorial Dionisio Delgado",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-24 → 2027-10-01"
+   },
+   {
+    "race_id": "ecija-ruta-monumentos-2027-ecija",
+    "nombre": "Carrera Popular Écija Ruta de los Monumentos",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-02 → 2027-10-01"
+   },
+   {
+    "race_id": "brenes-2027-brenes",
+    "nombre": "Carrera Popular de Brenes",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-31 → 2027-11-01"
+   },
+   {
+    "race_id": "solidaria-crecer-con-futuro-2027-dos-hermanas",
+    "nombre": "Carrera Solidaria Crecer con Futuro",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-06 → 2027-11-01"
+   },
+   {
+    "race_id": "solidaria-javier-pozo-pozo-2027-gilena",
+    "nombre": "Carrera Solidaria Memorial Javier Pozo Pozo",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "chamuscaos-2027-la-campana",
+    "nombre": "Carrera Popular Los Chamuscaos",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "miguel-angel-gomez-campuzano-2027-mairena-del-alcor",
+    "nombre": "Memorial Miguel Ángel Gómez Campuzano",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "media-maraton-marchena-paradas-2027-marchena",
+    "nombre": "Media Maratón Marchena Paradas",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "santiponce-2027-santiponce",
+    "nombre": "Carrera Popular Santiponce",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-21 → 2027-11-01"
+   },
+   {
+    "race_id": "15k-sevilla-experience-2027-sevilla",
+    "nombre": "15K Sevilla Experience",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-07 → 2027-11-01"
+   },
+   {
+    "race_id": "muevete-2027-sevilla",
+    "nombre": "Carrera Popular Muévete",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-07 → 2027-11-01"
+   },
+   {
+    "race_id": "mujer-sevilla-2027-sevilla",
+    "nombre": "Carrera de la Mujer Sevilla",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "medio-maraton-sevilla-2027-sevilla",
+    "nombre": "Medio Maratón de Sevilla",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-28 → 2027-11-01"
+   },
+   {
+    "race_id": "trail-navideno-risco-blanco-2027-almaden-de-la-plata",
+    "nombre": "Trail Navideño Risco Blanco",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navidena-bellavista-2027-sevilla",
+    "nombre": "Carrera Navideña de Bellavista",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ]
  }
 ]
