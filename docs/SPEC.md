@@ -271,6 +271,7 @@ carreras-running/
 - Formulario en la web (bloque «Las nuevas, cada lunes.») con casilla de consentimiento obligatoria y enlace a `site/privacidad.html`.
 - **Los emails de los suscriptores se guardan en Buttondown, nunca en el repositorio.** Cada suscriptor lleva su región en `metadata.region`.
 - Cada lunes, tras el email del propietario, `carreras.newsletter` crea en Buttondown un email por región, filtrado a los suscriptores de esa región. Usa el estilo del email del propietario, más resumido, con tres secciones: carreras nuevas de la más cercana a la más lejana (como mucho 10), las que se corren esa semana y avisos de carreras que ya estaban (abren inscripción, cambian de fecha o se cancelan). Si las tres están vacías, no se crea.
+- Asunto: "<N carreras nuevas> en <región> · semana <S> (<días>)", con los 7 días que empiezan el día de la ejecución (los de «esta semana») y S su semana ISO; la cabecera muestra lo mismo. Mira hacia delante, al revés que el email del propietario: el lunes 21/12/2026 la newsletter dice "semana 52 (21-27 dic)" y el email del propietario "Semana 51 (15-21 dic)".
 - Por defecto se crea como borrador; con la variable `NEWSLETTER_STATUS = about_to_send` se envía sola. La clave va en el secret `BUTTONDOWN_API_KEY`.
 - Puesta en marcha y detalles: `docs/newsletter.md`.
 

@@ -41,7 +41,7 @@ from carreras.config import DEFAULT_CONFIG, load_region
 from carreras.models import Race
 from carreras.notify import (
     C_BG, C_BRAND, C_BRAND_DARK, C_CARD, C_LINE, C_MUTED, C_TEXT, C_ACCENT, FONT, MONTHS, WEEKDAYS,
-    _button, _change_name, _change_text, _pill, _race_row, _section_title, _upcoming_row,
+    _button, _change_name, _short_range, _change_text, _pill, _race_row, _section_title, _upcoming_row,
     last_run, race_card, region_site_url, week_changes,
 )
 from carreras.store import read_master
@@ -178,6 +178,9 @@ def build_newsletter(
     new_ids = {r.race_id for r in new}
     n_new, n_week, n_upd = len(new), len(week), len(updates)
     iso = run_date.isocalendar()
+    # Mira hacia delante: los 7 días desde la ejecución (los de «Esta semana»). Si sale un lunes,
+    # coinciden con la semana ISO; el email del propietario, en cambio, cubre los 7 días anteriores.
+    days = _short_range(run_date, date.fromordinal(run_date.toordinal() + WEEK_DAYS - 1))
 
     def kpi(value: int, label: str, color: str = C_TEXT) -> str:
         return (f'<td align="center" width="33%" style="padding:12px 4px;background:#ffffff;border-radius:10px">'
@@ -189,7 +192,7 @@ def build_newsletter(
         f'<tr><td style="background:{C_BRAND};background-image:linear-gradient(135deg,{C_BRAND},{C_BRAND_DARK});'
         f'padding:26px 24px 18px;border-radius:14px 14px 0 0">'
         f'<div style="font-size:12px;color:#99f6e4;font-weight:700;letter-spacing:1px;text-transform:uppercase">'
-        f'🏃 Semana {iso.week}</div>'
+        f'🏃 Semana {iso.week} · {e(days)}</div>'
         f'<div style="font-size:24px;font-weight:800;color:#ffffff;margin-top:4px">Carreras en {e(region_name)}</div>'
         f'<table role="presentation" width="100%" cellpadding="0" cellspacing="6" style="margin-top:14px"><tr>'
         f'{kpi(n_new, "nuevas", C_ACCENT)}{kpi(n_week, "esta semana")}{kpi(n_upd, "avisos")}'
@@ -251,7 +254,7 @@ def build_newsletter(
     else:
         title = "Novedades de carreras"
     return Newsletter(
-        subject=f"{title} en {region_name} · semana {iso.week}",
+        subject=f"{title} en {region_name} · semana {iso.week} ({days})",
         body=body,
         slug=f"{region_id}-{iso.year}-s{iso.week:02d}",
         region_id=region_id,
