@@ -152,7 +152,9 @@ def read_master(path: Path) -> list[StoredRace]:
 def write_master(path: Path, races: list[StoredRace], today: date) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     ordered = sorted(races, key=lambda s: (s.race.region_id, s.race.fecha_inicio, s.race.municipio, s.race.race_id))
-    with path.open("w", encoding="utf-8", newline="") as f:
+    # En un temporal que luego sustituye al bueno: si algo se corta a medias, no lo estropea.
+    tmp = path.with_suffix(".tmp")
+    with tmp.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=COLUMNS, lineterminator="\n")
         writer.writeheader()
         for s in ordered:
@@ -160,6 +162,7 @@ def write_master(path: Path, races: list[StoredRace], today: date) -> None:
 
 
 # --------------------------------------------------------------------------- reglas
+    tmp.replace(path)
 
 
 def is_new(race: Race, today: date) -> bool:

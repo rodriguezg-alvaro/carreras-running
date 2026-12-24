@@ -22251,9 +22251,9 @@
    }
   },
   "descartes": {
-   "municipio fuera de la región": 1409,
+   "municipio fuera de la región": 1408,
    "ninguna distancia entre 4.5 y 42.5 km": 5,
-   "no es carrera a pie": 13
+   "no es carrera a pie": 14
   },
   "tras_deduplicar": 114,
   "nuevas": 114,
@@ -22989,12 +22989,12 @@
    "no es carrera a pie": 21,
    "ninguna distancia entre 4.5 y 42.5 km": 8
   },
-  "tras_deduplicar": 192,
-  "nuevas": 192,
+  "tras_deduplicar": 190,
+  "nuevas": 190,
   "actualizadas": 0,
-  "total_maestro": 192,
-  "publicadas": 3250,
-  "publicadas_region": 192,
+  "total_maestro": 190,
+  "publicadas": 3248,
+  "publicadas_region": 190,
   "cambios": [
    {
     "race_id": "navidad-villa-rota-2026-rota",
@@ -23309,12 +23309,6 @@
     "detail": ""
    },
    {
-    "race_id": "sherry-maraton-2027-jerez-de-la-frontera",
-    "nombre": "Sherry Maratón",
-    "kind": "nueva",
-    "detail": ""
-   },
-   {
     "race_id": "puente-mayorga-2027-san-roque",
     "nombre": "Carrera Popular Puente Mayorga",
     "kind": "nueva",
@@ -23533,12 +23527,6 @@
    {
     "race_id": "nocturna-anos-chiclana-ciudad-2027-chiclana-de-la-frontera",
     "nombre": "Carrera Nocturna 150 Años Chiclana Ciudad",
-    "kind": "nueva",
-    "detail": ""
-   },
-   {
-    "race_id": "5k-valdelagrana-2027-cadiz",
-    "nombre": "5K Valdelagrana",
     "kind": "nueva",
     "detail": ""
    },
@@ -24187,17 +24175,17 @@
    }
   },
   "descartes": {
-   "municipio fuera de la región": 1429,
+   "municipio fuera de la región": 1428,
    "ninguna distancia entre 4.5 y 42.5 km": 11,
    "no es carrera a pie": 2,
    "ya celebrada": 1
   },
-  "tras_deduplicar": 110,
-  "nuevas": 110,
+  "tras_deduplicar": 111,
+  "nuevas": 111,
   "actualizadas": 0,
-  "total_maestro": 110,
-  "publicadas": 3360,
-  "publicadas_region": 110,
+  "total_maestro": 111,
+  "publicadas": 3359,
+  "publicadas_region": 111,
   "cambios": [
    {
     "race_id": "san-silvestre-ciudad-lucena-2026-lucena",
@@ -24800,6 +24788,12 @@
     "detail": ""
    },
    {
+    "race_id": "canada-real-soriana-2027-cordoba",
+    "nombre": "Carrera Popular Cañada Real Soriana",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
     "race_id": "solidaria-cerebro-no-es-gris-2027-cordoba",
     "nombre": "Carrera solidaria El Cerebro no es Gris",
     "kind": "nueva",
@@ -24902,12 +24896,12 @@
    "ninguna distancia entre 4.5 y 42.5 km": 12,
    "no es carrera a pie": 14
   },
-  "tras_deduplicar": 152,
-  "nuevas": 152,
+  "tras_deduplicar": 150,
+  "nuevas": 150,
   "actualizadas": 0,
-  "total_maestro": 152,
-  "publicadas": 3512,
-  "publicadas_region": 152,
+  "total_maestro": 150,
+  "publicadas": 3509,
+  "publicadas_region": 150,
   "cambios": [
    {
     "race_id": "san-silvestre-torrenueva-costa-2026-torrenueva-costa",
@@ -24936,12 +24930,6 @@
    {
     "race_id": "san-silvestre-bastetana-2026-baza",
     "nombre": "San Silvestre Bastetana",
-    "kind": "nueva",
-    "detail": ""
-   },
-   {
-    "race_id": "snow-sierra-nevada-2027-nevada",
-    "nombre": "Snow Running Sierra Nevada",
     "kind": "nueva",
     "detail": ""
    },
@@ -25356,12 +25344,6 @@
    {
     "race_id": "cross-benefico-cortes-graena-2027-cortes-y-graena",
     "nombre": "Cross Benéfico Cortes y Graena",
-    "kind": "nueva",
-    "detail": ""
-   },
-   {
-    "race_id": "cxm-trail-condes-agrela-2027-granada",
-    "nombre": "CxM Trail Condes de Agrela",
     "kind": "nueva",
     "detail": ""
    },
@@ -25869,7 +25851,7 @@
   "nuevas": 66,
   "actualizadas": 0,
   "total_maestro": 66,
-  "publicadas": 3578,
+  "publicadas": 3575,
   "publicadas_region": 66,
   "cambios": [
    {
@@ -26315,7 +26297,7 @@
   "nuevas": 113,
   "actualizadas": 0,
   "total_maestro": 113,
-  "publicadas": 3691,
+  "publicadas": 3688,
   "publicadas_region": 113,
   "cambios": [
    {
@@ -27040,12 +27022,12 @@
    "no es carrera a pie": 9,
    "ya celebrada": 1
   },
-  "tras_deduplicar": 199,
-  "nuevas": 199,
+  "tras_deduplicar": 197,
+  "nuevas": 197,
   "actualizadas": 0,
-  "total_maestro": 199,
-  "publicadas": 3890,
-  "publicadas_region": 199,
+  "total_maestro": 197,
+  "publicadas": 3885,
+  "publicadas_region": 197,
   "cambios": [
    {
     "race_id": "navidad-estepona-2026-estepona",
@@ -27174,12 +27156,6 @@
     "detail": ""
    },
    {
-    "race_id": "sierra-blanca-marbella-2027-marbella",
-    "nombre": "Sierra Blanca Marbella",
-    "kind": "nueva",
-    "detail": ""
-   },
-   {
     "race_id": "media-maraton-internacional-torremolinos-2027-torremolinos",
     "nombre": "Media Maraton Internacional de Torremolinos",
     "kind": "nueva",
@@ -27290,12 +27266,6 @@
    {
     "race_id": "media-maraton-ciudad-malaga-2027-malaga",
     "nombre": "Media Maratón Ciudad de Málaga",
-    "kind": "nueva",
-    "detail": ""
-   },
-   {
-    "race_id": "medio-maraton-malaga-2027-malaga",
-    "nombre": "Medio Maratón de Málaga",
     "kind": "nueva",
     "detail": ""
    },
@@ -28281,15 +28251,15 @@
   },
   "descartes": {
    "ninguna distancia entre 4.5 y 42.5 km": 35,
-   "no es carrera a pie": 10,
+   "no es carrera a pie": 14,
    "municipio fuera de la región": 7
   },
-  "tras_deduplicar": 171,
-  "nuevas": 171,
+  "tras_deduplicar": 167,
+  "nuevas": 167,
   "actualizadas": 0,
-  "total_maestro": 171,
-  "publicadas": 4061,
-  "publicadas_region": 171,
+  "total_maestro": 167,
+  "publicadas": 4052,
+  "publicadas_region": 167,
   "cambios": [
    {
     "race_id": "nochebuena-gijon-2026-gijon",
@@ -28868,12 +28838,6 @@
     "detail": ""
    },
    {
-    "race_id": "biatlon-ciudad-gijon-2027-gijon",
-    "nombre": "Biatlón Ciudad de Gijón",
-    "kind": "nueva",
-    "detail": ""
-   },
-   {
     "race_id": "salmerona-5k-2027-langreo",
     "nombre": "Salmerona 5K",
     "kind": "nueva",
@@ -28934,12 +28898,6 @@
     "detail": ""
    },
    {
-    "race_id": "biatlon-candas-2027-carreno",
-    "nombre": "Biatlón de Candás",
-    "kind": "nueva",
-    "detail": ""
-   },
-   {
     "race_id": "esquilaera-puertu-ruenes-2027-penamellera-baja",
     "nombre": "La Esquilaera Puertu de Ruenes",
     "kind": "nueva",
@@ -28966,12 +28924,6 @@
    {
     "race_id": "trail-ubina-2027-lena",
     "nombre": "Trail de Ubiña",
-    "kind": "nueva",
-    "detail": ""
-   },
-   {
-    "race_id": "biatlon-villaviciosa-2027-villaviciosa",
-    "nombre": "Biatlón de Villaviciosa",
     "kind": "nueva",
     "detail": ""
    },
@@ -29008,12 +28960,6 @@
    {
     "race_id": "cross-subida-campa-torres-2027-gijon",
     "nombre": "Cross Subida a la Campa de Torres",
-    "kind": "nueva",
-    "detail": ""
-   },
-   {
-    "race_id": "triatle-ciudad-gijon-2027-gijon",
-    "nombre": "Triatle Ciudad de Gijón",
     "kind": "nueva",
     "detail": ""
    },
@@ -29356,16 +29302,16 @@
    }
   },
   "descartes": {
-   "municipio fuera de la región": 634,
+   "municipio fuera de la región": 633,
    "no es carrera a pie": 2,
    "ninguna distancia entre 4.5 y 42.5 km": 1
   },
-  "tras_deduplicar": 63,
-  "nuevas": 63,
+  "tras_deduplicar": 64,
+  "nuevas": 64,
   "actualizadas": 0,
-  "total_maestro": 63,
-  "publicadas": 4124,
-  "publicadas_region": 63,
+  "total_maestro": 64,
+  "publicadas": 4116,
+  "publicadas_region": 64,
   "cambios": [
    {
     "race_id": "san-silvestre-solidaria-barcense-2026-el-barco-de-avila",
@@ -29614,6 +29560,12 @@
     "detail": ""
    },
    {
+    "race_id": "bellotada-2027-diego-del-carpio",
+    "nombre": "Bellotada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
     "race_id": "anejos-2027-la-aldehuela",
     "nombre": "Carrera Los Anejos",
     "kind": "nueva",
@@ -29785,15 +29737,15 @@
   },
   "descartes": {
    "ninguna distancia entre 4.5 y 42.5 km": 8,
-   "municipio fuera de la región": 652,
+   "municipio fuera de la región": 650,
    "no es carrera a pie": 4
   },
-  "tras_deduplicar": 48,
-  "nuevas": 48,
+  "tras_deduplicar": 50,
+  "nuevas": 50,
   "actualizadas": 0,
-  "total_maestro": 48,
-  "publicadas": 4172,
-  "publicadas_region": 48,
+  "total_maestro": 50,
+  "publicadas": 4166,
+  "publicadas_region": 50,
   "cambios": [
    {
     "race_id": "san-silvestre-castrillo-val-2026-castrillo-del-val",
@@ -29814,6 +29766,12 @@
     "detail": ""
    },
    {
+    "race_id": "san-silvestre-villarcayesa-2026-villarcayo-de-merindad-de-cast",
+    "nombre": "San Silvestre Villarcayesa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
     "race_id": "san-silvestre-lermena-2026-lerma",
     "nombre": "San Silvestre Lermeña",
     "kind": "nueva",
@@ -29822,6 +29780,12 @@
    {
     "race_id": "sadhillvestre-contrerana-2026-contreras",
     "nombre": "Sadhillvestre Contrerana",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-valle-valdivielso-2026-merindad-de-valdivielso",
+    "nombre": "San Silvestre Valle de Valdivielso",
     "kind": "nueva",
     "detail": ""
    },
@@ -30122,16 +30086,16 @@
    }
   },
   "descartes": {
-   "municipio fuera de la región": 594,
+   "municipio fuera de la región": 593,
    "ninguna distancia entre 4.5 y 42.5 km": 4,
    "no es carrera a pie": 3
   },
-  "tras_deduplicar": 88,
-  "nuevas": 88,
+  "tras_deduplicar": 89,
+  "nuevas": 89,
   "actualizadas": 0,
-  "total_maestro": 88,
-  "publicadas": 4260,
-  "publicadas_region": 88,
+  "total_maestro": 89,
+  "publicadas": 4255,
+  "publicadas_region": 89,
   "cambios": [
    {
     "race_id": "navidad-astorga-2026-astorga",
@@ -30154,6 +30118,12 @@
    {
     "race_id": "san-silvestre-transobarriba-2026-valdefresno",
     "nombre": "San Silvestre Transobarriba 2026",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-villaquilambre-2026-villaquilambre",
+    "nombre": "San Silvestre de Villaquilambre",
     "kind": "nueva",
     "detail": ""
    },
@@ -30704,12 +30674,12 @@
    "ninguna distancia entre 4.5 y 42.5 km": 2,
    "no es carrera a pie": 9
   },
-  "tras_deduplicar": 44,
-  "nuevas": 44,
+  "tras_deduplicar": 43,
+  "nuevas": 43,
   "actualizadas": 0,
-  "total_maestro": 44,
-  "publicadas": 4304,
-  "publicadas_region": 44,
+  "total_maestro": 43,
+  "publicadas": 4298,
+  "publicadas_region": 43,
   "cambios": [
    {
     "race_id": "san-silvestre-macedonica-herrera-pisuerga-2026-herrera-de-pisuerga",
@@ -30792,12 +30762,6 @@
    {
     "race_id": "campeonato-espana-trail-subida-vertical-2027-barruelo-de-santullan",
     "nombre": "Campeonato de España Trail Running de Subida Vertical",
-    "kind": "nueva",
-    "detail": ""
-   },
-   {
-    "race_id": "cto-autonomico-subida-vertical-2027-barruelo-de-santullan",
-    "nombre": "Cto. Autonómico de Subida Vertical",
     "kind": "nueva",
     "detail": ""
    },
@@ -31022,7 +30986,7 @@
   "nuevas": 65,
   "actualizadas": 0,
   "total_maestro": 65,
-  "publicadas": 4369,
+  "publicadas": 4363,
   "publicadas_region": 65,
   "cambios": [
    {
@@ -31455,15 +31419,16 @@
   },
   "descartes": {
    "ninguna distancia entre 4.5 y 42.5 km": 9,
+   "excluida a mano": 1,
    "municipio fuera de la región": 667,
    "no es carrera a pie": 5
   },
-  "tras_deduplicar": 44,
-  "nuevas": 44,
+  "tras_deduplicar": 43,
+  "nuevas": 43,
   "actualizadas": 0,
-  "total_maestro": 44,
-  "publicadas": 4413,
-  "publicadas_region": 44,
+  "total_maestro": 43,
+  "publicadas": 4406,
+  "publicadas_region": 43,
   "cambios": [
    {
     "race_id": "san-silvestre-segoviana-2026-segovia",
@@ -31480,12 +31445,6 @@
    {
     "race_id": "vuelta-jardines-granja-2027-real-sitio-de-san-ildefonso",
     "nombre": "Vuelta a los Jardines de la Granja",
-    "kind": "nueva",
-    "detail": ""
-   },
-   {
-    "race_id": "infantil-vega-cantimpalos-2027-cantimpalos",
-    "nombre": "16ª CARRERA INFANTIL VEGA DE CANTIMPALOS",
     "kind": "nueva",
     "detail": ""
    },
@@ -31768,16 +31727,16 @@
    }
   },
   "descartes": {
-   "municipio fuera de la región": 687,
+   "municipio fuera de la región": 685,
    "ninguna distancia entre 4.5 y 42.5 km": 5,
-   "no es carrera a pie": 8
+   "no es carrera a pie": 9
   },
-  "tras_deduplicar": 25,
-  "nuevas": 25,
+  "tras_deduplicar": 26,
+  "nuevas": 26,
   "actualizadas": 0,
-  "total_maestro": 25,
-  "publicadas": 4438,
-  "publicadas_region": 25,
+  "total_maestro": 26,
+  "publicadas": 4432,
+  "publicadas_region": 26,
   "cambios": [
    {
     "race_id": "san-silvestre-solidaria-san-leonardo-2026-san-leonardo-de-yague",
@@ -31830,6 +31789,12 @@
    {
     "race_id": "neveros-vertical-2027-agreda",
     "nombre": "Neveros Vertical",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "medio-maraton-burgo-osma-2027-burgo-de-osma-ciudad-de-osma",
+    "nombre": "Medio Maratón El Burgo de Osma",
     "kind": "nueva",
     "detail": ""
    },
@@ -31976,7 +31941,7 @@
   "nuevas": 69,
   "actualizadas": 0,
   "total_maestro": 69,
-  "publicadas": 4507,
+  "publicadas": 4501,
   "publicadas_region": 69,
   "cambios": [
    {
@@ -32440,7 +32405,7 @@
   "nuevas": 49,
   "actualizadas": 0,
   "total_maestro": 49,
-  "publicadas": 4556,
+  "publicadas": 4550,
   "publicadas_region": 49,
   "cambios": [
    {
@@ -32776,16 +32741,16 @@
    }
   },
   "descartes": {
-   "municipio fuera de la región": 100,
-   "ninguna distancia entre 4.5 y 42.5 km": 13,
+   "municipio fuera de la región": 98,
+   "ninguna distancia entre 4.5 y 42.5 km": 14,
    "no es carrera a pie": 13
   },
-  "tras_deduplicar": 121,
-  "nuevas": 121,
+  "tras_deduplicar": 122,
+  "nuevas": 122,
   "actualizadas": 0,
-  "total_maestro": 121,
-  "publicadas": 4677,
-  "publicadas_region": 121,
+  "total_maestro": 122,
+  "publicadas": 4672,
+  "publicadas_region": 122,
   "cambios": [
    {
     "race_id": "solidaria-navidad-villanueva-serena-2026-villanueva-de-la-serena",
@@ -33478,6 +33443,12 @@
     "detail": ""
    },
    {
+    "race_id": "navidena-cortesina-2027-don-benito",
+    "nombre": "Carrera Navideña Cortesina",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
     "race_id": "san-silvestre-lacara-2027-montijo",
     "nombre": "San Silvestre de Lácara",
     "kind": "nueva",
@@ -33560,7 +33531,7 @@
   "nuevas": 62,
   "actualizadas": 0,
   "total_maestro": 62,
-  "publicadas": 4739,
+  "publicadas": 4734,
   "publicadas_region": 62,
   "cambios": [
    {
@@ -33940,1084 +33911,6 @@
  },
  {
   "fecha": "2026-12-24",
-  "region_id": "provincia-de-almeria",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 3,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 1140,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 433,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 40,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 1,
-    "error": null
-   }
-  },
-  "descartes": {
-   "municipio fuera de la región": 1408,
-   "ninguna distancia entre 4.5 y 42.5 km": 5,
-   "no es carrera a pie": 14
-  },
-  "tras_deduplicar": 114,
-  "nuevas": 0,
-  "actualizadas": 114,
-  "total_maestro": 114,
-  "publicadas": 4739,
-  "publicadas_region": 114,
-  "cambios": [],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-cadiz",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 2,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 1140,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 433,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 100,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   }
-  },
-  "descartes": {
-   "municipio fuera de la región": 1301,
-   "no es carrera a pie": 21,
-   "ninguna distancia entre 4.5 y 42.5 km": 8
-  },
-  "tras_deduplicar": 190,
-  "nuevas": 0,
-  "actualizadas": 190,
-  "total_maestro": 192,
-  "publicadas": 4737,
-  "publicadas_region": 190,
-  "cambios": [
-   {
-    "race_id": "5k-valdelagrana-2027-cadiz",
-    "nombre": "5K Valdelagrana",
-    "kind": "fecha_concretada",
-    "detail": "2027-09-05"
-   },
-   {
-    "race_id": "sherry-maraton-2027-jerez-de-la-frontera",
-    "nombre": "Sherry Maratón",
-    "kind": "fusionada",
-    "detail": "sherry-marathon-jerez-frontera-2027-jerez-de-la-frontera"
-   },
-   {
-    "race_id": "5k-valdelagrana-2027-el-puerto-de-santa-maria",
-    "nombre": "5K Valdelagrana",
-    "kind": "fusionada",
-    "detail": "5k-valdelagrana-2027-cadiz"
-   }
-  ],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-cordoba",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 1140,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 433,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 47,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 1,
-    "error": null
-   }
-  },
-  "descartes": {
-   "municipio fuera de la región": 1428,
-   "ninguna distancia entre 4.5 y 42.5 km": 11,
-   "no es carrera a pie": 2,
-   "ya celebrada": 1
-  },
-  "tras_deduplicar": 111,
-  "nuevas": 1,
-  "actualizadas": 110,
-  "total_maestro": 111,
-  "publicadas": 4738,
-  "publicadas_region": 111,
-  "cambios": [
-   {
-    "race_id": "canada-real-soriana-2027-cordoba",
-    "nombre": "Carrera Popular Cañada Real Soriana",
-    "kind": "nueva",
-    "detail": ""
-   }
-  ],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-granada",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 1,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 1140,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 433,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 65,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   }
-  },
-  "descartes": {
-   "municipio fuera de la región": 1343,
-   "ninguna distancia entre 4.5 y 42.5 km": 12,
-   "no es carrera a pie": 14
-  },
-  "tras_deduplicar": 150,
-  "nuevas": 0,
-  "actualizadas": 150,
-  "total_maestro": 152,
-  "publicadas": 4736,
-  "publicadas_region": 150,
-  "cambios": [
-   {
-    "race_id": "snow-sierra-nevada-2027-nevada",
-    "nombre": "16 Snow Running Sierra Nevada 2027",
-    "kind": "fecha_concretada",
-    "detail": "2027-02-06"
-   },
-   {
-    "race_id": "snow-sierra-nevada-2027-nevada",
-    "nombre": "16 Snow Running Sierra Nevada 2027",
-    "kind": "inscripcion_abierta",
-    "detail": ""
-   },
-   {
-    "race_id": "cxm-trail-condes-agrela-2027-granada",
-    "nombre": "CxM Trail Condes de Agrela 32K",
-    "kind": "fecha_concretada",
-    "detail": "2027-08-28"
-   },
-   {
-    "race_id": "snow-sierra-nevada-2027-monachil",
-    "nombre": "16 Snow Running Sierra Nevada 2027",
-    "kind": "fusionada",
-    "detail": "snow-sierra-nevada-2027-nevada"
-   },
-   {
-    "race_id": "cxm-trail-condes-agrela-32k-2027-pinos-puente",
-    "nombre": "CxM Trail Condes de Agrela 32K",
-    "kind": "fusionada",
-    "detail": "cxm-trail-condes-agrela-2027-granada"
-   }
-  ],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-huelva",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 2,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 1140,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 433,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 33,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 3,
-    "error": null
-   }
-  },
-  "descartes": {
-   "municipio fuera de la región": 1480,
-   "ninguna distancia entre 4.5 y 42.5 km": 5,
-   "no es carrera a pie": 3,
-   "ya celebrada": 2
-  },
-  "tras_deduplicar": 66,
-  "nuevas": 0,
-  "actualizadas": 66,
-  "total_maestro": 66,
-  "publicadas": 4736,
-  "publicadas_region": 66,
-  "cambios": [],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-jaen",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 2,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 1140,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 433,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 33,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   }
-  },
-  "descartes": {
-   "ninguna distancia entre 4.5 y 42.5 km": 12,
-   "municipio fuera de la región": 1411,
-   "no es carrera a pie": 6
-  },
-  "tras_deduplicar": 113,
-  "nuevas": 0,
-  "actualizadas": 113,
-  "total_maestro": 113,
-  "publicadas": 4736,
-  "publicadas_region": 113,
-  "cambios": [],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-malaga",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 1,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 1140,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 433,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 110,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 2,
-    "error": null
-   }
-  },
-  "descartes": {
-   "municipio fuera de la región": 1296,
-   "ninguna distancia entre 4.5 y 42.5 km": 19,
-   "no es carrera a pie": 9,
-   "ya celebrada": 1
-  },
-  "tras_deduplicar": 197,
-  "nuevas": 0,
-  "actualizadas": 197,
-  "total_maestro": 199,
-  "publicadas": 4734,
-  "publicadas_region": 197,
-  "cambios": [
-   {
-    "race_id": "sierra-blanca-marbella-2027-marbella",
-    "nombre": "Sierra Blanca Marbella",
-    "kind": "fusionada",
-    "detail": "maraton-sierra-blanca-break-your-limits-2027-marbella"
-   },
-   {
-    "race_id": "medio-maraton-malaga-2027-malaga",
-    "nombre": "Medio Maratón de Málaga",
-    "kind": "fusionada",
-    "detail": "media-maraton-ciudad-malaga-2027-malaga"
-   }
-  ],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "asturias",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 5,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 188,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 98,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 77,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 1,
-    "error": null
-   }
-  },
-  "descartes": {
-   "ninguna distancia entre 4.5 y 42.5 km": 35,
-   "no es carrera a pie": 14,
-   "municipio fuera de la región": 7
-  },
-  "tras_deduplicar": 167,
-  "nuevas": 0,
-  "actualizadas": 167,
-  "total_maestro": 171,
-  "publicadas": 4730,
-  "publicadas_region": 167,
-  "cambios": [
-   {
-    "race_id": "biatlon-ciudad-gijon-2027-gijon",
-    "nombre": "Biatlón Ciudad de Gijón",
-    "kind": "excluida",
-    "detail": "no es una carrera a pie"
-   },
-   {
-    "race_id": "biatlon-candas-2027-carreno",
-    "nombre": "Biatlón de Candás",
-    "kind": "excluida",
-    "detail": "no es una carrera a pie"
-   },
-   {
-    "race_id": "biatlon-villaviciosa-2027-villaviciosa",
-    "nombre": "Biatlón de Villaviciosa",
-    "kind": "excluida",
-    "detail": "no es una carrera a pie"
-   },
-   {
-    "race_id": "triatle-ciudad-gijon-2027-gijon",
-    "nombre": "Triatle Ciudad de Gijón",
-    "kind": "excluida",
-    "detail": "no es una carrera a pie"
-   }
-  ],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-avila",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 520,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 205,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 31,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   }
-  },
-  "descartes": {
-   "municipio fuera de la región": 633,
-   "no es carrera a pie": 2,
-   "ninguna distancia entre 4.5 y 42.5 km": 1
-  },
-  "tras_deduplicar": 64,
-  "nuevas": 1,
-  "actualizadas": 63,
-  "total_maestro": 64,
-  "publicadas": 4731,
-  "publicadas_region": 64,
-  "cambios": [
-   {
-    "race_id": "bellotada-2027-diego-del-carpio",
-    "nombre": "Bellotada",
-    "kind": "nueva",
-    "detail": ""
-   }
-  ],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-burgos",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 2,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 520,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 205,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 13,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   }
-  },
-  "descartes": {
-   "ninguna distancia entre 4.5 y 42.5 km": 8,
-   "municipio fuera de la región": 650,
-   "no es carrera a pie": 4
-  },
-  "tras_deduplicar": 50,
-  "nuevas": 2,
-  "actualizadas": 48,
-  "total_maestro": 50,
-  "publicadas": 4733,
-  "publicadas_region": 50,
-  "cambios": [
-   {
-    "race_id": "san-silvestre-villarcayesa-2026-villarcayo-de-merindad-de-cast",
-    "nombre": "San Silvestre Villarcayesa",
-    "kind": "nueva",
-    "detail": ""
-   },
-   {
-    "race_id": "san-silvestre-valle-valdivielso-2026-merindad-de-valdivielso",
-    "nombre": "San Silvestre Valle de Valdivielso",
-    "kind": "nueva",
-    "detail": ""
-   }
-  ],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-leon",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 2,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 520,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 205,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 26,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   }
-  },
-  "descartes": {
-   "municipio fuera de la región": 593,
-   "ninguna distancia entre 4.5 y 42.5 km": 4,
-   "no es carrera a pie": 3
-  },
-  "tras_deduplicar": 89,
-  "nuevas": 1,
-  "actualizadas": 88,
-  "total_maestro": 89,
-  "publicadas": 4734,
-  "publicadas_region": 89,
-  "cambios": [
-   {
-    "race_id": "san-silvestre-villaquilambre-2026-villaquilambre",
-    "nombre": "San Silvestre de Villaquilambre",
-    "kind": "nueva",
-    "detail": ""
-   }
-  ],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-palencia",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 520,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 205,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 13,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   }
-  },
-  "descartes": {
-   "municipio fuera de la región": 655,
-   "ninguna distancia entre 4.5 y 42.5 km": 2,
-   "no es carrera a pie": 9
-  },
-  "tras_deduplicar": 43,
-  "nuevas": 0,
-  "actualizadas": 43,
-  "total_maestro": 44,
-  "publicadas": 4733,
-  "publicadas_region": 43,
-  "cambios": [
-   {
-    "race_id": "cto-autonomico-subida-vertical-2027-barruelo-de-santullan",
-    "nombre": "Cto. Autonómico de Subida Vertical",
-    "kind": "fusionada",
-    "detail": "campeonato-espana-trail-subida-vertical-2027-barruelo-de-santullan"
-   }
-  ],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-salamanca",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 520,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 205,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 26,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   }
-  },
-  "descartes": {
-   "municipio fuera de la región": 635,
-   "ninguna distancia entre 4.5 y 42.5 km": 5,
-   "no es carrera a pie": 9
-  },
-  "tras_deduplicar": 65,
-  "nuevas": 0,
-  "actualizadas": 65,
-  "total_maestro": 65,
-  "publicadas": 4733,
-  "publicadas_region": 65,
-  "cambios": [],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-segovia",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 9,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 520,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 205,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 21,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   }
-  },
-  "descartes": {
-   "ninguna distancia entre 4.5 y 42.5 km": 9,
-   "municipio fuera de la región": 667,
-   "no es carrera a pie": 5
-  },
-  "tras_deduplicar": 44,
-  "nuevas": 0,
-  "actualizadas": 44,
-  "total_maestro": 44,
-  "publicadas": 4733,
-  "publicadas_region": 44,
-  "cambios": [],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-soria",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 520,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 205,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 16,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   }
-  },
-  "descartes": {
-   "municipio fuera de la región": 685,
-   "ninguna distancia entre 4.5 y 42.5 km": 5,
-   "no es carrera a pie": 9
-  },
-  "tras_deduplicar": 26,
-  "nuevas": 1,
-  "actualizadas": 25,
-  "total_maestro": 26,
-  "publicadas": 4734,
-  "publicadas_region": 26,
-  "cambios": [
-   {
-    "race_id": "medio-maraton-burgo-osma-2027-burgo-de-osma-ciudad-de-osma",
-    "nombre": "Medio Maratón El Burgo de Osma",
-    "kind": "nueva",
-    "detail": ""
-   }
-  ],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-valladolid",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 520,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 205,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 24,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   }
-  },
-  "descartes": {
-   "municipio fuera de la región": 623,
-   "ninguna distancia entre 4.5 y 42.5 km": 6,
-   "no es carrera a pie": 5
-  },
-  "tras_deduplicar": 69,
-  "nuevas": 0,
-  "actualizadas": 69,
-  "total_maestro": 69,
-  "publicadas": 4734,
-  "publicadas_region": 69,
-  "cambios": [],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-segovia",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 9,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 520,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 205,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 21,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   }
-  },
-  "descartes": {
-   "ninguna distancia entre 4.5 y 42.5 km": 9,
-   "excluida a mano": 1,
-   "municipio fuera de la región": 667,
-   "no es carrera a pie": 5
-  },
-  "tras_deduplicar": 43,
-  "nuevas": 0,
-  "actualizadas": 43,
-  "total_maestro": 44,
-  "publicadas": 4733,
-  "publicadas_region": 43,
-  "cambios": [
-   {
-    "race_id": "infantil-vega-cantimpalos-2027-cantimpalos",
-    "nombre": "16ª CARRERA INFANTIL VEGA DE CANTIMPALOS",
-    "kind": "excluida",
-    "detail": "Es la prueba infantil de la carrera de Cantimpalos, que ya sale aparte."
-   }
-  ],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-soria",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 520,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 205,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 16,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   }
-  },
-  "descartes": {
-   "municipio fuera de la región": 685,
-   "ninguna distancia entre 4.5 y 42.5 km": 5,
-   "no es carrera a pie": 9
-  },
-  "tras_deduplicar": 26,
-  "nuevas": 0,
-  "actualizadas": 26,
-  "total_maestro": 26,
-  "publicadas": 4733,
-  "publicadas_region": 26,
-  "cambios": [],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-valladolid",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 520,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 205,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 24,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   }
-  },
-  "descartes": {
-   "municipio fuera de la región": 623,
-   "ninguna distancia entre 4.5 y 42.5 km": 6,
-   "no es carrera a pie": 5
-  },
-  "tras_deduplicar": 69,
-  "nuevas": 0,
-  "actualizadas": 69,
-  "total_maestro": 69,
-  "publicadas": 4733,
-  "publicadas_region": 69,
-  "cambios": [],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
   "region_id": "cantabria",
   "fuentes": {
    "sportmaniacs": {
@@ -35060,7 +33953,7 @@
   "nuevas": 69,
   "actualizadas": 0,
   "total_maestro": 69,
-  "publicadas": 4802,
+  "publicadas": 4803,
   "publicadas_region": 69,
   "cambios": [
    {
@@ -35478,55 +34371,6 @@
     "detail": ""
    }
   ],
-  "email": true
- },
- {
-  "fecha": "2026-12-24",
-  "region_id": "provincia-de-zamora",
-  "fuentes": {
-   "sportmaniacs": {
-    "estado": "ok",
-    "carreras": 1,
-    "error": null
-   },
-   "youevent": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   },
-   "running_life": {
-    "estado": "ok",
-    "carreras": 520,
-    "error": null
-   },
-   "gotrail": {
-    "estado": "ok",
-    "carreras": 205,
-    "error": null
-   },
-   "dorsal_pro": {
-    "estado": "ok",
-    "carreras": 12,
-    "error": null
-   },
-   "correrjuntos": {
-    "estado": "ok",
-    "carreras": 0,
-    "error": null
-   }
-  },
-  "descartes": {
-   "municipio fuera de la región": 659,
-   "no es carrera a pie": 1,
-   "ninguna distancia entre 4.5 y 42.5 km": 1
-  },
-  "tras_deduplicar": 49,
-  "nuevas": 0,
-  "actualizadas": 49,
-  "total_maestro": 49,
-  "publicadas": 4733,
-  "publicadas_region": 49,
-  "cambios": [],
   "email": true
  }
 ]
