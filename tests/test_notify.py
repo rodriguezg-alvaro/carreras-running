@@ -246,3 +246,38 @@ def test_sources_block_html():
     assert "running.life" in email.html and "Agregador" in email.html   # nombre y tipo del adaptador
     assert "Bloqueada" in email.html and "BlockedBySite: 403" in email.html
     assert ">385<" in email.html
+
+
+def test_limits_new_changes_and_upcoming():
+    from datetime import timedelta
+
+    news = [race(f"n{i}", f"Nueva {i:02d}", date(2027, 3, 1) + timedelta(days=i)) for i in range(14)]
+    # 14 inscripciones abiertas y 1 cancelada: la cancelada tiene prioridad aunque vaya después
+    chg = [{"race_id": f"n{i}", "nombre": f"Nueva {i:02d}", "kind": "inscripcion_abierta", "detail": ""}
+           for i in range(14)]
+    chg.append({"race_id": "c", "nombre": "Trail Rascafría", "kind": "cancelada", "detail": ""})
+    chg += [{"race_id": r.race_id, "nombre": r.nombre, "kind": "nueva"} for r in news]
+    # 12 carreras esta semana: solo 3 con distancias relevantes, y van al final del día
+    week = [race(f"w{i}", f"Semana {i:02d}", date(2026, 12, 22), distancias_km=[7.0], hora_salida=f"0{i % 10}:00")
+            for i in range(9)]
+    week += [race("r5", "Relevante 5K", date(2026, 12, 26), distancias_km=[5.5]),
+             race("r10", "Relevante 10K", date(2026, 12, 27), distancias_km=[10.4]),
+             race("rm", "Relevante media", date(2026, 12, 27), distancias_km=[21.0975])]
+    email = build_email({**RUN, "cambios": chg}, [*RACES, *news, *week], "Comunidad de Madrid")
+    text = email.text
+
+    new_part = text.split("== CARRERAS NUEVAS (14) ==")[1].split("== CAMBIOS")[0]
+    assert new_part.count("\n- Nueva") == 10 and "Nueva 09" in new_part and "Nueva 10" not in new_part
+    assert "… y 4 más en la web" in new_part
+
+    chg_part = text.split("== CAMBIOS (15) ==")[1].split("== PRÓXIMOS")[0]
+    assert chg_part.index("Canceladas (1)") < chg_part.index("Inscripción abierta (9 de 14)")
+    assert chg_part.count("\n- ") == 10 and "… y 5 cambios más en la web" in chg_part
+
+    up_part = text.split("== PRÓXIMOS 7 DÍAS (12) ==")[1].split("== FUENTES")[0]
+    assert up_part.count("\n- ") == 10
+    assert all(n in up_part for n in ("Relevante 5K", "Relevante 10K", "Relevante media"))
+    assert "Semana 07" not in up_part and "Semana 06" in up_part   # caen las últimas no relevantes
+    assert up_part.index("Semana 00") < up_part.index("Relevante 5K")  # y se muestran por fecha
+    assert "… y 2 más en la web (primero salen las de 5K, 10K, media y maratón)" in up_part
+    assert "9 de 14" in email.html and "5 cambios más en la web" in email.html
