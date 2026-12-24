@@ -10,6 +10,14 @@
 #            `excluida` y deja de publicarse.
 #   add:     carrera que no publica ninguna fuente. Pasa por los mismos filtros.
 
-merge: []
+merge:
+  - reason: Misma carrera, el mismo día, con dos nombres.
+    urls:
+      - https://running.life/es/carrera/media-maraton-ciudad-de-malaga
+      - https://www.correrjuntos.com/carreras/media-maraton-malaga
+  - reason: Misma carrera (Sierra Blanca, Marbella) con dos nombres.
+    urls:
+      - https://www.dorsal.pro/carreras/marbella/maraton-sierra-blanca-break-your-limits
+      - https://www.dorsal.pro/carreras/marbella/sierra-blanca-marbella-32-km
 exclude: []
 add: []

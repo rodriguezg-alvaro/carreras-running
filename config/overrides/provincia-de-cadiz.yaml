@@ -10,6 +10,10 @@
 #            `excluida` y deja de publicarse.
 #   add:     carrera que no publica ninguna fuente. Pasa por los mismos filtros.
 
-merge: []
+merge:
+  - reason: Misma carrera (Sherry Marathon, Jerez) con dos nombres.
+    urls:
+      - https://www.dorsal.pro/carreras/jerez-de-la-frontera/sherry-marathon-jerez
+      - https://www.dorsal.pro/carreras/jerez-de-la-frontera/sherry-maraton-15-km
 exclude: []
 add: []

@@ -10,6 +10,10 @@
 #            `excluida` y deja de publicarse.
 #   add:     carrera que no publica ninguna fuente. Pasa por los mismos filtros.
 
-merge: []
+merge:
+  - reason: Misma subida vertical en Barruelo de Santullán, puntuable para dos campeonatos.
+    urls:
+      - https://running.life/es/carrera/campeonato-de-espana-trail-running-de-subida-vertical
+      - https://www.dorsal.pro/carreras/barruelo-de-santullan/cto-autonomico-de-subida-vertical-5-5-km
 exclude: []
 add: []

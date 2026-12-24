@@ -11,5 +11,7 @@
 #   add:     carrera que no publica ninguna fuente. Pasa por los mismos filtros.
 
 merge: []
-exclude: []
+exclude:
+  - url: https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8636
+    reason: Es la prueba infantil de la carrera de Cantimpalos, que ya sale aparte.
 add: []

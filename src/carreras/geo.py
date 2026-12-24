@@ -39,8 +39,8 @@ def normalize_place(name: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
-# Municipios que se llaman como una palabra corriente («Trail La Torre», «Casino Real»).
-_COMMON_WORDS = {"la carrera", "la torre", "real"}
+# Municipios que se llaman como una palabra corriente («Trail La Torre», «Sierra Nevada»).
+_COMMON_WORDS = {"la carrera", "la torre", "nevada", "real"}
 
 
 def _haystack(name: str) -> str:

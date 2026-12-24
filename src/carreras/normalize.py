@@ -190,8 +190,8 @@ TRAIL_HINTS = {"trail", "montana", "mountain"}
 # Pruebas que no son carreras a pie aunque lleven distancia.
 NOT_RUNNING = re.compile(
     r"\b(natacion|swim|open water|aguas abiertas|patinaje|patines|roller|ducross|aquarun|"
-    # castellano, catalán (triatló) y euskera (triatloia)
-    r"(?:tria|dua|acua|aqua|cuadria|quadria)th?lo\w*|trirelay|ironman|swimrun|swim run|ciclismo|cicloturista|btt|mtb|gravel|"
+    # castellano, catalán (triatló), asturiano (triatle) y euskera (triatloia)
+    r"(?:tria|dua|acua|aqua|cuadria|quadria)th?lo\w*|triatle|biatlon|trirelay|ironman|swimrun|swim run|ciclismo|cicloturista|btt|mtb|gravel|"
     r"bike|bici|marcha nordica|nordic walking|obstaculos|spartan|hyrox|hyatlon|deka|padel|pickleball)\b"
 )
 NOT_RUNNING_HINTS = {"obstaculos", "triathlon", "swimbike", "nordic", "walking"}

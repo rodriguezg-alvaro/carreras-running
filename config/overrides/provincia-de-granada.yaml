@@ -10,6 +10,10 @@
 #            `excluida` y deja de publicarse.
 #   add:     carrera que no publica ninguna fuente. Pasa por los mismos filtros.
 
-merge: []
+merge:
+  - reason: Misma carrera (32 km); una fuente la pone en Granada capital y sin día.
+    urls:
+      - https://www.dorsal.pro/carreras/granada/cxm-trail-condes-de-agrela
+      - https://running.life/es/carrera/cxm-trail-condes-de-agrela-32k
 exclude: []
 add: []
