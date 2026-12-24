@@ -42080,5 +42080,54 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "region_id": "provincia-de-a-coruna",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 3,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 417,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 138,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 108,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 17,
+   "municipio fuera de la región": 349,
+   "ninguna distancia entre 4.5 y 42.5 km": 17
+  },
+  "tras_deduplicar": 181,
+  "nuevas": 0,
+  "actualizadas": 181,
+  "total_maestro": 181,
+  "publicadas": 6347,
+  "publicadas_region": 181,
+  "cambios": [],
+  "email": true
  }
 ]
