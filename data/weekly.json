@@ -10,6 +10,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T00:50+01:00",
    "segundos": 328
+  },
+  "provincia-de-alava": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 41,
+   "nuevas": 0,
+   "fin": "2026-12-25T00:52+01:00",
+   "segundos": 94
   }
  }
 }

@@ -42129,5 +42129,55 @@
   "publicadas_region": 181,
   "cambios": [],
   "email": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "region_id": "provincia-de-alava",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 359,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 173,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 16,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 463,
+   "no es carrera a pie": 6,
+   "excluida a mano": 1,
+   "ninguna distancia entre 4.5 y 42.5 km": 8
+  },
+  "tras_deduplicar": 41,
+  "nuevas": 0,
+  "actualizadas": 41,
+  "total_maestro": 41,
+  "publicadas": 6347,
+  "publicadas_region": 41,
+  "cambios": [],
+  "email": true
  }
 ]
