@@ -18,7 +18,7 @@ Se eligió Buttondown porque su API está incluida en el plan gratuito (hasta 10
 3. **Activar el formulario de la web**: en `site/index.html`, poner el usuario en `NEWSLETTER_USERNAME` (hecho: `newsletter_carreras`). Mientras esté vacío, el formulario sale desactivado con el texto «Muy pronto». El nombre de usuario no es secreto.
 4. Comprobar en Settings → Embedding que la dirección del formulario es `https://buttondown.com/api/emails/embed-subscribe/<usuario>` y que el campo del email se llama `email`. Es lo que usa la web; si Buttondown muestra otra cosa, hay que cambiarla en `setupNewsletter()`.
 5. **Clave de la API**: crearla en Buttondown (Settings → API) y guardarla en GitHub como *secret* `BUTTONDOWN_API_KEY` (Settings → Secrets and variables → Actions). Nunca en el repositorio.
-6. **Modo de envío**: por defecto el workflow crea cada newsletter como **borrador** en Buttondown, para revisarla y enviarla a mano. Cuando todo esté bien, crear la *variable* `NEWSLETTER_STATUS` = `about_to_send` y se enviará sola cada lunes.
+6. **Modo de envío**: por defecto el workflow crea cada newsletter como **borrador** en Buttondown, para revisarla y enviarla a mano. Cuando todo esté bien, crear la *variable* `NEWSLETTER_STATUS` = `about_to_send` y se enviará sola cada lunes. En ese modo el código añade la cabecera `X-Buttondown-Live-Dangerously: true`, que Buttondown exige para enviar por la API (si falta, responde 400 `sending_requires_confirmation`).
 
 ## Cómo funciona cada semana
 
