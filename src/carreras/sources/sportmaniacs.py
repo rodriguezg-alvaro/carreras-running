@@ -24,7 +24,7 @@ from urllib.parse import urljoin
 
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
-from carreras.geo import normalize_place, province_keys
+from carreras.geo import municipality_in_name, normalize_place, province_keys
 from carreras.models import RawRace, RegionQuery, SourceKind
 from carreras.sources._html import HttpGetter, json_ld, text
 from carreras.sources.base import register
@@ -85,6 +85,10 @@ class SportmaniacsAdapter:
             if normalize_place(race.province or "") not in provinces:
                 log.info("sportmaniacs: %s es de %s, no de %s", race.name, race.province, query.name)
                 continue
+            if normalize_place(race.municipality or "") in provinces:
+                # A veces ponen la capital por defecto: «IV Trail la Foguera (Canals)», en Valencia.
+                better = municipality_in_name(race.name, query.municipalities, race.municipality or "")
+                race.municipality = better or race.municipality
             race.source_url = card["url"]
             yield race
 

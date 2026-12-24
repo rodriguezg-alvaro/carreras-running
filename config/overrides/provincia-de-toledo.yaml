@@ -10,6 +10,10 @@
 #            `excluida` y deja de publicarse.
 #   add:     carrera que no publica ninguna fuente. Pasa por los mismos filtros.
 
-merge: []
+merge:
+  - reason: Misma carrera (26/12/2026, Sonseca) con dos nombres.
+    urls:
+      - https://running.life/es/carrera/carrera-del-mazapan
+      - https://sportmaniacs.com/es/races/vi-carrera-del-mazapan-de-sonseca
 exclude: []
 add: []

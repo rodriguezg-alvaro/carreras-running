@@ -10,6 +10,10 @@
 #            `excluida` y deja de publicarse.
 #   add:     carrera que no publica ninguna fuente. Pasa por los mismos filtros.
 
-merge: []
+merge:
+  - reason: Misma carrera (Camovi), con el mismo día y las mismas distancias, con dos nombres.
+    urls:
+      - https://running.life/es/carrera/camovi-carreira-por-montana-montes-de-viveiro
+      - https://running.life/es/carrera/gran-premio-xacobeo-galicia
 exclude: []
 add: []

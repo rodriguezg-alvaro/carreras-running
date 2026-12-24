@@ -120,7 +120,8 @@ def test_classify_type(kw, expected):
 @pytest.mark.parametrize(
     "name",
     ["100X100 OPEN SWIM ALCORCÓN", "Liga de Maratones de Patinaje - Roller Maratón", "Duatlón de Valdebebas",
-     "Aquatlon Aquopolis", "Swimrun Madrid", "Gran Triatlón Madrid"],
+     "Aquatlon Aquopolis", "Swimrun Madrid", "Gran Triatlón Madrid", "Triatló Ciutat de Mataró",
+     "Añorgako Duatloia", "Galdakaoko Duatloi Txiki", "Aquatló CNB", "Ironman 70.3 Valencia", "Duatlón Cross"],
 )
 def test_not_running(name):
     assert not is_running_race(raw(name=name))

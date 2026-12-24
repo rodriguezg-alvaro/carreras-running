@@ -39,6 +39,27 @@ def normalize_place(name: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+# Municipios que se llaman como una palabra corriente («Trail La Torre», «Casino Real»).
+_COMMON_WORDS = {"la carrera", "la torre", "real"}
+
+
+def _haystack(name: str) -> str:
+    return f" {normalize_place(re.sub(r'[-–—()/]', ' ', name))} "
+
+
+def in_name(name: str, place: str) -> bool:
+    return bool(place) and f" {normalize_place(place)} " in _haystack(name)
+
+
+def municipality_in_name(name: str, known: frozenset[str], current: str) -> str | None:
+    """El municipio de la región que aparece en el nombre (el más largo), si no es el actual."""
+    if in_name(name, current):
+        return None
+    haystack = _haystack(name)
+    found = [m for m in known if m not in _COMMON_WORDS and f" {m} " in haystack]
+    return max(found, key=len) if found else None
+
+
 class Municipalities:
     """Lista de municipios de una región, cargada del CSV de config/municipios/."""
 

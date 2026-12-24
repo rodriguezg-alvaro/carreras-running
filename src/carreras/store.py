@@ -19,6 +19,7 @@ from typing import Any
 
 from carreras.dedupe import same_race
 from carreras.models import Race, RaceStatus, RegistrationStatus
+from carreras.normalize import is_running_name
 
 log = logging.getLogger(__name__)
 
@@ -304,8 +305,11 @@ def update_master(
     for s in stored:
         r = s.race
         reason = next((excluded[u] for u in r.urls_fuente if u in excluded), None) if excluded else None
+        note = f"excluida a mano: {reason}"
+        if not reason and not is_running_name(r.nombre):
+            # Entró antes de que las reglas reconocieran ese deporte.
+            reason = note = "no es una carrera a pie"
         if r.region_id == region_id and reason and r.estado != RaceStatus.EXCLUIDA:
-            note = f"excluida a mano: {reason}"
             s.race = r.model_copy(update={
                 "estado": RaceStatus.EXCLUIDA, "notas": "; ".join(filter(None, [r.notas, note])),
             })

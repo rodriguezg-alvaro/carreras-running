@@ -30,6 +30,7 @@ def test_label_parts():
 def test_municipality_in_name():
     assert municipality_in_name("IBERIKA TRAIL - MataElPino", KNOWN, "Madrid") == "mataelpino"
     assert municipality_in_name("10K Sanchinarro", KNOWN, "Madrid") is None
+    assert municipality_in_name("La Carrera de la Mujer", frozenset({"la carrera"}), "Ávila") is None
     assert municipality_in_name("San Silvestre de Madrid", KNOWN, "Madrid") is None
     # Si el nombre ya contiene el municipio de la ficha, no se cambia por otro.
     assert municipality_in_name("Carrera Popular de Humanes de Madrid", KNOWN, "Humanes de Madrid") is None

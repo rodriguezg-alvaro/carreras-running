@@ -201,3 +201,10 @@ def test_rows_that_arrive_merged_retire_the_spare_one():
     stored, _ = run(stored, [a, b_again], D0 + timedelta(days=21), ok=("youevent", "running_life"))
     back = next(s.race for s in stored if s.race.race_id == "villaretrail")
     assert back.estado == RaceStatus.ACTIVA and "duplicado" not in (back.notas or "")
+
+
+def test_other_sports_already_stored_are_excluded_not_deleted():
+    stored = [StoredRace(race("Duatló Ciutat de Badalona"), 0), StoredRace(race(race_id="otra", url="https://x/otra"), 0)]
+    stored, report = run(stored, [], D0 + timedelta(days=7))
+    assert [s.race.estado for s in stored] == [RaceStatus.EXCLUIDA, RaceStatus.ACTIVA]
+    assert stored[0].race.notas == "no es una carrera a pie"

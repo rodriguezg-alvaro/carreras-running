@@ -26,7 +26,7 @@ from urllib.parse import urljoin
 
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
-from carreras.geo import normalize_place
+from carreras.geo import in_name, municipality_in_name, normalize_place
 from carreras.models import RawRace, RegionQuery, SourceKind
 from carreras.sources._html import HttpGetter, json_ld, text
 from carreras.sources.base import register
@@ -53,23 +53,6 @@ def label_parts(label: str) -> tuple[list[str], str | None]:
         elif key in TYPE_HINTS:
             hint = TYPE_HINTS[key]
     return distances, hint
-
-
-def _haystack(name: str) -> str:
-    return f" {normalize_place(re.sub(r'[-–—()/]', ' ', name))} "
-
-
-def in_name(name: str, place: str) -> bool:
-    return bool(place) and f" {normalize_place(place)} " in _haystack(name)
-
-
-def municipality_in_name(name: str, known: frozenset[str], current: str) -> str | None:
-    """El municipio de la región que aparece en el nombre (el más largo), si no es el actual."""
-    if in_name(name, current):
-        return None
-    haystack = _haystack(name)
-    found = [m for m in known if f" {m} " in haystack]
-    return max(found, key=len) if found else None
 
 
 @register
