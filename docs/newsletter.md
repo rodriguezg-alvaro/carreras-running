@@ -26,8 +26,8 @@ En el job «Email semanal» de `weekly.yml`, después del email al propietario:
 
 - `python -m carreras.newsletter --region <región>` prepara un email con el mismo estilo que el del propietario, pero más corto. Tiene tres secciones:
   1. **Carreras nuevas**: las nuevas y activas de esa región en los últimos 7 días, de la más cercana a la más lejana. Salen como mucho 10 y el resto se enlaza a la web.
-  2. **Esta semana**: las que se corren en los 7 días que empiezan el lunes del envío, como mucho 15. Las que además son nuevas llevan la etiqueta «Nueva».
-  3. **Atento a estas**: carreras futuras que ya estaban y esta semana abren inscripción, cambian de fecha o se cancelan, como mucho 10. Si no hay ninguna, la sección no sale. El resto de cambios (fusiones, fuentes que dejan de verlas…) solo van al email del propietario.
+  2. **Esta semana**: las que se corren en los 7 días que empiezan el lunes del envío, como mucho 10. Si hay más, salen primero las de 5K, 10K, media y maratón (en orden de fecha), como en el email del propietario. Las que además son nuevas llevan la etiqueta «Nueva».
+  3. **Atento a estas**: carreras futuras que ya estaban y esta semana se cancelan, cambian de fecha o abren inscripción, como mucho 10 y en ese orden de importancia: si hay más, se recortan primero las inscripciones. Cada grupo indica cuántas salen de cuántas («7 de 9»). Si no hay ninguna, la sección no sale. El resto de cambios (fusiones, fuentes que dejan de verlas…) solo van al email del propietario.
 - Si las tres secciones están vacías, no se crea nada.
 - El cuerpo va en HTML con estilos en línea y empieza por `<!-- buttondown-editor-mode: fancy -->`, para que Buttondown no lo pase por Markdown. Buttondown lo mete en su plantilla, que añade el enlace de baja. El aspecto de esa plantilla (cabecera y pie) se cambia en Buttondown: Settings → Email.
 - Crea el email en Buttondown con la API (`POST /v1/emails`, versión fijada `2026-11-10`), filtrado a `subscriber.metadata.region = <región>`.

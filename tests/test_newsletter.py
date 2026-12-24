@@ -118,7 +118,7 @@ def test_race_updates_only_future_region_and_not_new():
     ]
     ups = race_updates(changes, races, "comunidad-de-madrid", run, skip={"u4"})
     assert [(u["race"].race_id, u["kind"]) for u in ups] == [
-        ("u1", "inscripcion_abierta"), ("u2", "fecha_cambiada"), ("u5", "cancelada")]
+        ("u5", "cancelada"), ("u2", "fecha_cambiada"), ("u1", "inscripcion_abierta")]
     nl = build_newsletter(run, [], "comunidad-de-madrid", "Comunidad de Madrid", updates=ups)
     assert "Atento a estas" in nl.body and "lun 25 ene 2027 → lun 1 feb 2027" in nl.body
     assert nl.subject == "Novedades de carreras en Comunidad de Madrid · semana 52 (21-27 dic)"
@@ -186,3 +186,37 @@ def test_subject_dates_cross_month():
     nl = build_newsletter(date(2026, 12, 28), [], "comunidad-de-madrid", "Comunidad de Madrid")
     assert nl.subject == "Novedades de carreras en Comunidad de Madrid · semana 53 (28 dic - 3 ene)"
     assert "Semana 53 · 28 dic - 3 ene" in nl.body
+
+
+def test_week_limit_prefers_popular_distances():
+    run = date(2026, 12, 21)
+    # 11 carreras: las 3 primeras con distancias raras (6 km), el resto de 10K
+    week = [race(f"r{i}", f"Rara {i}", date(2026, 12, 22), distancias_km=[6.0]) for i in range(3)]
+    week += [race(f"k{i}", f"Diez {i}", date(2026, 12, 23), distancias_km=[10.0]) for i in range(8)]
+    nl = build_newsletter(run, [], "comunidad-de-madrid", "Comunidad de Madrid", week=week)
+    assert nl.week_total == 11
+    assert nl.body.count("Diez ") == 8 and nl.body.count("Rara ") == 2
+    # Siguen en orden de fecha y se explica el recorte
+    assert nl.body.index("Rara ") < nl.body.index("Diez ")
+    assert "… y 1 más en la web" in nl.body and "Primero salen las de 5K, 10K, media y maratón" in nl.body
+
+
+def test_updates_limit_keeps_most_important():
+    run = date(2026, 12, 21)
+    races = [race(f"i{i}", f"Abre {i}", date(2027, 1, 10 + i)) for i in range(9)]
+    races += [race(f"c{i}", f"Cancelada {i}", date(2027, 2, 1 + i), estado="cancelada") for i in range(3)]
+    changes = [{"race_id": r.race_id, "nombre": r.nombre,
+                "kind": "cancelada" if r.race_id.startswith("c") else "inscripcion_abierta"} for r in races]
+    ups = race_updates(changes, races, "comunidad-de-madrid", run)
+    nl = build_newsletter(run, [], "comunidad-de-madrid", "Comunidad de Madrid", updates=ups)
+    assert nl.updates_total == 12
+    assert nl.body.count("Cancelada ") == 3 and nl.body.count("Abre ") == 7
+    assert "(7 de 9)" in nl.body and "(3)" in nl.body
+    assert "… y 2 más en la web" in nl.body
+
+
+def test_new_races_limit():
+    many = [race(str(i), f"Carrera {i}", date(2027, 3, 1 + i)) for i in range(14)]
+    nl = build_newsletter(date(2026, 12, 21), many, "comunidad-de-madrid", "Comunidad de Madrid")
+    assert sum(f"Carrera {i}<" in nl.body for i in range(14)) == 10
+    assert "… y 4 más en la web" in nl.body

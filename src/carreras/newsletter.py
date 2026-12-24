@@ -42,7 +42,7 @@ from carreras.models import Race
 from carreras.notify import (
     C_BG, C_BRAND, C_BRAND_DARK, C_CARD, C_LINE, C_MUTED, C_TEXT, C_ACCENT, FONT, MONTHS, WEEKDAYS,
     _button, _change_name, _short_range, _change_text, _pill, _race_row, _section_title, _upcoming_row,
-    last_run, race_card, region_site_url, week_changes,
+    UPCOMING_PRIORITY_NOTE, last_run, pick_upcoming, race_card, region_site_url, week_changes,
 )
 from carreras.store import read_master
 
@@ -51,15 +51,19 @@ log = logging.getLogger(__name__)
 API_URL = "https://api.buttondown.com/v1"
 API_VERSION = "2026-11-10"  # versión fijada: un cambio de la API no rompe el envío sin avisar
 STATUSES = ("draft", "about_to_send")
-MAX_NEW = 10      # nuevas que salen en el email: el resto, en la web
-MAX_WEEK = 15     # carreras de la semana
+# Como mucho 10 carreras por sección, como en el email del propietario: el resto, en la web.
+# Son constantes propias para poder cambiarlas sin tocar el email del propietario.
+MAX_NEW = 10      # nuevas
+MAX_WEEK = 10     # de esta semana (si hay más, primero las de 5K, 10K, media y maratón)
 MAX_UPDATES = 10  # avisos de carreras que ya estaban
 WEEK_DAYS = 7
-# Avisos que interesan a quien corre, en este orden (el resto de cambios solo van al propietario).
+# Avisos que interesan a quien corre (el resto de cambios solo van al propietario). Van en este
+# orden, de más a menos importante, como en el email del propietario: si hay más de MAX_UPDATES,
+# se recortan primero las inscripciones abiertas.
 UPDATE_KINDS = [
-    ("inscripcion_abierta", "🟢", "Abren inscripción"),
-    ("fecha_cambiada", "📅", "Cambian de fecha"),
     ("cancelada", "🚫", "Canceladas"),
+    ("fecha_cambiada", "📅", "Cambian de fecha"),
+    ("inscripcion_abierta", "🟢", "Abren inscripción"),
 ]
 # Buttondown trata el cuerpo como HTML (sin pasarlo por Markdown) y lo envuelve en su plantilla,
 # que añade el enlace de baja. Ver docs/newsletter.md.
@@ -131,10 +135,14 @@ def _subtitle(text: str) -> str:
     return (f'<tr><td style="padding:0 24px 6px;color:{C_MUTED};font-size:13px">{html.escape(text)}</td></tr>')
 
 
-def _more(hidden: int, site_url: str | None) -> str:
+def _more(hidden: int, site_url: str | None, note: str = "") -> str:
     more = f"… y {hidden} más"
     if site_url:
         more += f' en <a href="{html.escape(site_url, quote=True)}" style="color:{C_BRAND}">la web</a>'
+    else:
+        more += " en la web"
+    if note:
+        more += f". {html.escape(note)}."
     return f'<tr><td style="padding:8px 24px;color:{C_MUTED};font-size:13px">{more}</td></tr>'
 
 
@@ -145,13 +153,17 @@ def _range_label(start: date) -> str:
     return f"del {f(start)} al {f(end)}"
 
 
-def _updates_html(updates: list[dict[str, Any]], by_id: dict[str, Race]) -> str:
+def _updates_html(updates: list[dict[str, Any]], by_id: dict[str, Race], totals: dict[str, int]) -> str:
+    """`updates` ya recortados; `totals`, cuántos había de cada tipo antes de recortar."""
     rows, current = [], None
     for u in updates:
         if u["kind"] != current:
             current = u["kind"]
+            shown = sum(1 for x in updates if x["kind"] == current)
+            count = f"{shown} de {totals[current]}" if totals[current] > shown else str(shown)
             rows.append(f'<tr><td style="padding:10px 0 4px;font-size:13px;font-weight:700;color:{C_TEXT}">'
-                        f'{u["icon"]} {html.escape(u["label"])}</td></tr>')
+                        f'{u["icon"]} {html.escape(u["label"])} <span style="color:{C_MUTED};font-weight:400">'
+                        f'({count})</span></td></tr>')
         detail = _change_text(u["change"], by_id)
         rows.append(
             f'<tr><td style="padding:5px 0;border-top:1px solid {C_LINE};font-size:14px">'
@@ -214,7 +226,7 @@ def build_newsletter(
     if week:
         rows.append(_subtitle(f"Se corren {_range_label(run_date)}."))
         cards = []
-        for r in week[:max_week]:
+        for r in pick_upcoming(week, max_week):
             row = _upcoming_row(race_card(r))
             if r.race_id in new_ids:
                 row = row.replace("</b><br>", "</b> " + _pill("Nueva", "#ffffff", C_ACCENT) + "<br>", 1)
@@ -222,7 +234,7 @@ def build_newsletter(
         rows.append('<tr><td style="padding:4px 24px"><table role="presentation" width="100%" cellpadding="0" '
                     'cellspacing="0">' + "".join(cards) + "</table></td></tr>")
         if n_week > max_week:
-            rows.append(_more(n_week - max_week, site_url))
+            rows.append(_more(n_week - max_week, site_url, UPCOMING_PRIORITY_NOTE[0].upper() + UPCOMING_PRIORITY_NOTE[1:]))
     else:
         rows.append(_subtitle(f"No hay carreras con fecha {_range_label(run_date)}."))
 
@@ -230,7 +242,8 @@ def build_newsletter(
     if updates:
         rows.append(_section_title("Atento a estas", n_upd))
         rows.append(_subtitle("Carreras que ya conocías y han cambiado esta semana."))
-        rows.append(_updates_html(updates[:max_updates], by_id))
+        totals = {k: sum(1 for u in updates if u["kind"] == k) for k, _, _ in UPDATE_KINDS}
+        rows.append(_updates_html(updates[:max_updates], by_id, totals))
         if n_upd > max_updates:
             rows.append(_more(n_upd - max_updates, site_url))
 
