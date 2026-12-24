@@ -1,5 +1,7 @@
 # Auditoría de cobertura (paso 8)
 
+> Solo se ha medido en la Comunidad de Madrid. En las demás provincias no hay auditoría de cobertura.
+
 Fecha: 19/12/2026. Dato maestro: 330 carreras (running.life, GoTrail y Sportmaniacs).
 
 ## Cómo se ha medido

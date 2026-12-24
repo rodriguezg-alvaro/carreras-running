@@ -1,0 +1,372 @@
+ine_code,nombre,nombre_ine,provincia,pais
+09001,Abajas,Abajas,Burgos,ES
+09003,Adrada de Haza,Adrada de Haza,Burgos,ES
+09006,Aguas Cándidas,Aguas Cándidas,Burgos,ES
+09007,Aguilar de Bureba,Aguilar de Bureba,Burgos,ES
+09009,Albillos,Albillos,Burgos,ES
+09010,Alcocero de Mola,Alcocero de Mola,Burgos,ES
+09011,Alfoz de Bricia,Alfoz de Bricia,Burgos,ES
+09012,Alfoz de Santa Gadea,Alfoz de Santa Gadea,Burgos,ES
+09013,Altable,Altable,Burgos,ES
+09014,Los Altos,"Altos, Los",Burgos,ES
+09016,Ameyugo,Ameyugo,Burgos,ES
+09017,Anguix,Anguix,Burgos,ES
+09018,Aranda de Duero,Aranda de Duero,Burgos,ES
+09019,Arandilla,Arandilla,Burgos,ES
+09020,Arauzo de Miel,Arauzo de Miel,Burgos,ES
+09021,Arauzo de Salce,Arauzo de Salce,Burgos,ES
+09022,Arauzo de Torre,Arauzo de Torre,Burgos,ES
+09023,Arcos,Arcos,Burgos,ES
+09024,Arenillas de Riopisuerga,Arenillas de Riopisuerga,Burgos,ES
+09025,Arija,Arija,Burgos,ES
+09026,Arlanzón,Arlanzón,Burgos,ES
+09027,Arraya de Oca,Arraya de Oca,Burgos,ES
+09029,Atapuerca,Atapuerca,Burgos,ES
+09030,Los Ausines,"Ausines, Los",Burgos,ES
+09032,Avellanosa de Muñó,Avellanosa de Muñó,Burgos,ES
+09033,Bahabón de Esgueva,Bahabón de Esgueva,Burgos,ES
+09034,Los Balbases,"Balbases, Los",Burgos,ES
+09035,Baños de Valdearados,Baños de Valdearados,Burgos,ES
+09036,Bañuelos de Bureba,Bañuelos de Bureba,Burgos,ES
+09037,Barbadillo de Herreros,Barbadillo de Herreros,Burgos,ES
+09038,Barbadillo del Mercado,Barbadillo del Mercado,Burgos,ES
+09039,Barbadillo del Pez,Barbadillo del Pez,Burgos,ES
+09041,Barrio de Muñó,Barrio de Muñó,Burgos,ES
+09043,Los Barrios de Bureba,"Barrios de Bureba, Los",Burgos,ES
+09044,Barrios de Colina,Barrios de Colina,Burgos,ES
+09045,Basconcillos del Tozo,Basconcillos del Tozo,Burgos,ES
+09046,Bascuñana,Bascuñana,Burgos,ES
+09047,Belbimbre,Belbimbre,Burgos,ES
+09048,Belorado,Belorado,Burgos,ES
+09050,Berberana,Berberana,Burgos,ES
+09051,Berlangas de Roa,Berlangas de Roa,Burgos,ES
+09052,Berzosa de Bureba,Berzosa de Bureba,Burgos,ES
+09054,Bozoó,Bozoó,Burgos,ES
+09055,Brazacorta,Brazacorta,Burgos,ES
+09056,Briviesca,Briviesca,Burgos,ES
+09057,Bugedo,Bugedo,Burgos,ES
+09058,Buniel,Buniel,Burgos,ES
+09059,Burgos,Burgos,Burgos,ES
+09060,Busto de Bureba,Busto de Bureba,Burgos,ES
+09061,Cabañes de Esgueva,Cabañes de Esgueva,Burgos,ES
+09062,Cabezón de la Sierra,Cabezón de la Sierra,Burgos,ES
+09063,Cavia,Cavia,Burgos,ES
+09064,Caleruega,Caleruega,Burgos,ES
+09065,Campillo de Aranda,Campillo de Aranda,Burgos,ES
+09066,Campolara,Campolara,Burgos,ES
+09067,Canicosa de la Sierra,Canicosa de la Sierra,Burgos,ES
+09068,Cantabrana,Cantabrana,Burgos,ES
+09070,Carazo,Carazo,Burgos,ES
+09071,Carcedo de Bureba,Carcedo de Bureba,Burgos,ES
+09072,Carcedo de Burgos,Carcedo de Burgos,Burgos,ES
+09073,Cardeñadijo,Cardeñadijo,Burgos,ES
+09074,Cardeñajimeno,Cardeñajimeno,Burgos,ES
+09075,Cardeñuela Riopico,Cardeñuela Riopico,Burgos,ES
+09076,Carrias,Carrias,Burgos,ES
+09077,Cascajares de Bureba,Cascajares de Bureba,Burgos,ES
+09078,Cascajares de la Sierra,Cascajares de la Sierra,Burgos,ES
+09079,Castellanos de Castro,Castellanos de Castro,Burgos,ES
+09082,Castildelgado,Castildelgado,Burgos,ES
+09083,Castil de Peones,Castil de Peones,Burgos,ES
+09084,Castrillo de la Reina,Castrillo de la Reina,Burgos,ES
+09085,Castrillo de la Vega,Castrillo de la Vega,Burgos,ES
+09086,Castrillo del Val,Castrillo del Val,Burgos,ES
+09088,Castrillo de Riopisuerga,Castrillo de Riopisuerga,Burgos,ES
+09090,Castrillo Mota de Judíos,Castrillo Mota de Judíos,Burgos,ES
+09091,Castrojeriz,Castrojeriz,Burgos,ES
+09093,Cayuela,Cayuela,Burgos,ES
+09094,Cebrecos,Cebrecos,Burgos,ES
+09095,Celada del Camino,Celada del Camino,Burgos,ES
+09098,Cerezo de Río Tirón,Cerezo de Río Tirón,Burgos,ES
+09100,Cerratón de Juarros,Cerratón de Juarros,Burgos,ES
+09101,Ciadoncha,Ciadoncha,Burgos,ES
+09102,Cillaperlata,Cillaperlata,Burgos,ES
+09103,Cilleruelo de Abajo,Cilleruelo de Abajo,Burgos,ES
+09104,Cilleruelo de Arriba,Cilleruelo de Arriba,Burgos,ES
+09105,Ciruelos de Cervera,Ciruelos de Cervera,Burgos,ES
+09108,Cogollos,Cogollos,Burgos,ES
+09109,Condado de Treviño,Condado de Treviño,Burgos,ES
+09110,Contreras,Contreras,Burgos,ES
+09112,Coruña del Conde,Coruña del Conde,Burgos,ES
+09113,Covarrubias,Covarrubias,Burgos,ES
+09114,Cubillo del Campo,Cubillo del Campo,Burgos,ES
+09115,Cubo de Bureba,Cubo de Bureba,Burgos,ES
+09117,La Cueva de Roa,"Cueva de Roa, La",Burgos,ES
+09119,Cuevas de San Clemente,Cuevas de San Clemente,Burgos,ES
+09120,Encío,Encío,Burgos,ES
+09122,Espinosa de Cervera,Espinosa de Cervera,Burgos,ES
+09123,Espinosa del Camino,Espinosa del Camino,Burgos,ES
+09124,Espinosa de los Monteros,Espinosa de los Monteros,Burgos,ES
+09125,Estépar,Estépar,Burgos,ES
+09127,Fontioso,Fontioso,Burgos,ES
+09128,Frandovínez,Frandovínez,Burgos,ES
+09129,Fresneda de la Sierra Tirón,Fresneda de la Sierra Tirón,Burgos,ES
+09130,Fresneña,Fresneña,Burgos,ES
+09131,Fresnillo de las Dueñas,Fresnillo de las Dueñas,Burgos,ES
+09132,Fresno de Río Tirón,Fresno de Río Tirón,Burgos,ES
+09133,Fresno de Rodilla,Fresno de Rodilla,Burgos,ES
+09134,Frías,Frías,Burgos,ES
+09135,Fuentebureba,Fuentebureba,Burgos,ES
+09136,Fuentecén,Fuentecén,Burgos,ES
+09137,Fuentelcésped,Fuentelcésped,Burgos,ES
+09138,Fuentelisendo,Fuentelisendo,Burgos,ES
+09139,Fuentemolinos,Fuentemolinos,Burgos,ES
+09140,Fuentenebro,Fuentenebro,Burgos,ES
+09141,Fuentespina,Fuentespina,Burgos,ES
+09143,Galbarros,Galbarros,Burgos,ES
+09144,La Gallega,"Gallega, La",Burgos,ES
+09148,Grijalba,Grijalba,Burgos,ES
+09149,Grisaleña,Grisaleña,Burgos,ES
+09151,Gumiel de Izán,Gumiel de Izán,Burgos,ES
+09152,Gumiel de Mercado,Gumiel de Mercado,Burgos,ES
+09154,Hacinas,Hacinas,Burgos,ES
+09155,Haza,Haza,Burgos,ES
+09159,Hontanas,Hontanas,Burgos,ES
+09160,Hontangas,Hontangas,Burgos,ES
+09162,Hontoria de la Cantera,Hontoria de la Cantera,Burgos,ES
+09163,Hontoria del Pinar,Hontoria del Pinar,Burgos,ES
+09164,Hontoria de Valdearados,Hontoria de Valdearados,Burgos,ES
+09166,Las Hormazas,"Hormazas, Las",Burgos,ES
+09167,Hornillos del Camino,Hornillos del Camino,Burgos,ES
+09168,La Horra,"Horra, La",Burgos,ES
+09169,Hortigüela,Hortigüela,Burgos,ES
+09170,Hoyales de Roa,Hoyales de Roa,Burgos,ES
+09172,Huérmeces,Huérmeces,Burgos,ES
+09173,Huerta de Arriba,Huerta de Arriba,Burgos,ES
+09174,Huerta de Rey,Huerta de Rey,Burgos,ES
+09175,Humada,Humada,Burgos,ES
+09176,Hurones,Hurones,Burgos,ES
+09177,Ibeas de Juarros,Ibeas de Juarros,Burgos,ES
+09178,Ibrillos,Ibrillos,Burgos,ES
+09179,Iglesiarrubia,Iglesiarrubia,Burgos,ES
+09180,Iglesias,Iglesias,Burgos,ES
+09181,Isar,Isar,Burgos,ES
+09182,Itero del Castillo,Itero del Castillo,Burgos,ES
+09183,Jaramillo de la Fuente,Jaramillo de la Fuente,Burgos,ES
+09184,Jaramillo Quemado,Jaramillo Quemado,Burgos,ES
+09189,Junta de Traslaloma,Junta de Traslaloma,Burgos,ES
+09190,Junta de Villalba de Losa,Junta de Villalba de Losa,Burgos,ES
+09191,Jurisdicción de Lara,Jurisdicción de Lara,Burgos,ES
+09192,Jurisdicción de San Zadornil,Jurisdicción de San Zadornil,Burgos,ES
+09194,Lerma,Lerma,Burgos,ES
+09195,Llano de Bureba,Llano de Bureba,Burgos,ES
+09196,Madrigal del Monte,Madrigal del Monte,Burgos,ES
+09197,Madrigalejo del Monte,Madrigalejo del Monte,Burgos,ES
+09198,Mahamud,Mahamud,Burgos,ES
+09199,Mambrilla de Castrejón,Mambrilla de Castrejón,Burgos,ES
+09200,Mambrillas de Lara,Mambrillas de Lara,Burgos,ES
+09201,Mamolar,Mamolar,Burgos,ES
+09202,Manciles,Manciles,Burgos,ES
+09206,Mazuela,Mazuela,Burgos,ES
+09208,Mecerreyes,Mecerreyes,Burgos,ES
+09209,Medina de Pomar,Medina de Pomar,Burgos,ES
+09211,Melgar de Fernamental,Melgar de Fernamental,Burgos,ES
+09213,Merindad de Cuesta-Urria,Merindad de Cuesta-Urria,Burgos,ES
+09214,Merindad de Montija,Merindad de Montija,Burgos,ES
+09215,Merindad de Sotoscueva,Merindad de Sotoscueva,Burgos,ES
+09216,Merindad de Valdeporres,Merindad de Valdeporres,Burgos,ES
+09217,Merindad de Valdivielso,Merindad de Valdivielso,Burgos,ES
+09218,Milagros,Milagros,Burgos,ES
+09219,Miranda de Ebro,Miranda de Ebro,Burgos,ES
+09220,Miraveche,Miraveche,Burgos,ES
+09221,Modúbar de la Emparedada,Modúbar de la Emparedada,Burgos,ES
+09223,Monasterio de la Sierra,Monasterio de la Sierra,Burgos,ES
+09224,Monasterio de Rodilla,Monasterio de Rodilla,Burgos,ES
+09225,Moncalvillo,Moncalvillo,Burgos,ES
+09226,Monterrubio de la Demanda,Monterrubio de la Demanda,Burgos,ES
+09227,Montorio,Montorio,Burgos,ES
+09228,Moradillo de Roa,Moradillo de Roa,Burgos,ES
+09229,Nava de Roa,Nava de Roa,Burgos,ES
+09230,Navas de Bureba,Navas de Bureba,Burgos,ES
+09231,Nebreda,Nebreda,Burgos,ES
+09232,Neila,Neila,Burgos,ES
+09235,Olmedillo de Roa,Olmedillo de Roa,Burgos,ES
+09236,Olmillos de Muñó,Olmillos de Muñó,Burgos,ES
+09238,Oña,Oña,Burgos,ES
+09239,Oquillas,Oquillas,Burgos,ES
+09241,Orbaneja Riopico,Orbaneja Riopico,Burgos,ES
+09242,Padilla de Abajo,Padilla de Abajo,Burgos,ES
+09243,Padilla de Arriba,Padilla de Arriba,Burgos,ES
+09244,Padrones de Bureba,Padrones de Bureba,Burgos,ES
+09246,Palacios de la Sierra,Palacios de la Sierra,Burgos,ES
+09247,Palacios de Riopisuerga,Palacios de Riopisuerga,Burgos,ES
+09248,Palazuelos de la Sierra,Palazuelos de la Sierra,Burgos,ES
+09249,Palazuelos de Muñó,Palazuelos de Muñó,Burgos,ES
+09250,Pampliega,Pampliega,Burgos,ES
+09251,Pancorbo,Pancorbo,Burgos,ES
+09253,Pardilla,Pardilla,Burgos,ES
+09255,Partido de la Sierra en Tobalina,Partido de la Sierra en Tobalina,Burgos,ES
+09256,Pedrosa de Duero,Pedrosa de Duero,Burgos,ES
+09257,Pedrosa del Páramo,Pedrosa del Páramo,Burgos,ES
+09258,Pedrosa del Príncipe,Pedrosa del Príncipe,Burgos,ES
+09259,Pedrosa de Río Úrbel,Pedrosa de Río Úrbel,Burgos,ES
+09261,Peñaranda de Duero,Peñaranda de Duero,Burgos,ES
+09262,Peral de Arlanza,Peral de Arlanza,Burgos,ES
+09265,Piérnigas,Piérnigas,Burgos,ES
+09266,Pineda de la Sierra,Pineda de la Sierra,Burgos,ES
+09267,Pineda Trasmonte,Pineda Trasmonte,Burgos,ES
+09268,Pinilla de los Barruecos,Pinilla de los Barruecos,Burgos,ES
+09269,Pinilla de los Moros,Pinilla de los Moros,Burgos,ES
+09270,Pinilla Trasmonte,Pinilla Trasmonte,Burgos,ES
+09272,Poza de la Sal,Poza de la Sal,Burgos,ES
+09273,Prádanos de Bureba,Prádanos de Bureba,Burgos,ES
+09274,Pradoluengo,Pradoluengo,Burgos,ES
+09275,Presencio,Presencio,Burgos,ES
+09276,La Puebla de Arganzón,"Puebla de Arganzón, La",Burgos,ES
+09277,Puentedura,Puentedura,Burgos,ES
+09279,Quemada,Quemada,Burgos,ES
+09280,Quintanabureba,Quintanabureba,Burgos,ES
+09281,Quintana del Pidio,Quintana del Pidio,Burgos,ES
+09283,Quintanaélez,Quintanaélez,Burgos,ES
+09287,Quintanaortuño,Quintanaortuño,Burgos,ES
+09288,Quintanapalla,Quintanapalla,Burgos,ES
+09289,Quintanar de la Sierra,Quintanar de la Sierra,Burgos,ES
+09292,Quintanavides,Quintanavides,Burgos,ES
+09294,Quintanilla de la Mata,Quintanilla de la Mata,Burgos,ES
+09295,Quintanilla del Coco,Quintanilla del Coco,Burgos,ES
+09297,Las Quintanillas,"Quintanillas, Las",Burgos,ES
+09298,Quintanilla San García,Quintanilla San García,Burgos,ES
+09301,Quintanilla Vivar,Quintanilla Vivar,Burgos,ES
+09302,Rabanera del Pinar,Rabanera del Pinar,Burgos,ES
+09303,Rábanos,Rábanos,Burgos,ES
+09304,Rabé de las Calzadas,Rabé de las Calzadas,Burgos,ES
+09306,Rebolledo de la Torre,Rebolledo de la Torre,Burgos,ES
+09307,Redecilla del Camino,Redecilla del Camino,Burgos,ES
+09308,Redecilla del Campo,Redecilla del Campo,Burgos,ES
+09309,Regumiel de la Sierra,Regumiel de la Sierra,Burgos,ES
+09310,Reinoso,Reinoso,Burgos,ES
+09311,Retuerta,Retuerta,Burgos,ES
+09312,La Revilla y Ahedo,"Revilla y Ahedo, La",Burgos,ES
+09314,Revilla del Campo,Revilla del Campo,Burgos,ES
+09315,Revillarruz,Revillarruz,Burgos,ES
+09316,Revilla Vallejera,Revilla Vallejera,Burgos,ES
+09317,Rezmondo,Rezmondo,Burgos,ES
+09318,Riocavado de la Sierra,Riocavado de la Sierra,Burgos,ES
+09321,Roa,Roa,Burgos,ES
+09323,Rojas,Rojas,Burgos,ES
+09325,Royuela de Río Franco,Royuela de Río Franco,Burgos,ES
+09326,Rubena,Rubena,Burgos,ES
+09327,Rublacedo de Abajo,Rublacedo de Abajo,Burgos,ES
+09328,Rucandio,Rucandio,Burgos,ES
+09329,Salas de Bureba,Salas de Bureba,Burgos,ES
+09330,Salas de los Infantes,Salas de los Infantes,Burgos,ES
+09332,Saldaña de Burgos,Saldaña de Burgos,Burgos,ES
+09334,Salinillas de Bureba,Salinillas de Bureba,Burgos,ES
+09335,San Adrián de Juarros,San Adrián de Juarros,Burgos,ES
+09337,San Juan del Monte,San Juan del Monte,Burgos,ES
+09338,San Mamés de Burgos,San Mamés de Burgos,Burgos,ES
+09339,San Martín de Rubiales,San Martín de Rubiales,Burgos,ES
+09340,San Millán de Lara,San Millán de Lara,Burgos,ES
+09343,Santa Cecilia,Santa Cecilia,Burgos,ES
+09345,Santa Cruz de la Salceda,Santa Cruz de la Salceda,Burgos,ES
+09346,Santa Cruz del Valle Urbión,Santa Cruz del Valle Urbión,Burgos,ES
+09347,Santa Gadea del Cid,Santa Gadea del Cid,Burgos,ES
+09348,Santa Inés,Santa Inés,Burgos,ES
+09350,Santa María del Campo,Santa María del Campo,Burgos,ES
+09351,Santa María del Invierno,Santa María del Invierno,Burgos,ES
+09352,Santa María del Mercadillo,Santa María del Mercadillo,Burgos,ES
+09353,Santa María Ribarredonda,Santa María Ribarredonda,Burgos,ES
+09354,Santa Olalla de Bureba,Santa Olalla de Bureba,Burgos,ES
+09355,Santibáñez de Esgueva,Santibáñez de Esgueva,Burgos,ES
+09356,Santibáñez del Val,Santibáñez del Val,Burgos,ES
+09358,Santo Domingo de Silos,Santo Domingo de Silos,Burgos,ES
+09360,San Vicente del Valle,San Vicente del Valle,Burgos,ES
+09361,Sargentes de la Lora,Sargentes de la Lora,Burgos,ES
+09362,Sarracín,Sarracín,Burgos,ES
+09363,Sasamón,Sasamón,Burgos,ES
+09365,La Sequera de Haza,"Sequera de Haza, La",Burgos,ES
+09366,Solarana,Solarana,Burgos,ES
+09368,Sordillos,Sordillos,Burgos,ES
+09369,Sotillo de la Ribera,Sotillo de la Ribera,Burgos,ES
+09372,Sotragero,Sotragero,Burgos,ES
+09373,Sotresgudo,Sotresgudo,Burgos,ES
+09374,Susinos del Páramo,Susinos del Páramo,Burgos,ES
+09375,Tamarón,Tamarón,Burgos,ES
+09377,Tardajos,Tardajos,Burgos,ES
+09378,Tejada,Tejada,Burgos,ES
+09380,Terradillos de Esgueva,Terradillos de Esgueva,Burgos,ES
+09381,Tinieblas de la Sierra,Tinieblas de la Sierra,Burgos,ES
+09382,Tobar,Tobar,Burgos,ES
+09384,Tordómar,Tordómar,Burgos,ES
+09386,Torrecilla del Monte,Torrecilla del Monte,Burgos,ES
+09387,Torregalindo,Torregalindo,Burgos,ES
+09388,Torrelara,Torrelara,Burgos,ES
+09389,Torrepadre,Torrepadre,Burgos,ES
+09390,Torresandino,Torresandino,Burgos,ES
+09391,Tórtoles de Esgueva,Tórtoles de Esgueva,Burgos,ES
+09392,Tosantos,Tosantos,Burgos,ES
+09394,Trespaderne,Trespaderne,Burgos,ES
+09395,Tubilla del Agua,Tubilla del Agua,Burgos,ES
+09396,Tubilla del Lago,Tubilla del Lago,Burgos,ES
+09398,Úrbel del Castillo,Úrbel del Castillo,Burgos,ES
+09400,Vadocondes,Vadocondes,Burgos,ES
+09403,Valdeande,Valdeande,Burgos,ES
+09405,Valdezate,Valdezate,Burgos,ES
+09406,Valdorros,Valdorros,Burgos,ES
+09407,Valmala,Valmala,Burgos,ES
+09408,Vallarta de Bureba,Vallarta de Bureba,Burgos,ES
+09409,Valle de Manzanedo,Valle de Manzanedo,Burgos,ES
+09410,Valle de Mena,Valle de Mena,Burgos,ES
+09411,Valle de Oca,Valle de Oca,Burgos,ES
+09412,Valle de Tobalina,Valle de Tobalina,Burgos,ES
+09413,Valle de Valdebezana,Valle de Valdebezana,Burgos,ES
+09414,Valle de Valdelaguna,Valle de Valdelaguna,Burgos,ES
+09415,Valle de Valdelucio,Valle de Valdelucio,Burgos,ES
+09416,Valle de Zamanzas,Valle de Zamanzas,Burgos,ES
+09417,Vallejera,Vallejera,Burgos,ES
+09418,Valles de Palenzuela,Valles de Palenzuela,Burgos,ES
+09419,Valluércanes,Valluércanes,Burgos,ES
+09421,La Vid y Barrios,"Vid y Barrios, La",Burgos,ES
+09422,La Vid de Bureba,"Vid de Bureba, La",Burgos,ES
+09423,Vileña,Vileña,Burgos,ES
+09424,Viloria de Rioja,Viloria de Rioja,Burgos,ES
+09425,Vilviestre del Pinar,Vilviestre del Pinar,Burgos,ES
+09427,Villadiego,Villadiego,Burgos,ES
+09428,Villaescusa de Roa,Villaescusa de Roa,Burgos,ES
+09429,Villaescusa la Sombría,Villaescusa la Sombría,Burgos,ES
+09430,Villaespasa,Villaespasa,Burgos,ES
+09431,Villafranca Montes de Oca,Villafranca Montes de Oca,Burgos,ES
+09432,Villafruela,Villafruela,Burgos,ES
+09433,Villagalijo,Villagalijo,Burgos,ES
+09434,Villagonzalo Pedernales,Villagonzalo Pedernales,Burgos,ES
+09437,Villahoz,Villahoz,Burgos,ES
+09438,Villalba de Duero,Villalba de Duero,Burgos,ES
+09439,Villalbilla de Burgos,Villalbilla de Burgos,Burgos,ES
+09440,Villalbilla de Gumiel,Villalbilla de Gumiel,Burgos,ES
+09441,Villaldemiro,Villaldemiro,Burgos,ES
+09442,Villalmanzo,Villalmanzo,Burgos,ES
+09443,Villamayor de los Montes,Villamayor de los Montes,Burgos,ES
+09444,Villamayor de Treviño,Villamayor de Treviño,Burgos,ES
+09445,Villambistia,Villambistia,Burgos,ES
+09446,Villamedianilla,Villamedianilla,Burgos,ES
+09447,Villamiel de la Sierra,Villamiel de la Sierra,Burgos,ES
+09448,Villangómez,Villangómez,Burgos,ES
+09449,Villanueva de Argaño,Villanueva de Argaño,Burgos,ES
+09450,Villanueva de Carazo,Villanueva de Carazo,Burgos,ES
+09451,Villanueva de Gumiel,Villanueva de Gumiel,Burgos,ES
+09454,Villanueva de Teba,Villanueva de Teba,Burgos,ES
+09455,Villaquirán de la Puebla,Villaquirán de la Puebla,Burgos,ES
+09456,Villaquirán de los Infantes,Villaquirán de los Infantes,Burgos,ES
+09458,Villariezo,Villariezo,Burgos,ES
+09460,Villasandino,Villasandino,Burgos,ES
+09463,Villasur de Herreros,Villasur de Herreros,Burgos,ES
+09464,Villatuelda,Villatuelda,Burgos,ES
+09466,Villaverde del Monte,Villaverde del Monte,Burgos,ES
+09467,Villaverde-Mogina,Villaverde-Mogina,Burgos,ES
+09471,Villayerno Morquillas,Villayerno Morquillas,Burgos,ES
+09472,Villazopeque,Villazopeque,Burgos,ES
+09473,Villegas,Villegas,Burgos,ES
+09476,Villoruebo,Villoruebo,Burgos,ES
+09478,Vizcaínos,Vizcaínos,Burgos,ES
+09480,Zael,Zael,Burgos,ES
+09482,Zarzosa de Río Pisuerga,Zarzosa de Río Pisuerga,Burgos,ES
+09483,Zazuar,Zazuar,Burgos,ES
+09485,Zuñeda,Zuñeda,Burgos,ES
+09901,Quintanilla del Agua y Tordueles,Quintanilla del Agua y Tordueles,Burgos,ES
+09902,Valle de Santibáñez,Valle de Santibáñez,Burgos,ES
+09903,Villarcayo de Merindad de Castilla la Vieja,Villarcayo de Merindad de Castilla la Vieja,Burgos,ES
+09904,Valle de las Navas,Valle de las Navas,Burgos,ES
+09905,Valle de Sedano,Valle de Sedano,Burgos,ES
+09906,Merindad de Río Ubierna,Merindad de Río Ubierna,Burgos,ES
+09907,Alfoz de Quintanadueñas,Alfoz de Quintanadueñas,Burgos,ES
+09908,Valle de Losa,Valle de Losa,Burgos,ES

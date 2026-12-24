@@ -6,5 +6,11 @@ __pycache__/
 .env
 .cache/
 *.sqlite
-site/data/races.xlsx
+# Generados a partir de data/races.csv (carreras.export)
+data/races.xlsx
+site/data/*.xlsx
+site/data/*.json
+site/data/regiones/
+# Auditoría: en Actions se guarda como artefacto
+data/raw/
 email-preview/

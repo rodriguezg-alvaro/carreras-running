@@ -1,0 +1,23 @@
+# Correcciones manuales de la provincia de Valencia (ver src/carreras/overrides.py).
+#
+# Para lo que las reglas automáticas no resuelven. Cada entrada lleva `reason`.
+# Las carreras se identifican por la URL de alguna de sus fuentes (columna
+# `urls_fuente` de data/races.csv).
+#
+#   merge:   misma carrera que las reglas no fusionan (fechas o nombres muy distintos).
+#            Al fusionar manda la fuente más fiable: oficial > inscripción > agregador.
+#   exclude: carrera que una fuente pone en la región por error. No se borra: pasa a
+#            `excluida` y deja de publicarse.
+#   add:     carrera que no publica ninguna fuente. Pasa por los mismos filtros.
+
+merge:
+  - reason: Misma carrera (10KFem) con dos nombres.
+    urls:
+      - https://running.life/es/carrera/carrera-10kfem
+      - https://sportmaniacs.com/es/races/carrera-10kfem-2027---dia-de-la-mujeriexcldeportista
+  - reason: Misma carrera contra el cáncer (10 km, el mismo día) con dos nombres.
+    urls:
+      - https://running.life/es/carrera/mini-10k-alboraya-contra-el-cancer
+      - https://running.life/es/carrera/runcancer-alboraia
+exclude: []
+add: []

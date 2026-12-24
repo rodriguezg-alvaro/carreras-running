@@ -94,3 +94,20 @@ def test_sevilla_aliases():
     for place in ("Sevilla", "Dos Hermanas", "Viso del Alcor, El", "El Cuervo", "Valdezorras", "Montequinto"):
         assert normalize_place(place) in names, place
     assert normalize_place("El Viso") not in names  # ambiguo: El Viso es de Córdoba
+
+
+def test_bilingual_names_and_galician_and_balearic_articles(tmp_path):
+    from carreras.geo import Municipalities, normalize_place, province_keys
+
+    f = tmp_path / "m.csv"
+    f.write_text('ine_code,nombre,nombre_ine,provincia,pais\n'
+                 '20069,Donostia/San Sebastián,Donostia/San Sebastián,Gipuzkoa,ES\n'
+                 '03084,L\'Orxa/Lorcha,"Orxa, l\'/Lorcha",Alicante,ES\n', encoding="utf-8")
+    m = Municipalities(f)
+    assert len(m) == 2
+    assert m.match("San Sebastián") is m.match("Donostia") is m.match("donostia / san sebastián")
+    assert m.match("Lorcha") is m.match("L'Orxa") is m.match("Orxa, l'")
+    assert normalize_place("Coruña, A") == "a coruna"
+    assert normalize_place("Pobla, Sa") == "sa pobla"
+    assert province_keys(["Bizkaia", "Vizcaya"]) == {"bizkaia", "vizcaya"}
+    assert province_keys("Álava") == {"alava"}

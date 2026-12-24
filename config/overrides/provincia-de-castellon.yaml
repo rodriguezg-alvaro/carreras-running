@@ -1,0 +1,25 @@
+# Correcciones manuales de la provincia de Castellón (ver src/carreras/overrides.py).
+#
+# Para lo que las reglas automáticas no resuelven. Cada entrada lleva `reason`.
+# Las carreras se identifican por la URL de alguna de sus fuentes (columna
+# `urls_fuente` de data/races.csv).
+#
+#   merge:   misma carrera que las reglas no fusionan (fechas o nombres muy distintos).
+#            Al fusionar manda la fuente más fiable: oficial > inscripción > agregador.
+#   exclude: carrera que una fuente pone en la región por error. No se borra: pasa a
+#            `excluida` y deja de publicarse.
+#   add:     carrera que no publica ninguna fuente. Pasa por los mismos filtros.
+
+merge:
+  - reason: Misma carrera, con el mismo día y las mismas distancias, con dos nombres.
+    urls:
+      - https://running.life/es/carrera/advtrail-molecor
+      - https://running.life/es/carrera/alcudia-de-veo-trail
+  - reason: Misma carrera (15 y 21-22 km, el mismo día) con dos nombres.
+    urls:
+      - https://running.life/es/carrera/cursa-font-de-vida-de-benassal
+      - https://running.life/es/carrera/cursa-de-muntanya-benassal
+exclude:
+  - url: https://running.life/es/carrera/trixilxes
+    reason: Es un triatlón.
+add: []

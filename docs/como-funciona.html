@@ -72,7 +72,7 @@ figcaption{color:var(--mute);font-size:14px;margin-top:8px;max-width:70ch}
 <header class="band hero">
   <div class="wrap">
     <h1>Cómo funciona carreras-running</h1>
-    <p class="lead">Cada lunes, GitHub ejecuta un proceso que <b>visita seis webs de carreras</b>, se queda con las carreras de 5 km a maratón de la Comunidad de Madrid (y, en otras ejecuciones, de las provincias de Barcelona y Sevilla), <b>quita los duplicados</b>, guarda el resultado en un CSV y lo publica como Excel, web y email. Nadie tiene que hacer nada.</p>
+    <p class="lead">Cada lunes, GitHub ejecuta un proceso que <b>visita seis webs de carreras</b>, se queda con las carreras de 5 km a maratón de las 50 provincias españolas, una detrás de otra, <b>quita los duplicados</b>, guarda el resultado en un CSV y lo publica como Excel, web y email. Nadie tiene que hacer nada.</p>
   </div>
 </header>
 
@@ -86,7 +86,7 @@ figcaption{color:var(--mute);font-size:14px;margin-top:8px;max-width:70ch}
         <div class="when">Lunes 02:00, 05:00 y 08:00 UTC</div>
         <div class="box main">
           <h3>GitHub Actions arranca el workflow</h3>
-          <p><code>.github/workflows/weekly.yml</code> se lanza solo cada lunes, una vez por región: provincia de Sevilla a las 3:00, Comunidad de Madrid a las 6:00 y provincia de Barcelona a las 9:00 (hora peninsular de invierno; en verano, una hora más tarde), o a mano desde la pestaña Actions. GitHub presta un servidor temporal, instala el proyecto y ejecuta el pipeline.</p>
+          <p><code>.github/workflows/weekly.yml</code> se lanza solo cada 30 minutos desde el lunes a las 0:00 (hora peninsular), una provincia cada vez, o a mano desde la pestaña Actions. Si GitHub se retrasa, el siguiente lanzamiento recupera las que falten. GitHub presta un servidor temporal, instala el proyecto y ejecuta el pipeline.</p>
         </div>
       </div>
       <div class="arrow"><span></span><span><em>lee config/regions.yaml</em></span></div>
@@ -150,7 +150,7 @@ figcaption{color:var(--mute);font-size:14px;margin-top:8px;max-width:70ch}
         <div class="when">6 · Avisar</div>
         <div class="box">
           <h3>Rojo si algo falló</h3>
-          <p>La ejecución termina en rojo en la pestaña Actions y el email dice qué fuente falló. El registro de cada ejecución queda en <code>data/runs.json</code>.</p>
+          <p>Se publica lo que han dado las demás y el email resumen dice qué provincia y qué fuente fallaron. Si una provincia falla entera, se reintenta hasta 3 veces. El registro de cada ejecución queda en <code>data/runs.json</code>.</p>
         </div>
       </div>
     </div>
@@ -214,7 +214,7 @@ figcaption{color:var(--mute);font-size:14px;margin-top:8px;max-width:70ch}
   <div class="wrap">
     <h2>Lo que te toca a ti</h2>
     <div class="you">
-      <div><h3>Leer el email del lunes</h3><p>Carreras nuevas, inscripciones abiertas, cambios de fecha y si alguna web ha fallado.</p></div>
+      <div><h3>Leer el email del lunes</h3><p>Cuántas provincias han salido bien, cuántas mal y qué ha pasado.</p></div>
       <div><h3>Corregir lo que veas raro</h3><p>Un duplicado, una carrera de fuera o una que falta: una línea en <code>config/overrides/comunidad-de-madrid.yaml</code>.</p></div>
       <div><h3>Mirar Actions si sale en rojo</h3><p>Normalmente es una web que ha cambiado su HTML: su adaptador necesita un ajuste.</p></div>
     </div>
@@ -227,9 +227,9 @@ figcaption{color:var(--mute);font-size:14px;margin-top:8px;max-width:70ch}
     [".github/workflows/", "automatización", "<b>La receta que sigue GitHub.</b> <code>weekly.yml</code> es el proceso de los lunes; <code>check-sources.yml</code> comprueba a mano si cada web responde desde GitHub."],
     ["config/", "configuración", "<b>Lo que define una región, sin tocar código.</b> <code>regions.yaml</code>: qué webs usar y con qué parámetros. <code>municipios/</code>: los 179 municipios del INE y los alias de pedanías. <code>overrides/</code>: tus correcciones manuales."],
     ["src/carreras/sources/", "código", "<b>Un adaptador por web</b> (running.life, dorsal.pro, Youevent…). Sabe leer el HTML de su fuente y no contiene nada de Madrid: la región le llega por configuración."],
-    ["src/carreras/", "código", "<b>Los pasos del proceso</b>, uno por archivo: <code>fetching</code> descarga, <code>normalize</code> y <code>geo</code> limpian, <code>dedupe</code> une, <code>overrides</code> aplica tus correcciones, <code>store</code> guarda CSV, Excel y JSON, <code>notify</code> envía el email y <code>pipeline</code> lo encadena todo."],
-    ["data/", "resultado", "<b>Los datos.</b> <code>races.csv</code> es el maestro; <code>races.xlsx</code> su versión Excel; <code>runs.json</code> el registro de cada ejecución; <code>raw/</code> lo que devolvió cada web en bruto; <code>audit/</code> listas para medir la cobertura."],
-    ["site/", "resultado", "<b>La web.</b> <code>index.html</code> es una sola página con filtros; <code>site/data/races.json</code> son los datos que lee."],
+    ["src/carreras/", "código", "<b>Los pasos del proceso</b>, uno por archivo: <code>fetching</code> descarga, <code>normalize</code> y <code>geo</code> limpian, <code>dedupe</code> une, <code>overrides</code> aplica tus correcciones, <code>store</code> guarda CSV, Excel y JSON, <code>export</code> genera la web y el Excel, <code>pipeline</code> encadena los pasos de una provincia y <code>weekly</code> se encarga de que salgan todas y envía el resumen."],
+    ["data/", "resultado", "<b>Los datos.</b> <code>races.csv</code> es el maestro; <code>races.xlsx</code> su versión Excel; <code>runs.json</code> el registro de cada ejecución; <code>weekly.json</code> qué provincias han salido esta semana; <code>audit/</code> listas para medir la cobertura."],
+    ["site/", "resultado", "<b>La web.</b> <code>index.html</code> es una sola página con filtros; <code>site/data/</code> son los datos que lee, generados al publicar."],
     ["tests/", "control de calidad", "<b>154 pruebas automáticas</b> sobre copias guardadas de páginas reales (<code>fixtures/</code>). No necesitan internet y avisan si un cambio rompe algo."],
     ["docs/", "documentación", "<b>El porqué de todo.</b> <code>SPEC.md</code> es la especificación; <code>sources.md</code> qué se comprobó de cada web; <code>coverage.md</code> cuántas carreras se nos escapan."],
     ["scripts/", "utilidades", "Herramientas de desarrollo: comprobar fuentes y capturar páginas nuevas para los tests."],

@@ -189,8 +189,9 @@ TRAIL_HINTS = {"trail", "montana", "mountain"}
 
 # Pruebas que no son carreras a pie aunque lleven distancia.
 NOT_RUNNING = re.compile(
-    r"\b(natacion|swim|open water|aguas abiertas|patinaje|patines|roller|triatlon|triathlon|duatlon|"
-    r"duathlon|ducross|acuatlon|aquatlon|aquathlon|aquarun|swimrun|swim run|ciclismo|btt|mtb|gravel|"
+    r"\b(natacion|swim|open water|aguas abiertas|patinaje|patines|roller|ducross|aquarun|"
+    # castellano, catalán (triatló), asturiano (triatle) y euskera (triatloia)
+    r"(?:tria|dua|acua|aqua|cuadria|quadria)th?lo\w*|triatle|biatlon|trirelay|tritour|ironman|100x100half|swimrun|swim run|ciclismo|cicloturista|btt|mtb|gravel|"
     r"bike|bici|marcha nordica|nordic walking|obstaculos|spartan|hyrox|hyatlon|deka|padel|pickleball)\b"
 )
 NOT_RUNNING_HINTS = {"obstaculos", "triathlon", "swimbike", "nordic", "walking"}
@@ -210,11 +211,15 @@ def classify_type(raw: RawRace) -> RaceType:
     return RaceType.ASFALTO
 
 
+def is_running_name(name: str) -> bool:
+    return not NOT_RUNNING.search(fold(name))
+
+
 def is_running_race(raw: RawRace) -> bool:
     """Falso si el nombre o la etiqueta dicen que es otro deporte."""
     if fold(raw.race_type_hint or "") in NOT_RUNNING_HINTS:
         return False
-    return not NOT_RUNNING.search(fold(raw.name))
+    return is_running_name(raw.name)
 
 
 # --------------------------------------------------------------------------- precio e inscripción

@@ -21,6 +21,10 @@ class RegionConfig:
     sources: dict[str, dict]
     municipality_aliases_file: Path | None = None
     overrides_file: Path | None = None  # correcciones manuales (carreras.overrides)
+    short: str = ""   # nombre corto para la web («Málaga»)
+    place: str = ""   # para frases: «los municipios de {la provincia de Málaga}»
+    group: str = ""   # comunidad autónoma (agrupa el selector de la web)
+    slot: str = ""    # turno semanal, hora peninsular: «lunes 00:30» (carreras.weekly)
 
     def query_for(self, source_id: str, municipalities: frozenset[str] = frozenset()) -> RegionQuery:
         return RegionQuery(
@@ -46,6 +50,10 @@ def load_regions(path: Path = DEFAULT_CONFIG) -> dict[str, RegionConfig]:
                 Path(cfg["municipality_aliases_file"]) if cfg.get("municipality_aliases_file") else None
             ),
             overrides_file=Path(cfg["overrides_file"]) if cfg.get("overrides_file") else None,
+            short=cfg.get("short") or cfg["name"],
+            place=cfg.get("place") or cfg["name"],
+            group=cfg.get("group") or "",
+            slot=cfg.get("slot") or "",
         )
     return regions
 

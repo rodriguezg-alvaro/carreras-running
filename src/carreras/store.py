@@ -19,6 +19,7 @@ from typing import Any
 
 from carreras.dedupe import same_race
 from carreras.models import Race, RaceStatus, RegistrationStatus
+from carreras.normalize import is_running_name
 
 log = logging.getLogger(__name__)
 
@@ -151,11 +152,14 @@ def read_master(path: Path) -> list[StoredRace]:
 def write_master(path: Path, races: list[StoredRace], today: date) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     ordered = sorted(races, key=lambda s: (s.race.region_id, s.race.fecha_inicio, s.race.municipio, s.race.race_id))
-    with path.open("w", encoding="utf-8", newline="") as f:
+    # En un temporal que luego sustituye al bueno: si algo se corta a medias, no lo estropea.
+    tmp = path.with_suffix(".tmp")
+    with tmp.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=COLUMNS, lineterminator="\n")
         writer.writeheader()
         for s in ordered:
             writer.writerow(to_row(s, today))
+    tmp.replace(path)
 
 
 # --------------------------------------------------------------------------- reglas
@@ -304,8 +308,11 @@ def update_master(
     for s in stored:
         r = s.race
         reason = next((excluded[u] for u in r.urls_fuente if u in excluded), None) if excluded else None
+        note = f"excluida a mano: {reason}"
+        if not reason and not is_running_name(r.nombre):
+            # Entró antes de que las reglas reconocieran ese deporte.
+            reason = note = "no es una carrera a pie"
         if r.region_id == region_id and reason and r.estado != RaceStatus.EXCLUIDA:
-            note = f"excluida a mano: {reason}"
             s.race = r.model_copy(update={
                 "estado": RaceStatus.EXCLUIDA, "notas": "; ".join(filter(None, [r.notas, note])),
             })

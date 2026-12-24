@@ -10,7 +10,9 @@ precio, el plazo de inscripción y la web del organizador.
 
 Parámetros en regions.yaml:
   province_id: id de la provincia en el desplegable del calendario (obligatorio;
-               Madrid = 650)
+               Madrid = 650). Con 0 se leen todas y se filtra en local por `province`:
+               al pedir una provincia sin carreras, el servidor responde 500
+  province:    grafía o lista de grafías de la provincia en la tabla (solo con 0)
   details:     abrir las fichas (por defecto true)
 """
 
@@ -23,7 +25,7 @@ from datetime import date
 
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
-from carreras.geo import normalize_place
+from carreras.geo import normalize_place, province_keys
 from carreras.models import RawRace, RegionQuery, SourceKind
 from carreras.sources._html import MONTHS, HttpGetter, text
 from carreras.sources.base import register
@@ -163,6 +165,11 @@ class YoueventAdapter:
         details = bool(query.params.get("details", True))
         html = self.client.get(LIST_URL.format(province_id=query.params["province_id"])).text
         rows = self.parse_listing(html)
+        if "province" in query.params:
+            if not rows:  # en toda España siempre hay eventos: la página ha cambiado
+                raise ValueError("youevent: listado vacío")
+            provinces = province_keys(query.params["province"])
+            rows = [r for r in rows if normalize_place(r["province"]) in provinces]
         log.info("youevent: %d eventos en el listado, %d carreras a pie", len(rows),
                  sum(1 for r in rows if r["running"]))
         for row in rows:

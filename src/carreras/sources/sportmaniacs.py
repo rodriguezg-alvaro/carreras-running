@@ -9,7 +9,7 @@ prohíbe. Por eso:
      y aporta distancias, precios y estado de inscripción.
 
 Parámetros en regions.yaml:
-  province:  provincia tal y como la escribe Sportmaniacs (obligatorio)
+  province:  provincia tal y como la escribe Sportmaniacs, o lista de grafías (obligatorio)
   lang:      idioma de las URLs (por defecto "es")
   max_pages: tope de páginas (por defecto 50)
 """
@@ -24,7 +24,7 @@ from urllib.parse import urljoin
 
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
-from carreras.geo import normalize_place
+from carreras.geo import municipality_in_name, normalize_place, province_keys
 from carreras.models import RawRace, RegionQuery, SourceKind
 from carreras.sources._html import HttpGetter, json_ld, text
 from carreras.sources.base import register
@@ -50,7 +50,7 @@ class SportmaniacsAdapter:
         self.client = client
 
     def fetch(self, query: RegionQuery) -> Iterator[RawRace]:
-        province = normalize_place(query.params["province"])
+        provinces = province_keys(query.params["province"])
         lang = query.params.get("lang", "es")
         max_pages = int(query.params.get("max_pages", 50))
         listing_url = f"{BASE_URL}/{lang}/races"
@@ -82,9 +82,13 @@ class SportmaniacsAdapter:
             if race is None:
                 log.warning("sportmaniacs: ficha sin JSON-LD SportsEvent: %s", card["url"])
                 continue
-            if normalize_place(race.province or "") != province:
-                log.info("sportmaniacs: %s es de %s, no de %s", race.name, race.province, province)
+            if normalize_place(race.province or "") not in provinces:
+                log.info("sportmaniacs: %s es de %s, no de %s", race.name, race.province, query.name)
                 continue
+            if normalize_place(race.municipality or "") in provinces:
+                # A veces ponen la capital por defecto: «IV Trail la Foguera (Canals)», en Valencia.
+                better = municipality_in_name(race.name, query.municipalities, race.municipality or "")
+                race.municipality = better or race.municipality
             race.source_url = card["url"]
             yield race
 
@@ -162,10 +166,10 @@ class SportmaniacsAdapter:
         return RawRace(
             source=SportmaniacsAdapter.id,
             source_url=url,
-            name=ev.get("name") or "",
+            name=htmllib.unescape(ev.get("name") or "").strip(),
             date_text=ev.get("startDate"),
             end_date_text=ev.get("endDate"),
-            municipality=addr.get("addressLocality"),
+            municipality=htmllib.unescape(addr.get("addressLocality") or "") or None,
             province=addr.get("addressRegion"),
             country=addr.get("addressCountry"),
             distances_text=[s["distance"] for s in subevents.values() if s["distance"]],

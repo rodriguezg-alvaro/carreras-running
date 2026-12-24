@@ -22,7 +22,7 @@ Se eligió Buttondown porque su API está incluida en el plan gratuito (hasta 10
 
 ## Cómo funciona cada semana
 
-En el job «Email semanal» de `weekly.yml`, después del email al propietario:
+En el job «Newsletters y resumen» de `weekly.yml`, para cada provincia que acaba de salir (`carreras.weekly notify`):
 
 - `python -m carreras.newsletter --region <región>` prepara un email con el mismo estilo que el del propietario, pero más corto. Tiene tres secciones:
   1. **Carreras nuevas**: las nuevas y activas de esa región en los últimos 7 días, de la más cercana a la más lejana. Salen como mucho 10 y el resto se enlaza a la web.
@@ -31,8 +31,8 @@ En el job «Email semanal» de `weekly.yml`, después del email al propietario:
 - Si las tres secciones están vacías, no se crea nada.
 - El cuerpo va en HTML con estilos en línea y empieza por `<!-- buttondown-editor-mode: fancy -->`, para que Buttondown no lo pase por Markdown. Buttondown lo mete en su plantilla, que añade el enlace de baja. El aspecto de esa plantilla (cabecera y pie) se cambia en Buttondown: Settings → Email.
 - Crea el email en Buttondown con la API (`POST /v1/emails`, versión fijada `2026-11-10`), filtrado a `subscriber.metadata.region = <región>`.
-- Cada email lleva un `slug` por región y semana (`comunidad-de-madrid-2026-s51`). Si el workflow se relanza la misma semana, Buttondown rechaza el duplicado y el paso falla sin enviar dos veces. Ese paso tiene `continue-on-error`: no tumba el email del propietario.
-- La vista previa en HTML (`newsletter-<slug>.html`) se sube con el artefacto `email-preview` de cada ejecución.
+- Cada email lleva un `slug` por región y semana (`comunidad-de-madrid-2026-s51`). `data/weekly.json` apunta las que ya han salido y, además, Buttondown rechaza un duplicado de la misma semana, así que no se envía dos veces. Si falla, se reintenta una vez y el problema sale en el email resumen.
+- Vista previa en local: `python -m carreras.newsletter --region <región> --dry-run`.
 
 ## Privacidad
 
