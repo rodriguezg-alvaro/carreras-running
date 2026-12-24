@@ -159,10 +159,10 @@ def write_master(path: Path, races: list[StoredRace], today: date) -> None:
         writer.writeheader()
         for s in ordered:
             writer.writerow(to_row(s, today))
+    tmp.replace(path)
 
 
 # --------------------------------------------------------------------------- reglas
-    tmp.replace(path)
 
 
 def is_new(race: Race, today: date) -> bool:
