@@ -37,11 +37,12 @@ from carreras import costs as costs_mod
 from carreras.config import DEFAULT_CONFIG, load_region
 from carreras.costs import CostReport
 from carreras.models import Race
+from carreras.normalize import categories
 from carreras.store import read_master
 
 log = logging.getLogger(__name__)
 
-MAX_NEW_IN_EMAIL = 100  # la primera ejecución trae todas como nuevas: el resto, en la web
+MAX_NEW_IN_EMAIL = 10  # para que el email pese poco: el resto, en la web
 CHANGE_LABELS = {
     "fecha_cambiada": "Fecha cambiada",
     "fecha_confirmada": "Fecha confirmada",
@@ -137,13 +138,17 @@ def race_line(race: Race) -> dict[str, str]:
 # --------------------------------------------------------------------------- composición
 
 UPCOMING_DAYS = 7      # «Próximos días»: carreras de la semana que empieza
-MAX_UPCOMING = 15
-CHANGE_GROUPS = [      # orden y aspecto de cada tipo de cambio en el email
-    ("inscripcion_abierta", "🟢", "Inscripción abierta"),
+MAX_UPCOMING = 10
+MAX_CHANGES = 10
+# En «Próximos días», si hay más de MAX_UPCOMING, van primero las de estas categorías
+# (las mismas que los filtros de la web, ver normalize.CATEGORIES).
+RELEVANT_CATEGORIES = {"5K", "10K", "Media", "Maratón"}
+CHANGE_GROUPS = [      # orden y aspecto de cada tipo de cambio; si hay más de MAX_CHANGES, manda este orden
+    ("cancelada", "🚫", "Canceladas"),
     ("fecha_cambiada", "📅", "Fecha cambiada"),
+    ("inscripcion_abierta", "🟢", "Inscripción abierta"),
     ("fecha_confirmada", "✅", "Fecha confirmada"),
     ("fecha_concretada", "📌", "Ya tiene día"),
-    ("cancelada", "🚫", "Canceladas"),
     ("no_verificada", "❔", "Ya no aparecen en las fuentes"),
     ("reaparece", "↩️", "Vuelven a aparecer"),
     ("excluida", "✂️", "Excluidas a mano"),
@@ -206,6 +211,8 @@ def build_email(
     site_url: str | None = None,
     max_new: int = MAX_NEW_IN_EMAIL,
     changes: list[dict[str, Any]] | None = None,
+    max_upcoming: int = MAX_UPCOMING,
+    max_changes: int = MAX_CHANGES,
     costs: CostReport | None = None,
 ) -> Email:
     by_id = {r.race_id: r for r in races}
@@ -224,23 +231,26 @@ def build_email(
          and 0 <= (r.fecha_inicio - run_date).days < UPCOMING_DAYS),
         key=lambda r: (r.fecha_inicio, r.hora_salida or "99", r.nombre),
     )
-    groups = []
+    groups, room, changes_total = [], max_changes, 0
     for kind, icon, title in CHANGE_GROUPS:
         items = [c for c in changes if c["kind"] == kind]
         items.sort(key=lambda c: (by_id[c["race_id"]].fecha_inicio if c["race_id"] in by_id else date.max,
                                   c.get("nombre", "")))
-        if items:
-            groups.append({"kind": kind, "icon": icon, "title": title, "items": items})
+        changes_total += len(items)
+        if items and room > 0:
+            groups.append({"kind": kind, "icon": icon, "title": title, "items": items[:room], "total": len(items)})
+            room -= len(groups[-1]["items"])
 
     ctx = {
         "region": region_name,
         "run_date": run_date,
         "new": [race_card(r) for r in new[:max_new]],
         "new_total": len(new),
-        "upcoming": [race_card(r) for r in upcoming[:MAX_UPCOMING]],
+        "upcoming": [race_card(r) for r in pick_upcoming(upcoming, max_upcoming)],
         "upcoming_total": len(upcoming),
         "groups": groups,
-        "changes_total": sum(len(g["items"]) for g in groups),
+        "changes_total": changes_total,
+        "changes_shown": sum(len(g["items"]) for g in groups),
         "by_id": by_id,
         "sources": _source_rows(run.get("fuentes", {})),
         "run": run,
@@ -249,6 +259,27 @@ def build_email(
     }
     subject = make_subject(region_name, run_date)
     return Email(subject=subject, text=_text(ctx), html=_html(ctx))
+
+
+UPCOMING_PRIORITY_NOTE = "primero salen las de 5K, 10K, media y maratón"
+
+
+def _group_count(g: dict[str, Any]) -> str:
+    return f"{len(g['items'])} de {g['total']}" if g["total"] > len(g["items"]) else str(g["total"])
+
+
+def is_relevant(race: Race) -> bool:
+    """¿Tiene alguna distancia de las que más se buscan (5K, 10K, media, maratón)?"""
+    return bool(RELEVANT_CATEGORIES & set(categories(race.distancias_km)))
+
+
+def pick_upcoming(races: list[Race], limit: int) -> list[Race]:
+    """Hasta `limit` carreras: primero las de distancias relevantes, luego el resto; por fecha."""
+    if len(races) <= limit:
+        return races
+    chosen = sorted(races, key=lambda r: not is_relevant(r))[:limit]  # sorted es estable: mantiene la fecha
+    keep = {id(r) for r in chosen}
+    return [r for r in races if id(r) in keep]
 
 
 def make_subject(region_name: str, run_date: date) -> str:
@@ -432,10 +463,12 @@ def _text(ctx) -> str:
     if not ctx["groups"]:
         out.append("Sin cambios relevantes.")
     for g in ctx["groups"]:
-        out.append(f"{g['title']} ({len(g['items'])})")
+        out.append(f"{g['title']} ({_group_count(g)})")
         for c in g["items"]:
             detail = _change_text(c, ctx["by_id"])
             out.append(f"- {c['nombre']}" + (f" ({detail})" if detail else ""))
+    if ctx["changes_total"] > ctx["changes_shown"]:
+        out.append(f"… y {ctx['changes_total'] - ctx['changes_shown']} cambios más en la web")
     out.append("")
     out.append(f"== PRÓXIMOS {UPCOMING_DAYS} DÍAS ({ctx['upcoming_total']}) ==")
     if not ctx["upcoming"]:
@@ -443,7 +476,7 @@ def _text(ctx) -> str:
     for r in ctx["upcoming"]:
         out += race_txt(r)
     if ctx["upcoming_total"] > len(ctx["upcoming"]):
-        out.append(f"… y {ctx['upcoming_total'] - len(ctx['upcoming'])} más en la web")
+        out.append(f"… y {ctx['upcoming_total'] - len(ctx['upcoming'])} más en la web ({UPCOMING_PRIORITY_NOTE})")
 
     out += ["", "== FUENTES =="]
     for source_id, state, extra in ctx["sources"]:
@@ -737,21 +770,25 @@ def _html(ctx) -> str:
                 f'<tr><td style="padding:6px 24px"><table role="presentation" width="100%" cellpadding="0" '
                 f'cellspacing="0" style="background:{C_BG};border-radius:10px"><tr><td style="padding:10px 14px">'
                 f'<div style="font-weight:700;font-size:14px;margin-bottom:4px">{g["icon"]} {e(g["title"])} '
-                f'<span style="color:{C_MUTED};font-weight:400">({len(g["items"])})</span></div>'
+                f'<span style="color:{C_MUTED};font-weight:400">({_group_count(g)})</span></div>'
                 f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{items}</table>'
                 f'</td></tr></table></td></tr>'
             )
+        if ctx["changes_total"] > ctx["changes_shown"]:
+            rows.append(f'<tr><td style="padding:8px 24px;color:{C_MUTED};font-size:13px">'
+                        f'… y {ctx["changes_total"] - ctx["changes_shown"]} cambios más en la web</td></tr>')
     else:
         rows.append(f'<tr><td style="padding:4px 24px;color:{C_MUTED}">Sin cambios relevantes.</td></tr>')
 
     # Próximos días (compacto)
-    rows.append(_section_title(f"Próximos {UPCOMING_DAYS} días", n_up, "Todas las que se corren esta semana."))
+    rows.append(_section_title(f"Próximos {UPCOMING_DAYS} días", n_up, "Las que se corren esta semana."))
     if ctx["upcoming"]:
         rows.append('<tr><td style="padding:4px 24px"><table role="presentation" width="100%" cellpadding="0" '
                     'cellspacing="0">' + "".join(_upcoming_row(r) for r in ctx["upcoming"]) + "</table></td></tr>")
         if n_up > len(ctx["upcoming"]):
             rows.append(f'<tr><td style="padding:8px 24px;color:{C_MUTED};font-size:13px">'
-                        f'… y {n_up - len(ctx["upcoming"])} más en la web</td></tr>')
+                        f'… y {n_up - len(ctx["upcoming"])} más en la web. {UPCOMING_PRIORITY_NOTE.capitalize()}.'
+                        f'</td></tr>')
     else:
         rows.append(f'<tr><td style="padding:4px 24px;color:{C_MUTED}">No hay carreras en los próximos días.</td></tr>')
 

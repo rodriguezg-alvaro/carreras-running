@@ -258,6 +258,10 @@ carreras-running/
   4. **Próximos 7 días**: lista compacta de todas las carreras activas de la semana que empieza.
   5. Botón a la web y, al pie, estado de cada fuente y cifras del proceso.
   6. **Solo para ti · coste de las ejecuciones**: las 4 últimas ejecuciones del workflow (fecha, región, duración, minutos facturables y coste) y la media y el total de todo el periodo. Sale de la API de GitHub Actions (`src/carreras/costs.py`): cada job se redondea hacia arriba al minuto y se multiplica por la tarifa del runner (`ACTIONS_USD_PER_MINUTE`, por defecto 0,006 USD/min). El importe se muestra en euros con el tipo de cambio de referencia del BCE del último día publicado (si no se puede leer, en USD). Con el repositorio público GitHub no cobra nada: la cifra es lo que costaría en uno privado. La región se lee del `run-name` del workflow.
+- Límites para que el email pese poco (el resto, en la web; las cifras de la cabecera son siempre las totales):
+  - **Nuevas:** como máximo 10, las de fecha más cercana.
+  - **Cambios:** como máximo 10 en total, por orden de importancia: canceladas, fecha cambiada, inscripción abierta, fecha confirmada, ya tiene día, no verificadas, reaparecen, excluidas, fusionadas.
+  - **Próximos 7 días:** como máximo 10. Si hay más, primero las que tienen alguna distancia de las categorías 5K, 10K, Media o Maratón; se muestran por fecha.
 - Las novedades suman todas las ejecuciones de la región de los últimos 7 días, para no perder las de una ejecución manual entre semana.
 - HTML pensado para clientes de correo (tablas y estilos en línea) y versión en texto plano con el mismo contenido.
 - Destinatario en un secret (`NOTIFY_EMAIL`).
