@@ -26,7 +26,7 @@ import smtplib
 import ssl
 import sys
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, timedelta
 from email.message import EmailMessage
 from email.utils import formataddr, make_msgid
 from pathlib import Path
@@ -287,9 +287,27 @@ def pick_upcoming(races: list[Race], limit: int) -> list[Race]:
     return [r for r in races if id(r) in keep]
 
 
+def covered_days(run_date: date, days: int = 7) -> tuple[date, date]:
+    """Los días que cubre el email: los `days` días que acaban el día de la ejecución."""
+    return run_date - timedelta(days=days - 1), run_date
+
+
+def _short_range(start: date, end: date) -> str:
+    """«15-21 dic», «28 dic - 3 ene»."""
+    if (start.year, start.month) == (end.year, end.month):
+        return f"{start.day}-{end.day} {MONTHS[end.month - 1]}"
+    return f"{start.day} {MONTHS[start.month - 1]} - {end.day} {MONTHS[end.month - 1]}"
+
+
 def make_subject(region_name: str, run_date: date) -> str:
-    """«Update Comunidad de Madrid - Semana 51» (semana ISO de la fecha de la ejecución)."""
-    return f"Update {region_name} - Semana {run_date.isocalendar().week}"
+    """«Update Comunidad de Madrid - Semana 51 (15-21 dic)».
+
+    El número es la semana ISO del día central del periodo cubierto, para que cuadre con las
+    fechas: la ejecución del lunes 21 cubre del martes 15 al lunes 21, que es la semana 51.
+    """
+    start, end = covered_days(run_date)
+    week = (start + timedelta(days=3)).isocalendar().week
+    return f"Update {region_name} - Semana {week} ({_short_range(start, end)})"
 
 
 def fmt_money(amount: float, currency: str = "USD") -> str:
@@ -417,7 +435,7 @@ def _change_name(c: dict[str, Any], by_id: dict[str, Race]) -> str:
 
 
 def _week_label(d: date) -> str:
-    start = date.fromordinal(d.toordinal() - 6)
+    start, _ = covered_days(d)
     if start.month == d.month:
         return f"del {start.day} al {d.day} de {MONTHS_LONG[d.month - 1]} de {d.year}"
     return f"del {start.day} de {MONTHS_LONG[start.month - 1]} al {d.day} de {MONTHS_LONG[d.month - 1]} de {d.year}"

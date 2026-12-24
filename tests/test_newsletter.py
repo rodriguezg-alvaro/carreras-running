@@ -46,7 +46,7 @@ def test_build_newsletter_content():
     races = new_races(CHANGES, RACES, "comunidad-de-madrid")
     nl = build_newsletter(date(2026, 12, 21), races, "comunidad-de-madrid", "Comunidad de Madrid",
                           site_url="https://x.github.io/carreras-running/")
-    assert nl.subject == "2 carreras nuevas en Comunidad de Madrid · semana 52"
+    assert nl.subject == "2 carreras nuevas en Comunidad de Madrid · semana 52 (21-27 dic)"
     assert nl.slug == "comunidad-de-madrid-2026-s52"
     # HTML para Buttondown, sin frontmatter (lo rechaza)
     assert nl.body.startswith(newsletter.EDITOR_MODE)
@@ -92,7 +92,7 @@ def test_no_new_races_but_week_still_builds():
     run = date(2026, 12, 21)
     week = [race("w1", "San Silvestre", date(2026, 12, 27))]
     nl = build_newsletter(run, [], "comunidad-de-madrid", "Comunidad de Madrid", week=week)
-    assert nl.subject == "Carreras de esta semana en Comunidad de Madrid · semana 52"
+    assert nl.subject == "Carreras de esta semana en Comunidad de Madrid · semana 52 (21-27 dic)"
     assert not nl.empty
     assert build_newsletter(run, [], "comunidad-de-madrid", "Comunidad de Madrid").empty
 
@@ -121,7 +121,7 @@ def test_race_updates_only_future_region_and_not_new():
         ("u1", "inscripcion_abierta"), ("u2", "fecha_cambiada"), ("u5", "cancelada")]
     nl = build_newsletter(run, [], "comunidad-de-madrid", "Comunidad de Madrid", updates=ups)
     assert "Atento a estas" in nl.body and "lun 25 ene 2027 → lun 1 feb 2027" in nl.body
-    assert nl.subject == "Novedades de carreras en Comunidad de Madrid · semana 52"
+    assert nl.subject == "Novedades de carreras en Comunidad de Madrid · semana 52 (21-27 dic)"
 
 
 def test_payload_filters_by_region_and_checks_status():
@@ -180,3 +180,9 @@ def test_main_without_new_races_does_not_call_api(tmp_path, monkeypatch, capsys)
     monkeypatch.delenv("BUTTONDOWN_API_KEY", raising=False)
     assert newsletter.main(["--region", "comunidad-de-madrid", "--data-dir", str(tmp_path)]) == 0
     assert "no se crea newsletter" in capsys.readouterr().out
+
+
+def test_subject_dates_cross_month():
+    nl = build_newsletter(date(2026, 12, 28), [], "comunidad-de-madrid", "Comunidad de Madrid")
+    assert nl.subject == "Novedades de carreras en Comunidad de Madrid · semana 53 (28 dic - 3 ene)"
+    assert "Semana 53 · 28 dic - 3 ene" in nl.body
