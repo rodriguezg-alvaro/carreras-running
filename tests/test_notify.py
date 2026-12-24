@@ -194,17 +194,29 @@ def test_merged_change_shows_target_name():
     assert "- 10K Aranjuez bis (con «10K Aranjuez»)" in email.text
 
 
-def test_week_changes_merges_runs_of_last_7_days():
+def test_week_changes_only_takes_runs_not_yet_emailed():
+    m = "comunidad-de-madrid"
     runs = [
-        {"fecha": "2026-12-10", "region_id": "comunidad-de-madrid", "cambios": [{"race_id": "old", "kind": "nueva"}]},
-        {"fecha": "2026-12-17", "region_id": "comunidad-de-madrid",
+        # 19/12, a mano y con email: la carga inicial, ya enviada
+        {"fecha": "2026-12-19", "region_id": m, "cambios": [{"race_id": "vallecana", "kind": "nueva"}]},
+        {"fecha": "2026-12-19", "region_id": m, "email": True, "cambios": [{"race_id": "b", "kind": "nueva"}]},
+        # sin email: sus novedades pasan al siguiente
+        {"fecha": "2026-12-20", "region_id": m, "email": False,
          "cambios": [{"race_id": "a", "kind": "nueva"}, {"race_id": "c", "kind": "fecha_cambiada", "detail": "1"}]},
-        {"fecha": "2026-12-17", "region_id": "otra", "cambios": [{"race_id": "o", "kind": "nueva"}]},
-        {"fecha": "2026-12-21", "region_id": "comunidad-de-madrid",
-         "cambios": [{"race_id": "c", "kind": "fecha_cambiada", "detail": "2"}]},
+        {"fecha": "2026-12-20", "region_id": "otra", "cambios": [{"race_id": "o", "kind": "nueva"}]},
+        {"fecha": "2026-12-21", "region_id": m, "cambios": [{"race_id": "c", "kind": "fecha_cambiada", "detail": "2"}]},
     ]
-    got = week_changes(runs, "comunidad-de-madrid", date(2026, 12, 21))
+    got = week_changes(runs, m)
     assert [(c["race_id"], c.get("detail")) for c in got] == [("a", None), ("c", "2")]
+
+
+def test_week_changes_does_not_repeat_races_of_previous_email():
+    m = "comunidad-de-madrid"
+    runs = [
+        {"fecha": "2026-12-19", "region_id": m, "cambios": [{"race_id": "vallecana", "kind": "nueva"}]},
+        {"fecha": "2026-12-21", "region_id": m, "email": True, "cambios": [{"race_id": "x", "kind": "nueva"}]},
+    ]
+    assert [c["race_id"] for c in week_changes(runs, m)] == ["x"]
 
 
 def test_subject_uses_iso_week():

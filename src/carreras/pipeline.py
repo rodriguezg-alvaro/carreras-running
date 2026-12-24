@@ -93,6 +93,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--data-dir", type=Path, default=Path("data"))
     parser.add_argument("--site-data-dir", type=Path, default=Path("site/data"))
     parser.add_argument("--no-write", action="store_true", help="no tocar el CSV ni las exportaciones")
+    parser.add_argument("--no-email", action="store_true",
+                        help="esta ejecución no enviará email: sus novedades pasan al siguiente")
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
     for noisy in ("urllib3", "requests_cache", "carreras.process"):
@@ -168,6 +170,7 @@ def publish(args, region_id, races, results, stats, today, excluded=None) -> dic
         "total_maestro": sum(1 for s in stored if s.race.region_id == region_id),
         "publicadas": published,
         "cambios": [asdict(c) for c in report.changes],
+        "email": not args.no_email,
     }
     append_run_log(runs_log, entry)
     return entry

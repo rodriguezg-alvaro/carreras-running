@@ -80,8 +80,13 @@ jobs:
         id: pipeline
         # Termina con código 1 si alguna fuente ha fallado; aun así se publican los datos
         # de las demás y el email cuenta qué ha fallado. El job se marca en rojo al final.
+        # Si esta ejecución no va a enviar email, lo anota: sus novedades salen en el siguiente.
+        env:
+          SEND_EMAIL: ${{ github.event_name == 'schedule' || inputs.send_email }}
         run: |
-          if python -m carreras.pipeline --region "$REGION"; then
+          flags=""
+          [ "$SEND_EMAIL" = "true" ] || flags="--no-email"
+          if python -m carreras.pipeline --region "$REGION" $flags; then
             echo "ok=true" >> "$GITHUB_OUTPUT"
           else
             echo "ok=false" >> "$GITHUB_OUTPUT"

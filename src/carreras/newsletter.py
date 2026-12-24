@@ -313,7 +313,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.require_date and run["fecha"] != args.require_date:
             raise NewsletterError(f"La última ejecución es del {run['fecha']}, no del {args.require_date}")
         run_date = date.fromisoformat(run["fecha"])
-        changes = week_changes(json.loads(runs_path.read_text(encoding="utf-8")), args.region, run_date)
+        changes = week_changes(json.loads(runs_path.read_text(encoding="utf-8")), args.region)
         all_races = [s.race for s in read_master(args.data_dir / "races.csv")]
         new = new_races(changes, all_races, args.region)
         nl = build_newsletter(
