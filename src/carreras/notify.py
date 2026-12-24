@@ -161,21 +161,26 @@ REG_COLORS = {"abierta": ("#166534", "#dcfce7"), "proximamente": ("#854d0e", "#f
               "cerrada": ("#4b5563", "#f3f4f6"), "agotada": ("#991b1b", "#fee2e2")}
 
 
-def week_changes(runs: list[dict[str, Any]], region_id: str, until: date, days: int = 7) -> list[dict[str, Any]]:
-    """Cambios de todas las ejecuciones de la región en los últimos `days` días.
+def week_changes(runs: list[dict[str, Any]], region_id: str) -> list[dict[str, Any]]:
+    """Cambios que aún no han salido en ningún email: los de la última ejecución de la región y los
+    de las ejecuciones anteriores que se hicieron sin email (`"email": false`), hasta la última que
+    sí lo envió.
 
-    Si el pipeline se lanza a mano entre semana, las novedades de esa ejecución no se pierden en
-    el email del domingo. Un mismo (carrera, tipo) se cuenta una vez: gana el más reciente.
+    Así una ejecución a mano sin email no pierde sus novedades, y una carrera que ya salió como
+    nueva en un email no vuelve a salir en el siguiente. Las ejecuciones antiguas, sin el campo
+    `email`, cuentan como enviadas. Un mismo (carrera, tipo) se cuenta una vez: gana el más reciente.
     """
+    own = [r for r in runs if r.get("region_id") == region_id]
+    pending = own[-1:]
+    for run in reversed(own[:-1]):
+        if run.get("email", True):
+            break
+        pending.insert(0, run)
     merged: dict[tuple[str, str], dict[str, Any]] = {}
-    for run in runs:
-        if run.get("region_id") != region_id:
-            continue
-        age = (until - date.fromisoformat(run["fecha"])).days
-        if 0 <= age < days:
-            for c in run.get("cambios", []):
-                merged.pop((c["race_id"], c["kind"]), None)
-                merged[(c["race_id"], c["kind"])] = c
+    for run in pending:
+        for c in run.get("cambios", []):
+            merged.pop((c["race_id"], c["kind"]), None)
+            merged[(c["race_id"], c["kind"])] = c
     return list(merged.values())
 
 
@@ -870,7 +875,7 @@ def main(argv: list[str] | None = None) -> int:
             raise NotifyError(f"La última ejecución es del {run['fecha']}, no del {args.require_date}")
         races = [s.race for s in read_master(args.data_dir / "races.csv")]
         all_runs = json.loads(runs_path.read_text(encoding="utf-8"))
-        changes = week_changes(all_runs, args.region, date.fromisoformat(run["fecha"]))
+        changes = week_changes(all_runs, args.region)
         report = None if args.no_costs else costs_mod.from_env()
         email = build_email(
             run, races, region.name, region_site_url(args.site_url, region.region_id), changes=changes, costs=report
