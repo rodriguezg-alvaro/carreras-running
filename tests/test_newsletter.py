@@ -5,7 +5,9 @@ import pytest
 
 from carreras import newsletter
 from carreras.models import Race
-from carreras.newsletter import NewsletterError, build_newsletter, create_email, new_races, payload
+from carreras.newsletter import (
+    NewsletterError, build_newsletter, create_email, new_races, payload, race_updates, week_races,
+)
 
 
 def race(race_id, nombre, fecha, region_id="comunidad-de-madrid", **kw):
@@ -46,22 +48,80 @@ def test_build_newsletter_content():
                           site_url="https://x.github.io/carreras-running/")
     assert nl.subject == "2 carreras nuevas en Comunidad de Madrid · semana 52"
     assert nl.slug == "comunidad-de-madrid-2026-s52"
-    assert nl.body.index("## Enero 2027") < nl.body.index("## Febrero 2027")
-    assert "**[10K Aranjuez](https://inscripcion.example/a)**" in nl.body
-    assert "12–15€" in nl.body and "montaña" in nl.body
-    # Los nombres de terceros no rompen el Markdown
-    assert r"Trail \*Rascafría\* \[B\]" in nl.body
-    assert "[Ver todas las carreras de Comunidad de Madrid →](https://x.github.io/carreras-running/)" in nl.body
-    assert not nl.body.startswith("---")  # Buttondown rechaza los cuerpos con frontmatter
+    # HTML para Buttondown, sin frontmatter (lo rechaza)
+    assert nl.body.startswith(newsletter.EDITOR_MODE)
+    # De la más cercana a la más lejana
+    assert nl.body.index("Rascafr") < nl.body.index("10K Aranjuez")
+    assert 'href="https://inscripcion.example/a"' in nl.body
+    assert "12–15€" in nl.body
+    # Los nombres de terceros se escapan
+    assert "Trail *Rascafría* [B]" in nl.body and "<B>" not in nl.body
+    assert "https://x.github.io/carreras-running/" in nl.body
+    assert "No hay carreras con fecha" in nl.body  # sección de la semana vacía
+    assert "Atento a estas" not in nl.body          # sin avisos, sin sección
 
 
 def test_singular_and_truncation():
     one = build_newsletter(date(2026, 12, 21), RACES[:1], "comunidad-de-madrid", "Comunidad de Madrid")
     assert one.subject.startswith("1 carrera nueva en")
-    many = [race(str(i), f"Carrera {i}", date(2027, 3, 1)) for i in range(5)]
-    nl = build_newsletter(date(2026, 12, 21), many, "comunidad-de-madrid", "Comunidad de Madrid", max_races=3)
-    assert "Y 2 más en la web." in nl.body
-    assert nl.body.count("**Carrera") == 3
+    many = [race(str(i), f"Carrera {i}", date(2027, 3, 1 + i)) for i in range(12)]
+    nl = build_newsletter(date(2026, 12, 21), many, "comunidad-de-madrid", "Comunidad de Madrid")
+    assert nl.total == 12
+    assert "… y 2 más" in nl.body
+    assert "Carrera 9<" in nl.body and "Carrera 10<" not in nl.body
+
+
+def test_week_races_and_new_badge():
+    run = date(2026, 12, 21)
+    races = [
+        race("w1", "San Silvestre", date(2026, 12, 27), hora_salida="12:00"),
+        race("w2", "Legua", date(2026, 12, 22)),
+        race("w3", "Fuera", date(2026, 12, 28)),
+        race("w4", "Solo mes", date(2026, 12, 23), fecha_precision="mes"),
+        race("w5", "Otra región", date(2026, 12, 23), region_id="provincia-de-sevilla"),
+    ]
+    week = week_races(races, "comunidad-de-madrid", run)
+    assert [r.race_id for r in week] == ["w2", "w1"]
+    nl = build_newsletter(run, [races[1]], "comunidad-de-madrid", "Comunidad de Madrid", week=week)
+    assert nl.week_total == 2
+    assert "del lun 21 dic al dom 27 dic" in nl.body
+    assert nl.body.count(">Nueva<") == 1
+
+
+def test_no_new_races_but_week_still_builds():
+    run = date(2026, 12, 21)
+    week = [race("w1", "San Silvestre", date(2026, 12, 27))]
+    nl = build_newsletter(run, [], "comunidad-de-madrid", "Comunidad de Madrid", week=week)
+    assert nl.subject == "Carreras de esta semana en Comunidad de Madrid · semana 52"
+    assert not nl.empty
+    assert build_newsletter(run, [], "comunidad-de-madrid", "Comunidad de Madrid").empty
+
+
+def test_race_updates_only_future_region_and_not_new():
+    run = date(2026, 12, 21)
+    races = [
+        race("u1", "Abre", date(2027, 1, 10)),
+        race("u2", "Cambia", date(2027, 2, 1)),
+        race("u3", "Pasada", date(2026, 12, 1)),
+        race("u4", "Nueva", date(2027, 1, 5)),
+        race("u5", "Cancelada", date(2027, 3, 1), estado="cancelada"),
+        race("u6", "Sevilla", date(2027, 1, 5), region_id="provincia-de-sevilla"),
+    ]
+    changes = [
+        {"race_id": "u2", "nombre": "Cambia", "kind": "fecha_cambiada", "detail": "2027-01-25 → 2027-02-01"},
+        {"race_id": "u1", "nombre": "Abre", "kind": "inscripcion_abierta"},
+        {"race_id": "u3", "nombre": "Pasada", "kind": "inscripcion_abierta"},
+        {"race_id": "u4", "nombre": "Nueva", "kind": "inscripcion_abierta"},
+        {"race_id": "u5", "nombre": "Cancelada", "kind": "cancelada"},
+        {"race_id": "u6", "nombre": "Sevilla", "kind": "cancelada"},
+        {"race_id": "u1", "nombre": "Abre", "kind": "no_verificada"},  # solo para el propietario
+    ]
+    ups = race_updates(changes, races, "comunidad-de-madrid", run, skip={"u4"})
+    assert [(u["race"].race_id, u["kind"]) for u in ups] == [
+        ("u1", "inscripcion_abierta"), ("u2", "fecha_cambiada"), ("u5", "cancelada")]
+    nl = build_newsletter(run, [], "comunidad-de-madrid", "Comunidad de Madrid", updates=ups)
+    assert "Atento a estas" in nl.body and "lun 25 ene 2027 → lun 1 feb 2027" in nl.body
+    assert nl.subject == "Novedades de carreras en Comunidad de Madrid · semana 52"
 
 
 def test_payload_filters_by_region_and_checks_status():
@@ -119,4 +179,4 @@ def test_main_without_new_races_does_not_call_api(tmp_path, monkeypatch, capsys)
     monkeypatch.setattr(newsletter, "create_email", lambda *a, **k: pytest.fail("no debería llamar a la API"))
     monkeypatch.delenv("BUTTONDOWN_API_KEY", raising=False)
     assert newsletter.main(["--region", "comunidad-de-madrid", "--data-dir", str(tmp_path)]) == 0
-    assert "Sin carreras nuevas" in capsys.readouterr().out
+    assert "no se crea newsletter" in capsys.readouterr().out
