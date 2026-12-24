@@ -19,5 +19,7 @@ merge:
     urls:
       - https://running.life/es/carrera/cursa-font-de-vida-de-benassal
       - https://running.life/es/carrera/cursa-de-muntanya-benassal
-exclude: []
+exclude:
+  - url: https://running.life/es/carrera/trixilxes
+    reason: Es un triatlón.
 add: []

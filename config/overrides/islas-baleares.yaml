@@ -11,5 +11,7 @@
 #   add:     carrera que no publica ninguna fuente. Pasa por los mismos filtros.
 
 merge: []
-exclude: []
+exclude:
+  - url: https://www.dorsal.pro/carreras/palma/medio-maraton-la-palma-baleares
+    reason: Es la media maratón de La Palma (Canarias); dorsal.pro la lista en Baleares.
 add: []

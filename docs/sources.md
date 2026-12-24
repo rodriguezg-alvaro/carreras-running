@@ -223,6 +223,71 @@ asfalto, 35 de trail). Descartes: 1345 por municipio fuera de la región (el res
 Rinconada» (La Rinconada). Sin asignar a propósito: «El Viso», que en running.life es El Viso
 (Córdoba) y no El Viso del Alcor.
 
+## Las otras 47 provincias (24/12/2026)
+
+Mismas seis fuentes y mismos accesos que Madrid, Barcelona y Sevilla; ninguna ha fallado. Lo que cambia es cómo filtra cada una:
+
+- **running.life y GoTrail:** solo tienen página por comunidad autónoma. Cada provincia lee el listado de toda su comunidad y abre únicamente las fichas de sus municipios, así que la cifra «recibidas» se repite entre provincias de la misma comunidad.
+- **dorsal.pro:** página propia para las 47 (Baleares es `illes-balears`; Murcia, `murcia`).
+- **Sportmaniacs y Correrjuntos:** filtro en local; `province` admite varias grafías (`Baleares (Illes)`, `Vizcaya`/`Bizkaia`…). Sportmaniacs pone a veces la capital por defecto: si el nombre de la carrera cita un municipio de la región, se usa ese.
+- **Youevent:** el servidor da error 500 en las provincias sin eventos. Se pide el listado nacional (`province_id: 0`) y se filtra en local. Fuera de Madrid solo hay carreras a pie en Segovia, Guadalajara y Las Palmas.
+
+**Municipios.** Lista oficial del INE a 01/01/2026 (`scripts/ine_municipios.py`), con las dos grafías de los nombres bilingües. Los alias (`config/municipios/es-*-alias.csv`) añaden nombres en castellano o en la lengua cooficial, y núcleos que las fuentes tratan como municipios. Sin asignar a propósito, por ambiguos: «Cantabria», «Mallorca», «Menorca», «Gran Canaria», «Picos de Europa». «Tenerife» se asigna a Puerto de la Cruz porque solo la usa la Tenerife Bluetrail.
+
+**Otros deportes.** Se añadieron al filtro las formas catalanas, vascas y asturianas de triatlón, duatlón y acuatlón, además de Ironman, TriTour, 100x100Half y las cicloturistas.
+
+Recibidas de cada fuente y carreras tras deduplicar («sin verificar»: la fuente no dice el municipio y se ha deducido o es la capital):
+
+| Provincia | running.life | GoTrail | dorsal.pro | Sportmaniacs | Correrjuntos | Youevent | Tras deduplicar | Sin verificar |
+|---|---|---|---|---|---|---|---|---|
+| A Coruña | 417 | 138 | 108 | 3 | 0 | 0 | **181** | 33 |
+| Albacete | 406 | 117 | 25 | 0 | 0 | 0 | **72** | 8 |
+| Alicante | 785 | 257 | 147 | 2 | 1 | 0 | **231** | 41 |
+| Almería | 1140 | 433 | 40 | 3 | 1 | 0 | **114** | 12 |
+| Asturias | 188 | 98 | 77 | 5 | 1 | 0 | **170** | 42 |
+| Badajoz | 203 | 75 | 44 | 1 | 0 | 0 | **122** | 11 |
+| Baleares | 246 | 78 | 152 | 5 | 0 | 0 | **225** | 76 |
+| Bizkaia | 359 | 173 | 85 | 6 | 2 | 0 | **148** | 31 |
+| Burgos | 520 | 205 | 13 | 2 | 0 | 0 | **50** | 5 |
+| Cantabria | 91 | 51 | 22 | 9 | 0 | 0 | **71** | 13 |
+| Castellón | 785 | 257 | 75 | 6 | 0 | 0 | **144** | 21 |
+| Ciudad Real | 406 | 117 | 31 | 3 | 0 | 0 | **71** | 12 |
+| Cuenca | 406 | 117 | 25 | 0 | 0 | 0 | **66** | 15 |
+| Cáceres | 203 | 75 | 25 | 9 | 0 | 0 | **62** | 11 |
+| Cádiz | 1140 | 433 | 100 | 2 | 0 | 0 | **190** | 44 |
+| Córdoba | 1140 | 433 | 47 | 0 | 1 | 0 | **111** | 20 |
+| Gipuzkoa | 359 | 173 | 86 | 0 | 3 | 0 | **153** | 30 |
+| Girona | 906 | 486 | 86 | 1 | 2 | 0 | **154** | 35 |
+| Granada | 1140 | 433 | 65 | 1 | 0 | 0 | **150** | 13 |
+| Guadalajara | 406 | 117 | 24 | 0 | 0 | 8 | **60** | 11 |
+| Huelva | 1140 | 433 | 33 | 2 | 3 | 0 | **66** | 7 |
+| Huesca | 244 | 116 | 30 | 0 | 1 | 0 | **52** | 10 |
+| Jaén | 1140 | 433 | 33 | 2 | 0 | 0 | **113** | 13 |
+| La Rioja | 55 | 23 | 18 | 0 | 0 | 0 | **51** | 12 |
+| Las Palmas | 237 | 130 | 58 | 4 | 1 | 1 | **87** | 30 |
+| León | 520 | 205 | 26 | 2 | 0 | 0 | **89** | 13 |
+| Lleida | 906 | 486 | 39 | 1 | 0 | 0 | **151** | 12 |
+| Lugo | 417 | 138 | 37 | 1 | 0 | 0 | **83** | 16 |
+| Murcia | 237 | 90 | 108 | 0 | 0 | 0 | **234** | 54 |
+| Málaga | 1140 | 433 | 110 | 1 | 2 | 0 | **197** | 11 |
+| Navarra | 173 | 85 | 46 | 0 | 0 | 0 | **148** | 25 |
+| Ourense | 417 | 138 | 29 | 3 | 0 | 0 | **60** | 4 |
+| Palencia | 520 | 205 | 13 | 0 | 0 | 0 | **43** | 4 |
+| Pontevedra | 417 | 138 | 44 | 0 | 0 | 0 | **104** | 22 |
+| Salamanca | 520 | 205 | 26 | 0 | 0 | 0 | **65** | 10 |
+| Segovia | 520 | 205 | 21 | 0 | 0 | 9 | **43** | 6 |
+| Soria | 520 | 205 | 16 | 0 | 0 | 0 | **26** | 4 |
+| Tarragona | 906 | 486 | 72 | 9 | 0 | 0 | **151** | 28 |
+| Tenerife | 237 | 130 | 78 | 2 | 1 | 0 | **132** | 36 |
+| Teruel | 244 | 116 | 27 | 1 | 0 | 0 | **48** | 9 |
+| Toledo | 406 | 117 | 51 | 20 | 0 | 0 | **130** | 21 |
+| Valencia | 785 | 257 | 217 | 17 | 6 | 0 | **413** | 43 |
+| Valladolid | 520 | 205 | 24 | 0 | 0 | 0 | **69** | 10 |
+| Zamora | 520 | 205 | 12 | 1 | 0 | 0 | **49** | 2 |
+| Zaragoza | 244 | 116 | 59 | 1 | 2 | 0 | **118** | 19 |
+| Álava | 359 | 173 | 16 | 0 | 0 | 0 | **41** | 3 |
+| Ávila | 520 | 205 | 31 | 0 | 0 | 0 | **64** | 12 |
+
 ## Tipo de cambio del BCE (no es fuente de carreras)
 
 Comprobado el 19/12/2026. Solo lo usa el apartado de costes del email para pasar a euros la tarifa de GitHub Actions (en USD).

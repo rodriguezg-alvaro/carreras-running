@@ -10,6 +10,10 @@
 #            `excluida` y deja de publicarse.
 #   add:     carrera que no publica ninguna fuente. Pasa por los mismos filtros.
 
-merge: []
+merge:
+  - reason: Misma San Silvestre de Calatayud (31/12/2026) con dos nombres.
+    urls:
+      - https://sportmaniacs.com/es/races/xxi-san-silvestre-solidaria-comarca-comunidad-de-calatayud-2026
+      - https://running.life/es/carrera/sansilvestre-solidaria-calatayud
 exclude: []
 add: []

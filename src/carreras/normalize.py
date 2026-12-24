@@ -191,7 +191,7 @@ TRAIL_HINTS = {"trail", "montana", "mountain"}
 NOT_RUNNING = re.compile(
     r"\b(natacion|swim|open water|aguas abiertas|patinaje|patines|roller|ducross|aquarun|"
     # castellano, catalán (triatló), asturiano (triatle) y euskera (triatloia)
-    r"(?:tria|dua|acua|aqua|cuadria|quadria)th?lo\w*|triatle|biatlon|trirelay|ironman|swimrun|swim run|ciclismo|cicloturista|btt|mtb|gravel|"
+    r"(?:tria|dua|acua|aqua|cuadria|quadria)th?lo\w*|triatle|biatlon|trirelay|tritour|ironman|100x100half|swimrun|swim run|ciclismo|cicloturista|btt|mtb|gravel|"
     r"bike|bici|marcha nordica|nordic walking|obstaculos|spartan|hyrox|hyatlon|deka|padel|pickleball)\b"
 )
 NOT_RUNNING_HINTS = {"obstaculos", "triathlon", "swimbike", "nordic", "walking"}

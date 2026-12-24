@@ -11,5 +11,7 @@
 #   add:     carrera que no publica ninguna fuente. Pasa por los mismos filtros.
 
 merge: []
-exclude: []
+exclude:
+  - url: https://running.life/es/carrera/challenge-salou
+    reason: Es un triatlón de media distancia.
 add: []

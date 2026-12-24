@@ -166,10 +166,10 @@ class SportmaniacsAdapter:
         return RawRace(
             source=SportmaniacsAdapter.id,
             source_url=url,
-            name=ev.get("name") or "",
+            name=htmllib.unescape(ev.get("name") or "").strip(),
             date_text=ev.get("startDate"),
             end_date_text=ev.get("endDate"),
-            municipality=addr.get("addressLocality"),
+            municipality=htmllib.unescape(addr.get("addressLocality") or "") or None,
             province=addr.get("addressRegion"),
             country=addr.get("addressCountry"),
             distances_text=[s["distance"] for s in subevents.values() if s["distance"]],

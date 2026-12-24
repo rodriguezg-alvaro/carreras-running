@@ -10,6 +10,11 @@
 #            `excluida` y deja de publicarse.
 #   add:     carrera que no publica ninguna fuente. Pasa por los mismos filtros.
 
-merge: []
+merge:
+  - reason: Transgrancanaria. dorsal.pro da una ficha por modalidad y día; running.life, una sola.
+    urls:
+      - https://running.life/es/carrera/transgrancanaria
+      - https://www.dorsal.pro/carreras/las-palmas-de-gran-canaria/the-north-face-transgrancanaria-12-km
+      - https://www.dorsal.pro/carreras/las-palmas-de-gran-canaria/the-north-face-transgrancanaria-5-5-km
 exclude: []
 add: []
