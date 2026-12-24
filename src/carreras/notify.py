@@ -810,7 +810,7 @@ def _html(ctx) -> str:
                     'cellspacing="0">' + "".join(_upcoming_row(r) for r in ctx["upcoming"]) + "</table></td></tr>")
         if n_up > len(ctx["upcoming"]):
             rows.append(f'<tr><td style="padding:8px 24px;color:{C_MUTED};font-size:13px">'
-                        f'… y {n_up - len(ctx["upcoming"])} más en la web. {UPCOMING_PRIORITY_NOTE.capitalize()}.'
+                        f'… y {n_up - len(ctx["upcoming"])} más en la web. {UPCOMING_PRIORITY_NOTE[0].upper() + UPCOMING_PRIORITY_NOTE[1:]}.'
                         f'</td></tr>')
     else:
         rows.append(f'<tr><td style="padding:4px 24px;color:{C_MUTED}">No hay carreras en los próximos días.</td></tr>')

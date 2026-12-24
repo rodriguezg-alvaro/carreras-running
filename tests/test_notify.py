@@ -297,3 +297,4 @@ def test_limits_new_changes_and_upcoming():
     assert up_part.index("Semana 00") < up_part.index("Relevante 5K")  # y se muestran por fecha
     assert "… y 2 más en la web (primero salen las de 5K, 10K, media y maratón)" in up_part
     assert "9 de 14" in email.html and "5 cambios más en la web" in email.html
+    assert "Primero salen las de 5K, 10K, media y maratón." in email.html  # sin pasar 5K a «5k»
