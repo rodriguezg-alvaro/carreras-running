@@ -250,7 +250,7 @@ carreras-running/
 
 ## 12. Email semanal (solo para el propietario)
 
-- Asunto: "Update <región> - Semana <N>", con N la semana ISO de la fecha de la ejecución (p. ej. "Update Comunidad de Madrid - Semana 51").
+- Asunto: "Update <región> - Semana <N> (<días>)", con los 7 días que cubre el email (los que acaban el día de la ejecución) y N la semana ISO del día central de ese periodo, para que número y fechas cuadren (p. ej. la ejecución del lunes 21/12/2026: "Update Comunidad de Madrid - Semana 51 (15-21 dic)"; al cambiar de mes, "(29 dic - 4 ene)").
 - Contenido, en este orden:
   1. Cabecera con la semana y cuatro cifras: nuevas, cambios, carreras en los próximos 7 días y fuentes ok.
   2. **Carreras nuevas**, agrupadas por mes: fecha, nombre (enlazado), municipio, hora, distancias, tipo (asfalto/trail), precio, estado de la inscripción y desnivel. Las excluidas no salen.

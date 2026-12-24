@@ -45,7 +45,7 @@ RACES = [
 
 def test_subject_and_order():
     email = build_email(RUN, RACES, "Comunidad de Madrid", "https://site.example/")
-    assert email.subject == "Update Comunidad de Madrid - Semana 52"
+    assert email.subject == "Update Comunidad de Madrid - Semana 51 (15-21 dic)"
     # ordenadas por fecha: la media (3 ene) antes que el 10K (10 ene)
     assert email.text.index("Media <Aranjuez>") < email.text.index("10K Aranjuez")
     assert "dom 3 ene 2027 (prevista)" in email.text
@@ -146,7 +146,7 @@ def test_cli_dry_run_and_stale(tmp_path, monkeypatch):
     preview = tmp_path / "preview"
     args = ["--region", "comunidad-de-madrid", "--data-dir", str(data), "--preview-dir", str(preview)]
     assert notify.main(args + ["--dry-run"]) == 0
-    assert (preview / "email.txt").read_text().startswith("Asunto: Update Comunidad de Madrid - Semana 52")
+    assert (preview / "email.txt").read_text().startswith("Asunto: Update Comunidad de Madrid - Semana 51 (15-21 dic)")
     assert notify.main(args + ["--dry-run", "--require-date", "2026-12-28"]) == 1
     # sin secretos no envía y falla de forma controlada
     for k in ("SMTP_USER", "SMTP_PASSWORD", "NOTIFY_EMAIL"):
@@ -221,8 +221,12 @@ def test_week_changes_does_not_repeat_races_of_previous_email():
 
 def test_subject_uses_iso_week():
     from carreras.notify import make_subject
-    assert make_subject("Provincia de Sevilla", date(2027, 1, 4)) == "Update Provincia de Sevilla - Semana 1"
-    assert make_subject("Comunidad de Madrid", date(2026, 12, 19)) == "Update Comunidad de Madrid - Semana 51"
+    # lunes 21: cubre del martes 15 al lunes 21, semana 51
+    assert make_subject("Comunidad de Madrid", date(2026, 12, 21)) == "Update Comunidad de Madrid - Semana 51 (15-21 dic)"
+    assert make_subject("Comunidad de Madrid", date(2026, 12, 24)) == "Update Comunidad de Madrid - Semana 52 (18-24 dic)"
+    # cambio de mes y de año
+    assert make_subject("Provincia de Sevilla", date(2027, 1, 4)) == "Update Provincia de Sevilla - Semana 53 (29 dic - 4 ene)"
+    assert make_subject("Provincia de Sevilla", date(2027, 1, 11)) == "Update Provincia de Sevilla - Semana 1 (5-11 ene)"
 
 
 def test_costs_section():
