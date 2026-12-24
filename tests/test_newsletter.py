@@ -220,3 +220,16 @@ def test_new_races_limit():
     nl = build_newsletter(date(2026, 12, 21), many, "comunidad-de-madrid", "Comunidad de Madrid")
     assert sum(f"Carrera {i}<" in nl.body for i in range(14)) == 10
     assert "… y 4 más en la web" in nl.body
+
+
+def test_about_to_send_confirms_sending():
+    nl = build_newsletter(date(2026, 12, 21), RACES[:1], "comunidad-de-madrid", "Comunidad de Madrid")
+    s = FakeSession(FakeResponse(201, {"id": "em_2"}))
+    create_email(nl, "secreta", "about_to_send", session=s)
+    _, kw = s.calls[0]
+    assert kw["headers"]["X-Buttondown-Live-Dangerously"] == "true"
+    assert kw["json"]["status"] == "about_to_send"
+    # Los borradores no llevan la confirmación
+    s = FakeSession(FakeResponse(201, {"id": "em_3"}))
+    create_email(nl, "secreta", "draft", session=s)
+    assert "X-Buttondown-Live-Dangerously" not in s.calls[0][1]["headers"]

@@ -294,12 +294,21 @@ def payload(nl: Newsletter, status: str) -> dict[str, Any]:
     }
 
 
+def headers(api_key: str, status: str) -> dict[str, str]:
+    h = {"Authorization": f"Token {api_key}", "X-API-Version": API_VERSION}
+    if status == "about_to_send":
+        # Buttondown no deja enviar por la API sin esta confirmación explícita
+        # (error «sending_requires_confirmation»). Con «draft» no hace falta.
+        h["X-Buttondown-Live-Dangerously"] = "true"
+    return h
+
+
 def create_email(nl: Newsletter, api_key: str, status: str, session: requests.Session | None = None) -> dict[str, Any]:
     """Crea el email en Buttondown. Con status «about_to_send» se envía en ese momento."""
     http = session or requests.Session()
     resp = http.post(
         f"{API_URL}/emails",
-        headers={"Authorization": f"Token {api_key}", "X-API-Version": API_VERSION},
+        headers=headers(api_key, status),
         json=payload(nl, status),
         timeout=30,
     )
