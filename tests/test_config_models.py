@@ -57,19 +57,17 @@ def test_sevilla_region_config():
     assert "youevent" not in region.sources
 
 
-def test_every_region_is_scheduled_and_published():
-    """Al añadir una región hay que tocar el workflow semanal y la web: que no se olvide ninguna."""
-    import re
-    from pathlib import Path
+def test_every_region_is_complete_and_no_municipality_is_shared():
+    """Un nombre que valga para dos provincias de la misma comunidad saldría en las dos:
+    running.life y GoTrail se leen por comunidad autónoma."""
+    from carreras.geo import Municipalities
+    from carreras.sources import REGISTRY
 
-    root = Path(__file__).resolve().parents[1]
-    workflow = (root / ".github/workflows/weekly.yml").read_text(encoding="utf-8")
-    site = (root / "site/index.html").read_text(encoding="utf-8")
-    crons = re.findall(r'cron: "([^"]+)"', workflow)
-    for region_id in load_regions():
-        assert f"- {region_id}\n" in workflow, f"{region_id} no está en las opciones de workflow_dispatch"
-        assert f'id: "{region_id}"' in site, f"{region_id} no está en REGIONS de site/index.html"
-    scheduled = {region_id for cron, region_id in re.findall(r"github\.event\.schedule == '([^']+)' && '([^']+)'", workflow)}
-    default = re.search(r"\|\| inputs\.region \|\| '([^']+)'", workflow).group(1)
-    assert scheduled | {default} == set(load_regions())
-    assert len(crons) == len(set(crons)) == len(load_regions())
+    owners: dict[tuple[str, str], str] = {}
+    for region_id, region in load_regions().items():
+        assert region.short and region.place and region.group and region.slot
+        assert set(region.sources) <= set(REGISTRY)
+        assert Path(region.overrides_file).exists()
+        for name in Municipalities(region.municipalities_file, region.municipality_aliases_file).normalized_names():
+            other = owners.setdefault((region.group, name), region_id)
+            assert other == region_id, f"{name}: {other} y {region_id}"

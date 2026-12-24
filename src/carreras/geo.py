@@ -7,7 +7,18 @@ import re
 import unicodedata
 from pathlib import Path
 
-_ARTICLE_SUFFIX = re.compile(r"^(?P<name>.+?)\s*[,(]\s*(?P<art>el|la|los|las|l'|els|les)\s*\)?$", re.I)
+_ARTICLE_SUFFIX = re.compile(r"^(?P<name>.+?)\s*[,(]\s*(?P<art>el|la|los|las|l'|els|les|a|o|as|os|es|sa|ses)\s*\)?$", re.I)
+
+
+def province_keys(param: str | list[str]) -> frozenset[str]:
+    """Parámetro `province` de regions.yaml: una grafía o varias («Bizkaia», «Vizcaya»)."""
+    names = [param] if isinstance(param, str) else param
+    return frozenset(normalize_place(n) for n in names)
+
+
+def name_variants(name: str) -> list[str]:
+    """«Donostia/San Sebastián» -> el nombre completo y cada mitad."""
+    return [name, *name.split("/")] if "/" in name else [name]
 
 
 def normalize_place(name: str) -> str:
@@ -15,7 +26,8 @@ def normalize_place(name: str) -> str:
 
     "Rozas de Madrid (Las)", "Rozas de Madrid, Las" y "Las Rozas de Madrid"
     dan lo mismo. También con los artículos catalanes ("Masnou, El",
-    "Franqueses del Vallès, Les", "Hospitalet de Llobregat, L'"). Funciona con cualquier alfabeto latino.
+    "Franqueses del Vallès, Les", "Hospitalet de Llobregat, L'"), gallegos
+    ("Coruña, A") y baleares ("Pobla, Sa"). Funciona con cualquier alfabeto latino.
     """
     text = name.strip()
     m = _ARTICLE_SUFFIX.match(text)
@@ -38,7 +50,8 @@ class Municipalities:
                 by_code[row["ine_code"]] = row
                 for col in ("nombre", "nombre_ine"):
                     if row.get(col):
-                        self._by_key[normalize_place(row[col])] = row
+                        for variant in name_variants(row[col]):
+                            self._by_key[normalize_place(variant)] = row
         # Núcleos de población y pedanías que las fuentes usan como si fueran municipios.
         if aliases_path is not None and aliases_path.exists():
             with aliases_path.open(encoding="utf-8", newline="") as f:

@@ -1,69 +1,109 @@
 name: Actualización semanal
-# La región va en el nombre de cada ejecución: el apartado de costes del email la lee de ahí.
-# (run-name no puede usar env: repite la misma expresión que REGION.)
 run-name: >-
-  Actualización semanal · ${{ github.event.schedule == '0 2 * * 1' && 'provincia-de-sevilla'
-  || github.event.schedule == '0 8 * * 1' && 'provincia-de-barcelona'
-  || inputs.region || 'comunidad-de-madrid' }}
+  Actualización semanal${{ inputs.region && inputs.region != 'pendientes' && format(' · {0}', inputs.region) || '' }}
 
-# Cada lunes, una ejecución por región (las horas son de España peninsular en invierno;
-# los cron van en UTC, así que en verano todo se lanza una hora más tarde):
-#   03:00 (02:00 UTC) → Provincia de Sevilla
-#   06:00 (05:00 UTC) → Comunidad de Madrid
-#   09:00 (08:00 UTC) → Provincia de Barcelona
-# Y a mano desde la pestaña Actions, eligiendo la región. Pasos (SPEC §10): pipeline →
-# commit de data/ y site/data/ → publicar en GitHub Pages → email al propietario.
-# Al añadir una región: un cron nuevo, su entrada en REGION y en las opciones de `region`.
+# Cada provincia tiene su turno en config/regions.yaml (`slot`), una cada 30 minutos desde el
+# lunes a las 00:00, hora peninsular. GitHub no garantiza la puntualidad ni que salgan todos los
+# lanzamientos, así que un lanzamiento no es «de» una provincia: cada uno ejecuta todas las que ya
+# deberían haber salido y siguen pendientes (carreras.weekly, estado en data/weekly.json).
+# Los del martes por la mañana y por la tarde son repescas: si no queda nada, acaban enseguida.
+# Al añadir una región: su `slot` en config/regions.yaml y su entrada en las opciones de abajo.
 on:
   schedule:
-    - cron: "0 2 * * 1"
-    - cron: "0 5 * * 1"
-    - cron: "0 8 * * 1"
+    - cron: "0,30 * * * 1"
+      timezone: "Europe/Madrid"
+    - cron: "0,30 0 * * 2"
+      timezone: "Europe/Madrid"
+    - cron: "15 1-23 * * 2"
+      timezone: "Europe/Madrid"
   workflow_dispatch:
     inputs:
       region:
-        description: "Región"
+        description: "Qué ejecutar (pendientes = todas las que faltan esta semana)"
         type: choice
         options:
+          - pendientes
           - comunidad-de-madrid
           - provincia-de-barcelona
           - provincia-de-sevilla
-        default: comunidad-de-madrid
-      send_email:
-        description: "Enviar el email semanal"
+          - provincia-de-a-coruna
+          - provincia-de-alava
+          - provincia-de-albacete
+          - provincia-de-alicante
+          - provincia-de-almeria
+          - asturias
+          - provincia-de-avila
+          - provincia-de-badajoz
+          - provincia-de-bizkaia
+          - provincia-de-burgos
+          - provincia-de-caceres
+          - provincia-de-cadiz
+          - cantabria
+          - provincia-de-castellon
+          - provincia-de-ciudad-real
+          - provincia-de-cordoba
+          - provincia-de-cuenca
+          - provincia-de-gipuzkoa
+          - provincia-de-girona
+          - provincia-de-granada
+          - provincia-de-guadalajara
+          - provincia-de-huelva
+          - provincia-de-huesca
+          - islas-baleares
+          - provincia-de-jaen
+          - la-rioja
+          - provincia-de-las-palmas
+          - provincia-de-leon
+          - provincia-de-lleida
+          - provincia-de-lugo
+          - provincia-de-malaga
+          - region-de-murcia
+          - navarra
+          - provincia-de-ourense
+          - provincia-de-palencia
+          - provincia-de-pontevedra
+          - provincia-de-salamanca
+          - provincia-de-santa-cruz-de-tenerife
+          - provincia-de-segovia
+          - provincia-de-soria
+          - provincia-de-tarragona
+          - provincia-de-teruel
+          - provincia-de-toledo
+          - provincia-de-valencia
+          - provincia-de-valladolid
+          - provincia-de-zamora
+          - provincia-de-zaragoza
+        default: pendientes
+      newsletter:
+        description: "Crear la newsletter de la semana si aún no ha salido"
         type: boolean
-        default: true
+        default: false
 
 permissions:
   contents: read
 
-# Las regiones comparten data/ y site/: nunca dos ejecuciones a la vez.
+# Todas comparten data/: nunca dos ejecuciones a la vez. Si se acumulan varias, GitHub solo guarda
+# una en espera y cancela el resto; no importa, porque la que quede recupera lo pendiente.
 concurrency:
   group: weekly-${{ github.ref }}
   cancel-in-progress: false
 
 env:
-  REGION: >-
-    ${{ github.event.schedule == '0 2 * * 1' && 'provincia-de-sevilla'
-    || github.event.schedule == '0 8 * * 1' && 'provincia-de-barcelona'
-    || inputs.region || 'comunidad-de-madrid' }}
   PYTHON_VERSION: "3.12"
+  TZ: Europe/Madrid  # a las 00:30 del lunes en España, en UTC todavía es domingo
 
 jobs:
   update:
     name: Recopilar carreras
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 240  # no empieza ninguna provincia pasados 150 minutos
     permissions:
       contents: write
     outputs:
-      sha: ${{ steps.commit.outputs.sha }}
-      run_date: ${{ steps.today.outputs.date }}
-      pipeline_ok: ${{ steps.pipeline.outputs.ok }}
+      publish: ${{ steps.publish.outputs.publish }}
     steps:
-      # La punta de la rama al empezar el job, no el commit que disparó el workflow: si esta
-      # ejecución ha esperado en cola a otra (concurrency), tiene que partir de los datos que
-      # la otra acaba de subir. Si no, publicaría datos viejos y chocaría al hacer push.
+      # La punta de la rama, no el commit que disparó el workflow: si ha esperado en cola a
+      # otra ejecución, tiene que partir de los datos que esa acaba de subir.
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.ref_name }}
@@ -76,87 +116,57 @@ jobs:
       - name: Instalar
         run: pip install -e .
 
-      - name: Ejecutar el pipeline
-        id: pipeline
-        # Termina con código 1 si alguna fuente ha fallado; aun así se publican los datos
-        # de las demás y el email cuenta qué ha fallado. El job se marca en rojo al final.
-        # Si esta ejecución no va a enviar email, lo anota: sus novedades salen en el siguiente.
+      - name: Ejecutar las provincias pendientes
+        id: run
+        # Sube los datos después de cada provincia. Un fallo en una no para las demás: se
+        # reintenta en los lanzamientos siguientes y sale en el email resumen.
         env:
-          SEND_EMAIL: ${{ github.event_name == 'schedule' || inputs.send_email }}
+          REGION: ${{ inputs.region }}
+          NEWSLETTER: ${{ github.event_name == 'schedule' || inputs.newsletter }}
         run: |
-          flags=""
-          [ "$SEND_EMAIL" = "true" ] || flags="--no-email"
-          if python -m carreras.pipeline --region "$REGION" $flags; then
-            echo "ok=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "ok=false" >> "$GITHUB_OUTPUT"
-            echo "::warning::Alguna fuente ha fallado: revisa el resumen"
-          fi
-
-      - name: Comprobar que hay datos de hoy
-        id: today
-        run: |
-          last=$(python -c "import json, os; print([r for r in json.load(open('data/runs.json')) if r['region_id'] == os.environ['REGION']][-1]['fecha'])")
-          echo "date=$last" >> "$GITHUB_OUTPUT"
-          if [ "$last" != "$(date -u +%F)" ]; then
-            echo "::error::La última ejecución registrada es del $last: el pipeline no ha escrito datos hoy"
-            exit 1
-          fi
-
-      - name: Commit de los datos
-        id: commit
-        # Los ficheros de datos son generados: no se pueden fusionar con los de otra
-        # ejecución. Si mientras tanto alguien ha subido cambios a data/ o site/data/, se
-        # para aquí (y no se publica nada) en vez de dejar marcas de conflicto en la web.
-        # Si los cambios son de código, se rebasa encima y se sube.
-        run: |
-          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ site/data/
-          if git diff --cached --quiet; then
-            echo "Sin cambios en los datos"
-          else
-            git commit -q -m "Datos: actualización semanal de $REGION $(date -u +%d/%m/%Y)"
-            pushed=false
-            for i in 1 2 3; do
-              if git push -q origin "HEAD:$GITHUB_REF_NAME"; then pushed=true; break; fi
-              git fetch -q origin "$GITHUB_REF_NAME"
-              if [ -n "$(git diff --name-only HEAD~1...FETCH_HEAD -- data site/data)" ]; then
-                echo "::error::Otra ejecución ha cambiado los datos mientras tanto. Vuelve a lanzar esta región cuando acabe."
-                exit 1
-              fi
-              git rebase -q FETCH_HEAD || { git rebase --abort; echo "::error::No se ha podido rebasar"; exit 1; }
-              sleep $((i * 5))
-            done
-            if [ "$pushed" != true ]; then
-              echo "::error::No se han podido subir los datos"
-              exit 1
-            fi
-          fi
-          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          args=()
+          if [ -n "$REGION" ] && [ "$REGION" != "pendientes" ]; then args+=(--region "$REGION"); fi
+          if [ "$NEWSLETTER" != "true" ]; then args+=(--no-newsletter); fi
+          python -m carreras.weekly run --push "$GITHUB_REF_NAME" "${args[@]}"
+
+      - name: Guardar lo que devolvieron las fuentes
+        # Para auditar. No se versiona: con 50 provincias serían decenas de MB por semana.
+        if: always() && steps.run.outputs.processed != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: raw
+          path: data/raw/*/*/*.json
+          retention-days: 90
+          if-no-files-found: ignore
 
       - name: Preparar la web
-        # El Excel no se versiona dentro de site/: se copia al publicar. Antes, una última
-        # comprobación: nunca se publica un JSON roto ni ficheros con marcas de conflicto.
+        id: publish
+        if: steps.run.outputs.processed != '0' || github.event_name == 'workflow_dispatch'
         run: |
           set -euo pipefail
-          python -c "import json; d = json.load(open('site/data/races.json')); assert d['carreras'], 'sin carreras'"
-          if grep -rIl --exclude-dir=raw -e '^<<<<<<< ' -e '^>>>>>>> ' data site; then
+          if grep -Il -e '^<<<<<<< ' -e '^>>>>>>> ' data/races.csv data/runs.json; then
             echo "::error::Hay marcas de conflicto en los datos"
             exit 1
           fi
+          python -m carreras.export
+          python -c "import json; assert any(r['carreras'] for r in json.load(open('site/data/regiones.json'))), 'sin carreras'"
           cp data/races.xlsx site/data/races.xlsx
+          echo "publish=true" >> "$GITHUB_OUTPUT"
 
       - uses: actions/configure-pages@v5
+        if: steps.publish.outputs.publish == 'true'
 
       - uses: actions/upload-pages-artifact@v3
+        if: steps.publish.outputs.publish == 'true'
         with:
           path: site
 
   deploy:
     name: Publicar en GitHub Pages
     needs: update
+    if: needs.update.outputs.publish == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -169,18 +179,14 @@ jobs:
         uses: actions/deploy-pages@v4
 
   notify:
-    name: Email semanal
+    name: Newsletters y resumen
     needs: [update, deploy]
-    # Se envía aunque falle la publicación: así el email avisa igualmente.
-    if: >-
-      always() && needs.update.result == 'success' &&
-      (github.event_name == 'schedule' || inputs.send_email)
+    # También si no había nada que ejecutar o ha fallado algo: el resumen tiene que salir igual.
+    if: always() && !cancelled()
     runs-on: ubuntu-latest
     permissions:
-      contents: read
-      actions: read  # duración de las ejecuciones para el apartado de costes
+      contents: write  # apunta en data/weekly.json lo que ya se ha enviado
     env:
-      GITHUB_TOKEN: ${{ github.token }}
       SMTP_HOST: ${{ secrets.SMTP_HOST }}
       SMTP_PORT: ${{ secrets.SMTP_PORT }}
       SMTP_USER: ${{ secrets.SMTP_USER }}
@@ -194,7 +200,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ needs.update.outputs.sha }}
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -210,40 +216,14 @@ jobs:
           owner="${GITHUB_REPOSITORY%%/*}"
           echo "SITE_URL=https://${owner,,}.github.io/${GITHUB_REPOSITORY#*/}/" >> "$GITHUB_ENV"
 
-      - name: Vista previa del email
-        run: |
-          python -m carreras.notify --region "$REGION" --dry-run --preview-dir email-preview
-          python -m carreras.newsletter --region "$REGION" --dry-run --preview-dir email-preview
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: email-preview
-          path: email-preview/
-          retention-days: 30
-
       - name: Enviar
-        if: env.SMTP_USER != '' && env.SMTP_PASSWORD != '' && env.NOTIFY_EMAIL != ''
-        run: python -m carreras.notify --region "$REGION" --require-date "${{ needs.update.outputs.run_date }}"
-
-      - name: Newsletter
-        # Por defecto se crea como borrador en Buttondown; con la variable NEWSLETTER_STATUS
-        # = about_to_send se envía sola. Un fallo aquí no impide el email al propietario.
-        if: env.BUTTONDOWN_API_KEY != ''
-        continue-on-error: true
-        run: python -m carreras.newsletter --region "$REGION" --require-date "${{ needs.update.outputs.run_date }}"
-
-      - name: Aviso si faltan secretos
-        if: env.SMTP_USER == '' || env.SMTP_PASSWORD == '' || env.NOTIFY_EMAIL == ''
-        run: echo "::warning::No se envía el email porque faltan los secrets SMTP_USER, SMTP_PASSWORD o NOTIFY_EMAIL"
-
-  status:
-    name: Estado de las fuentes
-    needs: [update, notify]
-    if: always() && needs.update.result == 'success'
-    runs-on: ubuntu-latest
-    steps:
-      - name: Fallar si alguna fuente ha fallado
-        if: needs.update.outputs.pipeline_ok != 'true'
+        # Un solo email al propietario por semana, cuando han salido todas las provincias (o el
+        # martes a las 12:00, con las que falten). Una región suelta a mano no lo envía.
+        env:
+          REGION: ${{ inputs.region }}
         run: |
-          echo "::error::Alguna fuente ha fallado esta semana (ver el resumen del job «Recopilar carreras»)"
-          exit 1
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          args=()
+          if [ -n "$REGION" ] && [ "$REGION" != "pendientes" ]; then args+=(--no-summary); fi
+          python -m carreras.weekly notify --push "$GITHUB_REF_NAME" "${args[@]}"

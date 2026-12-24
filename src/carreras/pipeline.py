@@ -21,7 +21,8 @@ from carreras.geo import Municipalities
 from carreras.models import RawRace, SourceKind
 from carreras.overrides import MANUAL_SOURCE, load_overrides
 from carreras.process import format_stats, process
-from carreras.store import append_run_log, read_master, update_master, write_excel, write_json, write_master
+from carreras.export import export_all
+from carreras.store import append_run_log, read_master, upcoming, update_master, write_master
 from carreras.sources import REGISTRY
 from carreras.sources.base import supports_country
 
@@ -95,6 +96,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--no-write", action="store_true", help="no tocar el CSV ni las exportaciones")
     parser.add_argument("--no-email", action="store_true",
                         help="esta ejecución no enviará email: sus novedades pasan al siguiente")
+    parser.add_argument("--no-export", action="store_true",
+                        help="no regenerar el Excel ni los JSON de la web (carreras.export)")
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
     for noisy in ("urllib3", "requests_cache", "carreras.process"):
@@ -119,7 +122,7 @@ def main(argv: list[str] | None = None) -> int:
         report = publish(args, region.region_id, races, results, stats, today, overrides.exclude)
         text += [
             "",
-            f"**Dato maestro:** {report['total_maestro']} carreras ({report['publicadas']} próximas publicadas). "
+            f"**Dato maestro:** {report['total_maestro']} carreras ({report['publicadas_region']} próximas publicadas). "
             f"Esta ejecución: {report['nuevas']} nuevas, {report['actualizadas']} ya conocidas, "
             f"{len(report['cambios']) - report['nuevas']} cambios relevantes.",
         ]
@@ -136,7 +139,7 @@ def main(argv: list[str] | None = None) -> int:
 
 
 def publish(args, region_id, races, results, stats, today, excluded=None) -> dict:
-    """Actualiza data/races.csv y genera data/races.xlsx y site/data/races.json."""
+    """Actualiza data/races.csv y data/runs.json y, salvo --no-export, genera el Excel y los JSON."""
     master = args.data_dir / "races.csv"
     runs_log = args.data_dir / "runs.json"
     previous_runs = json.loads(runs_log.read_text(encoding="utf-8")) if runs_log.exists() else []
@@ -154,8 +157,9 @@ def publish(args, region_id, races, results, stats, today, excluded=None) -> dic
         excluded=excluded,
     )
     write_master(master, stored, today)
-    write_excel(args.data_dir / "races.xlsx", master, stored, today)
-    published = write_json(args.site_data_dir / "races.json", stored, today)
+    published = upcoming(stored, today)
+    if not args.no_export:
+        export_all(args.data_dir, args.site_data_dir, args.config, today)
 
     entry = {
         "fecha": today.isoformat(),
@@ -168,7 +172,8 @@ def publish(args, region_id, races, results, stats, today, excluded=None) -> dic
         "nuevas": report.new,
         "actualizadas": report.updated,
         "total_maestro": sum(1 for s in stored if s.race.region_id == region_id),
-        "publicadas": published,
+        "publicadas": len(published),
+        "publicadas_region": sum(1 for r in published if r.region_id == region_id),
         "cambios": [asdict(c) for c in report.changes],
         "email": not args.no_email,
     }

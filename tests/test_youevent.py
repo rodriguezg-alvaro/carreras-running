@@ -98,3 +98,15 @@ def test_fetch_opens_only_running_rows():
     assert len(client.requested) == len(races) + 1
     soto = next(r for r in races if r.source_url.endswith("8923"))
     assert soto.registration_url == soto.source_url and soto.race_type_hint is None
+
+
+def test_whole_country_listing_is_filtered_by_province():
+    client = FakeClient([(r"provincia=0&", "youevent/listado_madrid.html")])
+
+    def names(province):
+        query = RegionQuery(region_id="x", country="ES", name="X",
+                            params={"province_id": 0, "province": province, "details": False})
+        return [r.name for r in YoueventAdapter(client, TODAY).fetch(query)]
+
+    assert len(names(["Madrid", "Comunidad de Madrid"])) == sum(r["running"] for r in rows())
+    assert names("València") == []

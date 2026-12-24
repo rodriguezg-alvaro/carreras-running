@@ -6,6 +6,10 @@
 comunidad-de-madrid:
   country: ES
   name: Comunidad de Madrid
+  short: Madrid
+  place: la Comunidad de Madrid
+  group: Comunidad de Madrid
+  slot: lunes 06:00
   municipalities_file: config/municipios/es-madrid.csv   # INE, 1/1/2026, 179 municipios
   municipality_aliases_file: config/municipios/es-madrid-alias.csv  # núcleos y pedanías -> municipio
   overrides_file: config/overrides/comunidad-de-madrid.yaml           # correcciones manuales
@@ -28,6 +32,10 @@ comunidad-de-madrid:
 provincia-de-barcelona:
   country: ES
   name: Provincia de Barcelona
+  short: Barcelona
+  place: la provincia de Barcelona
+  group: Cataluña
+  slot: lunes 09:00
   municipalities_file: config/municipios/es-barcelona.csv   # INE, 1/1/2026, 311 municipios
   municipality_aliases_file: config/municipios/es-barcelona-alias.csv  # nombres en castellano, núcleos -> municipio
   overrides_file: config/overrides/provincia-de-barcelona.yaml          # correcciones manuales
@@ -46,6 +54,10 @@ provincia-de-barcelona:
 provincia-de-sevilla:
   country: ES
   name: Provincia de Sevilla
+  short: Sevilla
+  place: la provincia de Sevilla
+  group: Andalucía
+  slot: lunes 03:00
   municipalities_file: config/municipios/es-sevilla.csv   # INE, 1/1/2026, 106 municipios
   municipality_aliases_file: config/municipios/es-sevilla-alias.csv  # núcleos y pedanías -> municipio
   overrides_file: config/overrides/provincia-de-sevilla.yaml          # correcciones manuales
@@ -60,3 +72,855 @@ provincia-de-sevilla:
     gotrail:      { path: "calendario-montana/espana/andalucia" }
     dorsal_pro:   { province: "sevilla" }
     correrjuntos: { province: "Sevilla" }
+
+# --- Resto de provincias (24/12/2026) ---
+# Mismas fuentes para todas. running.life y GoTrail se leen por comunidad autónoma y la
+# validación geográfica deja solo la provincia. Youevent se lee entero (province_id: 0) y se
+# filtra en local, porque su servidor da error 500 al pedir una provincia sin carreras.
+# `province` admite varias grafías: cada web escribe los nombres bilingües a su manera.
+
+provincia-de-a-coruna:
+  country: ES
+  name: Provincia de A Coruña
+  short: A Coruña
+  place: la provincia de A Coruña
+  group: Galicia
+  slot: lunes 00:00
+  municipalities_file: config/municipios/es-a-coruna.csv   # INE, 1/1/2026, 93 municipios
+  municipality_aliases_file: config/municipios/es-a-coruna-alias.csv
+  overrides_file: config/overrides/provincia-de-a-coruna.yaml
+  sources:
+    sportmaniacs: { province: "A Coruña" }
+    youevent:     { province_id: 0, province: "A Coruña" }
+    running_life: { path: "calendario-carreras/espana/galicia", details: true }
+    gotrail:      { path: "calendario-montana/espana/galicia" }
+    dorsal_pro:   { province: "a-coruna" }
+    correrjuntos: { province: "A Coruña" }
+
+provincia-de-alava:
+  country: ES
+  name: Provincia de Álava
+  short: Álava
+  place: la provincia de Álava
+  group: País Vasco
+  slot: lunes 00:30
+  municipalities_file: config/municipios/es-alava.csv   # INE, 1/1/2026, 51 municipios
+  municipality_aliases_file: config/municipios/es-alava-alias.csv
+  overrides_file: config/overrides/provincia-de-alava.yaml
+  sources:
+    sportmaniacs: { province: ["Álava", "Araba", "Araba/Álava"] }
+    youevent:     { province_id: 0, province: "Álava" }
+    running_life: { path: "calendario-carreras/espana/pais-vasco", details: true }
+    gotrail:      { path: "calendario-montana/espana/pais-vasco" }
+    dorsal_pro:   { province: "alava" }
+    correrjuntos: { province: ["Álava", "Araba"] }
+
+provincia-de-albacete:
+  country: ES
+  name: Provincia de Albacete
+  short: Albacete
+  place: la provincia de Albacete
+  group: Castilla-La Mancha
+  slot: lunes 01:00
+  municipalities_file: config/municipios/es-albacete.csv   # INE, 1/1/2026, 87 municipios
+  municipality_aliases_file: config/municipios/es-albacete-alias.csv
+  overrides_file: config/overrides/provincia-de-albacete.yaml
+  sources:
+    sportmaniacs: { province: "Albacete" }
+    youevent:     { province_id: 0, province: "Albacete" }
+    running_life: { path: "calendario-carreras/espana/castilla-la-mancha", details: true }
+    gotrail:      { path: "calendario-montana/espana/castilla-la-mancha" }
+    dorsal_pro:   { province: "albacete" }
+    correrjuntos: { province: "Albacete" }
+
+provincia-de-alicante:
+  country: ES
+  name: Provincia de Alicante
+  short: Alicante
+  place: la provincia de Alicante
+  group: Comunitat Valenciana
+  slot: lunes 01:30
+  municipalities_file: config/municipios/es-alicante.csv   # INE, 1/1/2026, 141 municipios
+  municipality_aliases_file: config/municipios/es-alicante-alias.csv
+  overrides_file: config/overrides/provincia-de-alicante.yaml
+  sources:
+    sportmaniacs: { province: ["Alicante", "Alacant", "Alicante/Alacant"] }
+    youevent:     { province_id: 0, province: ["Alacant", "Alicante"] }
+    running_life: { path: "calendario-carreras/espana/valencia", details: true }
+    gotrail:      { path: "calendario-montana/espana/valencia" }
+    dorsal_pro:   { province: "alicante" }
+    correrjuntos: { province: ["Alicante", "Alacant"] }
+
+provincia-de-almeria:
+  country: ES
+  name: Provincia de Almería
+  short: Almería
+  place: la provincia de Almería
+  group: Andalucía
+  slot: lunes 02:00
+  municipalities_file: config/municipios/es-almeria.csv   # INE, 1/1/2026, 103 municipios
+  municipality_aliases_file: config/municipios/es-almeria-alias.csv
+  overrides_file: config/overrides/provincia-de-almeria.yaml
+  sources:
+    sportmaniacs: { province: "Almería" }
+    youevent:     { province_id: 0, province: "Almería" }
+    running_life: { path: "calendario-carreras/espana/andalucia", details: true }
+    gotrail:      { path: "calendario-montana/espana/andalucia" }
+    dorsal_pro:   { province: "almeria" }
+    correrjuntos: { province: "Almería" }
+
+asturias:
+  country: ES
+  name: Asturias
+  short: Asturias
+  place: Asturias
+  group: Asturias
+  slot: lunes 02:30
+  municipalities_file: config/municipios/es-asturias.csv   # INE, 1/1/2026, 78 municipios
+  municipality_aliases_file: config/municipios/es-asturias-alias.csv
+  overrides_file: config/overrides/asturias.yaml
+  sources:
+    sportmaniacs: { province: "Asturias" }
+    youevent:     { province_id: 0, province: "Asturias" }
+    running_life: { path: "calendario-carreras/espana/asturias", details: true }
+    gotrail:      { path: "calendario-montana/espana/asturias" }
+    dorsal_pro:   { province: "asturias" }
+    correrjuntos: { province: "Asturias" }
+
+provincia-de-avila:
+  country: ES
+  name: Provincia de Ávila
+  short: Ávila
+  place: la provincia de Ávila
+  group: Castilla y León
+  slot: lunes 03:30
+  municipalities_file: config/municipios/es-avila.csv   # INE, 1/1/2026, 248 municipios
+  municipality_aliases_file: config/municipios/es-avila-alias.csv
+  overrides_file: config/overrides/provincia-de-avila.yaml
+  sources:
+    sportmaniacs: { province: "Ávila" }
+    youevent:     { province_id: 0, province: "Ávila" }
+    running_life: { path: "calendario-carreras/espana/castilla-leon", details: true }
+    gotrail:      { path: "calendario-montana/espana/castilla-leon" }
+    dorsal_pro:   { province: "avila" }
+    correrjuntos: { province: "Ávila" }
+
+provincia-de-badajoz:
+  country: ES
+  name: Provincia de Badajoz
+  short: Badajoz
+  place: la provincia de Badajoz
+  group: Extremadura
+  slot: lunes 04:00
+  municipalities_file: config/municipios/es-badajoz.csv   # INE, 1/1/2026, 165 municipios
+  municipality_aliases_file: config/municipios/es-badajoz-alias.csv
+  overrides_file: config/overrides/provincia-de-badajoz.yaml
+  sources:
+    sportmaniacs: { province: "Badajoz" }
+    youevent:     { province_id: 0, province: "Badajoz" }
+    running_life: { path: "calendario-carreras/espana/extremadura", details: true }
+    gotrail:      { path: "calendario-montana/espana/extremadura" }
+    dorsal_pro:   { province: "badajoz" }
+    correrjuntos: { province: "Badajoz" }
+
+provincia-de-bizkaia:
+  country: ES
+  name: Provincia de Bizkaia
+  short: Bizkaia
+  place: la provincia de Bizkaia
+  group: País Vasco
+  slot: lunes 04:30
+  municipalities_file: config/municipios/es-bizkaia.csv   # INE, 1/1/2026, 113 municipios
+  municipality_aliases_file: config/municipios/es-bizkaia-alias.csv
+  overrides_file: config/overrides/provincia-de-bizkaia.yaml
+  sources:
+    sportmaniacs: { province: ["Bizkaia", "Vizcaya"] }
+    youevent:     { province_id: 0, province: ["Vizcaya", "Bizkaia"] }
+    running_life: { path: "calendario-carreras/espana/pais-vasco", details: true }
+    gotrail:      { path: "calendario-montana/espana/pais-vasco" }
+    dorsal_pro:   { province: "bizkaia" }
+    correrjuntos: { province: ["Bizkaia", "Vizcaya"] }
+
+provincia-de-burgos:
+  country: ES
+  name: Provincia de Burgos
+  short: Burgos
+  place: la provincia de Burgos
+  group: Castilla y León
+  slot: lunes 05:00
+  municipalities_file: config/municipios/es-burgos.csv   # INE, 1/1/2026, 371 municipios
+  municipality_aliases_file: config/municipios/es-burgos-alias.csv
+  overrides_file: config/overrides/provincia-de-burgos.yaml
+  sources:
+    sportmaniacs: { province: "Burgos" }
+    youevent:     { province_id: 0, province: "Burgos" }
+    running_life: { path: "calendario-carreras/espana/castilla-leon", details: true }
+    gotrail:      { path: "calendario-montana/espana/castilla-leon" }
+    dorsal_pro:   { province: "burgos" }
+    correrjuntos: { province: "Burgos" }
+
+provincia-de-caceres:
+  country: ES
+  name: Provincia de Cáceres
+  short: Cáceres
+  place: la provincia de Cáceres
+  group: Extremadura
+  slot: lunes 05:30
+  municipalities_file: config/municipios/es-caceres.csv   # INE, 1/1/2026, 223 municipios
+  municipality_aliases_file: config/municipios/es-caceres-alias.csv
+  overrides_file: config/overrides/provincia-de-caceres.yaml
+  sources:
+    sportmaniacs: { province: "Cáceres" }
+    youevent:     { province_id: 0, province: "Cáceres" }
+    running_life: { path: "calendario-carreras/espana/extremadura", details: true }
+    gotrail:      { path: "calendario-montana/espana/extremadura" }
+    dorsal_pro:   { province: "caceres" }
+    correrjuntos: { province: "Cáceres" }
+
+provincia-de-cadiz:
+  country: ES
+  name: Provincia de Cádiz
+  short: Cádiz
+  place: la provincia de Cádiz
+  group: Andalucía
+  slot: lunes 06:30
+  municipalities_file: config/municipios/es-cadiz.csv   # INE, 1/1/2026, 45 municipios
+  municipality_aliases_file: config/municipios/es-cadiz-alias.csv
+  overrides_file: config/overrides/provincia-de-cadiz.yaml
+  sources:
+    sportmaniacs: { province: "Cádiz" }
+    youevent:     { province_id: 0, province: "Cádiz" }
+    running_life: { path: "calendario-carreras/espana/andalucia", details: true }
+    gotrail:      { path: "calendario-montana/espana/andalucia" }
+    dorsal_pro:   { province: "cadiz" }
+    correrjuntos: { province: "Cádiz" }
+
+cantabria:
+  country: ES
+  name: Cantabria
+  short: Cantabria
+  place: Cantabria
+  group: Cantabria
+  slot: lunes 07:00
+  municipalities_file: config/municipios/es-cantabria.csv   # INE, 1/1/2026, 102 municipios
+  municipality_aliases_file: config/municipios/es-cantabria-alias.csv
+  overrides_file: config/overrides/cantabria.yaml
+  sources:
+    sportmaniacs: { province: "Cantabria" }
+    youevent:     { province_id: 0, province: "Cantabria" }
+    running_life: { path: "calendario-carreras/espana/cantabria", details: true }
+    gotrail:      { path: "calendario-montana/espana/cantabria" }
+    dorsal_pro:   { province: "cantabria" }
+    correrjuntos: { province: "Cantabria" }
+
+provincia-de-castellon:
+  country: ES
+  name: Provincia de Castellón
+  short: Castellón
+  place: la provincia de Castellón
+  group: Comunitat Valenciana
+  slot: lunes 07:30
+  municipalities_file: config/municipios/es-castellon.csv   # INE, 1/1/2026, 135 municipios
+  municipality_aliases_file: config/municipios/es-castellon-alias.csv
+  overrides_file: config/overrides/provincia-de-castellon.yaml
+  sources:
+    sportmaniacs: { province: ["Castellón", "Castelló", "Castellón/Castelló"] }
+    youevent:     { province_id: 0, province: ["Castellón", "Castelló"] }
+    running_life: { path: "calendario-carreras/espana/valencia", details: true }
+    gotrail:      { path: "calendario-montana/espana/valencia" }
+    dorsal_pro:   { province: "castellon" }
+    correrjuntos: { province: ["Castellón", "Castelló"] }
+
+provincia-de-ciudad-real:
+  country: ES
+  name: Provincia de Ciudad Real
+  short: Ciudad Real
+  place: la provincia de Ciudad Real
+  group: Castilla-La Mancha
+  slot: lunes 08:00
+  municipalities_file: config/municipios/es-ciudad-real.csv   # INE, 1/1/2026, 102 municipios
+  municipality_aliases_file: config/municipios/es-ciudad-real-alias.csv
+  overrides_file: config/overrides/provincia-de-ciudad-real.yaml
+  sources:
+    sportmaniacs: { province: "Ciudad Real" }
+    youevent:     { province_id: 0, province: "Ciudad Real" }
+    running_life: { path: "calendario-carreras/espana/castilla-la-mancha", details: true }
+    gotrail:      { path: "calendario-montana/espana/castilla-la-mancha" }
+    dorsal_pro:   { province: "ciudad-real" }
+    correrjuntos: { province: "Ciudad Real" }
+
+provincia-de-cordoba:
+  country: ES
+  name: Provincia de Córdoba
+  short: Córdoba
+  place: la provincia de Córdoba
+  group: Andalucía
+  slot: lunes 08:30
+  municipalities_file: config/municipios/es-cordoba.csv   # INE, 1/1/2026, 77 municipios
+  municipality_aliases_file: config/municipios/es-cordoba-alias.csv
+  overrides_file: config/overrides/provincia-de-cordoba.yaml
+  sources:
+    sportmaniacs: { province: "Córdoba" }
+    youevent:     { province_id: 0, province: "Córdoba" }
+    running_life: { path: "calendario-carreras/espana/andalucia", details: true }
+    gotrail:      { path: "calendario-montana/espana/andalucia" }
+    dorsal_pro:   { province: "cordoba" }
+    correrjuntos: { province: "Córdoba" }
+
+provincia-de-cuenca:
+  country: ES
+  name: Provincia de Cuenca
+  short: Cuenca
+  place: la provincia de Cuenca
+  group: Castilla-La Mancha
+  slot: lunes 09:30
+  municipalities_file: config/municipios/es-cuenca.csv   # INE, 1/1/2026, 238 municipios
+  municipality_aliases_file: config/municipios/es-cuenca-alias.csv
+  overrides_file: config/overrides/provincia-de-cuenca.yaml
+  sources:
+    sportmaniacs: { province: "Cuenca" }
+    youevent:     { province_id: 0, province: "Cuenca" }
+    running_life: { path: "calendario-carreras/espana/castilla-la-mancha", details: true }
+    gotrail:      { path: "calendario-montana/espana/castilla-la-mancha" }
+    dorsal_pro:   { province: "cuenca" }
+    correrjuntos: { province: "Cuenca" }
+
+provincia-de-gipuzkoa:
+  country: ES
+  name: Provincia de Gipuzkoa
+  short: Gipuzkoa
+  place: la provincia de Gipuzkoa
+  group: País Vasco
+  slot: lunes 10:00
+  municipalities_file: config/municipios/es-gipuzkoa.csv   # INE, 1/1/2026, 88 municipios
+  municipality_aliases_file: config/municipios/es-gipuzkoa-alias.csv
+  overrides_file: config/overrides/provincia-de-gipuzkoa.yaml
+  sources:
+    sportmaniacs: { province: ["Gipuzkoa", "Guipúzcoa"] }
+    youevent:     { province_id: 0, province: ["Guipúzcoa", "Gipuzkoa"] }
+    running_life: { path: "calendario-carreras/espana/pais-vasco", details: true }
+    gotrail:      { path: "calendario-montana/espana/pais-vasco" }
+    dorsal_pro:   { province: "gipuzkoa" }
+    correrjuntos: { province: ["Gipuzkoa", "Guipúzcoa"] }
+
+provincia-de-girona:
+  country: ES
+  name: Provincia de Girona
+  short: Girona
+  place: la provincia de Girona
+  group: Cataluña
+  slot: lunes 10:30
+  municipalities_file: config/municipios/es-girona.csv   # INE, 1/1/2026, 221 municipios
+  municipality_aliases_file: config/municipios/es-girona-alias.csv
+  overrides_file: config/overrides/provincia-de-girona.yaml
+  sources:
+    sportmaniacs: { province: ["Girona", "Gerona"] }
+    youevent:     { province_id: 0, province: "Girona" }
+    running_life: { path: "calendario-carreras/espana/cataluna", details: true }
+    gotrail:      { path: "calendario-montana/espana/cataluna" }
+    dorsal_pro:   { province: "girona" }
+    correrjuntos: { province: "Girona" }
+
+provincia-de-granada:
+  country: ES
+  name: Provincia de Granada
+  short: Granada
+  place: la provincia de Granada
+  group: Andalucía
+  slot: lunes 11:00
+  municipalities_file: config/municipios/es-granada.csv   # INE, 1/1/2026, 174 municipios
+  municipality_aliases_file: config/municipios/es-granada-alias.csv
+  overrides_file: config/overrides/provincia-de-granada.yaml
+  sources:
+    sportmaniacs: { province: "Granada" }
+    youevent:     { province_id: 0, province: "Granada" }
+    running_life: { path: "calendario-carreras/espana/andalucia", details: true }
+    gotrail:      { path: "calendario-montana/espana/andalucia" }
+    dorsal_pro:   { province: "granada" }
+    correrjuntos: { province: "Granada" }
+
+provincia-de-guadalajara:
+  country: ES
+  name: Provincia de Guadalajara
+  short: Guadalajara
+  place: la provincia de Guadalajara
+  group: Castilla-La Mancha
+  slot: lunes 11:30
+  municipalities_file: config/municipios/es-guadalajara.csv   # INE, 1/1/2026, 288 municipios
+  municipality_aliases_file: config/municipios/es-guadalajara-alias.csv
+  overrides_file: config/overrides/provincia-de-guadalajara.yaml
+  sources:
+    sportmaniacs: { province: "Guadalajara" }
+    youevent:     { province_id: 0, province: "Guadalajara" }
+    running_life: { path: "calendario-carreras/espana/castilla-la-mancha", details: true }
+    gotrail:      { path: "calendario-montana/espana/castilla-la-mancha" }
+    dorsal_pro:   { province: "guadalajara" }
+    correrjuntos: { province: "Guadalajara" }
+
+provincia-de-huelva:
+  country: ES
+  name: Provincia de Huelva
+  short: Huelva
+  place: la provincia de Huelva
+  group: Andalucía
+  slot: lunes 12:00
+  municipalities_file: config/municipios/es-huelva.csv   # INE, 1/1/2026, 80 municipios
+  municipality_aliases_file: config/municipios/es-huelva-alias.csv
+  overrides_file: config/overrides/provincia-de-huelva.yaml
+  sources:
+    sportmaniacs: { province: "Huelva" }
+    youevent:     { province_id: 0, province: "Huelva" }
+    running_life: { path: "calendario-carreras/espana/andalucia", details: true }
+    gotrail:      { path: "calendario-montana/espana/andalucia" }
+    dorsal_pro:   { province: "huelva" }
+    correrjuntos: { province: "Huelva" }
+
+provincia-de-huesca:
+  country: ES
+  name: Provincia de Huesca
+  short: Huesca
+  place: la provincia de Huesca
+  group: Aragón
+  slot: lunes 12:30
+  municipalities_file: config/municipios/es-huesca.csv   # INE, 1/1/2026, 202 municipios
+  municipality_aliases_file: config/municipios/es-huesca-alias.csv
+  overrides_file: config/overrides/provincia-de-huesca.yaml
+  sources:
+    sportmaniacs: { province: "Huesca" }
+    youevent:     { province_id: 0, province: "Huesca" }
+    running_life: { path: "calendario-carreras/espana/aragon", details: true }
+    gotrail:      { path: "calendario-montana/espana/aragon" }
+    dorsal_pro:   { province: "huesca" }
+    correrjuntos: { province: "Huesca" }
+
+islas-baleares:
+  country: ES
+  name: Islas Baleares
+  short: Baleares
+  place: las Islas Baleares
+  group: Islas Baleares
+  slot: lunes 13:00
+  municipalities_file: config/municipios/es-islas-baleares.csv   # INE, 1/1/2026, 67 municipios
+  municipality_aliases_file: config/municipios/es-islas-baleares-alias.csv
+  overrides_file: config/overrides/islas-baleares.yaml
+  sources:
+    sportmaniacs: { province: ["Baleares (Illes)", "Illes Balears", "Islas Baleares", "Baleares"] }
+    youevent:     { province_id: 0, province: ["Illes Balears"] }
+    running_life: { path: "calendario-carreras/espana/baleares", details: true }
+    gotrail:      { path: "calendario-montana/espana/baleares" }
+    dorsal_pro:   { province: "illes-balears" }
+    correrjuntos: { province: ["Baleares", "Illes Balears", "Islas Baleares"] }
+
+provincia-de-jaen:
+  country: ES
+  name: Provincia de Jaén
+  short: Jaén
+  place: la provincia de Jaén
+  group: Andalucía
+  slot: lunes 13:30
+  municipalities_file: config/municipios/es-jaen.csv   # INE, 1/1/2026, 97 municipios
+  municipality_aliases_file: config/municipios/es-jaen-alias.csv
+  overrides_file: config/overrides/provincia-de-jaen.yaml
+  sources:
+    sportmaniacs: { province: "Jaén" }
+    youevent:     { province_id: 0, province: "Jaén" }
+    running_life: { path: "calendario-carreras/espana/andalucia", details: true }
+    gotrail:      { path: "calendario-montana/espana/andalucia" }
+    dorsal_pro:   { province: "jaen" }
+    correrjuntos: { province: "Jaén" }
+
+la-rioja:
+  country: ES
+  name: La Rioja
+  short: La Rioja
+  place: La Rioja
+  group: La Rioja
+  slot: lunes 14:00
+  municipalities_file: config/municipios/es-la-rioja.csv   # INE, 1/1/2026, 174 municipios
+  municipality_aliases_file: config/municipios/es-la-rioja-alias.csv
+  overrides_file: config/overrides/la-rioja.yaml
+  sources:
+    sportmaniacs: { province: ["La Rioja", "Rioja (La)"] }
+    youevent:     { province_id: 0, province: "La Rioja" }
+    running_life: { path: "calendario-carreras/espana/la-rioja", details: true }
+    gotrail:      { path: "calendario-montana/espana/la-rioja" }
+    dorsal_pro:   { province: "la-rioja" }
+    correrjuntos: { province: "La Rioja" }
+
+provincia-de-las-palmas:
+  country: ES
+  name: Provincia de Las Palmas
+  short: Las Palmas
+  place: la provincia de Las Palmas
+  group: Canarias
+  slot: lunes 14:30
+  municipalities_file: config/municipios/es-las-palmas.csv   # INE, 1/1/2026, 34 municipios
+  municipality_aliases_file: config/municipios/es-las-palmas-alias.csv
+  overrides_file: config/overrides/provincia-de-las-palmas.yaml
+  sources:
+    sportmaniacs: { province: ["Las Palmas", "Palmas (Las)"] }
+    youevent:     { province_id: 0, province: "Las Palmas" }
+    running_life: { path: "calendario-carreras/espana/canarias", details: true }
+    gotrail:      { path: "calendario-montana/espana/canarias" }
+    dorsal_pro:   { province: "las-palmas" }
+    correrjuntos: { province: "Las Palmas" }
+
+provincia-de-leon:
+  country: ES
+  name: Provincia de León
+  short: León
+  place: la provincia de León
+  group: Castilla y León
+  slot: lunes 15:00
+  municipalities_file: config/municipios/es-leon.csv   # INE, 1/1/2026, 211 municipios
+  municipality_aliases_file: config/municipios/es-leon-alias.csv
+  overrides_file: config/overrides/provincia-de-leon.yaml
+  sources:
+    sportmaniacs: { province: "León" }
+    youevent:     { province_id: 0, province: "León" }
+    running_life: { path: "calendario-carreras/espana/castilla-leon", details: true }
+    gotrail:      { path: "calendario-montana/espana/castilla-leon" }
+    dorsal_pro:   { province: "leon" }
+    correrjuntos: { province: "León" }
+
+provincia-de-lleida:
+  country: ES
+  name: Provincia de Lleida
+  short: Lleida
+  place: la provincia de Lleida
+  group: Cataluña
+  slot: lunes 15:30
+  municipalities_file: config/municipios/es-lleida.csv   # INE, 1/1/2026, 231 municipios
+  municipality_aliases_file: config/municipios/es-lleida-alias.csv
+  overrides_file: config/overrides/provincia-de-lleida.yaml
+  sources:
+    sportmaniacs: { province: ["Lleida", "Lérida"] }
+    youevent:     { province_id: 0, province: "Lleida" }
+    running_life: { path: "calendario-carreras/espana/cataluna", details: true }
+    gotrail:      { path: "calendario-montana/espana/cataluna" }
+    dorsal_pro:   { province: "lleida" }
+    correrjuntos: { province: "Lleida" }
+
+provincia-de-lugo:
+  country: ES
+  name: Provincia de Lugo
+  short: Lugo
+  place: la provincia de Lugo
+  group: Galicia
+  slot: lunes 16:00
+  municipalities_file: config/municipios/es-lugo.csv   # INE, 1/1/2026, 67 municipios
+  municipality_aliases_file: config/municipios/es-lugo-alias.csv
+  overrides_file: config/overrides/provincia-de-lugo.yaml
+  sources:
+    sportmaniacs: { province: "Lugo" }
+    youevent:     { province_id: 0, province: "Lugo" }
+    running_life: { path: "calendario-carreras/espana/galicia", details: true }
+    gotrail:      { path: "calendario-montana/espana/galicia" }
+    dorsal_pro:   { province: "lugo" }
+    correrjuntos: { province: "Lugo" }
+
+provincia-de-malaga:
+  country: ES
+  name: Provincia de Málaga
+  short: Málaga
+  place: la provincia de Málaga
+  group: Andalucía
+  slot: lunes 16:30
+  municipalities_file: config/municipios/es-malaga.csv   # INE, 1/1/2026, 103 municipios
+  municipality_aliases_file: config/municipios/es-malaga-alias.csv
+  overrides_file: config/overrides/provincia-de-malaga.yaml
+  sources:
+    sportmaniacs: { province: "Málaga" }
+    youevent:     { province_id: 0, province: "Málaga" }
+    running_life: { path: "calendario-carreras/espana/andalucia", details: true }
+    gotrail:      { path: "calendario-montana/espana/andalucia" }
+    dorsal_pro:   { province: "malaga" }
+    correrjuntos: { province: "Málaga" }
+
+region-de-murcia:
+  country: ES
+  name: Región de Murcia
+  short: Murcia
+  place: la Región de Murcia
+  group: Región de Murcia
+  slot: lunes 17:00
+  municipalities_file: config/municipios/es-murcia.csv   # INE, 1/1/2026, 45 municipios
+  municipality_aliases_file: config/municipios/es-murcia-alias.csv
+  overrides_file: config/overrides/region-de-murcia.yaml
+  sources:
+    sportmaniacs: { province: ["Murcia", "Región de Murcia"] }
+    youevent:     { province_id: 0, province: "Murcia" }
+    running_life: { path: "calendario-carreras/espana/murcia", details: true }
+    gotrail:      { path: "calendario-montana/espana/murcia" }
+    dorsal_pro:   { province: "murcia" }
+    correrjuntos: { province: "Murcia" }
+
+navarra:
+  country: ES
+  name: Navarra
+  short: Navarra
+  place: Navarra
+  group: Navarra
+  slot: lunes 17:30
+  municipalities_file: config/municipios/es-navarra.csv   # INE, 1/1/2026, 272 municipios
+  municipality_aliases_file: config/municipios/es-navarra-alias.csv
+  overrides_file: config/overrides/navarra.yaml
+  sources:
+    sportmaniacs: { province: ["Navarra", "Nafarroa", "Navarra/Nafarroa"] }
+    youevent:     { province_id: 0, province: "Navarra" }
+    running_life: { path: "calendario-carreras/espana/navarra", details: true }
+    gotrail:      { path: "calendario-montana/espana/navarra" }
+    dorsal_pro:   { province: "navarra" }
+    correrjuntos: { province: "Navarra" }
+
+provincia-de-ourense:
+  country: ES
+  name: Provincia de Ourense
+  short: Ourense
+  place: la provincia de Ourense
+  group: Galicia
+  slot: lunes 18:00
+  municipalities_file: config/municipios/es-ourense.csv   # INE, 1/1/2026, 92 municipios
+  municipality_aliases_file: config/municipios/es-ourense-alias.csv
+  overrides_file: config/overrides/provincia-de-ourense.yaml
+  sources:
+    sportmaniacs: { province: ["Ourense", "Orense"] }
+    youevent:     { province_id: 0, province: "Ourense" }
+    running_life: { path: "calendario-carreras/espana/galicia", details: true }
+    gotrail:      { path: "calendario-montana/espana/galicia" }
+    dorsal_pro:   { province: "ourense" }
+    correrjuntos: { province: "Ourense" }
+
+provincia-de-palencia:
+  country: ES
+  name: Provincia de Palencia
+  short: Palencia
+  place: la provincia de Palencia
+  group: Castilla y León
+  slot: lunes 18:30
+  municipalities_file: config/municipios/es-palencia.csv   # INE, 1/1/2026, 191 municipios
+  municipality_aliases_file: config/municipios/es-palencia-alias.csv
+  overrides_file: config/overrides/provincia-de-palencia.yaml
+  sources:
+    sportmaniacs: { province: "Palencia" }
+    youevent:     { province_id: 0, province: "Palencia" }
+    running_life: { path: "calendario-carreras/espana/castilla-leon", details: true }
+    gotrail:      { path: "calendario-montana/espana/castilla-leon" }
+    dorsal_pro:   { province: "palencia" }
+    correrjuntos: { province: "Palencia" }
+
+provincia-de-pontevedra:
+  country: ES
+  name: Provincia de Pontevedra
+  short: Pontevedra
+  place: la provincia de Pontevedra
+  group: Galicia
+  slot: lunes 19:00
+  municipalities_file: config/municipios/es-pontevedra.csv   # INE, 1/1/2026, 61 municipios
+  municipality_aliases_file: config/municipios/es-pontevedra-alias.csv
+  overrides_file: config/overrides/provincia-de-pontevedra.yaml
+  sources:
+    sportmaniacs: { province: "Pontevedra" }
+    youevent:     { province_id: 0, province: "Pontevedra" }
+    running_life: { path: "calendario-carreras/espana/galicia", details: true }
+    gotrail:      { path: "calendario-montana/espana/galicia" }
+    dorsal_pro:   { province: "pontevedra" }
+    correrjuntos: { province: "Pontevedra" }
+
+provincia-de-salamanca:
+  country: ES
+  name: Provincia de Salamanca
+  short: Salamanca
+  place: la provincia de Salamanca
+  group: Castilla y León
+  slot: lunes 19:30
+  municipalities_file: config/municipios/es-salamanca.csv   # INE, 1/1/2026, 362 municipios
+  municipality_aliases_file: config/municipios/es-salamanca-alias.csv
+  overrides_file: config/overrides/provincia-de-salamanca.yaml
+  sources:
+    sportmaniacs: { province: "Salamanca" }
+    youevent:     { province_id: 0, province: "Salamanca" }
+    running_life: { path: "calendario-carreras/espana/castilla-leon", details: true }
+    gotrail:      { path: "calendario-montana/espana/castilla-leon" }
+    dorsal_pro:   { province: "salamanca" }
+    correrjuntos: { province: "Salamanca" }
+
+provincia-de-santa-cruz-de-tenerife:
+  country: ES
+  name: Provincia de Santa Cruz de Tenerife
+  short: Tenerife
+  place: la provincia de Santa Cruz de Tenerife
+  group: Canarias
+  slot: lunes 20:00
+  municipalities_file: config/municipios/es-santa-cruz-de-tenerife.csv   # INE, 1/1/2026, 54 municipios
+  municipality_aliases_file: config/municipios/es-santa-cruz-de-tenerife-alias.csv
+  overrides_file: config/overrides/provincia-de-santa-cruz-de-tenerife.yaml
+  sources:
+    sportmaniacs: { province: "Santa Cruz de Tenerife" }
+    youevent:     { province_id: 0, province: "Santa Cruz de Tenerife" }
+    running_life: { path: "calendario-carreras/espana/canarias", details: true }
+    gotrail:      { path: "calendario-montana/espana/canarias" }
+    dorsal_pro:   { province: "santa-cruz-de-tenerife" }
+    correrjuntos: { province: "Santa Cruz de Tenerife" }
+
+provincia-de-segovia:
+  country: ES
+  name: Provincia de Segovia
+  short: Segovia
+  place: la provincia de Segovia
+  group: Castilla y León
+  slot: lunes 20:30
+  municipalities_file: config/municipios/es-segovia.csv   # INE, 1/1/2026, 209 municipios
+  municipality_aliases_file: config/municipios/es-segovia-alias.csv
+  overrides_file: config/overrides/provincia-de-segovia.yaml
+  sources:
+    sportmaniacs: { province: "Segovia" }
+    youevent:     { province_id: 0, province: "Segovia" }
+    running_life: { path: "calendario-carreras/espana/castilla-leon", details: true }
+    gotrail:      { path: "calendario-montana/espana/castilla-leon" }
+    dorsal_pro:   { province: "segovia" }
+    correrjuntos: { province: "Segovia" }
+
+provincia-de-soria:
+  country: ES
+  name: Provincia de Soria
+  short: Soria
+  place: la provincia de Soria
+  group: Castilla y León
+  slot: lunes 21:00
+  municipalities_file: config/municipios/es-soria.csv   # INE, 1/1/2026, 183 municipios
+  municipality_aliases_file: config/municipios/es-soria-alias.csv
+  overrides_file: config/overrides/provincia-de-soria.yaml
+  sources:
+    sportmaniacs: { province: "Soria" }
+    youevent:     { province_id: 0, province: "Soria" }
+    running_life: { path: "calendario-carreras/espana/castilla-leon", details: true }
+    gotrail:      { path: "calendario-montana/espana/castilla-leon" }
+    dorsal_pro:   { province: "soria" }
+    correrjuntos: { province: "Soria" }
+
+provincia-de-tarragona:
+  country: ES
+  name: Provincia de Tarragona
+  short: Tarragona
+  place: la provincia de Tarragona
+  group: Cataluña
+  slot: lunes 21:30
+  municipalities_file: config/municipios/es-tarragona.csv   # INE, 1/1/2026, 184 municipios
+  municipality_aliases_file: config/municipios/es-tarragona-alias.csv
+  overrides_file: config/overrides/provincia-de-tarragona.yaml
+  sources:
+    sportmaniacs: { province: "Tarragona" }
+    youevent:     { province_id: 0, province: "Tarragona" }
+    running_life: { path: "calendario-carreras/espana/cataluna", details: true }
+    gotrail:      { path: "calendario-montana/espana/cataluna" }
+    dorsal_pro:   { province: "tarragona" }
+    correrjuntos: { province: "Tarragona" }
+
+provincia-de-teruel:
+  country: ES
+  name: Provincia de Teruel
+  short: Teruel
+  place: la provincia de Teruel
+  group: Aragón
+  slot: lunes 22:00
+  municipalities_file: config/municipios/es-teruel.csv   # INE, 1/1/2026, 236 municipios
+  municipality_aliases_file: config/municipios/es-teruel-alias.csv
+  overrides_file: config/overrides/provincia-de-teruel.yaml
+  sources:
+    sportmaniacs: { province: "Teruel" }
+    youevent:     { province_id: 0, province: "Teruel" }
+    running_life: { path: "calendario-carreras/espana/aragon", details: true }
+    gotrail:      { path: "calendario-montana/espana/aragon" }
+    dorsal_pro:   { province: "teruel" }
+    correrjuntos: { province: "Teruel" }
+
+provincia-de-toledo:
+  country: ES
+  name: Provincia de Toledo
+  short: Toledo
+  place: la provincia de Toledo
+  group: Castilla-La Mancha
+  slot: lunes 22:30
+  municipalities_file: config/municipios/es-toledo.csv   # INE, 1/1/2026, 204 municipios
+  municipality_aliases_file: config/municipios/es-toledo-alias.csv
+  overrides_file: config/overrides/provincia-de-toledo.yaml
+  sources:
+    sportmaniacs: { province: "Toledo" }
+    youevent:     { province_id: 0, province: "Toledo" }
+    running_life: { path: "calendario-carreras/espana/castilla-la-mancha", details: true }
+    gotrail:      { path: "calendario-montana/espana/castilla-la-mancha" }
+    dorsal_pro:   { province: "toledo" }
+    correrjuntos: { province: "Toledo" }
+
+provincia-de-valencia:
+  country: ES
+  name: Provincia de Valencia
+  short: Valencia
+  place: la provincia de Valencia
+  group: Comunitat Valenciana
+  slot: lunes 23:00
+  municipalities_file: config/municipios/es-valencia.csv   # INE, 1/1/2026, 266 municipios
+  municipality_aliases_file: config/municipios/es-valencia-alias.csv
+  overrides_file: config/overrides/provincia-de-valencia.yaml
+  sources:
+    sportmaniacs: { province: ["Valencia", "València", "Valencia/València"] }
+    youevent:     { province_id: 0, province: ["València", "Valencia"] }
+    running_life: { path: "calendario-carreras/espana/valencia", details: true }
+    gotrail:      { path: "calendario-montana/espana/valencia" }
+    dorsal_pro:   { province: "valencia" }
+    correrjuntos: { province: ["Valencia", "València"] }
+
+provincia-de-valladolid:
+  country: ES
+  name: Provincia de Valladolid
+  short: Valladolid
+  place: la provincia de Valladolid
+  group: Castilla y León
+  slot: lunes 23:30
+  municipalities_file: config/municipios/es-valladolid.csv   # INE, 1/1/2026, 225 municipios
+  municipality_aliases_file: config/municipios/es-valladolid-alias.csv
+  overrides_file: config/overrides/provincia-de-valladolid.yaml
+  sources:
+    sportmaniacs: { province: "Valladolid" }
+    youevent:     { province_id: 0, province: "Valladolid" }
+    running_life: { path: "calendario-carreras/espana/castilla-leon", details: true }
+    gotrail:      { path: "calendario-montana/espana/castilla-leon" }
+    dorsal_pro:   { province: "valladolid" }
+    correrjuntos: { province: "Valladolid" }
+
+provincia-de-zamora:
+  country: ES
+  name: Provincia de Zamora
+  short: Zamora
+  place: la provincia de Zamora
+  group: Castilla y León
+  slot: martes 00:00
+  municipalities_file: config/municipios/es-zamora.csv   # INE, 1/1/2026, 248 municipios
+  municipality_aliases_file: config/municipios/es-zamora-alias.csv
+  overrides_file: config/overrides/provincia-de-zamora.yaml
+  sources:
+    sportmaniacs: { province: "Zamora" }
+    youevent:     { province_id: 0, province: "Zamora" }
+    running_life: { path: "calendario-carreras/espana/castilla-leon", details: true }
+    gotrail:      { path: "calendario-montana/espana/castilla-leon" }
+    dorsal_pro:   { province: "zamora" }
+    correrjuntos: { province: "Zamora" }
+
+provincia-de-zaragoza:
+  country: ES
+  name: Provincia de Zaragoza
+  short: Zaragoza
+  place: la provincia de Zaragoza
+  group: Aragón
+  slot: martes 00:30
+  municipalities_file: config/municipios/es-zaragoza.csv   # INE, 1/1/2026, 293 municipios
+  municipality_aliases_file: config/municipios/es-zaragoza-alias.csv
+  overrides_file: config/overrides/provincia-de-zaragoza.yaml
+  sources:
+    sportmaniacs: { province: "Zaragoza" }
+    youevent:     { province_id: 0, province: "Zaragoza" }
+    running_life: { path: "calendario-carreras/espana/aragon", details: true }
+    gotrail:      { path: "calendario-montana/espana/aragon" }
+    dorsal_pro:   { province: "zaragoza" }
+    correrjuntos: { province: "Zaragoza" }

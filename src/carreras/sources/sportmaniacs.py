@@ -9,7 +9,7 @@ prohíbe. Por eso:
      y aporta distancias, precios y estado de inscripción.
 
 Parámetros en regions.yaml:
-  province:  provincia tal y como la escribe Sportmaniacs (obligatorio)
+  province:  provincia tal y como la escribe Sportmaniacs, o lista de grafías (obligatorio)
   lang:      idioma de las URLs (por defecto "es")
   max_pages: tope de páginas (por defecto 50)
 """
@@ -24,7 +24,7 @@ from urllib.parse import urljoin
 
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
-from carreras.geo import normalize_place
+from carreras.geo import normalize_place, province_keys
 from carreras.models import RawRace, RegionQuery, SourceKind
 from carreras.sources._html import HttpGetter, json_ld, text
 from carreras.sources.base import register
@@ -50,7 +50,7 @@ class SportmaniacsAdapter:
         self.client = client
 
     def fetch(self, query: RegionQuery) -> Iterator[RawRace]:
-        province = normalize_place(query.params["province"])
+        provinces = province_keys(query.params["province"])
         lang = query.params.get("lang", "es")
         max_pages = int(query.params.get("max_pages", 50))
         listing_url = f"{BASE_URL}/{lang}/races"
@@ -82,8 +82,8 @@ class SportmaniacsAdapter:
             if race is None:
                 log.warning("sportmaniacs: ficha sin JSON-LD SportsEvent: %s", card["url"])
                 continue
-            if normalize_place(race.province or "") != province:
-                log.info("sportmaniacs: %s es de %s, no de %s", race.name, race.province, province)
+            if normalize_place(race.province or "") not in provinces:
+                log.info("sportmaniacs: %s es de %s, no de %s", race.name, race.province, query.name)
                 continue
             race.source_url = card["url"]
             yield race

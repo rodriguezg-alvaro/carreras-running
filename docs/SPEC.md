@@ -1,7 +1,7 @@
 # carreras-running — Especificación del MVP
 
 > Documento de referencia del proyecto. Recoge las decisiones tomadas antes de empezar a programar.
-> Última actualización: 19/12/2026.
+> Última actualización: 24/12/2026.
 
 ## 1. Objetivo
 
@@ -29,7 +29,7 @@ El MVP empieza por la **Comunidad de Madrid**. El diseño tiene que permitir añ
 
 **Fuera del MVP:** mapa, anuncios y dominio propio. La newsletter pública se añadió el 19/12/2026 (§12 bis).
 
-**Regiones añadidas después del MVP:** provincia de Barcelona (19/12/2026; 311 municipios, región `provincia-de-barcelona`) y provincia de Sevilla (19/12/2026; 106 municipios, región `provincia-de-sevilla`). Mismo proceso que Madrid: CSV, Excel y web compartidos (la web elige la región en su selector) y un email propio.
+**Regiones añadidas después del MVP:** provincia de Barcelona (19/12/2026; 311 municipios, región `provincia-de-barcelona`) y provincia de Sevilla (19/12/2026; 106 municipios, región `provincia-de-sevilla`). Las otras 47 provincias se añadieron el 24/12/2026 (Ceuta y Melilla, fuera por ahora). Mismo proceso que Madrid: CSV, Excel y web compartidos (la web elige la provincia en su selector) y un único email resumen (§12).
 
 ## 3. Arquitectura
 
@@ -49,8 +49,8 @@ config/regions.yaml ──► para cada región:
       → filter           (distancia 4,5–42,5 km; fecha futura)
    merge + dedupe de todas las fuentes
    → actualizar data/races.csv  (dato maestro)
-   → exportar data/races.xlsx y site/data/races.json
-   → generar el resumen semanal y enviar el email
+   → exportar data/races.xlsx y site/data/regiones/<región>.json
+   → newsletter de la región y, cuando han salido todas, el email resumen
 ```
 
 ### Interfaz de un adaptador
@@ -146,7 +146,7 @@ Una fila por **carrera** (evento). Las distancias van como lista dentro de la mi
 | `es_nueva` | bool | Derivado: `primera_vez_visto` en los últimos 7 días |
 | `notas` | str? | |
 
-Además, en `data/raw/<región>/<fuente>/<fecha>.json` se guarda lo que devolvió cada fuente, para poder auditar y depurar.
+Además, en `data/raw/<región>/<fuente>/<fecha>.json` se guarda lo que devolvió cada fuente, para poder auditar y depurar. No se versiona: en Actions se guarda 90 días como artefacto.
 
 ## 6. Reglas de negocio
 
@@ -197,7 +197,7 @@ Las distancias fuera de 4,5–42,5 km (infantiles, ultras) se guardan, pero no c
 - `pydantic` para el modelo de datos; `rapidfuzz` para la deduplicación
 - `pandas` + `openpyxl` para el CSV y el Excel
 - `pytest`, con **fixtures HTML guardadas** de cada fuente (los tests no dependen de la red)
-- Web: HTML + JS sin frameworks que lee `races.json`, publicada en GitHub Pages
+- Web: HTML + JS sin frameworks que lee `regiones.json` y el JSON de cada región, publicada en GitHub Pages
 - Email: SMTP (por ejemplo, Gmail con contraseña de aplicación) o Resend. Credenciales en **GitHub Secrets**.
 
 ## 9. Estructura del repositorio
@@ -217,7 +217,9 @@ carreras-running/
 │   ├── geo.py
 │   ├── dedupe.py
 │   ├── store.py           # lectura y escritura de CSV, exportación a XLSX y JSON
-│   ├── notify.py          # email semanal
+│   ├── export.py          # Excel y JSON de la web a partir del CSV
+│   ├── weekly.py          # planificación semanal de todas las regiones y email resumen
+│   ├── notify.py          # email detallado de una región (a mano)
 │   ├── newsletter.py      # newsletter pública (Buttondown)
 │   └── pipeline.py        # punto de entrada: python -m carreras.pipeline --region comunidad-de-madrid
 ├── tests/
@@ -225,20 +227,22 @@ carreras-running/
 │   └── test_*.py
 ├── data/
 │   ├── races.csv
-│   ├── races.xlsx
-│   └── raw/
+│   ├── runs.json
+│   └── weekly.json
 ├── site/
 │   ├── index.html
-│   └── data/races.json
+│   └── data/              # generado al publicar
 └── .github/workflows/weekly.yml
 ```
 
 ## 10. Automatización (GitHub Actions)
 
 `weekly.yml`:
-- Se lanza cada **lunes**, una vez por región: provincia de Sevilla a las **03:00** (cron `0 2 * * 1`), Comunidad de Madrid a las **06:00** (cron `0 5 * * 1`) y provincia de Barcelona a las **09:00** (cron `0 8 * * 1`), hora peninsular de invierno (los cron van en UTC: en verano, una hora más tarde). También a mano (`workflow_dispatch`, eligiendo la región).
+- Una provincia cada **30 minutos** desde el lunes a las **00:00**, hora peninsular (`timezone: Europe/Madrid`), hasta el martes a las 00:30. Se mantienen Sevilla a las 03:00, Madrid a las 06:00 y Barcelona a las 09:00. El turno de cada región es su `slot` en `config/regions.yaml`.
+- **Ninguna se queda sin salir:** GitHub retrasa o descarta lanzamientos, así que cada uno ejecuta todas las regiones cuyo turno ya ha pasado y siguen pendientes en `data/weekly.json`. Hay repescas cada hora durante el martes. Una región que falla se reintenta hasta 3 veces.
+- También a mano (`workflow_dispatch`): las pendientes o una región concreta.
 - Las ejecuciones no se solapan (`concurrency`): todas escriben en el mismo `data/races.csv`.
-- Pasos: instalar → ejecutar el pipeline → hacer commit de `data/` y `site/data/` si hay cambios → publicar en GitHub Pages → enviar el email.
+- Pasos: instalar → por cada región, pipeline y commit de `data/` → exportar y publicar en GitHub Pages → newsletters → email resumen si ya toca.
 - El resumen de cada fuente (carreras encontradas, errores) se escribe en el *job summary* de Actions.
 
 ## 11. Web (GitHub Pages)
@@ -248,7 +252,16 @@ carreras-running/
 - Etiqueta visible **NUEVA** y botón para descargar el Excel.
 - Pensada para móvil.
 
-## 12. Email semanal (solo para el propietario)
+## 12. Email resumen (solo para el propietario)
+
+Desde el 24/12/2026 hay **un único email por semana** para todas las provincias (`carreras.weekly`). Se envía cuando han salido todas o han agotado sus 3 intentos y, como tarde, en el primer lanzamiento a partir del martes a las 12:00. Contenido provisional, pendiente de concretar con el propietario:
+
+- Asunto y titular: cuántas provincias han salido y cuántas han fallado.
+- Cifras: bien, con avisos (alguna fuente ha fallado o ha pasado de 10 o más carreras a 0), mal y sin salir; total de carreras nuevas.
+- Lista de problemas, con su causa.
+- Tabla de todas las provincias: resultado, carreras, nuevas y hora.
+
+### Email detallado de una región (ya no se envía solo; `python -m carreras.notify`)
 
 - Asunto: "Update <región> - Semana <N> (<días>)", con los 7 días que cubre el email (los que acaban el día de la ejecución) y N la semana ISO del día central de ese periodo, para que número y fechas cuadren (p. ej. la ejecución del lunes 21/12/2026: "Update Comunidad de Madrid - Semana 51 (15-21 dic)"; al cambiar de mes, "(29 dic - 4 ene)").
 - Contenido, en este orden:
@@ -270,7 +283,7 @@ carreras-running/
 
 - Formulario en la web (bloque «Las nuevas, cada lunes.») con casilla de consentimiento obligatoria y enlace a `site/privacidad.html`.
 - **Los emails de los suscriptores se guardan en Buttondown, nunca en el repositorio.** Cada suscriptor lleva su región en `metadata.region`.
-- Cada lunes, tras el email del propietario, `carreras.newsletter` crea en Buttondown un email por región, filtrado a los suscriptores de esa región. Usa el estilo del email del propietario, más resumido, con tres secciones: carreras nuevas de la más cercana a la más lejana (como mucho 10), las que se corren esa semana (como mucho 10, primero las de 5K, 10K, media y maratón) y avisos de carreras que ya estaban (se cancelan, cambian de fecha o abren inscripción; como mucho 10). El resto, en la web. Si las tres están vacías, no se crea.
+- Cada semana, al salir cada región, `carreras.newsletter` crea en Buttondown un email por región, filtrado a los suscriptores de esa región. Usa el estilo del email del propietario, más resumido, con tres secciones: carreras nuevas de la más cercana a la más lejana (como mucho 10), las que se corren esa semana (como mucho 10, primero las de 5K, 10K, media y maratón) y avisos de carreras que ya estaban (se cancelan, cambian de fecha o abren inscripción; como mucho 10). El resto, en la web. Si las tres están vacías, no se crea.
 - Asunto: "<N carreras nuevas> en <región> · semana <S> (<días>)", con los 7 días que empiezan el día de la ejecución (los de «esta semana») y S su semana ISO; la cabecera muestra lo mismo. Mira hacia delante, al revés que el email del propietario: el lunes 21/12/2026 la newsletter dice "semana 52 (21-27 dic)" y el email del propietario "Semana 51 (15-21 dic)".
 - Por defecto se crea como borrador; con la variable `NEWSLETTER_STATUS = about_to_send` se envía sola. La clave va en el secret `BUTTONDOWN_API_KEY`.
 - Puesta en marcha y detalles: `docs/newsletter.md`.

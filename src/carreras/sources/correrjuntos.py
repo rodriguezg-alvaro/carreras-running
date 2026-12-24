@@ -11,7 +11,7 @@ tienen) se toman el municipio, el precio y la web oficial, y solo si su `startDa
 coincide con la fecha de la tarjeta.
 
 Parámetros en regions.yaml:
-  province: provincia tal y como la escribe Correrjuntos en `data-province` (obligatorio)
+  province: provincia tal y como la escribe Correrjuntos en `data-province`, o lista de grafías (obligatorio)
   details:  abrir las fichas (por defecto true)
 """
 
@@ -24,7 +24,7 @@ from urllib.parse import urljoin
 
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
-from carreras.geo import normalize_place
+from carreras.geo import normalize_place, province_keys
 from carreras.models import RawRace, RegionQuery, SourceKind
 from carreras.normalize import parse_date
 from carreras.sources._html import MONTHS, HttpGetter, json_ld, text
@@ -77,12 +77,12 @@ class CorrerjuntosAdapter:
         self.client = client
 
     def fetch(self, query: RegionQuery) -> Iterator[RawRace]:
-        province = normalize_place(query.params["province"])
+        provinces = province_keys(query.params["province"])
         details = bool(query.params.get("details", True))
         cards = self.parse_listing(self.client.get(f"{BASE_URL}/carreras").text)
         mine = [
             c for c in cards
-            if query.country in c["countries"] and normalize_place(c["province"]) == province
+            if query.country in c["countries"] and normalize_place(c["province"]) in provinces
         ]
         log.info("correrjuntos: %d tarjetas, %d de la región", len(cards), len(mine))
         for card in mine:

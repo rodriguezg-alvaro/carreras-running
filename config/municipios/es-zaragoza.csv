@@ -1,0 +1,294 @@
+ine_code,nombre,nombre_ine,provincia,pais
+50001,Abanto,Abanto,Zaragoza,ES
+50002,Acered,Acered,Zaragoza,ES
+50003,Agón,Agón,Zaragoza,ES
+50004,Aguarón,Aguarón,Zaragoza,ES
+50005,Aguilón,Aguilón,Zaragoza,ES
+50006,Ainzón,Ainzón,Zaragoza,ES
+50007,Aladrén,Aladrén,Zaragoza,ES
+50008,Alagón,Alagón,Zaragoza,ES
+50009,Alarba,Alarba,Zaragoza,ES
+50010,Alberite de San Juan,Alberite de San Juan,Zaragoza,ES
+50011,Albeta,Albeta,Zaragoza,ES
+50012,Alborge,Alborge,Zaragoza,ES
+50013,Alcalá de Ebro,Alcalá de Ebro,Zaragoza,ES
+50014,Alcalá de Moncayo,Alcalá de Moncayo,Zaragoza,ES
+50015,Alconchel de Ariza,Alconchel de Ariza,Zaragoza,ES
+50016,Aldehuela de Liestos,Aldehuela de Liestos,Zaragoza,ES
+50017,Alfajarín,Alfajarín,Zaragoza,ES
+50018,Alfamén,Alfamén,Zaragoza,ES
+50019,Alforque,Alforque,Zaragoza,ES
+50020,Alhama de Aragón,Alhama de Aragón,Zaragoza,ES
+50021,Almochuel,Almochuel,Zaragoza,ES
+50022,La Almolda,"Almolda, La",Zaragoza,ES
+50023,Almonacid de la Cuba,Almonacid de la Cuba,Zaragoza,ES
+50024,Almonacid de la Sierra,Almonacid de la Sierra,Zaragoza,ES
+50025,La Almunia de Doña Godina,"Almunia de Doña Godina, La",Zaragoza,ES
+50026,Alpartir,Alpartir,Zaragoza,ES
+50027,Ambel,Ambel,Zaragoza,ES
+50028,Anento,Anento,Zaragoza,ES
+50029,Aniñón,Aniñón,Zaragoza,ES
+50030,Añón de Moncayo,Añón de Moncayo,Zaragoza,ES
+50031,Aranda de Moncayo,Aranda de Moncayo,Zaragoza,ES
+50032,Arándiga,Arándiga,Zaragoza,ES
+50033,Ardisa,Ardisa,Zaragoza,ES
+50034,Ariza,Ariza,Zaragoza,ES
+50035,Artieda,Artieda,Zaragoza,ES
+50036,Asín,Asín,Zaragoza,ES
+50037,Atea,Atea,Zaragoza,ES
+50038,Ateca,Ateca,Zaragoza,ES
+50039,Azuara,Azuara,Zaragoza,ES
+50040,Badules,Badules,Zaragoza,ES
+50041,Bagüés,Bagüés,Zaragoza,ES
+50042,Balconchán,Balconchán,Zaragoza,ES
+50043,Bárboles,Bárboles,Zaragoza,ES
+50044,Bardallur,Bardallur,Zaragoza,ES
+50045,Belchite,Belchite,Zaragoza,ES
+50046,Belmonte de Gracián,Belmonte de Gracián,Zaragoza,ES
+50047,Berdejo,Berdejo,Zaragoza,ES
+50048,Berrueco,Berrueco,Zaragoza,ES
+50050,Bijuesca,Bijuesca,Zaragoza,ES
+50051,Biota,Biota,Zaragoza,ES
+50052,Bisimbre,Bisimbre,Zaragoza,ES
+50053,Boquiñeni,Boquiñeni,Zaragoza,ES
+50054,Bordalba,Bordalba,Zaragoza,ES
+50055,Borja,Borja,Zaragoza,ES
+50056,Botorrita,Botorrita,Zaragoza,ES
+50057,Brea de Aragón,Brea de Aragón,Zaragoza,ES
+50058,Bubierca,Bubierca,Zaragoza,ES
+50059,Bujaraloz,Bujaraloz,Zaragoza,ES
+50060,Bulbuente,Bulbuente,Zaragoza,ES
+50061,Bureta,Bureta,Zaragoza,ES
+50062,El Burgo de Ebro,"Burgo de Ebro, El",Zaragoza,ES
+50063,El Buste,"Buste, El",Zaragoza,ES
+50064,Cabañas de Ebro,Cabañas de Ebro,Zaragoza,ES
+50065,Cabolafuente,Cabolafuente,Zaragoza,ES
+50066,Cadrete,Cadrete,Zaragoza,ES
+50067,Calatayud,Calatayud,Zaragoza,ES
+50068,Calatorao,Calatorao,Zaragoza,ES
+50069,Calcena,Calcena,Zaragoza,ES
+50070,Calmarza,Calmarza,Zaragoza,ES
+50071,Campillo de Aragón,Campillo de Aragón,Zaragoza,ES
+50072,Carenas,Carenas,Zaragoza,ES
+50073,Cariñena,Cariñena,Zaragoza,ES
+50074,Caspe,Caspe,Zaragoza,ES
+50075,Castejón de Alarba,Castejón de Alarba,Zaragoza,ES
+50076,Castejón de las Armas,Castejón de las Armas,Zaragoza,ES
+50077,Castejón de Valdejasa,Castejón de Valdejasa,Zaragoza,ES
+50078,Castiliscar,Castiliscar,Zaragoza,ES
+50079,Cervera de la Cañada,Cervera de la Cañada,Zaragoza,ES
+50080,Cerveruela,Cerveruela,Zaragoza,ES
+50081,Cetina,Cetina,Zaragoza,ES
+50082,Cimballa,Cimballa,Zaragoza,ES
+50083,Cinco Olivas,Cinco Olivas,Zaragoza,ES
+50084,Clarés de Ribota,Clarés de Ribota,Zaragoza,ES
+50085,Codo,Codo,Zaragoza,ES
+50086,Codos,Codos,Zaragoza,ES
+50087,Contamina,Contamina,Zaragoza,ES
+50088,Cosuenda,Cosuenda,Zaragoza,ES
+50089,Cuarte de Huerva,Cuarte de Huerva,Zaragoza,ES
+50090,Cubel,Cubel,Zaragoza,ES
+50091,Las Cuerlas,"Cuerlas, Las",Zaragoza,ES
+50092,Chiprana,Chiprana,Zaragoza,ES
+50093,Chodes,Chodes,Zaragoza,ES
+50094,Daroca,Daroca,Zaragoza,ES
+50095,Ejea de los Caballeros,Ejea de los Caballeros,Zaragoza,ES
+50096,Embid de Ariza,Embid de Ariza,Zaragoza,ES
+50098,Encinacorba,Encinacorba,Zaragoza,ES
+50099,Épila,Épila,Zaragoza,ES
+50100,Erla,Erla,Zaragoza,ES
+50101,Escatrón,Escatrón,Zaragoza,ES
+50102,Fabara,Fabara,Zaragoza,ES
+50104,Farlete,Farlete,Zaragoza,ES
+50105,Fayón,Fayón,Zaragoza,ES
+50106,Los Fayos,"Fayos, Los",Zaragoza,ES
+50107,Figueruelas,Figueruelas,Zaragoza,ES
+50108,Fombuena,Fombuena,Zaragoza,ES
+50109,El Frago,"Frago, El",Zaragoza,ES
+50110,El Frasno,"Frasno, El",Zaragoza,ES
+50111,Fréscano,Fréscano,Zaragoza,ES
+50113,Fuendejalón,Fuendejalón,Zaragoza,ES
+50114,Fuendetodos,Fuendetodos,Zaragoza,ES
+50115,Fuentes de Ebro,Fuentes de Ebro,Zaragoza,ES
+50116,Fuentes de Jiloca,Fuentes de Jiloca,Zaragoza,ES
+50117,Gallocanta,Gallocanta,Zaragoza,ES
+50118,Gallur,Gallur,Zaragoza,ES
+50119,Gelsa,Gelsa,Zaragoza,ES
+50120,Godojos,Godojos,Zaragoza,ES
+50121,Gotor,Gotor,Zaragoza,ES
+50122,Grisel,Grisel,Zaragoza,ES
+50123,Grisén,Grisén,Zaragoza,ES
+50124,Herrera de los Navarros,Herrera de los Navarros,Zaragoza,ES
+50125,Ibdes,Ibdes,Zaragoza,ES
+50126,Illueca,Illueca,Zaragoza,ES
+50128,Isuerre,Isuerre,Zaragoza,ES
+50129,Jaraba,Jaraba,Zaragoza,ES
+50130,Jarque de Moncayo,Jarque de Moncayo,Zaragoza,ES
+50131,Jaulín,Jaulín,Zaragoza,ES
+50132,La Joyosa,"Joyosa, La",Zaragoza,ES
+50133,Lagata,Lagata,Zaragoza,ES
+50134,Langa del Castillo,Langa del Castillo,Zaragoza,ES
+50135,Layana,Layana,Zaragoza,ES
+50136,Lécera,Lécera,Zaragoza,ES
+50137,Leciñena,Leciñena,Zaragoza,ES
+50138,Lechón,Lechón,Zaragoza,ES
+50139,Letux,Letux,Zaragoza,ES
+50140,Litago,Litago,Zaragoza,ES
+50141,Lituénigo,Lituénigo,Zaragoza,ES
+50142,Lobera de Onsella,Lobera de Onsella,Zaragoza,ES
+50143,Longares,Longares,Zaragoza,ES
+50144,Longás,Longás,Zaragoza,ES
+50146,Lucena de Jalón,Lucena de Jalón,Zaragoza,ES
+50147,Luceni,Luceni,Zaragoza,ES
+50148,Luesia,Luesia,Zaragoza,ES
+50149,Luesma,Luesma,Zaragoza,ES
+50150,Lumpiaque,Lumpiaque,Zaragoza,ES
+50151,Luna,Luna,Zaragoza,ES
+50152,Maella,Maella,Zaragoza,ES
+50153,Magallón,Magallón,Zaragoza,ES
+50154,Mainar,Mainar,Zaragoza,ES
+50155,Malanquilla,Malanquilla,Zaragoza,ES
+50156,Maleján,Maleján,Zaragoza,ES
+50157,Malón,Malón,Zaragoza,ES
+50159,Maluenda,Maluenda,Zaragoza,ES
+50160,Mallén,Mallén,Zaragoza,ES
+50161,Manchones,Manchones,Zaragoza,ES
+50162,Mara,Mara,Zaragoza,ES
+50163,María de Huerva,María de Huerva,Zaragoza,ES
+50164,Mediana de Aragón,Mediana de Aragón,Zaragoza,ES
+50165,Mequinenza,Mequinenza,Zaragoza,ES
+50166,Mesones de Isuela,Mesones de Isuela,Zaragoza,ES
+50167,Mezalocha,Mezalocha,Zaragoza,ES
+50168,Mianos,Mianos,Zaragoza,ES
+50169,Miedes de Aragón,Miedes de Aragón,Zaragoza,ES
+50170,Monegrillo,Monegrillo,Zaragoza,ES
+50171,Moneva,Moneva,Zaragoza,ES
+50172,Monreal de Ariza,Monreal de Ariza,Zaragoza,ES
+50173,Monterde,Monterde,Zaragoza,ES
+50174,Montón,Montón,Zaragoza,ES
+50175,Morata de Jalón,Morata de Jalón,Zaragoza,ES
+50176,Morata de Jiloca,Morata de Jiloca,Zaragoza,ES
+50177,Morés,Morés,Zaragoza,ES
+50178,Moros,Moros,Zaragoza,ES
+50179,Moyuela,Moyuela,Zaragoza,ES
+50180,Mozota,Mozota,Zaragoza,ES
+50181,Muel,Muel,Zaragoza,ES
+50182,La Muela,"Muela, La",Zaragoza,ES
+50183,Munébrega,Munébrega,Zaragoza,ES
+50184,Murero,Murero,Zaragoza,ES
+50185,Murillo de Gállego,Murillo de Gállego,Zaragoza,ES
+50186,Navardún,Navardún,Zaragoza,ES
+50187,Nigüella,Nigüella,Zaragoza,ES
+50188,Nombrevilla,Nombrevilla,Zaragoza,ES
+50189,Nonaspe,Nonaspe,Zaragoza,ES
+50190,Novallas,Novallas,Zaragoza,ES
+50191,Novillas,Novillas,Zaragoza,ES
+50192,Nuévalos,Nuévalos,Zaragoza,ES
+50193,Nuez de Ebro,Nuez de Ebro,Zaragoza,ES
+50194,Olvés,Olvés,Zaragoza,ES
+50195,Orcajo,Orcajo,Zaragoza,ES
+50196,Orera,Orera,Zaragoza,ES
+50197,Orés,Orés,Zaragoza,ES
+50198,Oseja,Oseja,Zaragoza,ES
+50199,Osera de Ebro,Osera de Ebro,Zaragoza,ES
+50200,Paniza,Paniza,Zaragoza,ES
+50201,Paracuellos de Jiloca,Paracuellos de Jiloca,Zaragoza,ES
+50202,Paracuellos de la Ribera,Paracuellos de la Ribera,Zaragoza,ES
+50203,Pastriz,Pastriz,Zaragoza,ES
+50204,Pedrola,Pedrola,Zaragoza,ES
+50205,Las Pedrosas,"Pedrosas, Las",Zaragoza,ES
+50206,Perdiguera,Perdiguera,Zaragoza,ES
+50207,Piedratajada,Piedratajada,Zaragoza,ES
+50208,Pina de Ebro,Pina de Ebro,Zaragoza,ES
+50209,Pinseque,Pinseque,Zaragoza,ES
+50210,Los Pintanos,"Pintanos, Los",Zaragoza,ES
+50211,Plasencia de Jalón,Plasencia de Jalón,Zaragoza,ES
+50212,Pleitas,Pleitas,Zaragoza,ES
+50213,Plenas,Plenas,Zaragoza,ES
+50214,Pomer,Pomer,Zaragoza,ES
+50215,Pozuel de Ariza,Pozuel de Ariza,Zaragoza,ES
+50216,Pozuelo de Aragón,Pozuelo de Aragón,Zaragoza,ES
+50217,Pradilla de Ebro,Pradilla de Ebro,Zaragoza,ES
+50218,Puebla de Albortón,Puebla de Albortón,Zaragoza,ES
+50219,La Puebla de Alfindén,"Puebla de Alfindén, La",Zaragoza,ES
+50220,Puendeluna,Puendeluna,Zaragoza,ES
+50221,Purujosa,Purujosa,Zaragoza,ES
+50222,Quinto,Quinto,Zaragoza,ES
+50223,Remolinos,Remolinos,Zaragoza,ES
+50224,Retascón,Retascón,Zaragoza,ES
+50225,Ricla,Ricla,Zaragoza,ES
+50227,Romanos,Romanos,Zaragoza,ES
+50228,Rueda de Jalón,Rueda de Jalón,Zaragoza,ES
+50229,Ruesca,Ruesca,Zaragoza,ES
+50230,Sádaba,Sádaba,Zaragoza,ES
+50231,Salillas de Jalón,Salillas de Jalón,Zaragoza,ES
+50232,Salvatierra de Esca,Salvatierra de Esca,Zaragoza,ES
+50233,Samper del Salz,Samper del Salz,Zaragoza,ES
+50234,San Martín de la Virgen de Moncayo,San Martín de la Virgen de Moncayo,Zaragoza,ES
+50235,San Mateo de Gállego,San Mateo de Gállego,Zaragoza,ES
+50236,Santa Cruz de Grío,Santa Cruz de Grío,Zaragoza,ES
+50237,Santa Cruz de Moncayo,Santa Cruz de Moncayo,Zaragoza,ES
+50238,Santa Eulalia de Gállego,Santa Eulalia de Gállego,Zaragoza,ES
+50239,Santed,Santed,Zaragoza,ES
+50240,Sástago,Sástago,Zaragoza,ES
+50241,Sabiñán,Sabiñán,Zaragoza,ES
+50242,Sediles,Sediles,Zaragoza,ES
+50243,Sestrica,Sestrica,Zaragoza,ES
+50244,Sierra de Luna,Sierra de Luna,Zaragoza,ES
+50245,Sigüés,Sigüés,Zaragoza,ES
+50246,Sisamón,Sisamón,Zaragoza,ES
+50247,Sobradiel,Sobradiel,Zaragoza,ES
+50248,Sos del Rey Católico,Sos del Rey Católico,Zaragoza,ES
+50249,Tabuenca,Tabuenca,Zaragoza,ES
+50250,Talamantes,Talamantes,Zaragoza,ES
+50251,Tarazona,Tarazona,Zaragoza,ES
+50252,Tauste,Tauste,Zaragoza,ES
+50253,Terrer,Terrer,Zaragoza,ES
+50254,Tierga,Tierga,Zaragoza,ES
+50255,Tobed,Tobed,Zaragoza,ES
+50256,Torralba de los Frailes,Torralba de los Frailes,Zaragoza,ES
+50257,Torralba de Ribota,Torralba de Ribota,Zaragoza,ES
+50258,Torralbilla,Torralbilla,Zaragoza,ES
+50259,Torrehermosa,Torrehermosa,Zaragoza,ES
+50260,Torrelapaja,Torrelapaja,Zaragoza,ES
+50261,Torrellas,Torrellas,Zaragoza,ES
+50262,Torres de Berrellén,Torres de Berrellén,Zaragoza,ES
+50263,Torrijo de la Cañada,Torrijo de la Cañada,Zaragoza,ES
+50264,Tosos,Tosos,Zaragoza,ES
+50265,Trasmoz,Trasmoz,Zaragoza,ES
+50266,Trasobares,Trasobares,Zaragoza,ES
+50267,Uncastillo,Uncastillo,Zaragoza,ES
+50268,Undués de Lerda,Undués de Lerda,Zaragoza,ES
+50269,Urrea de Jalón,Urrea de Jalón,Zaragoza,ES
+50270,Urriés,Urriés,Zaragoza,ES
+50271,Used,Used,Zaragoza,ES
+50272,Utebo,Utebo,Zaragoza,ES
+50273,Valdehorna,Valdehorna,Zaragoza,ES
+50274,Val de San Martín,Val de San Martín,Zaragoza,ES
+50275,Valmadrid,Valmadrid,Zaragoza,ES
+50276,Valpalmas,Valpalmas,Zaragoza,ES
+50277,Valtorres,Valtorres,Zaragoza,ES
+50278,Velilla de Ebro,Velilla de Ebro,Zaragoza,ES
+50279,Velilla de Jiloca,Velilla de Jiloca,Zaragoza,ES
+50280,Vera de Moncayo,Vera de Moncayo,Zaragoza,ES
+50281,Vierlas,Vierlas,Zaragoza,ES
+50282,La Vilueña,"Vilueña, La",Zaragoza,ES
+50283,Villadoz,Villadoz,Zaragoza,ES
+50284,Villafeliche,Villafeliche,Zaragoza,ES
+50285,Villafranca de Ebro,Villafranca de Ebro,Zaragoza,ES
+50286,Villalba de Perejil,Villalba de Perejil,Zaragoza,ES
+50287,Villalengua,Villalengua,Zaragoza,ES
+50288,Villanueva de Gállego,Villanueva de Gállego,Zaragoza,ES
+50289,Villanueva de Jiloca,Villanueva de Jiloca,Zaragoza,ES
+50290,Villanueva de Huerva,Villanueva de Huerva,Zaragoza,ES
+50291,Villar de los Navarros,Villar de los Navarros,Zaragoza,ES
+50292,Villarreal de Huerva,Villarreal de Huerva,Zaragoza,ES
+50293,Villarroya de la Sierra,Villarroya de la Sierra,Zaragoza,ES
+50294,Villarroya del Campo,Villarroya del Campo,Zaragoza,ES
+50295,Vistabella,Vistabella,Zaragoza,ES
+50296,La Zaida,"Zaida, La",Zaragoza,ES
+50297,Zaragoza,Zaragoza,Zaragoza,ES
+50298,Zuera,Zuera,Zaragoza,ES
+50901,Biel,Biel,Zaragoza,ES
+50902,Marracos,Marracos,Zaragoza,ES
+50903,Villamayor de Gállego,Villamayor de Gállego,Zaragoza,ES

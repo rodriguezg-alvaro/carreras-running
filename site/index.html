@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Carreras de running · Madrid, Barcelona y Sevilla</title>
-<meta name="description" content="Todas las carreras de running de 5 km a maratón (asfalto y trail) de la Comunidad de Madrid y las provincias de Barcelona y Sevilla, actualizadas cada semana.">
+<title>Carreras de running en España</title>
+<meta name="description" content="Todas las carreras de running de 5 km a maratón (asfalto y trail) de las 50 provincias españolas, actualizadas cada semana.">
 <meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -40,7 +40,7 @@
             font: 700 13px/1.2 var(--mono); letter-spacing: .04em; text-transform: uppercase; }
   .topbar > span:last-child { font-weight: 400; }
   .brand { display: flex; align-items: center; gap: 14px; }
-  /* Selector de ciudad: tres barras que abren un desplegable */
+  /* Selector de provincia: tres barras que abren un desplegable con buscador, por comunidades */
   .cities { position: relative; }
   .cities > summary { list-style: none; display: grid; place-items: center; width: 44px; height: 44px; margin: -12px 0 -12px -12px; cursor: pointer; border-radius: 4px; }
   .cities > summary::-webkit-details-marker { display: none; }
@@ -49,14 +49,18 @@
   .cities .i-close, .cities[open] .i-open { display: none; }
   .cities[open] .i-close { display: block; }
   .cities-panel { position: absolute; z-index: 10; top: calc(100% + 18px); left: -12px; width: min(380px, calc(100vw - 2 * var(--pad))); padding: 20px; background: var(--paper);
-                  border: 1.5px solid var(--ink); border-radius: 4px; box-shadow: 6px 6px 0 var(--ink); text-transform: none; letter-spacing: 0; }
-  .cities-panel ul { list-style: none; margin: 12px 0 0; padding: 0; border-top: 1px solid var(--line); }
-  .cities-panel li a { display: grid; grid-template-columns: 18px 1fr; column-gap: 0; row-gap: 6px; padding: 14px 0; border-bottom: 1px solid var(--line); text-decoration: none;
-                       font: 800 22px/1.1 var(--sans); letter-spacing: -.02em; }
-  .cities-panel li a span { grid-column: 2; }
-  .cities-panel li a small { grid-column: 2; font: 400 12px var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
-  .cities-panel li a[aria-current="page"]::before { content: ""; grid-column: 1; grid-row: 1; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); align-self: center; }
-  .cities-panel .soon { margin: 14px 0 0; font: 400 12px var(--mono); letter-spacing: .04em; color: var(--muted); text-transform: uppercase; }
+                  border: 1.5px solid var(--ink); border-radius: 4px; box-shadow: 6px 6px 0 var(--ink); text-transform: none; letter-spacing: 0;
+                  max-height: min(560px, calc(100vh - 100px)); overflow-y: auto; overscroll-behavior: contain; }
+  .cities-panel input { width: 100%; height: 44px; margin-top: 10px; padding: 0; border: 0; border-bottom: 1.5px solid var(--ink); border-radius: 0; background: transparent; color: inherit; font: 600 18px var(--sans); }
+  .cities-panel input::placeholder { color: var(--muted); font-weight: 400; }
+  .cities-panel input:focus-visible { outline: none; border-bottom-color: var(--accent); }
+  .cities-panel h3 { margin: 20px 0 4px; }
+  .cities-panel ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .cities-panel li a { display: flex; align-items: center; gap: 8px; min-height: 44px; border-bottom: 1px solid var(--soft-line); text-decoration: none; font: 800 18px/1.1 var(--sans); letter-spacing: -.02em; }
+  .cities-panel li a span { flex: 1; }
+  .cities-panel li a small { font: 400 12px var(--mono); color: var(--muted); }
+  .cities-panel li a[aria-current="page"]::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+  .cities-panel .none { margin: 16px 0 0; font-size: 15px; color: var(--muted); }
   .hero { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 24px; padding: clamp(36px, 6vw, 64px) 0 clamp(28px, 4vw, 44px); border-bottom: 1px solid var(--line); }
   h1 { grid-column: span 9; margin: 0; font-weight: 900; font-size: clamp(52px, 10.5vw, 144px); line-height: .86; letter-spacing: -.045em; }
   .hero-side { grid-column: span 3; align-self: end; display: flex; flex-direction: column; gap: 16px; }
@@ -190,24 +194,25 @@
     <div class="topbar">
       <div class="brand">
         <details class="cities" id="cities">
-          <summary aria-label="Cambiar de ciudad">
+          <summary aria-label="Cambiar de provincia">
             <svg class="i-open" aria-hidden="true" width="20" height="14" viewBox="0 0 20 14"><rect y="0" width="20" height="2"/><rect y="6" width="20" height="2"/><rect y="12" width="20" height="2"/></svg>
             <svg class="i-close" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M1.5 1.5l13 13M14.5 1.5l-13 13" stroke-width="2.2"/></svg>
           </summary>
-          <nav class="cities-panel" aria-label="Ciudades">
-            <span class="label">Ciudades</span>
-            <ul id="cities-list"></ul>
-            <p class="soon">Pronto, más ciudades.</p>
+          <nav class="cities-panel" aria-label="Provincias">
+            <label class="label" for="cities-q">Provincias</label>
+            <input type="search" id="cities-q" placeholder="Busca tu provincia" autocomplete="off">
+            <div id="cities-list"></div>
+            <p class="none" id="cities-none" hidden>Ninguna provincia coincide.</p>
           </nav>
         </details>
-        <span>Carreras / <span id="region-short">Madrid</span></span>
+        <span>Carreras / <span id="region-short">España</span></span>
       </div>
       <span id="meta">5K → 42K</span>
     </div>
     <div class="hero">
       <h1>Todas las carreras.<br>Un solo sitio.</h1>
       <div class="hero-side">
-        <p id="hero-text">De 5 km a maratón, asfalto y montaña, en los 179 municipios de la Comunidad de Madrid. Se actualiza cada semana.</p>
+        <p id="hero-text">De 5 km a maratón, asfalto y montaña, en toda España. Se actualiza cada semana.</p>
         <div class="ctas">
           <a class="cta" href="data/races.xlsx" download>DESCARGAR EXCEL ↓</a>
           <a class="cta" href="#newsletter">SUSCRÍBETE ↓</a>
@@ -264,7 +269,7 @@
     <div class="news-copy">
       <span class="label">Newsletter · gratis</span>
       <h2 id="news-title">Las nuevas,<br>cada lunes.</h2>
-      <p id="news-text">Un email a la semana con las carreras nuevas de la Comunidad de Madrid. Sin spam: te das de baja con un clic.</p>
+      <p id="news-text">Un email a la semana con las carreras nuevas de tu provincia. Sin spam: te das de baja con un clic.</p>
     </div>
     <form id="news-form" method="post" target="_blank" rel="noopener">
       <div class="news-row">
@@ -286,15 +291,11 @@
 
 <script>
 "use strict";
-// Regiones publicadas. Al añadir una región en config/regions.yaml, se añade aquí.
-// Todas comparten data/races.json; la región se elige con ?region=<id> (la primera es la de por defecto).
-const REGIONS = [
-  { id: "comunidad-de-madrid", name: "Comunidad de Madrid", short: "Madrid", donde: "la Comunidad de Madrid", municipios: 179 },
-  { id: "provincia-de-barcelona", name: "Provincia de Barcelona", short: "Barcelona", donde: "la provincia de Barcelona", municipios: 311 },
-  { id: "provincia-de-sevilla", name: "Provincia de Sevilla", short: "Sevilla", donde: "la provincia de Sevilla", municipios: 106 },
-];
-const REGION = REGIONS.find((r) => r.id === new URLSearchParams(location.search).get("region")) || REGIONS[0];
-const regionHref = (r) => (r === REGIONS[0] ? "./" : `./?region=${encodeURIComponent(r.id)}`);
+// Las regiones salen de data/regiones.json (generado desde config/regions.yaml) y las carreras de
+// cada una, de data/regiones/<id>.json. La región se elige con ?region=<id>; sin parámetro, Madrid.
+const DEFAULT_REGION = "comunidad-de-madrid";
+let REGIONS = [], REGION = null;
+const regionHref = (r) => (r.id === DEFAULT_REGION ? "./" : `./?region=${encodeURIComponent(r.id)}`);
 // Newsletter en Buttondown: el nombre de usuario de la cuenta (vacío = el formulario sale desactivado).
 // Los correos se guardan en Buttondown, nunca en este repositorio. Ver docs/newsletter.md.
 const NEWSLETTER_USERNAME = "newsletter_carreras";
@@ -348,13 +349,27 @@ function setupFilters() {
   $("clear").addEventListener("click", () => { $("filters").reset(); render(); });
 }
 
-function setupCities(counts) {
-  const list = $("cities-list");
-  for (const r of REGIONS) {
-    const current = r === REGION;
-    list.append(el("li", {}, el("a", { href: regionHref(r), "aria-current": current ? "page" : null },
-      el("span", {}, r.name), counts[r.id] ? el("small", {}, `${counts[r.id]} carreras`) : null)));
+function setupCities() {
+  const groups = new Map();
+  for (const r of [...REGIONS].sort((a, b) => a.grupo.localeCompare(b.grupo, "es") || a.corto.localeCompare(b.corto, "es"))) {
+    if (!groups.has(r.grupo)) groups.set(r.grupo, []);
+    groups.get(r.grupo).push(r);
   }
+  const draw = () => {
+    const q = fold($("cities-q").value.trim());
+    const nodes = [];
+    for (const [group, regions] of groups) {
+      const found = regions.filter((r) => fold(`${r.nombre} ${r.corto} ${group}`).includes(q));
+      if (!found.length) continue;
+      nodes.push(el("h3", { class: "label" }, group), el("ul", {}, found.map((r) =>
+        el("li", {}, el("a", { href: regionHref(r), "aria-current": r === REGION ? "page" : null },
+          el("span", {}, r.corto), el("small", { title: `${r.carreras} carreras` }, r.carreras))))));
+    }
+    $("cities-list").replaceChildren(...nodes);
+    $("cities-none").hidden = nodes.length > 0;
+  };
+  $("cities-q").addEventListener("input", draw);
+  draw();
   const menu = $("cities");
   document.addEventListener("click", (e) => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
   document.addEventListener("keydown", (e) => {
@@ -458,7 +473,7 @@ function render() {
 }
 
 function setupNewsletter() {
-  $("news-text").textContent = `Un email a la semana con las carreras nuevas de ${REGION.donde}. Sin spam: te das de baja con un clic.`;
+  $("news-text").textContent = `Un email a la semana con las carreras nuevas de ${REGION.lugar}. Sin spam: te das de baja con un clic.`;
   $("news-region").value = REGION.id;
   const form = $("news-form");
   if (NEWSLETTER_USERNAME) {
@@ -471,20 +486,25 @@ function setupNewsletter() {
   }
 }
 
+async function getJson(path) {
+  const res = await fetch(path, { cache: "no-cache" });
+  if (!res.ok) throw new Error(res.status);
+  return res.json();
+}
+
 async function main() {
-  $("region-short").textContent = REGION.short;
-  setupNewsletter();
-  $("hero-text").textContent = `De 5 km a maratón, asfalto y montaña, en los ${REGION.municipios} municipios de ${REGION.donde}. Se actualiza cada semana.`;
-  document.title = `Carreras de running · ${REGION.name}`;
   try {
-    const res = await fetch("data/races.json", { cache: "no-cache" });
-    if (!res.ok) throw new Error(res.status);
-    const data = await res.json();
-    const counts = {};
-    for (const r of data.carreras) counts[r.region_id] = (counts[r.region_id] || 0) + 1;
-    RACES = data.carreras.filter((r) => r.region_id === REGION.id);
+    REGIONS = await getJson("data/regiones.json");
+    const wanted = new URLSearchParams(location.search).get("region");
+    REGION = REGIONS.find((r) => r.id === wanted) || REGIONS.find((r) => r.id === DEFAULT_REGION) || REGIONS[0];
+    $("region-short").textContent = REGION.corto;
+    $("hero-text").textContent = `De 5 km a maratón, asfalto y montaña, en los ${REGION.municipios} municipios de ${REGION.lugar}. Se actualiza cada semana.`;
+    document.title = `Carreras de running · ${REGION.nombre}`;
+    setupCities();
+    setupNewsletter();
+    const data = await getJson(`data/regiones/${encodeURIComponent(REGION.id)}.json`);
+    RACES = data.carreras;
     setupFilters();
-    setupCities(counts);
     render();
     // Cada región se actualiza en su propia ejecución: su fecha es la última vez que se vio alguna de sus carreras.
     const upd = toDate(RACES.reduce((m, r) => (r.ultima_vez_visto > m ? r.ultima_vez_visto : m), "") || data.fecha_datos);

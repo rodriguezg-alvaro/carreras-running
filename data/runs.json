@@ -7486,5 +7486,3453 @@
   "publicadas": 986,
   "cambios": [],
   "email": true
+ },
+ {
+  "fecha": "2026-12-24",
+  "region_id": "provincia-de-a-coruna",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 3,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 417,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 138,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 108,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 349,
+   "ninguna distancia entre 4.5 y 42.5 km": 17,
+   "no es carrera a pie": 16
+  },
+  "tras_deduplicar": 182,
+  "nuevas": 182,
+  "actualizadas": 0,
+  "total_maestro": 182,
+  "publicadas": 1168,
+  "publicadas_region": 182,
+  "cambios": [
+   {
+    "race_id": "carreira-nadal-fene-2026-fene",
+    "nombre": "Carreira de Nadal de Fene",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-muradana-2026-muros",
+    "nombre": "San Silvestre Muradana",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "papanoelada-cicloturista-concello-padron-2026-padron",
+    "nombre": "II Papanoelada Cicloturista Concello de Padrón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "multievento-trail-lousame-trail-curto-e-longo-2026-lousame",
+    "nombre": "Multievento Trail Lousame: Trail Curto E Longo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-fin-ano-mugardos-ares-2026-mugardos",
+    "nombre": "Carreira de Fin de Ano Mugardos - Ares",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-coruna-2026-a-coruna",
+    "nombre": "San Silvestre a Coruña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-betanceira-2026-betanzos",
+    "nombre": "San Silvestre Betanceira",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-neda-2026-fene",
+    "nombre": "San Silvestre de Neda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-santiago-2026-santiago-de-compostela",
+    "nombre": "San Silvestre de Santiago",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-san-xiao-2027-ferrol",
+    "nombre": "Carreira Popular San Xiao",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-cerceda-2027-cerceda",
+    "nombre": "San Silvestre - Cerceda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "milla-solidaria-heroinas-salvora-2027-ribeira",
+    "nombre": "Milla Solidaria Heroínas de Sálvora",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-costa-doce-2027-sada",
+    "nombre": "Trail Costa Doce",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "padron-10k-2027-padron",
+    "nombre": "Padrón 10k",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-da-filloa-zas-2027-zas",
+    "nombre": "Trail Da Filloa de Zas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-montana-camelia-2027-vedra",
+    "nombre": "Carreira Por Montaña a Camelia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "medio-maraton-coruna-2027-a-coruna",
+    "nombre": "Medio Maratón Coruña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-e-andaina-gatocan-oroso-2027-o-pino",
+    "nombre": "Carreira e Andaina Gatocan Oroso",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-terra-do-queixo-2027-melide",
+    "nombre": "Carreira Terra Do Queixo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-coruna21-2027-a-coruna",
+    "nombre": "Media Maratón Coruña21",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-cova-da-bruxa-2027-muros",
+    "nombre": "Trail Cova Da Bruxa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pola-igualdade-concello-naron-2027-naron",
+    "nombre": "Carreira pola Igualdade Concello de Narón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "etapa-trabandaina-camino-primitivo-2027-noia",
+    "nombre": "Etapa Trabandaina Camiño Primitivo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-e-andaina-ribeiras-do-tambre-2027-ames",
+    "nombre": "Trail e Andaina Ribeiras do Tambre",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-camarinas-2027-camarinas",
+    "nombre": "Carreira Pedestre Concello de Camariñas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-torre-hercules-2027-a-coruna",
+    "nombre": "Carreira Popular Torre de Hércules",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-e-andaina-montes-rois-2027-rois",
+    "nombre": "Trail e Andaina Montes de Rois",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "os-peregrinos-2027-santiago-de-compostela",
+    "nombre": "Os 10000 Peregrinos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "clasica-gandeira-santa-comba-2027-santa-comba",
+    "nombre": "Clasica Gandeira Santa Comba",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-oroso-10k-2027-oroso",
+    "nombre": "Carreira Pedestre Concello de Oroso 10K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "10k-costa-artabra-2027-a-coruna",
+    "nombre": "Edición 10K “Costa Ártabra”",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "laracha-marcha-contra-o-cancro-2027-a-laracha",
+    "nombre": "Laracha en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pontedeume-marcha-contra-o-cancro-2027-pontedeume",
+    "nombre": "Pontedeume en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "subida-san-cidre-2027-toques",
+    "nombre": "Subida a San Cidre",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-zas-2027-zas",
+    "nombre": "Carreira Pedestre Concello de Zas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pascua-padron-2027-padron",
+    "nombre": "Carreira Popular Pascua de Padrón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-bombeiros-coruna-2027-a-coruna",
+    "nombre": "C-Trail Bombeiros Coruña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-matogrande-xuxan-2027-a-coruna",
+    "nombre": "Carreira Popular Matogrande - Xuxán",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "subida-san-cidre-2027-melide",
+    "nombre": "Subida a San Cidre",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ordes-marcha-contra-o-cancro-2027-ordes",
+    "nombre": "Ordes en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-e-andaina-montana-montes-couzadoiro-2027-ortigueira",
+    "nombre": "Carreira e Andaina de Montaña Montes de Couzadoiro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-vimianzo-2027-vimianzo",
+    "nombre": "Carreira Pedestre Concello de Vimianzo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-solidario-unha-tarde-con-samuel-2027-santiago-de-compostela",
+    "nombre": "Cross Solidario Unha Tarde con Samuel",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-cova-da-bruxa-2027-muros-2",
+    "nombre": "Trail Cova Da Bruxa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-costa-atlantica-2027-oleiros",
+    "nombre": "Carreira Costa Atlántica",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corre-unha-causa-santiago-compostela-2027-santiago-de-compostela",
+    "nombre": "Corre por unha Causa - Santiago de Compostela",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-concello-arteixo-2027-arteixo",
+    "nombre": "Carreira Popular Concello de Arteixo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-frades-2027-mesia",
+    "nombre": "Carreira Pedestre Popular Concello de Frades",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-poular-da-bana-2027-a-bana",
+    "nombre": "Carreira Poular da Baña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "coruna-marcha-contra-o-cancro-2027-a-coruna",
+    "nombre": "A Coruña en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "betanzos-marcha-contra-o-cancro-2027-betanzos",
+    "nombre": "Betanzos en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-frades-2027-frades",
+    "nombre": "Carreira Pedestre Popular Concello de Frades",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mino-marcha-contra-o-cancro-2027-mino",
+    "nombre": "Miño en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ribeira-marcha-contra-o-cancro-2027-ribeira",
+    "nombre": "Ribeira en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-batalla-cacheiras-2027-teo",
+    "nombre": "Carreira Pedestre Batalla de Cacheiras",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-concello-da-bana-2027-a-bana",
+    "nombre": "Carreira Popular Concello da Baña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-santiago-compostela-2027-santiago-de-compostela",
+    "nombre": "Media Maratón Santiago de Compostela",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "os-das-vias-concello-cerceda-2027-cerceda",
+    "nombre": "Os 11 das Vías - Concello de Cerceda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "baixada-cross-san-pedro-visma-2027-a-coruna",
+    "nombre": "Baixada Popular de Cross San Pedro de Visma",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-batalla-cacheiras-2027-ames",
+    "nombre": "Carreira Pedestre Batalla de Cacheiras",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-e-andaina-solidaria-concello-curtis-11k-2027-curtis",
+    "nombre": "Carreira e Andaina Solidaria Concello de Curtis 11K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-mazaricos-2027-mazaricos",
+    "nombre": "Carreira Pedestre Concello de Mazaricos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-outes-2027-outes",
+    "nombre": "Carreira Pedestre de Outes",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-camino-das-letras-2027-santiago-de-compostela",
+    "nombre": "Carreira Camiño das Letras",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "poseidon-race-cerceda-2027-cerceda",
+    "nombre": "Poseidon Race Cerceda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-dumbria-2027-dumbria",
+    "nombre": "Carreira Pedestre Concello de Dumbría",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-santiso-2027-santiso",
+    "nombre": "Cross de Santiso 2027",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pola-seguridade-viaria-2027-ferrol",
+    "nombre": "Carreira Pola Seguridade Viaria",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-concello-ordes-2027-ordes",
+    "nombre": "Carreira Popular Concello de Ordes",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-nocturna-santyago-10k-2027-santiago-de-compostela",
+    "nombre": "Carreira Nocturna Santyago 10K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-os-rosales-2027-a-coruna",
+    "nombre": "Carreira Popular os Rosales",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-vikingo-carnota-2027-carnota",
+    "nombre": "Trail Vikingo Carnota",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-moeche-2027-moeche",
+    "nombre": "Carreira Popular de Moeche",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pobra-marcha-contra-o-cancro-2027-a-pobra-do-caraminal",
+    "nombre": "A Pobra en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "arteixo-marcha-contra-o-cancro-2027-arteixo",
+    "nombre": "Arteixo en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "boiro-marcha-contra-o-cancro-2027-boiro",
+    "nombre": "Boiro en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "km-carballo-carreira-concello-carballo-2027-carballo",
+    "nombre": "Km. de Carballo – XIV Carreira Popular Concello Carballo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corresan-barrio-conxo-2027-santiago-de-compostela",
+    "nombre": "Corresan Barrio de Conxo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "10k-carballo-2027-carballo",
+    "nombre": "10K Carballo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-concello-san-sadurnino-2027-san-sadurnino",
+    "nombre": "Carreira Popular Concello de San Sadurniño",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "faro-roncudo-2027-laxe",
+    "nombre": "Popular Faro Roncudo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "urban-trail-poligono-bergondo-2027-bergondo",
+    "nombre": "Urban Trail Polígono de Bergondo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "volta-as-forcadas-2027-valdovino",
+    "nombre": "Volta ás Forcadas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-carral-2027-carral",
+    "nombre": "Carreira Popular Carral",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-holi-gaias-2027-santiago-de-compostela",
+    "nombre": "Carreira Holi Gaiás",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-muxia-2027-muxia",
+    "nombre": "Carreira Pedestre Concello de Muxía",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-5k-canario-homenaxe-jose-nespereira-2027-ribeira",
+    "nombre": "Carreira 5K El Canario - Homenaxe José Nespereira",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "socios-licencias-2027-ames",
+    "nombre": "Socios Licencias 2027",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-e-km-camino-ingles-red-stelar-2027-a-coruna",
+    "nombre": "Media Maratón e 10 Km Camiño Inglés – Red Stelar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carino-marcha-contra-o-cancro-2027-carino",
+    "nombre": "Cariño en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "fisterra-marcha-contra-o-cancro-2027-fisterra",
+    "nombre": "Fisterra en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-laxe-2027-laxe",
+    "nombre": "Carreira Popular Pedestre Concello de Laxe",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-do-camino-ingles-2027-mesia",
+    "nombre": "Media Maratón do Camiño Inglés",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-e-andaina-gastrolexitimo-pablo-teijo-2027-paderne",
+    "nombre": "Trail e Andaina Gastrolexitimo - Pablo Teijo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corresan-nocturna-cidade-vella-2027-santiago-de-compostela",
+    "nombre": "Corresan Nocturna Cidade Vella",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ares-marcha-contra-o-cancro-2027-ares",
+    "nombre": "Ares en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trishark-naron-2027-naron",
+    "nombre": "Trishark Narón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-do-apostolo-laracha-2027-a-laracha",
+    "nombre": "Carreira do Apóstolo - A Laracha",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-cee-nocturna-2027-corcubion",
+    "nombre": "Carreira Pedestre Concello de Cee (Nocturna)",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-boimorto-2027-boimorto",
+    "nombre": "Carreira Pedestre Popular Concello de Boimorto",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cedeira-marcha-contra-o-cancro-2027-cedeira",
+    "nombre": "Cedeira en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-naraio-nocturno-2027-muros",
+    "nombre": "Trail Naraio Nocturno",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pe-lira-2027-carnota",
+    "nombre": "Carreira a Pé - Lira",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "villa-cerceda-2027-cerceda",
+    "nombre": "Carrera Popular Villa de Cerceda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-pineiral-cabanas-2027-pontedeume",
+    "nombre": "Cros Popular Piñeiral de Cabanas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-carino-2027-carino",
+    "nombre": "Carreira Popular de Cariño",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corretroita-concello-sobrado-2027-sobrado",
+    "nombre": "Corretroita Popular Concello de Sobrado",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-concello-cambre-2027-cambre",
+    "nombre": "Carreira Popular Concello de Cambre",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-ortigueira-2027-ortigueira",
+    "nombre": "Carreira Popular Ortigueira",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-dos-irmandinos-castelo-moeche-2027-moeche",
+    "nombre": "Trail dos Irmandiños - Castelo de Moeche",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-betanzos-2027-betanzos",
+    "nombre": "Carreira Popular de Betanzos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-da-festa-do-marisco-barallobre-2027-fene",
+    "nombre": "Carreira da Festa do Marisco de Barallobre",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cultivando-deporte-boimorto-no-camino-2027-boimorto",
+    "nombre": "Carrera Popular “cultivando Deporte, Boimorto No Camiño”",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-noia-2027-noia",
+    "nombre": "Carreira Pedestre Popular de Noia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-nocturno-cova-do-lobo-2027-zas",
+    "nombre": "Trail Nocturno A Cova do Lobo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "aranga-marcha-contra-o-cancro-2027-aranga",
+    "nombre": "Aranga en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-terras-do-mandeo-2027-betanzos",
+    "nombre": "Trail Terras Do Mandeo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-dolmen-dombate-2027-cabana-de-bergantinos",
+    "nombre": "Carreira Popular Dolmen de Dombate",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-das-areas-concello-carnota-2027-carnota",
+    "nombre": "Carreira das Areas Concello de Carnota",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-vila-corcubion-2027-corcubion",
+    "nombre": "Carreira Popular Vila de Corcubión",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marathon-san-xoan-pineiro-mugardos-2027-mugardos",
+    "nombre": "Marathon Popular San Xoán de Piñeiro Mugardos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-do-romanico-negreira-2027-negreira",
+    "nombre": "Carreira do Románico - Negreira",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-nocturna-corre-ferrol-2027-ferrol",
+    "nombre": "Carreira Nocturna Corre por Ferrol",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-volta-oza-2027-a-coruna",
+    "nombre": "Carreira Popular Volta a Oza",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-costa-artabra-2027-naron",
+    "nombre": "Trail Costa Artabra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-veran-brona-2027-outes",
+    "nombre": "Cross de Verán de Broña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corresan-ruta-dos-parques-2027-santiago-de-compostela",
+    "nombre": "Corresan Ruta dos Parques",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-gundian-2027-vedra",
+    "nombre": "Carreira Popular Gundián",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-dolmen-dombate-2027-laxe",
+    "nombre": "Carreira Popular Dolmen de Dombate",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "noia-marcha-contra-o-cancro-2027-noia",
+    "nombre": "Noia en Marcha contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "movomembetanzos-2027-betanzos",
+    "nombre": "Carrera #MóvomEMBetanzos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-dos-indios-castelo-vitres-2027-boiro",
+    "nombre": "Trail dos Indios - Castelo de Vitres",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-do-pino-2027-o-pino",
+    "nombre": "Carreira Pedestre Popular Concello do Pino",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-do-concello-malpica-2027-malpica-de-bergantinos",
+    "nombre": "Carreira Pedestre Do Concello de Malpica",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-santa-uxia-ribeira-miguel-ruiz-2027-ribeira",
+    "nombre": "Carreira Popular Santa Uxía de Ribeira - Memorial Miguel Ruíz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trillazo-2027-trazo",
+    "nombre": "Trillazo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-da-bana-2027-a-bana",
+    "nombre": "Trail da Baña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mujer-coruna-2027-a-coruna",
+    "nombre": "Carrera de la Mujer A Coruña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-touro-2027-melide",
+    "nombre": "Carreira Pedestre Concello de Touro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cabana-bergantinos-marcha-contra-o-cancro-2027-a-coruna",
+    "nombre": "Cabana de Bergantiños en Marcha Contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-concello-oleiros-2027-oleiros",
+    "nombre": "Carreira Popular Concello de Oleiros",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corresan-barrio-san-pedro-2027-santiago-de-compostela",
+    "nombre": "Corresan Barrio de San Pedro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-da-amaia-2027-ames",
+    "nombre": "Carreira Pedestre Popular da Amaía",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cabana-bergantinos-marcha-contra-o-cancro-2027-ponteceso",
+    "nombre": "Cabana de Bergantiños en Marcha contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "orientacion-porto-do-son-2027-porto-do-son",
+    "nombre": "Orientación en Porto do Son",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-coruna-2027-a-coruna",
+    "nombre": "Carreira Popular Coruña 10",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carballo-marcha-contra-o-cancro-2027-carballo",
+    "nombre": "Carballo en Marcha contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "esteiro-2027-muros",
+    "nombre": "Carrera Popular Esteiro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corresan-barrio-san-pedro-2027-ames",
+    "nombre": "Corresan Barrio de San Pedro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-fisterra-2027-fisterra",
+    "nombre": "Carreira Pedestre Concello de Fisterra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-lestrobe-2027-dodro",
+    "nombre": "Carreira Pedestre de Lestrobe",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-concello-manon-2027-manon",
+    "nombre": "Trail Concello de Mañón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-concello-ames-2027-ames",
+    "nombre": "Carreira Pedestre Popular Concello de Ames",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-rego-san-pedro-2027-oleiros",
+    "nombre": "Carreira Popular Rego de San Pedro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "dubra-trail-subida-o-castelo-portomeiro-2027-val-do-dubra",
+    "nombre": "Dubra Trail - Subida O Castelo de Portomeiro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-ventorrillo-2027-a-coruna",
+    "nombre": "Carreira Popular Ventorrillo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-pedestre-santiago-2027-santiago-de-compostela",
+    "nombre": "Carreira Pedestre Popular de Santiago",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-concello-rianxo-2027-rianxo",
+    "nombre": "Carreira Popular Concello de Rianxo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-concello-arteixo-2027-arteixo",
+    "nombre": "Trail Concello de Arteixo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-concello-mino-boucelo-san-ramon-2027-mino",
+    "nombre": "Trail Concello de Miño Boucelo – San Ramón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "campeonato-espana-km-master-2027-negreira",
+    "nombre": "Campeonato de España 5 km Master",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cros-concello-carballo-2027-carballo",
+    "nombre": "Cros Popular Concello de Carballo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ferrol-marcha-contra-o-cancro-2027-ferrol",
+    "nombre": "Ferrol en Marcha contra o Cancro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-concello-mino-boucelo-san-ramon-2027-sada",
+    "nombre": "Trail Concello de Miño Boucelo – San Ramón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nada-e-corre-coruna-2027-a-coruna",
+    "nombre": "Nada e Corre A Coruña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nada-e-corre-carino-2027-carino",
+    "nombre": "Nada e Corre Cariño",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corresan-ruta-da-prata-angrois-manolo-moure-2027-santiago-de-compostela",
+    "nombre": "Corresan Ruta da Prata Angrois - Memorial Manolo Moure",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-internacional-negreira-clasica-2027-negreira",
+    "nombre": "Carreira Internacional de Negreira \"a Clásica\"",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-caminos-da-via-verde-2027-oroso",
+    "nombre": "Carreira Camiños da Vía Verde",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "5k-coruna-2027-a-coruna",
+    "nombre": "5K Coruña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-novo-mesoiro-2027-a-coruna",
+    "nombre": "Carreira Popular Novo Mesoiro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-e-andaina-contra-violencia-machista-ferrol-2027-ferrol",
+    "nombre": "Carreira e Andaina contra a Violencia Machista - Ferrol",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "contra-cancer-pancreas-santiago-compostela-2027-santiago-de-compostela",
+    "nombre": "Carrera Contra el Cáncer de Páncreas - Santiago de Compostela",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "nada-e-corre-muros-2027-muros",
+    "nombre": "Nada e Corre Muros",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-castelo-santa-cruz-2027-oleiros",
+    "nombre": "Carreira Popular Castelo de Santa Cruz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-das-empresas-santiago-compostela-2027-santiago-de-compostela",
+    "nombre": "Carreira das Empresas Santiago de Compostela",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mar-boiro-pepe-buceta-2027-boiro",
+    "nombre": "Mar de Boiro - Memorial Pepe Buceta",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-monte-breamo-2027-pontedeume",
+    "nombre": "Trail Monte Breamo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-jerreirana-2027-carnota",
+    "nombre": "San Silvestre Jerreirana",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "adolfo-ros-volta-ria-2027-fene",
+    "nombre": "Memorial Adolfo Ros - Volta á Ría",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "carreira-nocturna-sada-ninguen-sen-nadal-2027-sada",
+    "nombre": "Carreira Nocturna de Sada “Ninguén sen Nadal”",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sin-son-10k-2027-porto-do-son",
+    "nombre": "Sin Son 10k",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
+ },
+ {
+  "fecha": "2026-12-24",
+  "region_id": "provincia-de-alava",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 359,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 173,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 16,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 466,
+   "no es carrera a pie": 1,
+   "ninguna distancia entre 4.5 y 42.5 km": 8
+  },
+  "tras_deduplicar": 43,
+  "nuevas": 43,
+  "actualizadas": 0,
+  "total_maestro": 43,
+  "publicadas": 1211,
+  "publicadas_region": 43,
+  "cambios": [
+   {
+    "race_id": "cross-internacional-amurrio-2026-amurrio",
+    "nombre": "Cross Internacional de Amurrio",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-labastida-2026-labastida-bastida",
+    "nombre": "San Silvestre Labastida",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-vitoria-gasteiz-2026-vitoria-gasteiz",
+    "nombre": "San Silvestre - Vitoria-Gasteiz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "laudio-herri-krosa-2027-laudio-llodio",
+    "nombre": "Laudio Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "orientacion-elciego-2027-elciego",
+    "nombre": "Carrera de Orientación Popular de Elciego",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "10k-dulantzi-2027-alegria-dulantzi",
+    "nombre": "10K Dulantzi",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "amurrio-trail-lasterketa-2027-amurrio",
+    "nombre": "Amurrio Trail Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corre-una-causa-vitoria-2027-vitoria-gasteiz",
+    "nombre": "Corre Por Una Causa - Vitoria",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "unda-armikelo-mendi-lasterketa-2027-vitoria-gasteiz",
+    "nombre": "Unda-Armikelo Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "herri-krosa-amurrio-2027-amurrio",
+    "nombre": "Herri Krosa Amurrio",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vitoria-estibaliz-2027-vitoria-gasteiz",
+    "nombre": "Vitoria-Estíbaliz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "kanpezu-ioar-2027-campezo-kanpezu",
+    "nombre": "Kanpezu Ioar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vitoria-gasteiz-maraton-martin-fiz-2027-vitoria-gasteiz",
+    "nombre": "Vitoria-Gasteiz Maratón Martín Fiz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitxarro-bira-2027-asparrena",
+    "nombre": "Mitxarro Bira",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "entre-vinas-una-causa-2027-labastida-bastida",
+    "nombre": "Entre Viñas por una Causa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "juntas-generales-alava-2027-penacerrada-urizaharra",
+    "nombre": "Carrera popular Juntas Generales de Álava",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mujer-vitoria-2027-vitoria-gasteiz",
+    "nombre": "Carrera de la Mujer - Vitoria",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "half-gasteiz-2027-vitoria-gasteiz",
+    "nombre": "Half Gasteiz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "the-player-izki-2027-bernedo",
+    "nombre": "The Player Izki",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "10k-laudio-2027-laudio-llodio",
+    "nombre": "Memorial 10K Laudio",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "errota-anitza-herri-lasterketa-2027-vitoria-gasteiz",
+    "nombre": "Errota Anitza Herri Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-joan-krosa-2027-laudio-llodio",
+    "nombre": "San Joan Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zuia-backyard-2027-zuia",
+    "nombre": "Zuia Backyard",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "judimendi-auzo-krosa-2027-vitoria-gasteiz",
+    "nombre": "Judimendi Auzo Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "areta-trail-lasterketa-2027-laudio-llodio",
+    "nombre": "Areta Trail Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legutioko-triatloi-olinpikoa-2027-legutio",
+    "nombre": "Legutioko Triatloi Olinpikoa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ironman-vitoria-gasteiz-2027-vitoria-gasteiz",
+    "nombre": "Ironman 70.3 Vitoria-Gasteiz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "izki-trail-2027-arraia-maeztu",
+    "nombre": "Izki Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "correla-araba-2027-vitoria-gasteiz",
+    "nombre": "Córrela Araba",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vitoria-gasteiz-trail-2027-vitoria-gasteiz",
+    "nombre": "Vitoria-Gasteiz Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "salburua-auzo-krosa-2027-vitoria-gasteiz",
+    "nombre": "Salburua Auzo Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "agurain-herri-lasterketa-2027-agurain-salvatierra",
+    "nombre": "Agurain Herri Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "empresas-vitoria-gasteiz-2027-vitoria-gasteiz",
+    "nombre": "Carrera de Empresas Vitoria-Gasteiz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legutioko-txakurkrosa-2027-legutio",
+    "nombre": "Legutioko Txakurkrosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "jarindo-albertia-2027-legutio",
+    "nombre": "Carrera Jarindo Albertia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "wine-run-rioja-alavesa-2027-samaniego",
+    "nombre": "Wine Run Rioja Alavesa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "conquista-almendra-2027-vitoria-gasteiz",
+    "nombre": "La Conquista de la Almendra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vitoria-night-run-2027-vitoria-gasteiz",
+    "nombre": "Vitoria Night Run",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "txulato-trail-zambrana-2027-zambrana",
+    "nombre": "Txulato Trail Zambrana",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "itziar-lopez-uralde-2027-agurain-salvatierra",
+    "nombre": "Memorial Itziar López Uralde",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "soxoguti-erronka-2027-artziniega",
+    "nombre": "Soxoguti Erronka",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-vitoria-gasteiz-2027-vitoria-gasteiz",
+    "nombre": "Media Maratón de Vitoria-Gasteiz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "navidad-5k-vitoria-gasteiz-2027-vitoria-gasteiz",
+    "nombre": "Carrera de la Navidad 5K - Vitoria-Gasteiz",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
+ },
+ {
+  "fecha": "2026-12-24",
+  "region_id": "provincia-de-bizkaia",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 6,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 359,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 173,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 85,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 15,
+   "municipio fuera de la región": 330,
+   "no es carrera a pie": 5,
+   "ya celebrada": 1
+  },
+  "tras_deduplicar": 150,
+  "nuevas": 150,
+  "actualizadas": 0,
+  "total_maestro": 150,
+  "publicadas": 1361,
+  "publicadas_region": 150,
+  "cambios": [
+   {
+    "race_id": "arantzazuko-sansilbestrail-2026-igorre",
+    "nombre": "Arantzazuko Sansilbestrail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "andra-mariko-krosa-2026-berango",
+    "nombre": "Andra Mariko Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "santxibiri-lasterketa-2026-elorrio",
+    "nombre": "Santxibiri Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "leioako-san-silbestrea-2026-leioa",
+    "nombre": "Leioako San Silbestrea",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "etxebarri-san-silvestre-2026-etxebarri",
+    "nombre": "San Silvestre - Etxebarri",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-barakaldesa-2026-barakaldo",
+    "nombre": "San Silvestre Barakaldesa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bilbao-rekalde-san-silvestre-2026-bilbao",
+    "nombre": "Bilbao Rekalde San Silvestre",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "durangoko-san-silvestre-lasterketa-2026-durango",
+    "nombre": "Durangoko San Silvestre Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "getxoko-san-silvestre-2026-getxo",
+    "nombre": "Getxoko San Silvestre",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-sodupe-2026-guenes",
+    "nombre": "San Silvestre Sodupe",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lekeitio-san-silbestre-lasterketa-2026-lekeitio",
+    "nombre": "Lekeitio San Silbestre Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-santurtzi-2026-santurtzi",
+    "nombre": "San Silvestre de Santurtzi",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sopuertako-herri-lasterketa-5k-2027-sopuerta",
+    "nombre": "Sopuertako Herri Lasterketa 5k",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-antontxuko-herri-krosa-2027-mungia",
+    "nombre": "San Antontxuko Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "arrigorriagako-ausartak-mendi-lasterketa-2027-arrigorriaga",
+    "nombre": "Arrigorriagako Ausartak Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "etxera-trail-2027-gernika-lumo",
+    "nombre": "Etxera Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corre-una-causa-bilbao-2027-bilbao",
+    "nombre": "Corre Por Una Causa - Bilbao",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "arenas-bilbao-2027-getxo",
+    "nombre": "Carrera Las Arenas - Bilbao",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "apuko-igoera-zaramillo-enkarterri-2027-guenes",
+    "nombre": "Apuko Igoera Zaramillo Enkarterri",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "arrigorriagako-herri-krosa-2027-arrigorriaga",
+    "nombre": "Arrigorriagako Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "artxanda-urban-trail-2027-bilbao",
+    "nombre": "Artxanda Urban Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "naberan-herri-krosa-2027-ondarroa",
+    "nombre": "Naberan Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "10k-barakaldo-2027-barakaldo",
+    "nombre": "10K Barakaldo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sendero-bizkaia-kopa-morga-2027-morga",
+    "nombre": "Sendero Bizkaia Kopa - Morga",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "campeonato-euskadi-trail-2027-mungia",
+    "nombre": "Campeonato de Euskadi de Trail Running",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "kolazino-mendi-eguna-2027-usansolo",
+    "nombre": "Kolazino Mendi Eguna",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "10k-bilbao-2027-bilbao",
+    "nombre": "10K Bilbao",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "kolazino-mendi-eguna-2027-bedia",
+    "nombre": "Kolazino Mendi Eguna",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-deusto-2027-bilbao",
+    "nombre": "Cross Popular de Deusto",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bilbao-menditrail-2027-bilbao",
+    "nombre": "Bilbao Menditrail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "herri-krosa-etxebarri-2027-bilbao",
+    "nombre": "Herri Krosa Etxebarri",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "herri-krosa-etxebarri-2027-etxebarri",
+    "nombre": "XXXI HERRI KROSA ETXEBARRI",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "circuito-jesus-fuente-monte-avril-2027-bilbao",
+    "nombre": "Circuito Popular Jesús de la Fuente - Monte Avril",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "galdakaoko-duatloi-txiki-2027-galdakao",
+    "nombre": "Galdakaoko Duatloi Txiki",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sendero-bizkaia-kopa-trapagaran-2027-valle-de-trapaga-trapagaran",
+    "nombre": "Sendero Bizkaia Kopa - Trapagaran",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "enkarterri-extrem-trail-2027-guenes",
+    "nombre": "Enkarterri Extrem Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-getxo-2027-getxo",
+    "nombre": "Media Maratón de Getxo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mendiak-2027-ugao-miraballes",
+    "nombre": "8 Mendiak",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "kukurrustuko-igoera-10k-2027-basauri",
+    "nombre": "Kukurrustuko Igoera 10K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "plentziako-taldekako-triatloia-2027-plentzia",
+    "nombre": "Plentziako Taldekako Triatloia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trapagaran-trail-2027-valle-de-trapaga-trapagaran",
+    "nombre": "Trapagaran Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "herri-krosa-galdakao-2027-galdakao",
+    "nombre": "Herri Krosa de Galdakao",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "circuito-jesus-fuente-otxandio-2027-otxandio",
+    "nombre": "Circuito Popular Jesús de la Fuente - Otxandio",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "upogalapan-2027-areatza",
+    "nombre": "UpoGalapan",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "alonsotegi-herri-krosa-2027-alonsotegi",
+    "nombre": "Alonsotegi Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sendero-barrika-pirata-2027-barrika",
+    "nombre": "Sendero Barrika Pirata",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "biziaia-kopa-trail-laukiz-2027-laukiz",
+    "nombre": "Biziaia Kopa Trail - Laukiz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "barrika-pirata-trail-2027-barrika",
+    "nombre": "Barrika Pirata Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "etorki-mendi-trail-2027-berango",
+    "nombre": "Etorki Mendi Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mugarriz-mugarri-2027-galdakao",
+    "nombre": "Mugarriz Mugarri",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pago-mendi-lasterketa-2027-mallabia",
+    "nombre": "7 Pago Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "valientes-2027-bilbao",
+    "nombre": "Carrera de Valientes",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "etxtrail-2027-etxebarria",
+    "nombre": "ETXtrail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ubidestroi-trail-2027-ubide",
+    "nombre": "Ubidestroi Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "rogaine-usansolo-2027-usansolo",
+    "nombre": "Rogaine Usansolo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mendi-jaia-gernika-lumoko-2027-gernika-lumo",
+    "nombre": "Mendi Jaia de Gernika-Lumoko",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "tabirako-mendi-lasterketa-2027-durango",
+    "nombre": "Tabirako Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "kosta-trail-2027-sopela",
+    "nombre": "Kosta Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "galdames-mendi-bira-2027-artzentales",
+    "nombre": "Galdames Mendi Bira",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "balmaseda-fest-10k-2027-balmaseda",
+    "nombre": "Balmaseda Running Fest 10K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lasterka-askatasunera-2027-bilbao",
+    "nombre": "Lasterka Askatasunera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cronoescalada-ortuella-txemi-tejedor-2027-ortuella",
+    "nombre": "Cronoescalada Popular de Ortuella - Memorial Txemi Tejedor",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "empresas-bilbao-2027-bilbao",
+    "nombre": "Carrera de Empresas Bilbao",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "usansoloko-herri-lasterketa-2027-galdakao",
+    "nombre": "Usansoloko Herri Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-proyde-proega-sestao-2027-sestao",
+    "nombre": "Carrera Solidaria Proyde-Proega Sestao",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "usansoloko-herri-lasterketa-2027-usansolo",
+    "nombre": "Usansoloko Herri Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bilbao-marcha-contra-cancer-2027-bilbao",
+    "nombre": "Bilbao en Marcha Contra el Cáncer",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "desafio-bizkaia-2027-gernika-lumo",
+    "nombre": "Desafío Bizkaia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-ermita-santo-tomas-2027-zamudio",
+    "nombre": "Trail Ermita de Santo Tomás",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "galipa-mendi-bira-2027-zierbena",
+    "nombre": "Galipa Mendi Bira",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "amaraune-mendi-lasterketa-2027-berriz",
+    "nombre": "Amaraune Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "quadrako-mendi-lasterketa-2027-guenes",
+    "nombre": "La Quadrako Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lekeitioko-triatloia-2027-lekeitio",
+    "nombre": "Lekeitioko Triatloia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "burdin-hesiko-mendi-lasterketa-2027-mungia",
+    "nombre": "Burdin Hesiko Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "tabirako-mendi-martxa-2027-durango",
+    "nombre": "Tabirako Mendi Martxa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "markina-xemeingo-karmen-jaietako-krosa-2027-markina-xemein",
+    "nombre": "Markina-Xemeingo Karmen Jaietako Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "turtzioz-walk-run-2027-trucios-turtzioz",
+    "nombre": "Turtzioz Walk Run",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ispasterko-kros-lasterketa-herrikoia-2027-ispaster",
+    "nombre": "Ispasterko Kros Lasterketa Herrikoia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "euskal-backyard-ultra-2027-loiu",
+    "nombre": "Euskal Backyard Ultra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sendero-zaldu-2027-zaldibar",
+    "nombre": "Sendero Zaldu",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "elantxobeko-mendi-martxa-2027-elantxobe",
+    "nombre": "Elantxobeko Mendi Martxa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zaldu-trail-2027-zaldibar",
+    "nombre": "Zaldu Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "areta-trail-lasterketa-2027-arrankudiaga-zollo",
+    "nombre": "Areta Trail Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lapatza-igoera-2027-ea",
+    "nombre": "Lapatza Igoera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lorentzo-deunaren-lasterketa-2027-erandio",
+    "nombre": "Lorentzo Deunaren Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "hiri-krosa-bilbao-2027-bilbao",
+    "nombre": "Hiri Krosa Bilbao",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "montana-arroletza-mendi-taldea-2027-barakaldo",
+    "nombre": "Carrera de Montaña Arroletza Mendi Taldea",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lurretako-mendi-martxa-2027-durango",
+    "nombre": "Lurretako Mendi Martxa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "astrabuduako-herri-krosa-2027-erandio",
+    "nombre": "Astrabuduako Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "gorbeia-suzien-skyrace-2027-zeanuri",
+    "nombre": "Gorbeia Suzien Skyrace",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mendata-ezagutuz-2027-mendata",
+    "nombre": "Mendata Ezagutuz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "gatika-herri-trail-2027-gatika",
+    "nombre": "Gatika Herri Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "astrabuduko-herri-krosa-2027-leioa",
+    "nombre": "Astrabuduko Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "hiru-txikiak-2027-ermua",
+    "nombre": "Hiru Txikiak",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "manaritik-atxetara-2027-manaria",
+    "nombre": "Mañaritik Atxetara",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ondarru-lekitto-kostaldeko-lasterketa-2027-ondarroa",
+    "nombre": "Ondarru Lekitto Kostaldeko Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mundo-cero-2027-urduna-orduna",
+    "nombre": "Carrera Mundo Cero",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ponle-freno-bilbao-2027-bilbao",
+    "nombre": "Ponle Freno Bilbao",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "jose-merino-2027-ermua",
+    "nombre": "Memorial José Merino",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lanestosa-trail-2027-lanestosa",
+    "nombre": "Lanestosa 360º Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pulmon-acero-trail-2027-barakaldo",
+    "nombre": "Pulmón de Acero Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "basauriko-herri-lasterketa-2027-basauri",
+    "nombre": "Basauriko Herri Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "gorlizko-herri-krosa-2027-gorliz",
+    "nombre": "Gorlizko Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "urduna-hiria-herri-krosa-2027-urduna-orduna",
+    "nombre": "Urduña Hiria Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "biziaia-kopa-trail-arrieta-2027-arrieta",
+    "nombre": "Biziaia Kopa Trail Arrieta",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "artxandako-tuneletako-gau-krosa-2027-bilbao",
+    "nombre": "Artxandako Tuneletako Gau Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "durangoko-kros-duatloia-euskadiko-txapelketa-2027-durango",
+    "nombre": "Durangoko Kros Duatloia - Euskadiko Txapelketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sorginen-lasterketa-2027-atxondo",
+    "nombre": "Sorginen Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marea-rosa-acambi-2027-bilbao",
+    "nombre": "Marea Rosa - ACAMBI",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "serantes-igoera-2027-santurtzi",
+    "nombre": "Serantes Igoera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "usansoloko-bikotekako-duatloia-euskadiko-txapelketa-2027-usansolo",
+    "nombre": "Usansoloko Bikotekako Duatloia - Euskadiko Txapelketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zalla-herri-bira-2027-zalla",
+    "nombre": "Zalla Herri Bira",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "aramotz-mendi-lasterketa-2027-amorebieta-etxano",
+    "nombre": "Aramotz Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "itxinan-barrena-2027-arrankudiaga-zollo",
+    "nombre": "Itxinan Barrena",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bilbao-night-run-fest-2027-bilbao",
+    "nombre": "Bilbao Night Run Fest",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "martxa-ubietamendi-2027-zalla",
+    "nombre": "Martxa Ubietamendi",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "arrankudiaga-zollo-trail-lasterketa-2027-arrankudiaga-zollo",
+    "nombre": "Arrankudiaga-Zollo Trail Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "deustuko-kilometro-bertikala-2027-bilbao",
+    "nombre": "Deustuko Kilometro Bertikala",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "aldapegora-2027-elorrio",
+    "nombre": "Aldapegora",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "txara-trail-2027-markina-xemein",
+    "nombre": "Txara Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-solidaria-subida-artxanda-2027-bilbao",
+    "nombre": "Marcha Solidaria Subida Artxanda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "vertical-pico-cruz-2027-sopuerta",
+    "nombre": "Vertical Pico la Cruz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "kolitza-balmatrail-2027-balmaseda",
+    "nombre": "Kolitza Balmatrail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "halloween-run-5k-zorroza-bilbao-2027-bilbao",
+    "nombre": "Halloween Run 5K - Zorroza-Bilbao",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lekitto-bixirik-2027-lekeitio",
+    "nombre": "Lekitto Bixirik",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bizkaia-kopa-trail-2027-arrieta",
+    "nombre": "Bizkaia Kopa Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "halloweenrun-zorroza-bilbao-10k-2027-bilbao",
+    "nombre": "Halloweenrun Zorroza-Bilbao 10K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bizkaia-kopa-trail-larrabetzu-2027-larrabetzu",
+    "nombre": "Bizkaia Kopa Trail Larrabetzu",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "loiu-trail-2027-loiu",
+    "nombre": "Loiu 500 Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-villamonte-2027-getxo",
+    "nombre": "Cross de Villamonte",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "urdunako-mendi-lasterketa-2027-urduna-orduna",
+    "nombre": "Urduñako Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-marton-8km-2027-bermeo",
+    "nombre": "San Marton 8Km",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bilboko-herri-krosa-2027-bilbao",
+    "nombre": "Bilboko Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "erandioko-herri-krosa-2027-erandio",
+    "nombre": "Erandioko Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lemoatx-trail-2027-lemoa",
+    "nombre": "Lemoatx Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "campeonato-espana-campo-traves-feddi-2027-basauri",
+    "nombre": "Campeonato de España de Campo a Través FEDDI",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bkt-larrabetzu-2027-lezama",
+    "nombre": "BKT Larrabetzu",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "basauriko-herri-krosa-2027-basauri",
+    "nombre": "Basauriko Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "martxa-izarlokak-25n-2027-guenes",
+    "nombre": "Carrera Martxa Izarlokak 25N",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "emakumeen-lasterketa-5k-2027-durango",
+    "nombre": "Emakumeen Lasterketa 5K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "circuito-jesus-fuente-leioa-2027-leioa",
+    "nombre": "Circuito Popular Jesús de la Fuente. Leioa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "desde-santurce-bilbao-internacional-2027-santurtzi",
+    "nombre": "Desde Santurce a Bilbao Carrera Internacional",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "etxebarri-xtreme-2027-etxebarri",
+    "nombre": "Etxebarri Xtreme",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "urbana-internacional-iurreta-10k-2027-iurreta",
+    "nombre": "Urbana Internacional Iurreta 10K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sendero-bizkaia-kopa-zamudio-2027-zamudio",
+    "nombre": "Sendero Bizkaia Kopa - Zamudio",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "etxebarri-xtreme-2027-amorebieta-etxano",
+    "nombre": "Etxebarri Xtreme",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "gabonetako-krosa-portugalete-javi-mendoza-2027-portugalete",
+    "nombre": "Gabonetako Krosa de Portugalete y Memorial Javi Mendoza",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zalla-balma-zalla-2027-zalla",
+    "nombre": "Zalla-Balma-Zalla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bkt-zamudio-2027-zamudio",
+    "nombre": "BKT Zamudio",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "itziar-lopez-uralde-2027-leioa",
+    "nombre": "Memorial Itziar López Uralde",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
+ },
+ {
+  "fecha": "2026-12-24",
+  "region_id": "provincia-de-gipuzkoa",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 359,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 173,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 86,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 3,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 22,
+   "municipio fuera de la región": 285,
+   "no es carrera a pie": 3,
+   "ya celebrada": 2
+  },
+  "tras_deduplicar": 166,
+  "nuevas": 166,
+  "actualizadas": 0,
+  "total_maestro": 166,
+  "publicadas": 1527,
+  "publicadas_region": 166,
+  "cambios": [
+   {
+    "race_id": "andoaingo-san-silbestrea-2026-andoain",
+    "nombre": "Andoaingo San Silbestrea",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "azpeitiko-sansilbestrie-2026-azpeitia",
+    "nombre": "Azpeitiko Sansilbestrie",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silbestre-beasain-2026-beasain",
+    "nombre": "San Silbestre Beasain",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silbestre-trail-bergara-2026-bergara",
+    "nombre": "San Silbestre Trail Bergara",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-donostiarra-2026-donostia-san-sebastian",
+    "nombre": "San Silvestre Donostiarra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silbestre-lasterketa-herrikoia-elgoibar-2026-elgoibar",
+    "nombre": "San Silbestre Lasterketa Herrikoia Elgoibar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "errenteriako-san-silbestrea-2026-errenteria",
+    "nombre": "Errenteriako San Silbestrea",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "palestinaren-aldeko-san-silbestrea-2026-hernani",
+    "nombre": "Palestinaren Aldeko San Silbestrea",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-sport-mundi-hondarribia-2026-hondarribia",
+    "nombre": "San Silvestre Sport Mundi Hondarribia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-lasarte-oria-2026-lasarte-oria",
+    "nombre": "San Silvestre Lasarte-Oria",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lazkaoko-san-silbestrea-2026-lazkao",
+    "nombre": "Lazkaoko San Silbestrea",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legazpi-san-silbestrea-2026-legazpi",
+    "nombre": "Legazpi San Silbestrea",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "etxera-lasterketa-herrikoia-2026-oiartzun",
+    "nombre": "Etxera Lasterketa Herrikoia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silbestre-ordizia-2026-ordizia",
+    "nombre": "San Silbestre Ordizia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "orioko-san-silbestrea-2026-orio",
+    "nombre": "Orioko San Silbestrea",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "binakako-san-silbestre-u-z-2026-urretxu",
+    "nombre": "Binakako San Silbestre U.Z.",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "urte-zaharrezko-krosa-villabona-zizurkil-2026-villabona",
+    "nombre": "Urte Zaharrezko Krosa. Villabona-Zizurkil",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zegamako-san-silbestrea-2026-zegama",
+    "nombre": "Zegamako San Silbestrea",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-juan-muguerza-elgoibar-2027-elgoibar",
+    "nombre": "Cross Juan Muguerza - Elgoibar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "juan-jose-alcelay-omenaldi-k-2027-deba",
+    "nombre": "Juan Jose Alcelay Omenaldi k.",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "garin-mendi-lasterketa-2027-beasain",
+    "nombre": "Garin Mendi-Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "liga-gol-orientacion-gipuzkoa-hondarribia-2027-hondarribia",
+    "nombre": "Liga GOL de Orientación de Gipuzkoa - Hondarribia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "herri-ametsa-talaia-2027-donostia-san-sebastian",
+    "nombre": "Herri Ametsa Talaia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "idiazabalgo-herri-krosa-2027-idiazabal",
+    "nombre": "Idiazabalgo Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "negu-trail-2027-berastegi",
+    "nombre": "Negu Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "10km-gimnastica-ulia-2027-donostia-san-sebastian",
+    "nombre": "10km Gimnástica Ulía",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "liga-gol-orientacion-gipuzkoa-urdaburu-2027-hernani",
+    "nombre": "Liga GOL de Orientación de Gipuzkoa - Urdaburu",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "kobaz-koba-trail-2027-zestoa",
+    "nombre": "Kobaz Koba Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "antzuolako-miliak-2027-antzuola",
+    "nombre": "Antzuolako 8 Miliak",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "urolako-trena-maratoia-2027-zumarraga",
+    "nombre": "Urolako Trena Maratoia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lezo-jaizkibel-mendi-lasterketa-2027-lezo",
+    "nombre": "Lezo-Jaizkibel Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ordiziako-mendi-lasterketa-2027-ordizia",
+    "nombre": "Ordiziako Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "arrasate-udalatx-mendi-lasterketa-2027-arrasate-mondragon",
+    "nombre": "Arrasate-Udalatx Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-bidasoa-2027-irun",
+    "nombre": "Media Maratón del Bidasoa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sahara-cross-2027-ormaiztegi",
+    "nombre": "Sahara Cross",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "uz-trail-2027-urretxu",
+    "nombre": "UZ Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "corta-azkoitiazpeitia-2027-azkoitia",
+    "nombre": "Carrera Corta AzkoitiAzpeitia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "donostia-hondarribia-talaia-bidea-2027-donostia-san-sebastian",
+    "nombre": "Donostia Hondarribia - Talaia Bidea",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sendero-gatza-2027-leintz-gatzaga",
+    "nombre": "Sendero de Gatza",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "aiako-mendi-lasterketa-2027-aia",
+    "nombre": "Aiako Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lilaton-2027-donostia-san-sebastian",
+    "nombre": "Lilaton",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "andoaingo-duatloia-2027-andoain",
+    "nombre": "Andoaingo Duatloia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lasturko-mendikrosa-2027-deba",
+    "nombre": "Lasturko Mendikrosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zumaiako-herri-lasterketa-2027-zumaia",
+    "nombre": "Zumaiako Herri Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "anorgako-duatloia-2027-donostia-san-sebastian",
+    "nombre": "Añorgako Duatloia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "primavera-donostiarrak-2027-donostia-san-sebastian",
+    "nombre": "Carrera de Primavera Donostiarrak",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zestoa-krosa-inaki-irureta-2027-zestoa",
+    "nombre": "Zestoa Krosa Iñaki Irureta",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-internacional-azkoitiazpeitia-2027-azkoitia",
+    "nombre": "Media maratón Internacional AzkoitiAzpeitia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ahuntzen-mendi-lasterketa-2027-elgeta",
+    "nombre": "Ahuntzen Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "gatza-trail-2027-leintz-gatzaga",
+    "nombre": "Gatza Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "poxta-trail-2027-urnieta",
+    "nombre": "Poxta Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "donostia-hondarribia-talaia-bidea-2027-hondarribia",
+    "nombre": "Donostia-Hondarribia Talaia Bidea",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-san-sebastian-2027-donostia-san-sebastian",
+    "nombre": "Media Maratón San Sebastián",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "kixki-trail-2027-aduna",
+    "nombre": "Kixki Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "liga-gol-orientacion-gipuzkoa-pagoeta-2027-aia",
+    "nombre": "Liga GOL de Orientación de Gipuzkoa - Pagoeta",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "leharrei-mendi-lasterketa-2027-gabiria",
+    "nombre": "Leharrei Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "kilimon-trail-2027-mendaro",
+    "nombre": "Kilimon Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "hondarribia-10k-2027-hondarribia",
+    "nombre": "Hondarribia 10K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "irurako-herri-krosa-2027-irura",
+    "nombre": "Irurako Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "alonako-igoera-2027-onati",
+    "nombre": "Aloñako Igoera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pagoeta-mendi-lasterketa-2027-zarautz",
+    "nombre": "Pagoeta Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "andoaingo-santa-krutz-kross-herrikoia-2027-andoain",
+    "nombre": "Andoaingo Santa Krutz Kross Herrikoia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "txindokiko-kilometro-bertikala-2027-abaltzisketa",
+    "nombre": "Txindokiko Kilometro Bertikala",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sendero-landarbaso-2027-errenteria",
+    "nombre": "Sendero Landarbaso",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sendero-zazpibide-2027-ibarra",
+    "nombre": "Sendero de Zazpibide",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mugitu-tolosa-lasterketa-2027-tolosa",
+    "nombre": "Mugitu Tolosa lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "landarbaso-trail-2027-errenteria",
+    "nombre": "Landarbaso Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zarauzko-herri-lasterketa-2027-zarautz",
+    "nombre": "Zarauzko Herri Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "domusa-teknik-mlk-2027-azpeitia",
+    "nombre": "Domusa Teknik 40 Mlk",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "morkaiko-eguna-2027-elgoibar",
+    "nombre": "Morkaiko Eguna",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "hondarribiko-sprint-triatloia-2027-hondarribia",
+    "nombre": "Hondarribiko Sprint Triatloia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "molino-trail-2027-pasaia",
+    "nombre": "Moliño Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zazpibide-trail-2027-belauntza",
+    "nombre": "Zazpibide Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marcha-contra-cancer-gipuzkoa-2027-donostia-san-sebastian",
+    "nombre": "Carrera y Marcha Contra el Cáncer en Gipuzkoa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "segura-zerain-mendi-lasterketa-2027-segura",
+    "nombre": "Segura Zerain Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zegama-aizkorri-vk-2027-zegama",
+    "nombre": "Zegama Aizkorri VK",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zaldibiako-mendi-lasterketa-2027-zaldibia",
+    "nombre": "Zaldibiako Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "galdaramino-mendi-lasterketa-2027-eibar",
+    "nombre": "Galdaramiño Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "aizarnazabalgo-mendi-martxa-2027-aizarnazabal",
+    "nombre": "Aizarnazabalgo Mendi Martxa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "getariako-sprint-triatloia-2027-getaria",
+    "nombre": "Getariako Sprint Triatloia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "talai-mendi-trail-2027-orio",
+    "nombre": "Talai-Mendi Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "tolosako-festa-2027-tolosa",
+    "nombre": "Tolosako Running Festa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "abkrossa-6k-2027-donostia-san-sebastian",
+    "nombre": "Abkrossa 6k",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "erenotzuko-mendi-lasterketa-2027-hernani",
+    "nombre": "Ereñotzuko Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mutrikuko-sprint-triatloia-2027-mutriku",
+    "nombre": "Mutrikuko Sprint Triatloia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "empresas-donosti-2027-donostia-san-sebastian",
+    "nombre": "Carrera de las Empresas Donosti",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "txirrita-mendi-lasterketa-2027-donostia-san-sebastian",
+    "nombre": "Txirrita Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "galdaramino-mendi-lasterketa-2027-eibar-2",
+    "nombre": "Galdaramiño Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "t2t-mendi-lasterketa-2027-tolosa",
+    "nombre": "T2T Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "tolosaldeko-tontorrak-t3t-2027-tolosa",
+    "nombre": "Tolosaldeko 2 Tontorrak (T3T)",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "binter-nightrun-donostia-san-sebastian-2027-donostia-san-sebastian",
+    "nombre": "BINTER NightRun Donostia - San Sebastián",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "martxan-minbiziaren-aurka-eibarren-2027-eibar",
+    "nombre": "Martxan Minbiziaren Aurka Eibarren",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-corpus-christi-legorreta-2027-legorreta",
+    "nombre": "Cross Corpus Christi Legorreta",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "millas-irun-5k-salto-foundation-2027-irun",
+    "nombre": "Millas de Irún 5K Salto Foundation",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "intxixu-trail-2027-oiartzun",
+    "nombre": "Intxixu Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zegama-aizkorri-mendi-maratoia-2027-zegama",
+    "nombre": "Zegama-Aizkorri Mendi Maratoia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "iruten-krosa-2027-aretxabaleta",
+    "nombre": "Iruten Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "urrestilla-herri-krosa-2027-azpeitia",
+    "nombre": "Urrestilla Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "gaztanoko-krosa-2027-errenteria",
+    "nombre": "Gaztañoko Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zarauzko-triatloia-2027-zarautz",
+    "nombre": "Zarauzko Triatloia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zestoako-ibilaldi-neurtua-2027-zestoa",
+    "nombre": "Zestoako Ibilaldi Neurtua",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "uxue-trail-2027-usurbil",
+    "nombre": "Uxue Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "igeldo-igoera-2027-donostia-san-sebastian",
+    "nombre": "Igeldo Igoera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "azeri-bila-herri-lasterketa-2027-hernani",
+    "nombre": "Azeri Bila Herri Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "txirrita-mendi-lasterketa-2027-beasain",
+    "nombre": "Txirrita Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "subida-vertical-urgull-2027-donostia-san-sebastian",
+    "nombre": "Subida Vertical de Urgull",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zuhatza-trail-deba-2027-deba",
+    "nombre": "Zuhatza Trail Deba",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "subida-san-marcial-2027-irun",
+    "nombre": "Subida a San Marcial",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "batala-mendi-lasterketa-2027-lazkao",
+    "nombre": "Batala Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "triku-harri-mendi-lasterketa-2027-villabona",
+    "nombre": "Triku Harri Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "torreauzo-herri-lasterketa-2027-onati",
+    "nombre": "Torreauzo Herri Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "marimurumendi-marathon-2027-beasain",
+    "nombre": "Marimurumendi Marathon",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "santamanako-kros-igoera-2027-asteasu",
+    "nombre": "Santamañako Kros Igoera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "aztiriko-mendi-lasterketa-2027-legazpi",
+    "nombre": "Aztiriko Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "5k-karmengo-jaiak-2027-pasaia",
+    "nombre": "5K Karmengo Jaiak",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "villabonako-santiotako-kros-herrikoia-2027-villabona",
+    "nombre": "Villabonako Santiotako Kros Herrikoia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "roberto-cabrejas-oroimenez-2027-andoain",
+    "nombre": "Roberto Cabrejas Oroimenez",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "itziar-trail-2027-deba",
+    "nombre": "Itziar Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sorabilla-trail-2027-andoain",
+    "nombre": "Sorabilla Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "subida-guadalupe-2027-hondarribia",
+    "nombre": "Subida a Guadalupe",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "usurbeko-igoera-2027-beasain",
+    "nombre": "Usurbeko Igoera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "txomin-power-krossa-2027-donostia-san-sebastian",
+    "nombre": "Txomin Power Krossa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ikazkin-trail-2027-aretxabaleta",
+    "nombre": "Ikazkin Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zumaiako-sprint-triatloia-2027-zumaia",
+    "nombre": "Zumaiako Sprint Triatloia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "axari-trail-2027-idiazabal",
+    "nombre": "Axari Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "asteasuko-mendi-duatloia-2027-asteasu",
+    "nombre": "Asteasuko Mendi Duatloia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "berrobira-krosa-2027-berrobi",
+    "nombre": "Berrobira Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "goierri-raid-2027-idiazabal",
+    "nombre": "Goierri Raid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "izeta-mendi-lasterketa-solidarioa-2027-aia",
+    "nombre": "Izeta Mendi Lasterketa Solidarioa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bik-tri-marmarra-2027-zarautz",
+    "nombre": "Bik Tri Marmarra",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "basatrail-mendi-lasterketa-2027-astigarraga",
+    "nombre": "Basatrail Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zarautzko-mendi-duatloia-2027-zarautz",
+    "nombre": "Zarautzko Mendi Duatloia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lasarte-oriako-mendi-lasterketa-2027-lasarte-oria",
+    "nombre": "Lasarte-Oriako Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legorretako-lasterketa-solidarioa-2027-legorreta",
+    "nombre": "Legorretako Lasterketa Solidarioa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "flysch-trail-zumaia-2027-zumaia",
+    "nombre": "Flysch Trail Zumaia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "medio-maraton-san-sebastian-2027-donostia-san-sebastian",
+    "nombre": "Medio Maratón San Sebastián",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bertxin-xtrem-2027-andoain",
+    "nombre": "Bertxin Xtrem",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-tres-playas-2027-donostia-san-sebastian",
+    "nombre": "Cross Tres Playas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-pilar-martutene-2027-donostia-san-sebastian",
+    "nombre": "Cross del Pilar - Martutene",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "tolosa-herri-krosa-2027-tolosa",
+    "nombre": "Tolosa Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bergarako-orientazio-proba-2027-bergara",
+    "nombre": "Bergarako Orientazio Proba",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "eltxo-trail-2027-orendain",
+    "nombre": "Eltxo Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "korosti-trail-2027-legazpi",
+    "nombre": "Korosti Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "aiako-mendi-duatloia-2027-aia",
+    "nombre": "Aiako Mendi Duatloia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "argitxo-trail-2027-hernani",
+    "nombre": "Argitxo Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ataungo-hiru-auzoetako-korrikaldia-mantzaren-oroimenezkoa-2027-ataun",
+    "nombre": "Ataungo Hiru Auzoetako Korrikaldia - Mantzaren Oroimenezkoa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "salto-15k-donostia-san-sebastian-2027-donostia-san-sebastian",
+    "nombre": "Salto 15k Donostia San Sebastian",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lasarte-oria-bai-2027-lasarte-oria",
+    "nombre": "Lasarte-Oria Bai!!",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ibarrako-mendi-duatloia-2027-beasain",
+    "nombre": "Ibarrako Mendi Duatloia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "antxintxika-lasterketa-2027-bergara",
+    "nombre": "Antxintxika Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mutriku-herri-krosa-2027-mutriku",
+    "nombre": "Mutriku Herri Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "benat-elzo-mendi-lasterketa-2027-hondarribia",
+    "nombre": "Beñat Elzo Mendi Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-internacional-donostia-san-sebastian-2027-lasarte-oria",
+    "nombre": "Cross Internacional de Donostia - San Sebastián",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ikaztegieta-10k-2027-ikaztegieta",
+    "nombre": "Ikaztegieta 10K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "asier-cuevas-herri-lasterketa-eibar-2027-eibar",
+    "nombre": "Asier Cuevas Herri Lasterketa Eibar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "behobia-san-sebastian-2027-donostia-san-sebastian",
+    "nombre": "Behobia - San Sebastián",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "azkoitiko-herri-lasterketa-2027-azkoitia",
+    "nombre": "Azkoitiko Herri Lasterketa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "skechers-lab-donosti-2027-donostia-san-sebastian",
+    "nombre": "Skechers Running Lab Donosti",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mugaz-muga-2027-hondarribia",
+    "nombre": "Mugaz Muga",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "adunako-mendi-duatloia-2027-aduna",
+    "nombre": "Adunako Mendi Duatloia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "maraton-san-sebastian-2027-donostia-san-sebastian",
+    "nombre": "Maratón San Sebastián",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "zizurkil-gau-2027-zizurkil",
+    "nombre": "Zizurkil Gau",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "bikoten-mistoen-krosa-zarautz-2027-zarautz",
+    "nombre": "Bikoten Mistoen Krosa Zarautz",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "karabel-krosa-2027-hernani",
+    "nombre": "Karabel Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "pasai-antxoko-gabonetako-krosa-2027-pasaia",
+    "nombre": "Pasai Antxoko Gabonetako Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "super-amara-gabonetako-krosa-irun-2027-irun",
+    "nombre": "Super Amara Gabonetako Krosa Irun",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
