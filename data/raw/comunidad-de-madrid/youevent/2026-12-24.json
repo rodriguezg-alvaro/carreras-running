@@ -1,0 +1,1040 @@
+[
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8976",
+  "name": "XIX SAN SILVESTRE DE BUITRAGO DEL LOZOYA",
+  "date_text": "2026-12-27",
+  "end_date_text": null,
+  "start_time": "12:00",
+  "municipality": "Buitrago Del Lozoya",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "10 Km",
+   "5 Km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "10",
+   "9"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://trinorte.es/san-silvestre-de-buitrago-2026/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8976",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "ATLETISMO - CARRERA POPULAR",
+   "federacion": "ATLETISMO"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9039",
+  "name": "XI CROSS SOLIDARIO SAN SILVESTRE",
+  "date_text": "2026-12-27",
+  "end_date_text": null,
+  "start_time": "11:20",
+  "municipality": "San Agustín Del Guadalix",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "1500 m",
+   "4000 m"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": "abierta",
+  "official_url": "https://sanagustindelguadalix.net/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9039",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "ATLETISMO - CROSS",
+   "federacion": "ATLETISMO"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8928",
+  "name": "X SAN SILVESTRE SOLIDARIA ALPEDRETEÑA",
+  "date_text": "2026-12-31",
+  "end_date_text": null,
+  "start_time": "11:00",
+  "municipality": "Alpedrete",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5 Km",
+   "2,4 Km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "3",
+   "5"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://www.alpedrete.es/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8928",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "ATLETISMO - CARRERA POPULAR",
+   "federacion": "ATLETISMO"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8930",
+  "name": "SAN SILVESTRE DE NAVACERRADA 2026",
+  "date_text": "2026-12-31",
+  "end_date_text": null,
+  "start_time": "12:00",
+  "municipality": "Navacerrada",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5500 m"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "4"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://www.aytonavacerrada.org/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8930",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "ATLETISMO - CARRERA POPULAR",
+   "federacion": "ATLETISMO"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8991",
+  "name": "XIII CARRERA POPULAR Y MARCHA SENDERISTA VILLA DUCAL DE ESTREMERA",
+  "date_text": "2027-01-17",
+  "end_date_text": null,
+  "start_time": "11:00",
+  "municipality": "Estremera",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5,8 Km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": "abierta",
+  "official_url": "https://www.aytoestremera.es/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8991",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "ATLETISMO - CARRERA POPULAR",
+   "federacion": "ATLETISMO"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8908",
+  "name": "CARRERA Y MARCHA SOLIDARIA DE LA PAZ 2027",
+  "date_text": "2027-01-31",
+  "end_date_text": null,
+  "start_time": "09:30",
+  "municipality": "Alcobendas",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "5000 m"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "10"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://www.cap-alcobendas.es",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8908",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "ATLETISMO - CARRERA POPULAR",
+   "federacion": "ATLETISMO"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8947",
+  "name": "IBERIKA TRAIL - TORRELAGUNA 2027",
+  "date_text": "2027-01-31",
+  "end_date_text": null,
+  "start_time": "10:20",
+  "municipality": "Torrelaguna",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "25,3 Km",
+   "6,20 Km",
+   "9 Km"
+  ],
+  "elevation_text": [
+   "25,3 Km=1258",
+   "6,20 Km=199",
+   "9 Km=300"
+  ],
+  "race_type_hint": "trail",
+  "price_text": [
+   "22",
+   "24",
+   "32",
+   "27",
+   "29",
+   "37"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://iberikatrail.es/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8947",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9037",
+  "name": "TITAN TRAIL 2027",
+  "date_text": "2027-02-14",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Chinchon",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "17 Km",
+   "10 Km"
+  ],
+  "elevation_text": [
+   "17 Km=700",
+   "10 Km=300"
+  ],
+  "race_type_hint": "trail",
+  "price_text": [
+   "20",
+   "25",
+   "15",
+   "20"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": null,
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9037",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8948",
+  "name": "IBERIKA TRAIL - GUADALIX DE LA SIERRA 2027",
+  "date_text": "2027-02-21",
+  "end_date_text": null,
+  "start_time": "10:15",
+  "municipality": "Guadalix De La Sierra",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "28 Km",
+   "12,5 Km",
+   "6,42 Km"
+  ],
+  "elevation_text": [
+   "28 Km=884",
+   "12,5 Km=195",
+   "6,42 Km=52"
+  ],
+  "race_type_hint": "trail",
+  "price_text": [
+   "22",
+   "24",
+   "32",
+   "27",
+   "29",
+   "37"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://iberikatrail.es/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8948",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9044",
+  "name": "IX VILLARETRAIL",
+  "date_text": "2027-02-21",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Villarejo De Salvanés",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "12 Km"
+  ],
+  "elevation_text": [
+   "12 Km=380"
+  ],
+  "race_type_hint": "trail",
+  "price_text": [
+   "10",
+   "12",
+   "15",
+   "20"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://www.runningvillarejo.com/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9044",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9002",
+  "name": "CROSS ESCOLAR COLMENAR VIEJO 2027",
+  "date_text": "2027-02-28",
+  "end_date_text": null,
+  "start_time": "09:15",
+  "municipality": "Colmenar Viejo",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "1500 m",
+   "1500 m",
+   "2600 m",
+   "1000 m",
+   "1000 m",
+   "1000 m",
+   "1000 m",
+   "400 m",
+   "400 m",
+   "400 m",
+   "400 m",
+   "400 m",
+   "400 m"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": "abierta",
+  "official_url": "https://www.colmenarviejo.com/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9002",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CAMPO A TRAVÉS",
+   "federacion": "DEPORTE ESCOLAR"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8949",
+  "name": "IBERIKA TRAIL - MATAELPINO 2027",
+  "date_text": "2027-03-06",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Mataelpino",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "22 Km",
+   "4,5 Km",
+   "9 Km"
+  ],
+  "elevation_text": [
+   "22 Km=1300",
+   "4,5 Km=150",
+   "9 Km=300"
+  ],
+  "race_type_hint": "trail",
+  "price_text": [
+   "22",
+   "24",
+   "32",
+   "27",
+   "29",
+   "37"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://iberikatrail.es/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8949",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8939",
+  "name": "TRAIL GUARDIANTES DEL TAJO 2027",
+  "date_text": "2027-03-14",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Fuentidueña De Tajo",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "20 Km",
+   "10 Km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "35",
+   "30"
+  ],
+  "currency": "EUR",
+  "registration_status_text": null,
+  "official_url": "https://trailguardianesdeltajo.com/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8939",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9082",
+  "name": "V TRAIL MINA DE LA PLATA",
+  "date_text": "2027-04-11",
+  "end_date_text": null,
+  "start_time": "09:30",
+  "municipality": "Bustarviejo",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "20 Km",
+   "14 Km",
+   "8 Km"
+  ],
+  "elevation_text": [
+   "20 Km=1150",
+   "14 Km=850",
+   "8 Km=450"
+  ],
+  "race_type_hint": "trail",
+  "price_text": [
+   "24",
+   "28",
+   "20",
+   "24",
+   "16",
+   "20",
+   "28",
+   "32",
+   "24",
+   "28",
+   "20",
+   "24"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "proximamente",
+  "official_url": "https://www.ayuntamientodebustarviejo.org/iv-edicion-trail-bustarviejo/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9082",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8950",
+  "name": "IBERIKA TRAIL - SAN AGUSTIN DEL GUADALIX 2027",
+  "date_text": "2027-04-18",
+  "end_date_text": null,
+  "start_time": "09:45",
+  "municipality": "San Agustín Del Guadalix",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "9,5 Km",
+   "17 Km"
+  ],
+  "elevation_text": [
+   "9,5 Km=400",
+   "17 Km=800"
+  ],
+  "race_type_hint": "trail",
+  "price_text": [
+   "22",
+   "24",
+   "32",
+   "27",
+   "29",
+   "37"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://iberikatrail.es/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8950",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8987",
+  "name": "BUFF X-TREM TRAIL LOS MOLINOS 2027",
+  "date_text": "2027-05-08",
+  "end_date_text": null,
+  "start_time": "08:00",
+  "municipality": "Los Molinos",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "42 Km",
+   "21 Km",
+   "10 Km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "28",
+   "31",
+   "36",
+   "39",
+   "56",
+   "59",
+   "33",
+   "36",
+   "41",
+   "44",
+   "62",
+   "65"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://xtremlosmolinos.com/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8987",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8951",
+  "name": "IBERIKA TRAIL - LOZOYUELA 2027",
+  "date_text": "2027-05-30",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Lozoyuela",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "25 km",
+   "11 km"
+  ],
+  "elevation_text": [
+   "25 km=1100",
+   "11 km=400"
+  ],
+  "race_type_hint": "trail",
+  "price_text": [
+   "22",
+   "24",
+   "32",
+   "27",
+   "29",
+   "37"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://iberikatrail.es/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8951",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8799",
+  "name": "VI GASCONES - ELA-TRAIL SOLIDARIO",
+  "date_text": "2027-06-05",
+  "end_date_text": null,
+  "start_time": "09:00",
+  "municipality": "Gascones",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "22 Km",
+   "15 Km",
+   "7 Km",
+   "7 Km"
+  ],
+  "elevation_text": [
+   "22 Km=650",
+   "15 Km=460",
+   "7 Km=220",
+   "7 Km=220"
+  ],
+  "race_type_hint": "trail",
+  "price_text": [],
+  "currency": null,
+  "registration_status_text": "abierta",
+  "official_url": "https://elatrailgascones.com/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8799",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8809",
+  "name": "O1R BACKYARD ARANJUEZ 2027",
+  "date_text": "2027-06-11",
+  "end_date_text": null,
+  "start_time": "19:30",
+  "municipality": "Aranjuez",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "6,7 Km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "65",
+   "75",
+   "85"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://onlyonerace.es",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8809",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "AE TRAIL RUNNING",
+   "federacion": "AE TRAIL RUNNING"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8916",
+  "name": "3X8 BACKYARD 01R ARANJUEZ 2027",
+  "date_text": "2027-06-11",
+  "end_date_text": null,
+  "start_time": "19:30",
+  "municipality": "Aranjuez",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "53,6 KM"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "195"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://onlyonerace.es",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8916",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "AE TRAIL RUNNING",
+   "federacion": "AE TRAIL RUNNING"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8901",
+  "name": "O1R BACKYARD ARANJUEZ 2027 - CHALLENGE 4 VUELTAS",
+  "date_text": "2027-06-12",
+  "end_date_text": null,
+  "start_time": "07:30",
+  "municipality": "Aranjuez",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "27 KM"
+  ],
+  "elevation_text": [],
+  "race_type_hint": null,
+  "price_text": [
+   "35"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://onlyonerace.es",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8901",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "ATLETISMO - CARRERA POPULAR",
+   "federacion": "ATLETISMO"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8952",
+  "name": "IBERIKA TRAIL - NOCTURNA VALDEMANCO 2027",
+  "date_text": "2027-06-19",
+  "end_date_text": null,
+  "start_time": "21:45",
+  "municipality": "Valdemanco",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "16,5 Km",
+   "11,4 Km"
+  ],
+  "elevation_text": [
+   "16,5 Km=959",
+   "11,4 Km=569"
+  ],
+  "race_type_hint": "trail",
+  "price_text": [
+   "22",
+   "24",
+   "32",
+   "27",
+   "29",
+   "37"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://iberikatrail.es/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8952",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8988",
+  "name": "40ª EDICIÓN CARRERA POR MONTAÑA LAS DEHESAS",
+  "date_text": "2027-09-26",
+  "end_date_text": null,
+  "start_time": "08:45",
+  "municipality": "Cercedilla",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "29 Km",
+   "15 Km",
+   "15 Km",
+   "5,5 km",
+   "1,7 Km"
+  ],
+  "elevation_text": [
+   "29 Km=1900",
+   "15 Km=680",
+   "15 Km=680",
+   "5,5 km=204"
+  ],
+  "race_type_hint": "trail",
+  "price_text": [
+   "39",
+   "41",
+   "45",
+   "47",
+   "29",
+   "31",
+   "34",
+   "36"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://carreradelasdehesas.es/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8988",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8953",
+  "name": "IBERIKA TRAIL - LA CABRERA 2027",
+  "date_text": "2027-10-24",
+  "end_date_text": null,
+  "start_time": "09:00",
+  "municipality": "La Cabrera",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "23,5 Km",
+   "15,7 Km"
+  ],
+  "elevation_text": [
+   "23,5 Km=1500",
+   "15,7 Km=685"
+  ],
+  "race_type_hint": "trail",
+  "price_text": [
+   "22",
+   "24",
+   "32",
+   "27",
+   "29",
+   "37"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://iberikatrail.es/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8953",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9033",
+  "name": "XIV CARRERA POR MONTAÑA MORALTRAIL RACE",
+  "date_text": "2027-11-13",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Moralzarzal",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "9 Km",
+   "17 Km"
+  ],
+  "elevation_text": [],
+  "race_type_hint": "trail",
+  "price_text": [
+   "16",
+   "19",
+   "21",
+   "24",
+   "25",
+   "28",
+   "32"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "proximamente",
+  "official_url": "https://www.moraltrailrunning.com",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9033",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8954",
+  "name": "IBERIKA TRAIL - EL MOLAR 2027",
+  "date_text": "2027-11-20",
+  "end_date_text": null,
+  "start_time": "10:15",
+  "municipality": "El Molar",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "22,5 Km",
+   "7,7 Km",
+   "11,6 Km"
+  ],
+  "elevation_text": [
+   "22,5 Km=517",
+   "11,6 Km=271"
+  ],
+  "race_type_hint": "trail",
+  "price_text": [
+   "22",
+   "24",
+   "32",
+   "27",
+   "29",
+   "37"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "abierta",
+  "official_url": "https://iberikatrail.es/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8954",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ },
+ {
+  "source": "youevent",
+  "source_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8955",
+  "name": "IBERIKA TRAIL - PEDREZUELA 2027",
+  "date_text": "2027-12-18",
+  "end_date_text": null,
+  "start_time": "10:00",
+  "municipality": "Pedrezuela",
+  "district": null,
+  "province": "Madrid",
+  "region": null,
+  "country": "ES",
+  "lat": null,
+  "lon": null,
+  "distances_text": [
+   "25 Km",
+   "10 Km"
+  ],
+  "elevation_text": [
+   "25 Km=1000",
+   "10 Km=350"
+  ],
+  "race_type_hint": "trail",
+  "price_text": [
+   "22",
+   "24",
+   "32",
+   "27",
+   "29",
+   "37"
+  ],
+  "currency": "EUR",
+  "registration_status_text": "proximamente",
+  "official_url": "https://iberikatrail.es/",
+  "registration_url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8955",
+  "date_confirmed": null,
+  "extra": {
+   "modalidad": "CARRERA POR MONTAÑA",
+   "federacion": "MONTAÑA"
+  }
+ }
+]
