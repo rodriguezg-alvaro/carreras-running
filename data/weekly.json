@@ -298,6 +298,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T02:47+01:00",
    "segundos": 132
+  },
+  "provincia-de-malaga": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 197,
+   "nuevas": 0,
+   "fin": "2026-12-25T02:52+01:00",
+   "segundos": 310
   }
  }
 }
