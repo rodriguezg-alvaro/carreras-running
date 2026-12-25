@@ -43931,5 +43931,53 @@
   "publicadas_region": 113,
   "cambios": [],
   "email": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "region_id": "la-rioja",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 54,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 23,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 18,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 10,
+   "ninguna distancia entre 4.5 y 42.5 km": 1
+  },
+  "tras_deduplicar": 50,
+  "nuevas": 0,
+  "actualizadas": 50,
+  "total_maestro": 51,
+  "publicadas": 6335,
+  "publicadas_region": 51,
+  "cambios": [],
+  "email": true
  }
 ]
