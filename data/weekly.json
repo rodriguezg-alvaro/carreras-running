@@ -280,6 +280,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T02:41+01:00",
    "segundos": 120
+  },
+  "provincia-de-lleida": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 152,
+   "nuevas": 1,
+   "fin": "2026-12-25T02:45+01:00",
+   "segundos": 198
   }
  }
 }
