@@ -37,6 +37,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T01:01+01:00",
    "segundos": 428
+  },
+  "provincia-de-almeria": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 113,
+   "nuevas": 0,
+   "fin": "2026-12-25T01:05+01:00",
+   "segundos": 244
   }
  }
 }
