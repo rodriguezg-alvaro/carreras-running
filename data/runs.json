@@ -43882,5 +43882,54 @@
   "publicadas_region": 225,
   "cambios": [],
   "email": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "region_id": "provincia-de-jaen",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 1139,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 433,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 33,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 12,
+   "municipio fuera de la región": 1410,
+   "no es carrera a pie": 6
+  },
+  "tras_deduplicar": 113,
+  "nuevas": 0,
+  "actualizadas": 113,
+  "total_maestro": 113,
+  "publicadas": 6335,
+  "publicadas_region": 113,
+  "cambios": [],
+  "email": true
  }
 ]

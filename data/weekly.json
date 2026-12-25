@@ -244,6 +244,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T02:32+01:00",
    "segundos": 427
+  },
+  "provincia-de-jaen": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 113,
+   "nuevas": 0,
+   "fin": "2026-12-25T02:35+01:00",
+   "segundos": 160
   }
  }
 }
