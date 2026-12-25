@@ -42986,5 +42986,54 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "region_id": "provincia-de-cadiz",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 1139,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 433,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 100,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 1300,
+   "no es carrera a pie": 21,
+   "ninguna distancia entre 4.5 y 42.5 km": 8
+  },
+  "tras_deduplicar": 190,
+  "nuevas": 0,
+  "actualizadas": 190,
+  "total_maestro": 190,
+  "publicadas": 6350,
+  "publicadas_region": 190,
+  "cambios": [],
+  "email": true
  }
 ]
