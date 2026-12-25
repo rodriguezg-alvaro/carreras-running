@@ -42682,5 +42682,54 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "region_id": "provincia-de-avila",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 522,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 207,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 31,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 637,
+   "no es carrera a pie": 2,
+   "ninguna distancia entre 4.5 y 42.5 km": 1
+  },
+  "tras_deduplicar": 64,
+  "nuevas": 0,
+  "actualizadas": 64,
+  "total_maestro": 64,
+  "publicadas": 6350,
+  "publicadas_region": 64,
+  "cambios": [],
+  "email": true
  }
 ]
