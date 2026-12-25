@@ -307,6 +307,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T02:52+01:00",
    "segundos": 310
+  },
+  "region-de-murcia": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 234,
+   "nuevas": 0,
+   "fin": "2026-12-25T02:58+01:00",
+   "segundos": 365
   }
  }
 }
