@@ -289,6 +289,15 @@
    "nuevas": 1,
    "fin": "2026-12-25T02:45+01:00",
    "segundos": 198
+  },
+  "provincia-de-lugo": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 83,
+   "nuevas": 0,
+   "fin": "2026-12-25T02:47+01:00",
+   "segundos": 132
   }
  }
 }
