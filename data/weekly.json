@@ -482,7 +482,9 @@
    "carreras": 152,
    "nuevas": 1,
    "fin": "2026-12-25T09:31+01:00",
-   "segundos": 323
+   "segundos": 323,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   }
  }
 }
