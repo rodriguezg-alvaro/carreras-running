@@ -262,6 +262,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T02:36+01:00",
    "segundos": 78
+  },
+  "provincia-de-las-palmas": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 88,
+   "nuevas": 1,
+   "fin": "2026-12-25T02:39+01:00",
+   "segundos": 182
   }
  }
 }

@@ -43979,5 +43979,61 @@
   "publicadas_region": 51,
   "cambios": [],
   "email": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "region_id": "provincia-de-las-palmas",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 4,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 1,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 238,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 130,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 58,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 1,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 17,
+   "municipio fuera de la región": 223,
+   "no es carrera a pie": 28
+  },
+  "tras_deduplicar": 88,
+  "nuevas": 1,
+  "actualizadas": 87,
+  "total_maestro": 88,
+  "publicadas": 6336,
+  "publicadas_region": 88,
+  "cambios": [
+   {
+    "race_id": "fudenas-fuerteventura-norte-sur-2027-la-oliva",
+    "nombre": "FudeNaS - Fuerteventura de Norte a Sur",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
