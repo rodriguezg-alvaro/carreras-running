@@ -43035,5 +43035,54 @@
   "publicadas_region": 190,
   "cambios": [],
   "email": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "region_id": "cantabria",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 9,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 90,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 51,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 22,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 12,
+   "no es carrera a pie": 26,
+   "municipio fuera de la región": 3
+  },
+  "tras_deduplicar": 70,
+  "nuevas": 0,
+  "actualizadas": 70,
+  "total_maestro": 71,
+  "publicadas": 6350,
+  "publicadas_region": 70,
+  "cambios": [],
+  "email": true
  }
 ]

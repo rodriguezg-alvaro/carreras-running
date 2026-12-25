@@ -127,6 +127,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T01:43+01:00",
    "segundos": 298
+  },
+  "cantabria": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 70,
+   "nuevas": 0,
+   "fin": "2026-12-25T01:45+01:00",
+   "segundos": 127
   }
  }
 }
