@@ -361,6 +361,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T03:09+01:00",
    "segundos": 100
+  },
+  "provincia-de-santa-cruz-de-tenerife": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 133,
+   "nuevas": 1,
+   "fin": "2026-12-25T03:13+01:00",
+   "segundos": 223
   }
  }
 }
