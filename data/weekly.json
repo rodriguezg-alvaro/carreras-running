@@ -271,6 +271,15 @@
    "nuevas": 1,
    "fin": "2026-12-25T02:39+01:00",
    "segundos": 182
+  },
+  "provincia-de-leon": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 89,
+   "nuevas": 0,
+   "fin": "2026-12-25T02:41+01:00",
+   "segundos": 120
   }
  }
 }
