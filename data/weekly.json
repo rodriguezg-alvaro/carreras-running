@@ -496,6 +496,15 @@
    "segundos": 238,
    "newsletter_intentos": 1,
    "newsletter": "ok"
+  },
+  "provincia-de-teruel": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 48,
+   "nuevas": 0,
+   "fin": "2026-12-25T09:43+01:00",
+   "segundos": 126
   }
  }
 }
