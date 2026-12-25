@@ -42384,5 +42384,303 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "region_id": "provincia-de-sevilla",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 4,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 1139,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 433,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 74,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 3,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 16,
+   "municipio fuera de la región": 1346,
+   "no es carrera a pie": 16,
+   "ya celebrada": 2
+  },
+  "tras_deduplicar": 169,
+  "nuevas": 3,
+  "actualizadas": 166,
+  "total_maestro": 175,
+  "publicadas": 6350,
+  "publicadas_region": 169,
+  "cambios": [
+   {
+    "race_id": "kilometros-autismo-2027-carrion-de-los-cespedes",
+    "nombre": "Carrera Kilómetros por el Autismo",
+    "kind": "fecha_concretada",
+    "detail": "2027-02-07"
+   },
+   {
+    "race_id": "5k-breakfast-run-seville-marathon-2027-sevilla",
+    "nombre": "5K Breakfast Run Zurich Seville Marathon",
+    "kind": "fecha_cambiada",
+    "detail": "2027-02-21 → 2027-02-20"
+   },
+   {
+    "race_id": "ilipula-minor-2027-los-corrales",
+    "nombre": "Carrera Popular Ilípula Minor",
+    "kind": "fecha_concretada",
+    "detail": "2027-02-21"
+   },
+   {
+    "race_id": "muro-filipides-2027-huevar-del-aljarafe",
+    "nombre": "Muro de Filípides",
+    "kind": "fecha_concretada",
+    "detail": "2027-03-07"
+   },
+   {
+    "race_id": "igualdad-2027-la-puebla-del-rio",
+    "nombre": "Carrera por la Igualdad",
+    "kind": "fecha_concretada",
+    "detail": "2027-03-07"
+   },
+   {
+    "race_id": "corre-una-causa-sevilla-2027-sevilla",
+    "nombre": "Corre Por Una Causa - Sevilla",
+    "kind": "fecha_concretada",
+    "detail": "2027-03-14"
+   },
+   {
+    "race_id": "villa-bormujos-manolo-monroy-10k-2027-bormujos",
+    "nombre": "Carrera Villa de Bormujos Memorial Manolo Monroy 10K",
+    "kind": "fecha_concretada",
+    "detail": "2027-04-11"
+   },
+   {
+    "race_id": "distrito-cerro-amate-circuito-carreras-sevilla10-2027-sevilla",
+    "nombre": "Distrito Cerro Amate - Circuito de Carreras Sevilla10",
+    "kind": "fecha_concretada",
+    "detail": "2027-04-11"
+   },
+   {
+    "race_id": "bollullos-mitacion-2027-bollullos-de-la-mitacion",
+    "nombre": "Carrera Popular Bollullos de la Mitación",
+    "kind": "fecha_concretada",
+    "detail": "2027-04-18"
+   },
+   {
+    "race_id": "universidad-pablo-olavide-2027-sevilla",
+    "nombre": "Carrera Popular Universidad Pablo de Olavide",
+    "kind": "fecha_concretada",
+    "detail": "2027-04-18"
+   },
+   {
+    "race_id": "marchena-2027-marchena",
+    "nombre": "Carrera Popular de Marchena",
+    "kind": "fecha_concretada",
+    "detail": "2027-04-30"
+   },
+   {
+    "race_id": "parque-maria-luisa-2027-sevilla",
+    "nombre": "Carrera Parque de María Luisa",
+    "kind": "fecha_concretada",
+    "detail": "2027-05-09"
+   },
+   {
+    "race_id": "carolina-robles-corre-salud-mental-2027-dos-hermanas",
+    "nombre": "Carrera Carolina Robles “Corre Por la Salud Mental”",
+    "kind": "fecha_concretada",
+    "detail": "2027-05-23"
+   },
+   {
+    "race_id": "nocturna-osuna-ciudad-monumental-2027-osuna",
+    "nombre": "Carrera Nocturna Osuna Ciudad Monumental",
+    "kind": "fecha_concretada",
+    "detail": "2027-05-29"
+   },
+   {
+    "race_id": "nocturna-alamillo-2027-sevilla",
+    "nombre": "Carrera Nocturna del Alamillo",
+    "kind": "fecha_confirmada",
+    "detail": "2027-06-11"
+   },
+   {
+    "race_id": "ecija-ruta-monumentos-2027-ecija",
+    "nombre": "Carrera Popular Écija Ruta de los Monumentos",
+    "kind": "fecha_concretada",
+    "detail": "2027-10-02"
+   },
+   {
+    "race_id": "media-maraton-villa-ducal-osuna-2027-osuna",
+    "nombre": "Media Maratón Villa Ducal de Osuna",
+    "kind": "fecha_concretada",
+    "detail": "2027-10-03"
+   },
+   {
+    "race_id": "solidaria-manuel-angel-cano-2027-alcala-de-guadaira",
+    "nombre": "Carrera Solidaria Manuel Angel Cano",
+    "kind": "fecha_concretada",
+    "detail": "2027-10-10"
+   },
+   {
+    "race_id": "cooperativa-nuestra-senora-rosario-saucejo-sus-aldeas-2027-el-saucejo",
+    "nombre": "Cooperativa Nuestra Señora del Rosario el Saucejo y sus Aldeas",
+    "kind": "fecha_concretada",
+    "detail": "2027-10-16"
+   },
+   {
+    "race_id": "gran-premio-atletismo-villa-alcolea-rio-2027-alcolea-del-rio",
+    "nombre": "Gran Premio Atletismo Villa de Alcolea del Río",
+    "kind": "fecha_concretada",
+    "detail": "2027-10-17"
+   },
+   {
+    "race_id": "casco-antiguo-2027-sevilla",
+    "nombre": "Casco Antiguo 10",
+    "kind": "fecha_concretada",
+    "detail": "2027-10-17"
+   },
+   {
+    "race_id": "villa-gerena-2027-gerena",
+    "nombre": "Carrera Popular Villa de Gerena",
+    "kind": "fecha_concretada",
+    "detail": "2027-10-24"
+   },
+   {
+    "race_id": "olivares-2027-olivares",
+    "nombre": "Carrera Popular de Olivares",
+    "kind": "fecha_concretada",
+    "detail": "2027-10-24"
+   },
+   {
+    "race_id": "tus-kilometros-nos-dan-vida-sevilla-2027-sevilla",
+    "nombre": "Tus Kilómetros Nos Dan Vida - Sevilla",
+    "kind": "fecha_concretada",
+    "detail": "2027-10-24"
+   },
+   {
+    "race_id": "solidaria-ciudad-tomares-2027-tomares",
+    "nombre": "Carrera Popular Solidaria Ciudad de Tomares",
+    "kind": "fecha_concretada",
+    "detail": "2027-10-24"
+   },
+   {
+    "race_id": "paseo-consolacion-dionisio-delgado-2027-utrera",
+    "nombre": "Carrera Popular Paseo de Consolación – Memorial Dionisio Delgado",
+    "kind": "fecha_concretada",
+    "detail": "2027-10-24"
+   },
+   {
+    "race_id": "brenes-2027-brenes",
+    "nombre": "Carrera Popular de Brenes",
+    "kind": "fecha_concretada",
+    "detail": "2027-10-31"
+   },
+   {
+    "race_id": "solidaria-crecer-con-futuro-2027-dos-hermanas",
+    "nombre": "Carrera Solidaria Crecer con Futuro",
+    "kind": "fecha_concretada",
+    "detail": "2027-11-06"
+   },
+   {
+    "race_id": "15k-sevilla-experience-2027-sevilla",
+    "nombre": "15K Sevilla Experience",
+    "kind": "fecha_concretada",
+    "detail": "2027-11-07"
+   },
+   {
+    "race_id": "muevete-2027-sevilla",
+    "nombre": "Carrera Popular Muévete",
+    "kind": "fecha_concretada",
+    "detail": "2027-11-07"
+   },
+   {
+    "race_id": "solidaria-javier-pozo-pozo-2027-gilena",
+    "nombre": "Carrera Solidaria Memorial Javier Pozo Pozo",
+    "kind": "fecha_concretada",
+    "detail": "2027-11-14"
+   },
+   {
+    "race_id": "chamuscaos-2027-la-campana",
+    "nombre": "Carrera Popular Los Chamuscaos",
+    "kind": "fecha_concretada",
+    "detail": "2027-11-14"
+   },
+   {
+    "race_id": "miguel-angel-gomez-campuzano-2027-mairena-del-alcor",
+    "nombre": "Memorial Miguel Ángel Gómez Campuzano",
+    "kind": "fecha_concretada",
+    "detail": "2027-11-14"
+   },
+   {
+    "race_id": "media-maraton-marchena-paradas-2027-marchena",
+    "nombre": "Media Maratón Marchena Paradas",
+    "kind": "fecha_concretada",
+    "detail": "2027-11-14"
+   },
+   {
+    "race_id": "mujer-sevilla-2027-sevilla",
+    "nombre": "Carrera de la Mujer Sevilla",
+    "kind": "fecha_concretada",
+    "detail": "2027-11-14"
+   },
+   {
+    "race_id": "santiponce-2027-santiponce",
+    "nombre": "Carrera Popular Santiponce",
+    "kind": "fecha_concretada",
+    "detail": "2027-11-21"
+   },
+   {
+    "race_id": "medio-maraton-sevilla-2027-sevilla",
+    "nombre": "Medio Maratón de Sevilla",
+    "kind": "fecha_concretada",
+    "detail": "2027-11-28"
+   },
+   {
+    "race_id": "palomares-rio-2027-palomares-del-rio",
+    "nombre": "Carrera Popular Palomares Del Río",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "fran-castillo-villanueva-ariscal-2027-villanueva-del-ariscal",
+    "nombre": "Carrera Fran Castillo-Villanueva del Ariscal",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-navideno-risco-blanco-2027-almaden-de-la-plata",
+    "nombre": "Trail Navideño Risco Blanco",
+    "kind": "fecha_concretada",
+    "detail": "2027-12-19"
+   },
+   {
+    "race_id": "navidad-rubio-2027-el-rubio",
+    "nombre": "Carrera Popular de Navidad de El Rubio",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-sevilla-palacios-2027-sevilla",
+    "nombre": "Media Maratón Sevilla - Los Palacios",
+    "kind": "fecha_concretada",
+    "detail": "2027-12-19"
+   }
+  ],
+  "email": true
  }
 ]
