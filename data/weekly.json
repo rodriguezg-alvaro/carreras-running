@@ -226,6 +226,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T02:23+01:00",
    "segundos": 102
+  },
+  "provincia-de-huesca": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 52,
+   "nuevas": 0,
+   "fin": "2026-12-25T02:25+01:00",
+   "segundos": 105
   }
  }
 }

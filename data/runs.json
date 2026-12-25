@@ -43782,5 +43782,55 @@
   "publicadas_region": 66,
   "cambios": [],
   "email": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "region_id": "provincia-de-huesca",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 244,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 113,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 30,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 1,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 265,
+   "ninguna distancia entre 4.5 y 42.5 km": 4,
+   "no es carrera a pie": 5,
+   "ya celebrada": 1
+  },
+  "tras_deduplicar": 52,
+  "nuevas": 0,
+  "actualizadas": 52,
+  "total_maestro": 52,
+  "publicadas": 6335,
+  "publicadas_region": 52,
+  "cambios": [],
+  "email": true
  }
 ]
