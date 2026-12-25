@@ -136,6 +136,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T01:45+01:00",
    "segundos": 127
+  },
+  "provincia-de-castellon": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 144,
+   "nuevas": 0,
+   "fin": "2026-12-25T01:49+01:00",
+   "segundos": 238
   }
  }
 }
