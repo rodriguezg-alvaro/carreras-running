@@ -518,6 +518,15 @@
    "segundos": 241,
    "newsletter_intentos": 1,
    "newsletter": "ok"
+  },
+  "provincia-de-valencia": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 413,
+   "nuevas": 0,
+   "fin": "2026-12-25T11:37+01:00",
+   "segundos": 720
   }
  }
 }
