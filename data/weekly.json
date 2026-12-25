@@ -343,6 +343,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T03:05+01:00",
    "segundos": 65
+  },
+  "provincia-de-pontevedra": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 104,
+   "nuevas": 0,
+   "fin": "2026-12-25T03:07+01:00",
+   "segundos": 149
   }
  }
 }
