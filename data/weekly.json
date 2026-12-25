@@ -217,6 +217,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T02:22+01:00",
    "segundos": 97
+  },
+  "provincia-de-huelva": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 66,
+   "nuevas": 0,
+   "fin": "2026-12-25T02:23+01:00",
+   "segundos": 102
   }
  }
 }
