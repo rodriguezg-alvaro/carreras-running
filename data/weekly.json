@@ -181,6 +181,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T02:08+01:00",
    "segundos": 103
+  },
+  "provincia-de-gipuzkoa": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 153,
+   "nuevas": 0,
+   "fin": "2026-12-25T02:12+01:00",
+   "segundos": 261
   }
  }
 }
