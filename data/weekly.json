@@ -46,6 +46,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T01:05+01:00",
    "segundos": 244
+  },
+  "asturias": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 169,
+   "nuevas": 0,
+   "fin": "2026-12-25T01:10+01:00",
+   "segundos": 288
   }
  }
 }
