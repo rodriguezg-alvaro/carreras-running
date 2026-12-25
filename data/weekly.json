@@ -73,6 +73,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T01:17+01:00",
    "segundos": 131
+  },
+  "provincia-de-badajoz": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 121,
+   "nuevas": 0,
+   "fin": "2026-12-25T01:20+01:00",
+   "segundos": 197
   }
  }
 }
