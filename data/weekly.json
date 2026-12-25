@@ -370,6 +370,15 @@
    "nuevas": 1,
    "fin": "2026-12-25T03:13+01:00",
    "segundos": 223
+  },
+  "provincia-de-segovia": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 43,
+   "nuevas": 0,
+   "fin": "2026-12-25T03:14+01:00",
+   "segundos": 82
   }
  }
 }
