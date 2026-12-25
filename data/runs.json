@@ -42928,5 +42928,63 @@
   "publicadas_region": 62,
   "cambios": [],
   "email": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "region_id": "comunidad-de-madrid",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 3,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 27,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 384,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 114,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 177,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 13,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 45,
+   "ninguna distancia entre 4.5 y 42.5 km": 39,
+   "municipio fuera de la región": 1,
+   "excluida a mano": 1,
+   "ya celebrada": 9
+  },
+  "tras_deduplicar": 358,
+  "nuevas": 0,
+  "actualizadas": 358,
+  "total_maestro": 381,
+  "publicadas": 6350,
+  "publicadas_region": 358,
+  "cambios": [
+   {
+    "race_id": "cross-pedriza-2027-manzanares-el-real",
+    "nombre": "Cross de la Pedriza",
+    "kind": "fecha_confirmada",
+    "detail": "2027-05-09"
+   }
+  ],
+  "email": true
  }
 ]
