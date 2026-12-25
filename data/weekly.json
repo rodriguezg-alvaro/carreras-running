@@ -199,6 +199,15 @@
    "nuevas": 1,
    "fin": "2026-12-25T02:16+01:00",
    "segundos": 252
+  },
+  "provincia-de-granada": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 150,
+   "nuevas": 0,
+   "fin": "2026-12-25T02:20+01:00",
+   "segundos": 221
   }
  }
 }
