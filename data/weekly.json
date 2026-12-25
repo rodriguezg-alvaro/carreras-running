@@ -540,6 +540,15 @@
    "segundos": 163,
    "newsletter_intentos": 1,
    "newsletter": "ok"
+  },
+  "provincia-de-zamora": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 49,
+   "nuevas": 0,
+   "fin": "2026-12-25T12:09+01:00",
+   "segundos": 121
   }
  }
 }
