@@ -507,6 +507,15 @@
    "segundos": 126,
    "newsletter_intentos": 1,
    "newsletter": "ok"
+  },
+  "provincia-de-toledo": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 130,
+   "nuevas": 3,
+   "fin": "2026-12-25T10:23+01:00",
+   "segundos": 241
   }
  }
 }
