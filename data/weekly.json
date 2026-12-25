@@ -529,6 +529,15 @@
    "segundos": 720,
    "newsletter_intentos": 1,
    "newsletter": "ok"
+  },
+  "provincia-de-valladolid": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 69,
+   "nuevas": 0,
+   "fin": "2026-12-25T12:00+01:00",
+   "segundos": 163
   }
  }
 }
