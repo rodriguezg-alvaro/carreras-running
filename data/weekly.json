@@ -316,6 +316,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T02:58+01:00",
    "segundos": 365
+  },
+  "navarra": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 147,
+   "nuevas": 0,
+   "fin": "2026-12-25T03:02+01:00",
+   "segundos": 230
   }
  }
 }

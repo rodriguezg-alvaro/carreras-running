@@ -44287,5 +44287,61 @@
   "publicadas_region": 234,
   "cambios": [],
   "email": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "region_id": "navarra",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 167,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 84,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 46,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 34,
+   "ninguna distancia entre 4.5 y 42.5 km": 7,
+   "ya celebrada": 1
+  },
+  "tras_deduplicar": 147,
+  "nuevas": 0,
+  "actualizadas": 147,
+  "total_maestro": 148,
+  "publicadas": 6337,
+  "publicadas_region": 147,
+  "cambios": [
+   {
+    "race_id": "cross-virgen-paz-cintruenigo-2027-cintruenigo",
+    "nombre": "Cross Popular Virgen de la Paz - Cintruénigo",
+    "kind": "fecha_cambiada",
+    "detail": "2027-01-23 → 2027-01-01"
+   }
+  ],
+  "email": true
  }
 ]
