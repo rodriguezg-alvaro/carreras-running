@@ -163,6 +163,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T01:53+01:00",
    "segundos": 159
+  },
+  "provincia-de-barcelona": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 443,
+   "nuevas": 3,
+   "fin": "2026-12-25T02:06+01:00",
+   "segundos": 752
   }
  }
 }

@@ -43234,5 +43234,249 @@
   "publicadas_region": 111,
   "cambios": [],
   "email": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "region_id": "provincia-de-barcelona",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 7,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 892,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 477,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 234,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 10,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 35,
+   "ninguna distancia entre 4.5 y 42.5 km": 41,
+   "municipio fuera de la región": 729,
+   "ya celebrada": 7
+  },
+  "tras_deduplicar": 439,
+  "nuevas": 3,
+  "actualizadas": 436,
+  "total_maestro": 472,
+  "publicadas": 6334,
+  "publicadas_region": 443,
+  "cambios": [
+   {
+    "race_id": "copa-nadal-2026-barcelona",
+    "nombre": "117a Copa Nadal",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lastrema-vila-suria-2027-suria",
+    "nombre": "Lastrema - Vila de Súria",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "oli-trail-montserrat-2027-olesa-de-montserrat",
+    "nombre": "Oli Trail Montserrat",
+    "kind": "fecha_concretada",
+    "detail": "2027-03-06"
+   },
+   {
+    "race_id": "petita-jab-trail-2027-l-espunyola",
+    "nombre": "Petita JAB Trail",
+    "kind": "fecha_confirmada",
+    "detail": "2027-03-14"
+   },
+   {
+    "race_id": "trail-cervol-cursa-solidaria-2027-sant-sadurni-d-anoia",
+    "nombre": "Trail del Cérvol - Cursa Solidària",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-11 → 2027-04-10"
+   },
+   {
+    "race_id": "casta-run-2027-sant-joan-despi",
+    "nombre": "Casta Run",
+    "kind": "fecha_concretada",
+    "detail": "2027-04-25"
+   },
+   {
+    "race_id": "cursa-nou-barris-2027-barcelona",
+    "nombre": "Cursa de Nou Barris",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-16 → 2027-05-01"
+   },
+   {
+    "race_id": "metropolitan-sky-run-barcelona-2027-barcelona",
+    "nombre": "Metropolitan Sky Run Barcelona",
+    "kind": "fecha_confirmada",
+    "detail": "2027-10-02"
+   },
+   {
+    "race_id": "cursa-alba-2027-collbato",
+    "nombre": "Cursa de l'Alba",
+    "kind": "fecha_confirmada",
+    "detail": "2027-11-06"
+   },
+   {
+    "race_id": "pota-roja-cervello-2027-cervello",
+    "nombre": "La Pota Roja Cervelló",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-07 (confirmada)"
+   },
+   {
+    "race_id": "cursa-sagrera-2027-barcelona",
+    "nombre": "Cursa Popular de la Sagrera",
+    "kind": "fecha_concretada",
+    "detail": "2027-12-12"
+   },
+   {
+    "race_id": "cursa-tio-cabrils-2027-cabrils",
+    "nombre": "La Cursa del Tió - Cabrils",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-nadal-sant-sadurni-anoia-2027-sant-sadurni-d-anoia",
+    "nombre": "Cursa de Nadal Sant Sadurní d'Anoia",
+    "kind": "fecha_concretada",
+    "detail": "2027-12-19"
+   },
+   {
+    "race_id": "duatlo-cross-cornella-2026-cornella-de-llobregat",
+    "nombre": "Duatló Cross Cornellà 2026",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "duatlo-granollers-circuit-barcelona-2027-montmelo",
+    "nombre": "Duatló de Granollers Circuit Barcelona",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "trirelay-duatlo-pineda-mar-2027-pineda-de-mar",
+    "nombre": "Trirelay Duatló - Pineda de Mar",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "duatlo-ciutat-prat-2027-el-prat-de-llobregat",
+    "nombre": "Duatló Ciutat del Prat",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "duatlo-viladecans-2027-viladecans",
+    "nombre": "Duatló de Viladecans",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "duatlo-ciutat-badalona-2027-badalona",
+    "nombre": "Duatló Ciutat de Badalona",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "triatlo-triplay-prat-llobregat-2027-el-prat-de-llobregat",
+    "nombre": "Triatló Triplay - El Prat de Llobregat",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "triatlo-ciutat-mataro-2027-mataro",
+    "nombre": "Triatló Ciutat de Mataró",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "triatlo-ciutat-prat-2027-el-prat-de-llobregat",
+    "nombre": "Triatló Ciutat del Prat",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "aquatlo-vilanova-transtriatlon-2027-vilanova-i-la-geltru",
+    "nombre": "Aquatló de Vilanova Transtriatlon",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "triatlo-vilanova-geltru-2027-vilanova-i-la-geltru",
+    "nombre": "Triatló Vilanova i la Geltrú",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "trirelay-triatlo-pineda-mar-2027-pineda-de-mar",
+    "nombre": "TRIRELAY Triatló Pineda de Mar",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "100x100half-berga-2027-berga",
+    "nombre": "100x100Half Berga",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "triatlo-club-natacio-castellet-2027-sant-vicenc-de-castellet",
+    "nombre": "Triatló Club Natació Castellet",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "triatlo-badalona-2027-badalona",
+    "nombre": "Triatló Badalona",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "aquatlo-cnb-2027-barcelona",
+    "nombre": "Aquatló CNB",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "aquatlo-cet10-barcelona-2027-barcelona",
+    "nombre": "Aquatló CET10 Barcelona",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "ironman-calella-barcelona-2027-calella",
+    "nombre": "Ironman Calella - Barcelona",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "duatlo-cross-cornella-2027-cornella-de-llobregat",
+    "nombre": "Duatló Cross de Cornellà",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   },
+   {
+    "race_id": "duatlo-muntanya-roca-valles-2027-la-roca-del-valles",
+    "nombre": "Duatló de Muntanya de la Roca del Vallès",
+    "kind": "excluida",
+    "detail": "no es una carrera a pie"
+   }
+  ],
+  "email": true
  }
 ]
