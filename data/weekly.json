@@ -172,6 +172,15 @@
    "nuevas": 3,
    "fin": "2026-12-25T02:06+01:00",
    "segundos": 752
+  },
+  "provincia-de-cuenca": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 66,
+   "nuevas": 0,
+   "fin": "2026-12-25T02:08+01:00",
+   "segundos": 103
   }
  }
 }
