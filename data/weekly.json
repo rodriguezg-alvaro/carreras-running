@@ -91,6 +91,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T01:24+01:00",
    "segundos": 231
+  },
+  "provincia-de-burgos": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 50,
+   "nuevas": 0,
+   "fin": "2026-12-25T01:25+01:00",
+   "segundos": 71
   }
  }
 }

@@ -42830,5 +42830,54 @@
   "publicadas_region": 148,
   "cambios": [],
   "email": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "region_id": "provincia-de-burgos",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 522,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 207,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 13,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 9,
+   "municipio fuera de la región": 652,
+   "no es carrera a pie": 4
+  },
+  "tras_deduplicar": 50,
+  "nuevas": 0,
+  "actualizadas": 50,
+  "total_maestro": 50,
+  "publicadas": 6350,
+  "publicadas_region": 50,
+  "cambios": [],
+  "email": true
  }
 ]
