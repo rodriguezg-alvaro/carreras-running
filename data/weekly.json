@@ -235,6 +235,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T02:25+01:00",
    "segundos": 105
+  },
+  "islas-baleares": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 225,
+   "nuevas": 0,
+   "fin": "2026-12-25T02:32+01:00",
+   "segundos": 427
   }
  }
 }
