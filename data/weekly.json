@@ -28,6 +28,15 @@
    "nuevas": 0,
    "fin": "2026-12-25T00:54+01:00",
    "segundos": 135
+  },
+  "provincia-de-alicante": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 231,
+   "nuevas": 0,
+   "fin": "2026-12-25T01:01+01:00",
+   "segundos": 428
   }
  }
 }

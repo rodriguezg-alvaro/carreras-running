@@ -42228,5 +42228,55 @@
   "publicadas_region": 72,
   "cambios": [],
   "email": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "region_id": "provincia-de-alicante",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 785,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 257,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 147,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 1,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 24,
+   "municipio fuera de la región": 738,
+   "ninguna distancia entre 4.5 y 42.5 km": 18,
+   "excluida a mano": 1
+  },
+  "tras_deduplicar": 231,
+  "nuevas": 0,
+  "actualizadas": 231,
+  "total_maestro": 231,
+  "publicadas": 6347,
+  "publicadas_region": 231,
+  "cambios": [],
+  "email": true
  }
 ]
