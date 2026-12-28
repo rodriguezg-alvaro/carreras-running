@@ -47239,5 +47239,387 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-barcelona",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 5,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 209,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 484,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 234,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 10,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 12,
+   "municipio fuera de la región": 373,
+   "ninguna distancia entre 4.5 y 42.5 km": 20,
+   "ya celebrada": 7
+  },
+  "tras_deduplicar": 354,
+  "nuevas": 7,
+  "actualizadas": 347,
+  "total_maestro": 479,
+  "publicadas": 6208,
+  "publicadas_region": 434,
+  "cambios": [
+   {
+    "race_id": "cursa-marxa-familiar-per-vida-les-franqueses-valles-2027-les-franqueses-del-valles",
+    "nombre": "Cursa-Marxa familiar per la vida",
+    "kind": "fecha_cambiada",
+    "detail": "2027-01-30 → 2027-01-01"
+   },
+   {
+    "race_id": "10k-vilafranca-2027-vilafranca-del-penedes",
+    "nombre": "10 Km Vilafranca",
+    "kind": "fecha_cambiada",
+    "detail": "2027-01-31 → 2027-01-01"
+   },
+   {
+    "race_id": "pujada-al-diposit-2027-vilanova-del-cami",
+    "nombre": "Pujada al Dipòsit",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "mitja-marato-internacional-granollers-2027-granollers",
+    "nombre": "La Mitja de Granollers",
+    "kind": "fecha_cambiada",
+    "detail": "2027-01-23 → 2027-01-24"
+   },
+   {
+    "race_id": "marato-mediterrani-2027-castelldefels",
+    "nombre": "Marató del Mediterrani RACC",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-25 → 2027-04-01"
+   },
+   {
+    "race_id": "cerdanyola-trail-2027-sant-julia-de-cerdanyola",
+    "nombre": "Cerdanyola Trail",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-18 → 2027-04-25 (confirmada)"
+   },
+   {
+    "race_id": "cursa-montgat-2027-montgat",
+    "nombre": "Cursa de Montgat",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-01 → 2027-04-30"
+   },
+   {
+    "race_id": "cursa-diagonal-dir-guardia-urbana-2027-barcelona",
+    "nombre": "Cursa Diagonal DiR Guàrdia Urbana MILLA",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-29 → 2027-05-01"
+   },
+   {
+    "race_id": "cursa-corte-ingles-2027-barcelona",
+    "nombre": "La Cursa El Corte Inglés",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-09 → 2027-05-01"
+   },
+   {
+    "race_id": "cursa-cardedeu-cursa-solidaria-2027-cardedeu",
+    "nombre": "Cursa de Cardedeu i Cursa Solidària",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-02 → 2027-05-01"
+   },
+   {
+    "race_id": "corre-unha-causa-cornella-llobregat-2027-cornella-de-llobregat",
+    "nombre": "Corre por unha Causa - Cornellà de Llobregat",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-09 → 2027-05-01"
+   },
+   {
+    "race_id": "cursa-delta-prat-2027-el-prat-de-llobregat",
+    "nombre": "Cursa Delta Prat",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-09 → 2027-05-01"
+   },
+   {
+    "race_id": "cursa-dona-premia-2027-premia-de-mar",
+    "nombre": "Cursa de la dona - PREMIÀ DE MAR",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-23 → 2027-05-01"
+   },
+   {
+    "race_id": "vertical-trail-bergueda-2027-berga",
+    "nombre": "Vertical Trail Berguedà",
+    "kind": "fecha_confirmada",
+    "detail": "2027-05-15"
+   },
+   {
+    "race_id": "backyard-countdown-challenge-2027-balenya",
+    "nombre": "Backyard Countdown Challenge",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-foc-olesa-montserrat-2027-olesa-de-montserrat",
+    "nombre": "Cursa del Foc",
+    "kind": "fecha_cambiada",
+    "detail": "2027-06-13 → 2027-06-01"
+   },
+   {
+    "race_id": "cursa-palleja-2027-palleja",
+    "nombre": "Cursa Pallejà",
+    "kind": "fecha_cambiada",
+    "detail": "2027-07-04 → 2027-07-01"
+   },
+   {
+    "race_id": "cursa-companys-2027-barcelona",
+    "nombre": "Cursa Companys",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-23 → 2027-10-01"
+   },
+   {
+    "race_id": "cursa-ciutat-cornella-2027-cornella-de-llobregat",
+    "nombre": "Cursa Popular \"Ciutat de Cornellà\"",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-17 → 2027-10-01"
+   },
+   {
+    "race_id": "cursa-igualada-2027-igualada",
+    "nombre": "Cursa Popular Igualada",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-17 → 2027-10-01"
+   },
+   {
+    "race_id": "tast-mitja-2027-la-garriga",
+    "nombre": "El Tast de la Mitja",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-30 → 2027-10-01"
+   },
+   {
+    "race_id": "km-urbans-manresa-2027-manresa",
+    "nombre": "5K i 10K Urbans de Manresa",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-24 → 2027-10-01"
+   },
+   {
+    "race_id": "pink-run-mir-2027-montcada-i-reixac",
+    "nombre": "Pink Run MiR",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-07 → 2027-10-01"
+   },
+   {
+    "race_id": "race-for-life-pel-cancer-mama-2027-sabadell",
+    "nombre": "Race for Life pel Càncer de Mama",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-17 → 2027-10-01"
+   },
+   {
+    "race_id": "cursa-tardor-sant-andreu-barca-2027-sant-andreu-de-la-barca",
+    "nombre": "Cursa de la Tardor-Sant Andreu de la Barca",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-02 → 2027-10-01"
+   },
+   {
+    "race_id": "vicentina-2027-sant-vicenc-dels-horts",
+    "nombre": "La Vicentina",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-17 → 2027-10-01"
+   },
+   {
+    "race_id": "cursa-familiar-per-vida-terrassa-2027-terrassa",
+    "nombre": "Cursa Familiar per la Vida Terrassa",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-24 → 2027-10-01"
+   },
+   {
+    "race_id": "cursa-solidaria-pau-dinares-terrassa-2027-terrassa",
+    "nombre": "Cursa Solidària Pau Dinarès - Terrassa",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-24 → 2027-10-01"
+   },
+   {
+    "race_id": "oncocursa-2027-vic",
+    "nombre": "Oncocursa",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-24 → 2027-10-01"
+   },
+   {
+    "race_id": "mujer-barcelona-2027-barcelona",
+    "nombre": "Carrera de la Mujer Barcelona",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-21 → 2027-11-01"
+   },
+   {
+    "race_id": "cursa-bombers-barcelona-2027-barcelona",
+    "nombre": "Cursa Bombers de Barcelona",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "jean-bouin-2027-barcelona",
+    "nombre": "Cursa Jean Bouin",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-28 → 2027-11-01"
+   },
+   {
+    "race_id": "cursa-sant-marti-2027-barcelona",
+    "nombre": "Cursa Popular Sant Martí",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "milles-nocturnes-cerdanyola-5k-2027-cerdanyola-del-valles",
+    "nombre": "Milles Nocturnes Cerdanyola - 5K",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-20 → 2027-11-01"
+   },
+   {
+    "race_id": "cursa-solidaria-favor-cancer-infantil-2027-el-prat-de-llobregat",
+    "nombre": "Cursa Solidària a Favor del Càncer Infantil",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-07 → 2027-11-01"
+   },
+   {
+    "race_id": "correr-per-correr-2027-manlleu",
+    "nombre": "Córrer per Córrer",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "palauenca-2027-palau-solita-i-plegamans",
+    "nombre": "La Palauenca",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "mitja-marato-maresme-2027-premia-de-mar",
+    "nombre": "La Mitja Marató Dani del Maresme",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-21 → 2027-11-01"
+   },
+   {
+    "race_id": "cursa-vila-sant-boi-2027-sant-boi-de-llobregat",
+    "nombre": "Cursa Popular Vila de Sant Boi",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "cursa-valldaneu-2027-sant-marti-de-centelles",
+    "nombre": "Cursa de Valldaneu",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "pujada-baixada-guanta-2027-sentmenat",
+    "nombre": "Pujada i Baixada a Guanta",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-28 → 2027-11-01"
+   },
+   {
+    "race_id": "cursa-solidaria-per-infancia-2027-terrassa",
+    "nombre": "Cursa Solidària per a la Infància",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-28 → 2027-11-01"
+   },
+   {
+    "race_id": "5k10k-vic-2027-vic",
+    "nombre": "5K10K Vic",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-21 → 2027-11-01"
+   },
+   {
+    "race_id": "mitja-marato-espirall-2027-vilafranca-del-penedes",
+    "nombre": "Mitja Marató Espirall",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-21 → 2027-11-01"
+   },
+   {
+    "race_id": "vilanova-night-run-2027-vilanova-i-la-geltru",
+    "nombre": "Vilanova Night Run",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-06 → 2027-11-01"
+   },
+   {
+    "race_id": "roc-clusa-trail-2027-castell-de-l-areny",
+    "nombre": "Roc de la Clusa Trail",
+    "kind": "fecha_confirmada",
+    "detail": "2027-11-20"
+   },
+   {
+    "race_id": "sant-silvestre-racc-badalona-2027-badalona",
+    "nombre": "Sant Silvestre RACC Badalona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ciudades-contra-cancer-pancreas-barcelona-2027-barcelona",
+    "nombre": "Carrera de las Ciudades Contra el Cáncer de Páncreas - Barcelona",
+    "kind": "fecha_cambiada",
+    "detail": "2027-12-12 → 2027-12-01"
+   },
+   {
+    "race_id": "cursa-sagrera-2027-barcelona",
+    "nombre": "Cursa Popular de la Sagrera",
+    "kind": "fecha_cambiada",
+    "detail": "2027-12-12 → 2027-12-01"
+   },
+   {
+    "race_id": "cursa-solidaria-cap-any-canyelles-2027-canyelles",
+    "nombre": "Cursa Solidària Cap d'Any Canyelles",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-silvestre-masnou-2027-el-masnou",
+    "nombre": "Sant Silvestre del Masnou",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-les-empreses-2027-l-hospitalet-de-llobregat",
+    "nombre": "Cursa de les Empreses",
+    "kind": "fecha_cambiada",
+    "detail": "2027-12-12 → 2027-12-01"
+   },
+   {
+    "race_id": "cursa-5k-sant-vicenc-montalt-2027-sant-vicenc-de-montalt",
+    "nombre": "Cursa la 5K de Sant Vicenç de Montalt",
+    "kind": "fecha_cambiada",
+    "detail": "2027-12-19 → 2027-12-01"
+   },
+   {
+    "race_id": "mitja-marato-10k-ciutat-vilanova-2027-vilanova-i-la-geltru",
+    "nombre": "Mitja Marató i 10K Ciutat de Vilanova",
+    "kind": "fecha_cambiada",
+    "detail": "2027-12-12 → 2027-12-01"
+   },
+   {
+    "race_id": "sant-silvestre-manresana-2027-manresa",
+    "nombre": "Sant Silvestre Manresana",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-bolet-2027-ullastrell",
+    "nombre": "Cursa del Bolet",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
