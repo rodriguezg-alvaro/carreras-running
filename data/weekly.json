@@ -9,7 +9,9 @@
    "carreras": 179,
    "nuevas": 2,
    "fin": "2026-12-28T03:36+01:00",
-   "segundos": 318
+   "segundos": 318,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-alava": {
    "intentos": 1,
@@ -18,7 +20,9 @@
    "carreras": 40,
    "nuevas": 0,
    "fin": "2026-12-28T03:38+01:00",
-   "segundos": 94
+   "segundos": 94,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-albacete": {
    "intentos": 1,
@@ -27,7 +31,9 @@
    "carreras": 73,
    "nuevas": 2,
    "fin": "2026-12-28T03:40+01:00",
-   "segundos": 131
+   "segundos": 131,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-alicante": {
    "intentos": 1,
@@ -36,7 +42,9 @@
    "carreras": 231,
    "nuevas": 4,
    "fin": "2026-12-28T03:47+01:00",
-   "segundos": 416
+   "segundos": 416,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-almeria": {
    "intentos": 1,
@@ -45,7 +53,9 @@
    "carreras": 109,
    "nuevas": 3,
    "fin": "2026-12-28T03:49+01:00",
-   "segundos": 113
+   "segundos": 113,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "asturias": {
    "intentos": 1,
@@ -54,7 +64,9 @@
    "carreras": 167,
    "nuevas": 3,
    "fin": "2026-12-28T03:53+01:00",
-   "segundos": 266
+   "segundos": 266,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-sevilla": {
    "intentos": 1,
@@ -63,7 +75,9 @@
    "carreras": 160,
    "nuevas": 3,
    "fin": "2026-12-28T03:56+01:00",
-   "segundos": 135
+   "segundos": 135,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-avila": {
    "intentos": 1,
@@ -72,7 +86,9 @@
    "carreras": 62,
    "nuevas": 1,
    "fin": "2026-12-28T03:58+01:00",
-   "segundos": 130
+   "segundos": 130,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   }
  }
 }
