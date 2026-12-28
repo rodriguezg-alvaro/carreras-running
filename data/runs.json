@@ -46110,5 +46110,73 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-burgos",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 515,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 208,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 13,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 9,
+   "municipio fuera de la región": 647,
+   "no es carrera a pie": 4
+  },
+  "tras_deduplicar": 49,
+  "nuevas": 2,
+  "actualizadas": 47,
+  "total_maestro": 52,
+  "publicadas": 6163,
+  "publicadas_region": 49,
+  "cambios": [
+   {
+    "race_id": "granuja-xtreme-2027-pradoluengo",
+    "nombre": "Granuja Xtreme",
+    "kind": "fecha_confirmada",
+    "detail": "2027-10-09"
+   },
+   {
+    "race_id": "san-silvestre-castrillo-val-2027-castrillo-del-val",
+    "nombre": "San Silvestre - Castrillo del Val",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-balbases-2027-los-balbases",
+    "nombre": "San Silvestre Los Balbases",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
