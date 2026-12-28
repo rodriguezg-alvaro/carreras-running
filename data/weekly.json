@@ -462,6 +462,15 @@
    "nuevas": 2,
    "fin": "2026-12-28T23:16+01:00",
    "segundos": 107
+  },
+  "provincia-de-toledo": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 131,
+   "nuevas": 10,
+   "fin": "2026-12-28T23:20+01:00",
+   "segundos": 223
   }
  }
 }
