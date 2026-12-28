@@ -435,6 +435,15 @@
    "nuevas": 0,
    "fin": "2026-12-28T23:09+01:00",
    "segundos": 78
+  },
+  "provincia-de-soria": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 27,
+   "nuevas": 3,
+   "fin": "2026-12-28T23:10+01:00",
+   "segundos": 53
   }
  }
 }
