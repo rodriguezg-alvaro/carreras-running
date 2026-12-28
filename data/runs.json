@@ -48245,5 +48245,121 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-huelva",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 80,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 420,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 33,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 3,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 468,
+   "ninguna distancia entre 4.5 y 42.5 km": 3,
+   "ya celebrada": 2
+  },
+  "tras_deduplicar": 47,
+  "nuevas": 1,
+  "actualizadas": 46,
+  "total_maestro": 67,
+  "publicadas": 6232,
+  "publicadas_region": 66,
+  "cambios": [
+   {
+    "race_id": "nocturna-san-antonio-abad-trigueros-2027-trigueros",
+    "nombre": "Carrera Nocturna San Antonio Abad de Trigueros",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-walabonso-2027-niebla",
+    "nombre": "Carrera Popular San Walabonso",
+    "kind": "fecha_cambiada",
+    "detail": "2027-06-11 → 2027-06-01"
+   },
+   {
+    "race_id": "nocturna-beas-2027-beas",
+    "nombre": "Carrera Nocturna Beas",
+    "kind": "fecha_cambiada",
+    "detail": "2027-07-23 → 2027-07-01"
+   },
+   {
+    "race_id": "nocturna-playas-donana-matalascanas-2027-almonte",
+    "nombre": "Carrera Nocturna Playas de Doñana Matalascañas",
+    "kind": "fecha_cambiada",
+    "detail": "2027-07-31 → 2027-08-01"
+   },
+   {
+    "race_id": "huelva-verde-2027-huelva",
+    "nombre": "Carrera Huelva Verde Onupolis",
+    "kind": "fecha_cambiada",
+    "detail": "2027-09-04 → 2027-09-01"
+   },
+   {
+    "race_id": "cross-subida-mezquita-2027-almonaster-la-real",
+    "nombre": "Cross Subida a la Mezquita",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-24 → 2027-10-01"
+   },
+   {
+    "race_id": "villa-escacena-campo-2027-escacena-del-campo",
+    "nombre": "Carrera Popular Villa de Escacena",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-03 → 2027-10-01"
+   },
+   {
+    "race_id": "media-maraton-palos-frontera-2027-palos-de-la-frontera",
+    "nombre": "Media Maratón Palos de la Frontera",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-17 → 2027-10-01"
+   },
+   {
+    "race_id": "21k-ciudad-huelva-2027-huelva",
+    "nombre": "21k Ciudad de Huelva",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-07 → 2027-11-01"
+   },
+   {
+    "race_id": "empresas-huelva-2027-huelva",
+    "nombre": "Carrera Empresas Huelva",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-21 → 2027-11-01"
+   },
+   {
+    "race_id": "solidaria-diabetes-rabida-2027-palos-de-la-frontera",
+    "nombre": "Carrera Solidaria por la Diabetes - La Rábida",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-07 → 2027-11-01"
+   }
+  ],
+  "email": true
  }
 ]
