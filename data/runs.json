@@ -47683,5 +47683,92 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-gipuzkoa",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 357,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 174,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 86,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 3,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 279,
+   "ninguna distancia entre 4.5 y 42.5 km": 20,
+   "no es carrera a pie": 19,
+   "ya celebrada": 2
+  },
+  "tras_deduplicar": 153,
+  "nuevas": 1,
+  "actualizadas": 152,
+  "total_maestro": 154,
+  "publicadas": 6210,
+  "publicadas_region": 154,
+  "cambios": [
+   {
+    "race_id": "ibai-ondo-backyard-2027-usurbil",
+    "nombre": "Ibai-Ondo Backyard",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "donostia-hondarribia-talaia-bidea-2027-hondarribia",
+    "nombre": "Donostia-Hondarribia Talaia Bidea",
+    "kind": "fecha_confirmada",
+    "detail": "2027-03-21"
+   },
+   {
+    "race_id": "pagoeta-mendi-lasterketa-2027-zarautz",
+    "nombre": "Pagoeta Mendi Lasterketa",
+    "kind": "fecha_confirmada",
+    "detail": "2027-04-25"
+   },
+   {
+    "race_id": "zegama-aizkorri-vk-2027-zegama",
+    "nombre": "Zegama Aizkorri VK",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-14 → 2027-06-04 (confirmada)"
+   },
+   {
+    "race_id": "t2t-mendi-lasterketa-2027-tolosa",
+    "nombre": "Tolosaldeko 3 Tontorrak (T3T/T2T)",
+    "kind": "fecha_concretada",
+    "detail": "2027-06-13"
+   },
+   {
+    "race_id": "salto-15k-donostia-san-sebastian-2027-donostia-san-sebastian",
+    "nombre": "Salto 15K Donostia San Sebastián",
+    "kind": "fecha_confirmada",
+    "detail": "2027-10-24"
+   }
+  ],
+  "email": true
  }
 ]
