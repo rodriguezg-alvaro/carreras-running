@@ -408,6 +408,15 @@
    "nuevas": 5,
    "fin": "2026-12-28T23:02+01:00",
    "segundos": 153
+  },
+  "provincia-de-salamanca": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 66,
+   "nuevas": 3,
+   "fin": "2026-12-28T23:04+01:00",
+   "segundos": 100
   }
  }
 }

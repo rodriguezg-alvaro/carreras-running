@@ -49858,5 +49858,79 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-salamanca",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 528,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 211,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 26,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 649,
+   "ninguna distancia entre 4.5 y 42.5 km": 5,
+   "no es carrera a pie": 9
+  },
+  "tras_deduplicar": 66,
+  "nuevas": 3,
+  "actualizadas": 63,
+  "total_maestro": 68,
+  "publicadas": 6307,
+  "publicadas_region": 66,
+  "cambios": [
+   {
+    "race_id": "santa-bonifacia-2027-salamanca",
+    "nombre": "Carrera Santa Bonifacia",
+    "kind": "fecha_cambiada",
+    "detail": "2027-01-24 → 2027-02-20 (confirmada)"
+   },
+   {
+    "race_id": "raid-tierras-vettonas-2027-candelario",
+    "nombre": "Raid Tierras Vettonas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-salmantina-2027-salamanca",
+    "nombre": "San Silvestre Salmantina",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-villares-reina-2027-villares-de-la-reina",
+    "nombre": "San Silvestre Villares de la Reina",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
