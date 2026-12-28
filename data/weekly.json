@@ -127,6 +127,15 @@
    "nuevas": 2,
    "fin": "2026-12-28T11:49+01:00",
    "segundos": 97
+  },
+  "comunidad-de-madrid": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 367,
+   "nuevas": 18,
+   "fin": "2026-12-28T12:00+01:00",
+   "segundos": 649
   }
  }
 }

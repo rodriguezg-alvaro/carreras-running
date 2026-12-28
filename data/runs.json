@@ -46240,5 +46240,237 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "comunidad-de-madrid",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 10,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 26,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 379,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 116,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 177,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 13,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 44,
+   "ninguna distancia entre 4.5 y 42.5 km": 36,
+   "municipio fuera de la región": 1,
+   "excluida a mano": 1,
+   "ya celebrada": 9
+  },
+  "tras_deduplicar": 360,
+  "nuevas": 18,
+  "actualizadas": 342,
+  "total_maestro": 399,
+  "publicadas": 6183,
+  "publicadas_region": 367,
+  "cambios": [
+   {
+    "race_id": "san-silvestre-parlena-2026-parla",
+    "nombre": "San Silvestre Parleña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-rector-uned-2027-madrid",
+    "nombre": "Cross del Rector UNED",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-fabada-2027-miraflores-de-la-sierra",
+    "nombre": "Trail de la Fabada",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-cocido-2027-robledo-de-chavela",
+    "nombre": "Trail del Cocido",
+    "kind": "fecha_concretada",
+    "detail": "2027-02-14"
+   },
+   {
+    "race_id": "legua-moratena-2027-morata-de-tajuna",
+    "nombre": "Legua Morateña",
+    "kind": "fecha_confirmada",
+    "detail": "2027-03-07"
+   },
+   {
+    "race_id": "legua-moratena-2027-morata-de-tajuna",
+    "nombre": "Legua Morateña",
+    "kind": "inscripcion_abierta",
+    "detail": ""
+   },
+   {
+    "race_id": "agua-madrid-2027-madrid",
+    "nombre": "Carrera del Agua - Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-cachopo-colmenar-arroyo-2027-colmenar-del-arroyo",
+    "nombre": "Trail del Cachopo - Colmenar del Arroyo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "stop-sanfilippo-2027-madrid",
+    "nombre": "Carrera Popular Stop Sanfilippo",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-18 → 2027-04-11"
+   },
+   {
+    "race_id": "mujer-madrid-2027-madrid",
+    "nombre": "Carrera de la Mujer Central Lechera Asturiana Madrid",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-09 → 2027-05-01"
+   },
+   {
+    "race_id": "kilometro-vertical-barranca-2027-navacerrada",
+    "nombre": "Kilometro Vertical de la Barranca",
+    "kind": "fecha_confirmada",
+    "detail": "2027-06-06"
+   },
+   {
+    "race_id": "5k-nocturnos-night-run-music-parla-2027-parla",
+    "nombre": "5k Nocturnos Parla",
+    "kind": "fecha_cambiada",
+    "detail": "2027-09-24 → 2027-09-01"
+   },
+   {
+    "race_id": "madrid-segovia-100k-2027-madrid",
+    "nombre": "Madrid-Segovia 100k",
+    "kind": "fecha_confirmada",
+    "detail": "2027-09-18"
+   },
+   {
+    "race_id": "gran-trail-penalara-2027-navacerrada",
+    "nombre": "Gran Trail de Peñalara",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-01 → 2027-10-08"
+   },
+   {
+    "race_id": "espina-bifida-2027-madrid",
+    "nombre": "Carrera por la Espina Bífida",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "madrid-tambien-solidario-2027-madrid",
+    "nombre": "Carrera Popular Madrid También Solidario",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-10-24 (confirmada)"
+   },
+   {
+    "race_id": "cross-refugios-2027-manzanares-el-real",
+    "nombre": "Cross 3 Refugios",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-31 → 2027-10-24 (confirmada)"
+   },
+   {
+    "race_id": "contra-cancer-pancreas-madrid-2027-madrid",
+    "nombre": "Carrera Contra el Cáncer de Páncreas - Madrid",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-28 → 2027-11-01"
+   },
+   {
+    "race_id": "jarama-maria-villota-2027-san-sebastian-de-los-reyes",
+    "nombre": "Jarama María de Villota",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legua-navidena-camarma-2027-camarma-de-esteruelas",
+    "nombre": "Legua Navideña de Camarma",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "legua-perales-tajuna-2027-perales-de-tajuna",
+    "nombre": "Legua de Perales de Tajuña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-humanes-madrid-2027-humanes-de-madrid",
+    "nombre": "San Silvestre Humanes de Madrid",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "maraton-trail-majadahonda-2027-majadahonda",
+    "nombre": "Maratón-Trail Majadahonda",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-navalcarnero-2027-navalcarnero",
+    "nombre": "San Silvestre Navalcarnero",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-valdetorres-jarama-2027-valdetorres-de-jarama",
+    "nombre": "San Silvestre Valdetorres de Jarama",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-buitrago-lozoya-2027-buitrago-del-lozoya",
+    "nombre": "San Silvestre de Buitrago del Lozoya",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-alamena-2027-el-alamo",
+    "nombre": "San Silvestre Alameña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-villaverde-alto-2027-madrid",
+    "nombre": "San Silvestre de Villaverde Alto",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-ripense-2027-rivas-vaciamadrid",
+    "nombre": "San Ripense",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sanselvestre-san-sebastian-reyes-2027-san-sebastian-de-los-reyes",
+    "nombre": "Sanselvestre de San Sebastián de los Reyes",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
