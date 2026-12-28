@@ -46890,5 +46890,116 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-castellon",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 762,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 254,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 75,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 790,
+   "ninguna distancia entre 4.5 y 42.5 km": 12,
+   "no es carrera a pie": 17,
+   "excluida a mano": 1
+  },
+  "tras_deduplicar": 143,
+  "nuevas": 7,
+  "actualizadas": 136,
+  "total_maestro": 151,
+  "publicadas": 6198,
+  "publicadas_region": 144,
+  "cambios": [
+   {
+    "race_id": "maraton-santo-grial-2027-navajas",
+    "nombre": "Maratón del Santo Grial",
+    "kind": "fecha_confirmada",
+    "detail": "2027-05-02"
+   },
+   {
+    "race_id": "trails-denes-morella-2027-morella",
+    "nombre": "Trails Denes de Morella",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-22 → 2027-05-15"
+   },
+   {
+    "race_id": "10k-castello-plana-2027-castello-de-la-plana-castellon",
+    "nombre": "10K Castelló de la Plana",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "san-silvestre-benicassim-2027-benicassim-benicasim",
+    "nombre": "San Silvestre Benicàssim",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-burriana-2027-borriana-burriana",
+    "nombre": "San Silvestre Burriana",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-les-useres-2027-les-useres-useras",
+    "nombre": "San Silvestre les Useres",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-orpesa-2027-orpesa-oropesa-del-mar",
+    "nombre": "San Silvestre d'Orpesa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "5k-sant-silvestre-vila-real-2027-vila-real",
+    "nombre": "5K Sant Silvestre Vila-real",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-betxi-2027-betxi",
+    "nombre": "San Silvestre de Betxí",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "survival-trail-2027-cervera-del-maestre",
+    "nombre": "Survival Trail",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
