@@ -49364,5 +49364,180 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "region-de-murcia",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 239,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 90,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 120,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 13,
+   "no es carrera a pie": 21
+  },
+  "tras_deduplicar": 238,
+  "nuevas": 15,
+  "actualizadas": 223,
+  "total_maestro": 249,
+  "publicadas": 6292,
+  "publicadas_region": 238,
+  "cambios": [
+   {
+    "race_id": "carnival-cuerva-run-2027-aguilas",
+    "nombre": "Carnival Cuerva Run",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "lemon-trail-santomera-2027-santomera",
+    "nombre": "Lemon Trail Santomera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-trail-calas-bolnuevo-2027-mazarron",
+    "nombre": "Cross-Trail Calas de Bolnuevo",
+    "kind": "fecha_confirmada",
+    "detail": "2027-01-31"
+   },
+   {
+    "race_id": "solidaria-prometeo-2027-torre-pacheco",
+    "nombre": "Carrera Popular Solidaria Prometeo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "internacional-murcia-costa-calida-orientacion-2027-caravaca-de-la-cruz",
+    "nombre": "Trofeo Internacional Murcia Costa Cálida de Orientación",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "chinte-trail-2027-ojos",
+    "nombre": "Chinte Trail",
+    "kind": "fecha_concretada",
+    "detail": "2027-04-16"
+   },
+   {
+    "race_id": "10k-melocoton-cieza-2027-cieza",
+    "nombre": "10K Melocotón de Cieza",
+    "kind": "fecha_cambiada",
+    "detail": "2027-06-13 → 2027-06-27 (confirmada)"
+   },
+   {
+    "race_id": "villa-ojos-valle-ricote-2027-ojos",
+    "nombre": "Carrera Popular Villa de Ojós Valle de Ricote",
+    "kind": "fecha_confirmada",
+    "detail": "2027-08-21"
+   },
+   {
+    "race_id": "binter-night-run-nocturna-murcia-2027-murcia",
+    "nombre": "Binter Night Run Nocturna Murcia",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "10k-caravaca-cruz-2027-caravaca-de-la-cruz",
+    "nombre": "10K Caravaca de la Cruz",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-21 → 2027-11-14 (confirmada)"
+   },
+   {
+    "race_id": "san-silvestre-solidaria-abaran-2027-abaran",
+    "nombre": "San Silvestre Solidaria Abarán",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-ceheginera-2027-cehegin",
+    "nombre": "San Silvestre Popular Ceheginera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "solidaria-navidena-jumilla-2027-jumilla",
+    "nombre": "Carrera Popular Solidaria Navideña de Jumilla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "hoya-2027-lorca",
+    "nombre": "Carrera Popular de La Hoya",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "espinardo-un-corazon-sano-2027-murcia",
+    "nombre": "Carrera Popular Espinardo, por un Corazón Sano",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-trail-pliego-desafio-trail-2027-pliego",
+    "nombre": "San Silvestre Trail de Pliego Desafío Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-archena-2027-archena",
+    "nombre": "San Silvestre Archena",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "parroquia-marcha-2027-lorca",
+    "nombre": "Carrera Popular la Parroquia en Marcha",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-mula-2027-mula",
+    "nombre": "San Silvestre - Mula",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-majal-blanco-2027-murcia",
+    "nombre": "Trail Majal Blanco",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "chinte-trail-2027-ojos-2",
+    "nombre": "Chinte Trail",
+    "kind": "fusionada",
+    "detail": "chinte-trail-2027-ojos"
+   }
+  ],
+  "email": true
  }
 ]
