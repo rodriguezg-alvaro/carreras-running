@@ -49932,5 +49932,115 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-santa-cruz-de-tenerife",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 3,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 243,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 134,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 84,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 1,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 35,
+   "municipio fuera de la región": 151,
+   "ninguna distancia entre 4.5 y 42.5 km": 29
+  },
+  "tras_deduplicar": 136,
+  "nuevas": 6,
+  "actualizadas": 130,
+  "total_maestro": 139,
+  "publicadas": 6313,
+  "publicadas_region": 136,
+  "cambios": [
+   {
+    "race_id": "san-silvestre-pantanera-2026-vallehermoso",
+    "nombre": "San Silvestre Pantanera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "reventon-2027-el-paso",
+    "nombre": "Reventón",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-03 → 2027-03-01"
+   },
+   {
+    "race_id": "endurance-hybrid-race-guimar-2027-guimar",
+    "nombre": "ENDURANCE HYBRID RACE - GÜIMAR 2027",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "reventon-paso-2027-el-paso",
+    "nombre": "Reventón El Paso",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "arafonche-trail-2027-arafo",
+    "nombre": "Arafonche Trail",
+    "kind": "fecha_concretada",
+    "detail": "2027-05-16"
+   },
+   {
+    "race_id": "cross-santa-ana-tamaimo-2027-santiago-del-teide",
+    "nombre": "Cross de Santa Ana de Tamaimo",
+    "kind": "fecha_confirmada",
+    "detail": "2027-09-25"
+   },
+   {
+    "race_id": "santa-cruz-extreme-2027-santa-cruz-de-tenerife",
+    "nombre": "Santa Cruz Extreme",
+    "kind": "fecha_confirmada",
+    "detail": "2027-10-16"
+   },
+   {
+    "race_id": "san-silvestre-candelaria-2027-candelaria",
+    "nombre": "San Silvestre Candelaria",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-realejera-2027-los-realejos",
+    "nombre": "San Silvestre Realejera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "anaga-trail-solidaria-2027-santa-cruz-de-tenerife",
+    "nombre": "Anaga Trail Solidaria",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
