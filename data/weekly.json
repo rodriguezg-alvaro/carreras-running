@@ -100,6 +100,15 @@
    "nuevas": 6,
    "fin": "2026-12-28T11:41+01:00",
    "segundos": 335
+  },
+  "provincia-de-bizkaia": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 147,
+   "nuevas": 3,
+   "fin": "2026-12-28T11:46+01:00",
+   "segundos": 258
   }
  }
 }

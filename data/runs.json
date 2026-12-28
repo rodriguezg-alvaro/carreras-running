@@ -46035,5 +46035,80 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-bizkaia",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 6,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 357,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 174,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 85,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 14,
+   "municipio fuera de la región": 326,
+   "no es carrera a pie": 11,
+   "ya celebrada": 1
+  },
+  "tras_deduplicar": 147,
+  "nuevas": 3,
+  "actualizadas": 144,
+  "total_maestro": 151,
+  "publicadas": 6161,
+  "publicadas_region": 147,
+  "cambios": [
+   {
+    "race_id": "iralako-herri-krosa-5k-2027-bilbao",
+    "nombre": "Iralako Herri Krosa 5K",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "itxinan-barrena-2027-arrankudiaga-zollo",
+    "nombre": "Itxinan Barrena",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-16 → 2027-10-01"
+   },
+   {
+    "race_id": "itxinan-barrena-2027-orozko",
+    "nombre": "Itxinan Barrena",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "arantzazuko-sansilbestrail-2027-igorre",
+    "nombre": "Arantzazuko Sansilbestrail",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
