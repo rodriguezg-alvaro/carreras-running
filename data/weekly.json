@@ -64,6 +64,15 @@
    "nuevas": 3,
    "fin": "2026-12-28T03:56+01:00",
    "segundos": 135
+  },
+  "provincia-de-avila": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 62,
+   "nuevas": 1,
+   "fin": "2026-12-28T03:58+01:00",
+   "segundos": 130
   }
  }
 }
