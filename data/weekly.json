@@ -480,6 +480,15 @@
    "nuevas": 17,
    "fin": "2026-12-28T23:32+01:00",
    "segundos": 709
+  },
+  "provincia-de-valladolid": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 71,
+   "nuevas": 4,
+   "fin": "2026-12-28T23:33+01:00",
+   "segundos": 104
   }
  }
 }
