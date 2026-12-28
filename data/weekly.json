@@ -297,7 +297,9 @@
    "carreras": 228,
    "nuevas": 7,
    "fin": "2026-12-28T22:23+01:00",
-   "segundos": 456
+   "segundos": 456,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-jaen": {
    "intentos": 1,
@@ -306,7 +308,9 @@
    "carreras": 118,
    "nuevas": 9,
    "fin": "2026-12-28T22:27+01:00",
-   "segundos": 249
+   "segundos": 249,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "la-rioja": {
    "intentos": 1,
@@ -315,7 +319,9 @@
    "carreras": 53,
    "nuevas": 2,
    "fin": "2026-12-28T22:28+01:00",
-   "segundos": 84
+   "segundos": 84,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-las-palmas": {
    "intentos": 1,
@@ -324,7 +330,9 @@
    "carreras": 88,
    "nuevas": 3,
    "fin": "2026-12-28T22:31+01:00",
-   "segundos": 182
+   "segundos": 182,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-leon": {
    "intentos": 1,
@@ -333,7 +341,9 @@
    "carreras": 88,
    "nuevas": 6,
    "fin": "2026-12-28T22:34+01:00",
-   "segundos": 156
+   "segundos": 156,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-lleida": {
    "intentos": 1,
@@ -344,7 +354,9 @@
    "carreras": 150,
    "nuevas": 3,
    "fin": "2026-12-28T22:39+01:00",
-   "segundos": 273
+   "segundos": 273,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-lugo": {
    "intentos": 1,
@@ -353,7 +365,9 @@
    "carreras": 85,
    "nuevas": 7,
    "fin": "2026-12-28T22:41+01:00",
-   "segundos": 159
+   "segundos": 159,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-malaga": {
    "intentos": 1,
@@ -362,7 +376,9 @@
    "carreras": 196,
    "nuevas": 9,
    "fin": "2026-12-28T22:47+01:00",
-   "segundos": 316
+   "segundos": 316,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "region-de-murcia": {
    "intentos": 1,
@@ -371,7 +387,9 @@
    "carreras": 238,
    "nuevas": 15,
    "fin": "2026-12-28T22:53+01:00",
-   "segundos": 377
+   "segundos": 377,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "navarra": {
    "intentos": 1,
@@ -380,7 +398,9 @@
    "carreras": 150,
    "nuevas": 6,
    "fin": "2026-12-28T22:57+01:00",
-   "segundos": 238
+   "segundos": 238,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-ourense": {
    "intentos": 1,
@@ -389,7 +409,9 @@
    "carreras": 60,
    "nuevas": 1,
    "fin": "2026-12-28T22:58+01:00",
-   "segundos": 89
+   "segundos": 89,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-palencia": {
    "intentos": 1,
@@ -398,7 +420,9 @@
    "carreras": 43,
    "nuevas": 0,
    "fin": "2026-12-28T23:00+01:00",
-   "segundos": 64
+   "segundos": 64,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-pontevedra": {
    "intentos": 1,
@@ -407,7 +431,9 @@
    "carreras": 106,
    "nuevas": 5,
    "fin": "2026-12-28T23:02+01:00",
-   "segundos": 153
+   "segundos": 153,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-salamanca": {
    "intentos": 1,
@@ -416,7 +442,9 @@
    "carreras": 66,
    "nuevas": 3,
    "fin": "2026-12-28T23:04+01:00",
-   "segundos": 100
+   "segundos": 100,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-santa-cruz-de-tenerife": {
    "intentos": 1,
@@ -425,7 +453,9 @@
    "carreras": 136,
    "nuevas": 6,
    "fin": "2026-12-28T23:08+01:00",
-   "segundos": 236
+   "segundos": 236,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-segovia": {
    "intentos": 1,
@@ -434,7 +464,9 @@
    "carreras": 42,
    "nuevas": 0,
    "fin": "2026-12-28T23:09+01:00",
-   "segundos": 78
+   "segundos": 78,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-soria": {
    "intentos": 1,
@@ -443,7 +475,9 @@
    "carreras": 27,
    "nuevas": 3,
    "fin": "2026-12-28T23:10+01:00",
-   "segundos": 53
+   "segundos": 53,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-tarragona": {
    "intentos": 1,
@@ -452,7 +486,9 @@
    "carreras": 156,
    "nuevas": 14,
    "fin": "2026-12-28T23:14+01:00",
-   "segundos": 237
+   "segundos": 237,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-teruel": {
    "intentos": 1,
@@ -461,7 +497,9 @@
    "carreras": 49,
    "nuevas": 2,
    "fin": "2026-12-28T23:16+01:00",
-   "segundos": 107
+   "segundos": 107,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-toledo": {
    "intentos": 1,
@@ -470,7 +508,9 @@
    "carreras": 131,
    "nuevas": 10,
    "fin": "2026-12-28T23:20+01:00",
-   "segundos": 223
+   "segundos": 223,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-valencia": {
    "intentos": 1,
@@ -479,7 +519,9 @@
    "carreras": 419,
    "nuevas": 17,
    "fin": "2026-12-28T23:32+01:00",
-   "segundos": 709
+   "segundos": 709,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-valladolid": {
    "intentos": 1,
@@ -488,7 +530,9 @@
    "carreras": 71,
    "nuevas": 4,
    "fin": "2026-12-28T23:33+01:00",
-   "segundos": 104
+   "segundos": 104,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   }
  }
 }
