@@ -307,6 +307,15 @@
    "nuevas": 9,
    "fin": "2026-12-28T22:27+01:00",
    "segundos": 249
+  },
+  "la-rioja": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 53,
+   "nuevas": 2,
+   "fin": "2026-12-28T22:28+01:00",
+   "segundos": 84
   }
  }
 }

@@ -48687,5 +48687,66 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "la-rioja",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 56,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 23,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 22,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 10,
+   "ninguna distancia entre 4.5 y 42.5 km": 2
+  },
+  "tras_deduplicar": 53,
+  "nuevas": 2,
+  "actualizadas": 51,
+  "total_maestro": 53,
+  "publicadas": 6251,
+  "publicadas_region": 53,
+  "cambios": [
+   {
+    "race_id": "raid-tierra-cameros-2027-soto-en-cameros",
+    "nombre": "Raid Tierra de Cameros",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ebrox-ocr-logrono-2027-logrono",
+    "nombre": "Ebrox OCR Logroño",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
