@@ -45302,5 +45302,87 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-alicante",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 734,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 253,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 147,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 1,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 24,
+   "municipio fuera de la región": 695,
+   "ya celebrada": 2,
+   "ninguna distancia entre 4.5 y 42.5 km": 18,
+   "excluida a mano": 1
+  },
+  "tras_deduplicar": 225,
+  "nuevas": 4,
+  "actualizadas": 221,
+  "total_maestro": 235,
+  "publicadas": 6142,
+  "publicadas_region": 231,
+  "cambios": [
+   {
+    "race_id": "gran-mediterraneo-2027-alacant-alicante",
+    "nombre": "La Gran Carrera Del Mediterráneo",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "san-silvestre-campello-2027-el-campello",
+    "nombre": "San Silvestre El Campello",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-nocturno-ciudad-orihuela-2027-orihuela",
+    "nombre": "Cross Nocturno Ciudad de Orihuela",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-silvestre-teulada-moraira-2027-teulada",
+    "nombre": "Sant Silvestre - Teulada Moraira",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-villenera-2027-villena",
+    "nombre": "San Silvestre Villenera",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
