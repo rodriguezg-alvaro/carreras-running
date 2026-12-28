@@ -50564,5 +50564,542 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-valencia",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 13,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 793,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 256,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 226,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 6,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 23,
+   "municipio fuera de la región": 540,
+   "no es carrera a pie": 25,
+   "ya celebrada": 5
+  },
+  "tras_deduplicar": 418,
+  "nuevas": 17,
+  "actualizadas": 401,
+  "total_maestro": 430,
+  "publicadas": 6356,
+  "publicadas_region": 419,
+  "cambios": [
+   {
+    "race_id": "volta-peu-palmera-2027-palmera",
+    "nombre": "Volta a Peu Palmera",
+    "kind": "fecha_cambiada",
+    "detail": "2027-01-24 → 2027-01-01"
+   },
+   {
+    "race_id": "gran-fons-turis-raimon-soria-2027-turis",
+    "nombre": "Gran Fons de Turís Memorial Raimon Soria",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-16 → 2027-01-24 (confirmada)"
+   },
+   {
+    "race_id": "nocturna-joya-requena-2027-requena",
+    "nombre": "Carrera Nocturna La Joya de Requena",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "8k-sant-antoni-fortaleny-2027-fortaleny",
+    "nombre": "8K Sant Antoni Fortaleny",
+    "kind": "fecha_cambiada",
+    "detail": "2027-01-24 → 2027-01-31"
+   },
+   {
+    "race_id": "10k-benimodo-2027-benimodo",
+    "nombre": "10k Benimodo",
+    "kind": "fecha_cambiada",
+    "detail": "2027-02-20 → 2027-02-01"
+   },
+   {
+    "race_id": "volta-peu-enova-2027-l-enova",
+    "nombre": "Volta a Peu a L Énova",
+    "kind": "fecha_cambiada",
+    "detail": "2027-03-01 → 2027-02-01"
+   },
+   {
+    "race_id": "volta-peu-alcudia-2027-l-alcudia",
+    "nombre": "Volta a Peu a l'Alcúdia",
+    "kind": "fecha_confirmada",
+    "detail": "2027-02-07"
+   },
+   {
+    "race_id": "media-maraton-ciutat-torrent-2027-torrent",
+    "nombre": "Media maratón Ciutat de Torrent",
+    "kind": "fecha_concretada",
+    "detail": "2027-02-07"
+   },
+   {
+    "race_id": "10k-albal-esa-sonrisa-2027-albal",
+    "nombre": "10k Albal por Esa Sonrisa",
+    "kind": "fecha_confirmada",
+    "detail": "2027-02-14"
+   },
+   {
+    "race_id": "volta-peu-enova-2027-manuel",
+    "nombre": "Volta a Peu a L Énova",
+    "kind": "fecha_confirmada",
+    "detail": "2027-02-27"
+   },
+   {
+    "race_id": "parque-natural-turia-2027-pedralba",
+    "nombre": "Carrera Popular Parque Natural del Túria",
+    "kind": "fecha_concretada",
+    "detail": "2027-02-28"
+   },
+   {
+    "race_id": "trail-covatelles-2027-la-font-d-en-carros",
+    "nombre": "Trail Covatelles",
+    "kind": "fecha_concretada",
+    "detail": "2027-03-07"
+   },
+   {
+    "race_id": "alcantara-xuquer-10k-2027-alcantera-de-xuquer",
+    "nombre": "Àlcantara del Xúquer 10k",
+    "kind": "fecha_concretada",
+    "detail": "2027-03-14"
+   },
+   {
+    "race_id": "prueba-liga-cxm-femecv-rotova-2027-rotova-2",
+    "nombre": "Prueba de Liga de CxM FEMECV Ròtova",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "volta-peu-gavarda-2027-gavarda",
+    "nombre": "Volta a Peu Gavarda",
+    "kind": "fecha_confirmada",
+    "detail": "2027-04-03"
+   },
+   {
+    "race_id": "gran-fons-pucol-2027-pucol",
+    "nombre": "Gran Fons de Puçol",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-11 → 2027-04-03 (confirmada)"
+   },
+   {
+    "race_id": "10k-ciutat-picassent-2027-picassent",
+    "nombre": "10k Ciutat de Picassent",
+    "kind": "fecha_cambiada",
+    "detail": "2027-03-27 → 2027-04-10 (confirmada)"
+   },
+   {
+    "race_id": "medieval-xtrem-race-alginet-2027-alginet",
+    "nombre": "Medieval Xtrem Race Alginet",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "aledua-trail-mj-2027-llombai",
+    "nombre": "Alèdua Trail Memorial MJ",
+    "kind": "fecha_confirmada",
+    "detail": "2027-04-11"
+   },
+   {
+    "race_id": "volta-peu-xirivella-2027-xirivella",
+    "nombre": "Volta a Peu Xirivella",
+    "kind": "fecha_cambiada",
+    "detail": "2027-03-28 → 2027-04-11 (confirmada)"
+   },
+   {
+    "race_id": "volta-peu-alginet-2027-alginet",
+    "nombre": "Volta a Peu Alginet",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-24 → 2027-04-17 (confirmada)"
+   },
+   {
+    "race_id": "5k-pobla-farnals-2027-la-pobla-de-farnals",
+    "nombre": "5K Pobla de Farnals",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-22 → 2027-04-18 (confirmada)"
+   },
+   {
+    "race_id": "10k-benimodo-2027-benimodo-2",
+    "nombre": "10k Benimodo",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "10k-via-materal-ciutat-sueca-2027-sueca",
+    "nombre": "10K Via Materal Ciutat de Sueca",
+    "kind": "fecha_confirmada",
+    "detail": "2027-04-24"
+   },
+   {
+    "race_id": "solidaria-ruta-valencia-2027-valencia",
+    "nombre": "Carrera Solidaria Ruta 091 de Valencia",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-29 → 2027-04-24 (confirmada)"
+   },
+   {
+    "race_id": "5k-kilometro-ontinyent-2027-ontinyent",
+    "nombre": "5k Kilómetro 42 Ontinyent",
+    "kind": "fecha_concretada",
+    "detail": "2027-04-25"
+   },
+   {
+    "race_id": "15k-vila-massamagrell-2027-massamagrell",
+    "nombre": "15K Vila de Massamagrell",
+    "kind": "fecha_concretada",
+    "detail": "2027-05-01"
+   },
+   {
+    "race_id": "10k-manises-2027-manises",
+    "nombre": "10k Manises",
+    "kind": "fecha_confirmada",
+    "detail": "2027-05-02"
+   },
+   {
+    "race_id": "mitja-marato-alcasser-2027-alcasser",
+    "nombre": "Mitja Marató D'alcàsser",
+    "kind": "fecha_confirmada",
+    "detail": "2027-05-08"
+   },
+   {
+    "race_id": "volta-peu-ciutat-carlet-2027-carlet",
+    "nombre": "Volta a Peu Ciutat de Carlet",
+    "kind": "fecha_concretada",
+    "detail": "2027-05-08"
+   },
+   {
+    "race_id": "10k-silla-2027-silla",
+    "nombre": "10K Ciutat de Silla",
+    "kind": "fecha_concretada",
+    "detail": "2027-05-09"
+   },
+   {
+    "race_id": "6k-solidaria-massalfassar-homenaje-pepi-plaza-2027-massalfassar",
+    "nombre": "6K Solidaria Massalfassar Homenaje a Pepi Plaza",
+    "kind": "fecha_cambiada",
+    "detail": "2027-06-13 → 2027-05-16 (confirmada)"
+   },
+   {
+    "race_id": "volta-peu-alberic-2027-alberic",
+    "nombre": "Volta a Peu Alberic",
+    "kind": "fecha_confirmada",
+    "detail": "2027-05-22"
+   },
+   {
+    "race_id": "volta-peu-benetusser-2027-benetusser",
+    "nombre": "Volta a Peu Benetússer",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-23 → 2027-05-30 (confirmada)"
+   },
+   {
+    "race_id": "volta-peu-alaquas-2027-aldaia",
+    "nombre": "Volta a Peu Alaquás",
+    "kind": "fecha_confirmada",
+    "detail": "2027-06-12"
+   },
+   {
+    "race_id": "amanece-chiva-maraton-nocturno-2027-chiva",
+    "nombre": "Amanece Por Chiva - Maratón Nocturno",
+    "kind": "fecha_cambiada",
+    "detail": "2027-06-05 → 2027-06-12 (confirmada)"
+   },
+   {
+    "race_id": "trail-chulilla-2027-chulilla",
+    "nombre": "Trail Chulilla",
+    "kind": "fecha_cambiada",
+    "detail": "2027-06-19 → 2027-06-12 (confirmada)"
+   },
+   {
+    "race_id": "volta-peu-sant-joanet-2027-senyera",
+    "nombre": "Volta a Peu a Sant Joanet",
+    "kind": "fecha_confirmada",
+    "detail": "2027-06-12"
+   },
+   {
+    "race_id": "volta-peu-perello-2027-sueca",
+    "nombre": "Volta a Peu El Perelló",
+    "kind": "fecha_confirmada",
+    "detail": "2027-06-13"
+   },
+   {
+    "race_id": "volta-peu-almussafes-2027-almussafes",
+    "nombre": "Volta a Peu Almussafes",
+    "kind": "fecha_confirmada",
+    "detail": "2027-06-19"
+   },
+   {
+    "race_id": "pirates-party-casas-altas-ocr-2027-casas-altas",
+    "nombre": "Pirates Party Casas Altas OCR",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "5k-albalat-dels-sorells-2027-albalat-dels-sorells",
+    "nombre": "5K Albalat dels Sorells",
+    "kind": "fecha_confirmada",
+    "detail": "2027-07-03"
+   },
+   {
+    "race_id": "volta-peu-albal-2027-albal",
+    "nombre": "Volta a Peu Albal",
+    "kind": "fecha_cambiada",
+    "detail": "2027-07-03 → 2027-07-10 (confirmada)"
+   },
+   {
+    "race_id": "10k-sense-limits-aldaia-2027-aldaia",
+    "nombre": "10k Sense Límits Aldaia",
+    "kind": "fecha_confirmada",
+    "detail": "2027-07-17"
+   },
+   {
+    "race_id": "volta-peu-sollana-2027-sollana",
+    "nombre": "Volta a Peu Sollana",
+    "kind": "fecha_cambiada",
+    "detail": "2027-07-10 → 2027-07-17 (confirmada)"
+   },
+   {
+    "race_id": "volta-peu-llauri-2027-llauri",
+    "nombre": "Volta a Peu Llaurí",
+    "kind": "fecha_confirmada",
+    "detail": "2027-07-23"
+   },
+   {
+    "race_id": "10k-montserrat-2027-montserrat",
+    "nombre": "10k Montserrat",
+    "kind": "fecha_cambiada",
+    "detail": "2027-07-30 → 2027-07-25 (confirmada)"
+   },
+   {
+    "race_id": "8k-albalat-ribera-2027-albalat-de-la-ribera",
+    "nombre": "8K Albalat de la Ribera",
+    "kind": "fecha_confirmada",
+    "detail": "2027-08-06"
+   },
+   {
+    "race_id": "volta-peu-favara-2027-favara",
+    "nombre": "Volta a Peu Favara",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "subida-molinos-alcublas-2027-alcublas",
+    "nombre": "Subida a los Molinos de Alcublas",
+    "kind": "fecha_confirmada",
+    "detail": "2027-08-13"
+   },
+   {
+    "race_id": "volta-peu-albuixech-2027-albuixech",
+    "nombre": "Volta a Peu Albuixech",
+    "kind": "fecha_confirmada",
+    "detail": "2027-08-20"
+   },
+   {
+    "race_id": "volta-peu-nocturna-manuel-2027-manuel",
+    "nombre": "Volta a Peu Nocturna a Manuel",
+    "kind": "fecha_confirmada",
+    "detail": "2027-08-27"
+   },
+   {
+    "race_id": "volta-peu-canyada-2027-paterna",
+    "nombre": "Volta a Peu la Canyada",
+    "kind": "fecha_confirmada",
+    "detail": "2027-08-28"
+   },
+   {
+    "race_id": "volta-peu-ciutat-carlet-2027-carlet-2",
+    "nombre": "Volta a Peu Ciutat de Carlet",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "volta-peu-catadau-2027-catadau",
+    "nombre": "Volta a Peu Catadau",
+    "kind": "fecha_confirmada",
+    "detail": "2027-09-11"
+   },
+   {
+    "race_id": "volta-peu-puig-2027-el-puig-de-santa-maria",
+    "nombre": "Volta a Peu El Puig",
+    "kind": "fecha_confirmada",
+    "detail": "2027-09-11"
+   },
+   {
+    "race_id": "gran-fons-nocturn-alfafar-2027-alfafar",
+    "nombre": "Gran Fons Alfafar",
+    "kind": "fecha_confirmada",
+    "detail": "2027-09-12"
+   },
+   {
+    "race_id": "gran-fons-vila-paterna-2027-paterna",
+    "nombre": "Gran Fons Vila de Paterna",
+    "kind": "fecha_concretada",
+    "detail": "2027-09-12"
+   },
+   {
+    "race_id": "museros-7k-2027-museros",
+    "nombre": "Museros 7K",
+    "kind": "fecha_confirmada",
+    "detail": "2027-09-18"
+   },
+   {
+    "race_id": "10k-ciutat-beniparrell-2027-beniparrell",
+    "nombre": "10k Ciutat de Beniparrell",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "picatrail-2027-picassent",
+    "nombre": "Picatrail",
+    "kind": "fecha_confirmada",
+    "detail": "2027-09-26"
+   },
+   {
+    "race_id": "volta-peu-sueca-2027-sueca",
+    "nombre": "Volta a Peu Sueca",
+    "kind": "fecha_confirmada",
+    "detail": "2027-09-26"
+   },
+   {
+    "race_id": "volta-peu-carcaixent-2027-carcaixent",
+    "nombre": "Volta a Peu Carcaixent",
+    "kind": "fecha_confirmada",
+    "detail": "2027-10-02"
+   },
+   {
+    "race_id": "volta-peu-port-catarroja-2027-catarroja",
+    "nombre": "Volta a Peu Port de Catarroja",
+    "kind": "fecha_concretada",
+    "detail": "2027-10-02"
+   },
+   {
+    "race_id": "10k-ciutat-xirivella-2027-xirivella",
+    "nombre": "10K Ciutat de Xirivella",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-07 → 2027-10-17 (confirmada)"
+   },
+   {
+    "race_id": "10k-caminata-miel-2027-montroi-montroy",
+    "nombre": "10k y la Caminata de la Miel",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-30 → 2027-10-31 (confirmada)"
+   },
+   {
+    "race_id": "8k-burjassot-2027-burjassot",
+    "nombre": "8K Burjassot",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-07 (confirmada)"
+   },
+   {
+    "race_id": "mislata-10k-2027-mislata",
+    "nombre": "Mislata 10K",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-21 → 2027-11-14 (confirmada)"
+   },
+   {
+    "race_id": "dinosauris-moncada-10k-2027-montcada-moncada",
+    "nombre": "Dinosauris Moncada 10K",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-21 → 2027-11-28 (confirmada)"
+   },
+   {
+    "race_id": "gran-fons-trencant-barreres-per-salut-mental-sueca-2027-sueca",
+    "nombre": "Gran Fons Trencant Barreres per la Salut Mental de Sueca",
+    "kind": "fecha_confirmada",
+    "detail": "2027-11-28"
+   },
+   {
+    "race_id": "sant-silvestre-ciutat-xirivella-2027-xirivella",
+    "nombre": "Sant Silvestre Ciutat de Xirivella",
+    "kind": "fecha_concretada",
+    "detail": "2027-12-19"
+   },
+   {
+    "race_id": "san-silvestre-requena-2027-requena",
+    "nombre": "Carrera San Silvestre Requena",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-alboraya-2027-alboraia-alboraya",
+    "nombre": "San Silvestre Alboraya",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "runcancer-alcasser-2027-alcasser",
+    "nombre": "RunCáncer Alcàsser",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-trail-barx-2027-barx",
+    "nombre": "San Silvestre Trail Barx",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-silvestre-carcaixent-bressol-taronja-2027-carcaixent",
+    "nombre": "Sant Silvestre Carcaixent Bressol de la Taronja",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-cullera-2027-cullera",
+    "nombre": "San Silvestre de Cullera",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-silvestre-montserrat-2027-montserrat",
+    "nombre": "Sant Silvestre de Montserrat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-utielana-2027-utiel",
+    "nombre": "San Silvestre Utielana",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-cvn-carpesa-2027-valencia",
+    "nombre": "San Silvestre CVN Carpesa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "10k-bimi-silla-2027-beniparrell",
+    "nombre": "10K Bimi Silla",
+    "kind": "fusionada",
+    "detail": "10k-silla-2027-silla"
+   }
+  ],
+  "email": true
  }
 ]

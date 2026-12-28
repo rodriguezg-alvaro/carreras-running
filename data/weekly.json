@@ -471,6 +471,15 @@
    "nuevas": 10,
    "fin": "2026-12-28T23:20+01:00",
    "segundos": 223
+  },
+  "provincia-de-valencia": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 419,
+   "nuevas": 17,
+   "fin": "2026-12-28T23:32+01:00",
+   "segundos": 709
   }
  }
 }
