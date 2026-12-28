@@ -172,6 +172,15 @@
    "nuevas": 2,
    "fin": "2026-12-28T12:12+01:00",
    "segundos": 134
+  },
+  "provincia-de-cordoba": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 110,
+   "nuevas": 1,
+   "fin": "2026-12-28T12:12+01:00",
+   "segundos": 54
   }
  }
 }
