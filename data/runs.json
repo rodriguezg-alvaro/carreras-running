@@ -49539,5 +49539,108 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "navarra",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 171,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 85,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 53,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "no es carrera a pie": 36,
+   "ninguna distancia entre 4.5 y 42.5 km": 8
+  },
+  "tras_deduplicar": 150,
+  "nuevas": 6,
+  "actualizadas": 144,
+  "total_maestro": 154,
+  "publicadas": 6298,
+  "publicadas_region": 150,
+  "cambios": [
+   {
+    "race_id": "araitz-beteluko-krosa-2027-araitz",
+    "nombre": "Araitz-Beteluko Krosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "herri-krosa-etxebarri-2027-doneztebe-santesteban",
+    "nombre": "Herri Krosa Etxebarri",
+    "kind": "fecha_concretada",
+    "detail": "2027-03-14"
+   },
+   {
+    "race_id": "zubiri-pamplona-iruna-2027-esteribar",
+    "nombre": "Zubiri Pamplona-Iruña",
+    "kind": "fecha_confirmada",
+    "detail": "2027-03-21"
+   },
+   {
+    "race_id": "rabiosa-race-2027-marcilla",
+    "nombre": "Rabiosa Race",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "iberus-race-ocr-milagro-2027-milagro",
+    "nombre": "Iberus Race OCR Milagro",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "irati-trail-2027-ochagavia-otsagabia",
+    "nombre": "Irati Trail",
+    "kind": "fecha_confirmada",
+    "detail": "2027-06-05"
+   },
+   {
+    "race_id": "cross-ballena-2027-oteiza",
+    "nombre": "Cross de la Ballena",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "kilometroak-iratirentzat-2027-lakuntza",
+    "nombre": "Kilometroak Iratirentzat",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cross-navidad-lodosa-2027-lodosa",
+    "nombre": "Cross de Navidad Lodosa",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
