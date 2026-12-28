@@ -381,6 +381,15 @@
    "nuevas": 6,
    "fin": "2026-12-28T22:57+01:00",
    "segundos": 238
+  },
+  "provincia-de-ourense": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 60,
+   "nuevas": 1,
+   "fin": "2026-12-28T22:58+01:00",
+   "segundos": 89
   }
  }
 }
