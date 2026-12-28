@@ -48748,5 +48748,97 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-las-palmas",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 1,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 243,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 134,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 59,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 1,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 17,
+   "municipio fuera de la región": 230,
+   "no es carrera a pie": 29
+  },
+  "tras_deduplicar": 87,
+  "nuevas": 3,
+  "actualizadas": 84,
+  "total_maestro": 91,
+  "publicadas": 6254,
+  "publicadas_region": 88,
+  "cambios": [
+   {
+    "race_id": "mountainman-trailcamp-fuerteventura-2027-tuineje",
+    "nombre": "Mountainman Trailcamp Fuerteventura",
+    "kind": "fecha_cambiada",
+    "detail": "2027-02-06 → 2027-02-01"
+   },
+   {
+    "race_id": "entrecortijos-2027-las-palmas-de-gran-canaria",
+    "nombre": "Entrecortijos",
+    "kind": "fecha_concretada",
+    "detail": "2027-04-03"
+   },
+   {
+    "race_id": "aguas-teror-trail-desafio-picos-2027-teror",
+    "nombre": "Aguas de Teror Trail",
+    "kind": "fecha_concretada",
+    "detail": "2027-07-24"
+   },
+   {
+    "race_id": "lanzarote-international-marathon-2027-teguise",
+    "nombre": "Lanzarote International Marathon",
+    "kind": "fecha_cambiada",
+    "detail": "2027-12-02 → 2027-12-04 (confirmada)"
+   },
+   {
+    "race_id": "san-silvestre-puerto-rosario-2027-puerto-del-rosario",
+    "nombre": "San Silvestre de Puerto del Rosario",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "gran-canaria-o-meeting-2027-tejeda",
+    "nombre": "Gran Canaria O-Meeting",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-vegueta-2027-tinajo",
+    "nombre": "Trail La Vegueta",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
