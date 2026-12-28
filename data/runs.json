@@ -50179,5 +50179,200 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-tarragona",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 5,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 931,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 492,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 79,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 21,
+   "no es carrera a pie": 14,
+   "municipio fuera de la región": 1196,
+   "excluida a mano": 1
+  },
+  "tras_deduplicar": 155,
+  "nuevas": 14,
+  "actualizadas": 141,
+  "total_maestro": 166,
+  "publicadas": 6328,
+  "publicadas_region": 156,
+  "cambios": [
+   {
+    "race_id": "crema-torrons-miami-platja-2027-mont-roig-del-camp",
+    "nombre": "Crema Torrons Miami Platja",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-vila-creixell-2027-creixell",
+    "nombre": "Trail Vila de Creixell",
+    "kind": "fecha_concretada",
+    "detail": "2027-02-14"
+   },
+   {
+    "race_id": "cursa-les-fonts-2027-xerta",
+    "nombre": "Cursa de les Fonts",
+    "kind": "fecha_confirmada",
+    "detail": "2027-02-14"
+   },
+   {
+    "race_id": "grup-oliva-motor-mitja-cambrils-costa-daurada-2027-cambrils",
+    "nombre": "Grup Oliva Motor Mitja de Cambrils Costa Daurada",
+    "kind": "fecha_concretada",
+    "detail": "2027-02-28"
+   },
+   {
+    "race_id": "cursa-2027-mas-de-barberans",
+    "nombre": "Cursa de L",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-01 → 2027-03-01"
+   },
+   {
+    "race_id": "t-t-trail-2027-tarragona",
+    "nombre": "C.T.T. Trail",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ctt-trail-tarragona-2027-tarragona",
+    "nombre": "CTT Trail Tarragona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-cada-pas-un-nom-dona-2027-botarell",
+    "nombre": "Cursa Solidària Cada Pas, un Nom de Dona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-fem-salut-sant-joan-2027-reus",
+    "nombre": "Cursa Fem Salut Sant Joan",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-11 → 2027-04-04 (confirmada)"
+   },
+   {
+    "race_id": "montsant-trail-endurance-2027-cornudella-de-montsant",
+    "nombre": "Montsant 360 Trail Endurance",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-15 → 2027-05-08 (confirmada)"
+   },
+   {
+    "race_id": "nocturna-fredes-pauls-2027-pauls",
+    "nombre": "Nocturna Fredes-Pauls",
+    "kind": "fecha_concretada",
+    "detail": "2027-06-19"
+   },
+   {
+    "race_id": "night-trail-duesaigues-2027-duesaigues",
+    "nombre": "Night Trail Duesaigües",
+    "kind": "fecha_concretada",
+    "detail": "2027-08-10"
+   },
+   {
+    "race_id": "trail-albiol-2027-l-albiol",
+    "nombre": "Trail L'Albiol",
+    "kind": "fecha_cambiada",
+    "detail": "2027-09-19 → 2027-08-10 (confirmada)"
+   },
+   {
+    "race_id": "trail-albiol-2027-l-albiol-2",
+    "nombre": "Trail L'Albiol",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "montsant-trail-endurance-2027-cornudella-de-montsant-2",
+    "nombre": "Montsant 360 Trail Endurance",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-silvestre-vendrell-2027-el-vendrell",
+    "nombre": "Sant Silvestre del Vendrell",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-nadal-rotary-tortosa-2027-tortosa",
+    "nombre": "Cursa Solidària Nadal Rotary - Tortosa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-silvestre-aleixar-2027-l-aleixar",
+    "nombre": "Sant Silvestre l'Aleixar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-sant-silvestre-ampolla-2027-l-ampolla",
+    "nombre": "Cursa Sant Silvestre de l'Ampolla",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-llufa-2027-l-espluga-de-francoli",
+    "nombre": "Cursa de la Llufa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sant-silvestre-les-borges-camp-2027-les-borges-del-camp",
+    "nombre": "Sant Silvestre les Borges Del Camp",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trobada-sant-silvestre-rural-perafort-2027-perafort",
+    "nombre": "Trobada de Sant Silvestre Rural de Perafort",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-vip-muntanya-sant-silvestre-2027-vimbodi-i-poblet",
+    "nombre": "Cursa ViP de Muntanya Sant Silvestre",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trencacims-pauls-2027-pauls-2",
+    "nombre": "Trencacims Paüls",
+    "kind": "fusionada",
+    "detail": "trencacims-pauls-2027-pauls"
+   }
+  ],
+  "email": true
  }
 ]

@@ -444,6 +444,15 @@
    "nuevas": 3,
    "fin": "2026-12-28T23:10+01:00",
    "segundos": 53
+  },
+  "provincia-de-tarragona": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 156,
+   "nuevas": 14,
+   "fin": "2026-12-28T23:14+01:00",
+   "segundos": 237
   }
  }
 }
