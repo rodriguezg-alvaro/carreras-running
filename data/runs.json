@@ -47770,5 +47770,218 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-girona",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 209,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 484,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 86,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 541,
+   "ninguna distancia entre 4.5 y 42.5 km": 16,
+   "no es carrera a pie": 9,
+   "ya celebrada": 2
+  },
+  "tras_deduplicar": 150,
+  "nuevas": 18,
+  "actualizadas": 132,
+  "total_maestro": 173,
+  "publicadas": 6228,
+  "publicadas_region": 166,
+  "cambios": [
+   {
+    "race_id": "sant-silvestre-bolvir-2027-bolvir",
+    "nombre": "Sant Silvestre de Bolvir",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run4cancer-aiguaviva-2027-aiguaviva",
+    "nombre": "Run4Cancer - Aiguaviva",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run4cancer-angles-2027-angles",
+    "nombre": "Run4Cancer - Anglès",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run4cancer-bellcaire-emporda-2027-bellcaire-d-emporda",
+    "nombre": "Run4Cancer - Bellcaire d'Empordà",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run4cancer-flaca-st-joan-mollet-2027-flaca",
+    "nombre": "Run4Cancer - Flaçà - St. Joan de Mollet",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run4cancer-macanet-selva-2027-macanet-de-la-selva",
+    "nombre": "Run4Cancer - Maçanet de la Selva",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run4cancer-navata-2027-navata",
+    "nombre": "Run4Cancer - Navata",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run4cancer-olot-2027-olot",
+    "nombre": "Run4Cancer - Olot",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run4cancer-palafrugell-2027-palafrugell",
+    "nombre": "Run4Cancer - Palafrugell",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run4cancer-planoles-2027-planoles",
+    "nombre": "Run4Cancer - Planoles",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run4cancer-porqueres-2027-porqueres",
+    "nombre": "Run4Cancer - Porqueres",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run4cancer-riudellots-selva-2027-riudellots-de-la-selva",
+    "nombre": "Run4Cancer - Riudellots de la Selva",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run4cancer-salt-2027-salt",
+    "nombre": "Run4Cancer - Salt",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "run4cancer-tossa-mar-2027-tossa-de-mar",
+    "nombre": "Run4Cancer - Tossa de Mar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-solidaria-serinya-mas-casadevall-2027-serinya",
+    "nombre": "Cursa Solidària Serinyà – Mas Casadevall",
+    "kind": "fecha_cambiada",
+    "detail": "2027-02-21 → 2027-02-22"
+   },
+   {
+    "race_id": "santa-market-backyard-legend-2027-santa-cristina-d-aro",
+    "nombre": "Santa Market Backyard Legend",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ferradura-vall-llobrega-2027-vall-llobrega",
+    "nombre": "La Ferradura de Vall-llobrega",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dona-roses-2027-roses",
+    "nombre": "Cursa de la Dona de Roses",
+    "kind": "fecha_cambiada",
+    "detail": "2027-09-19 → 2027-09-01"
+   },
+   {
+    "race_id": "mitja-olla-nuria-2027-queralbs",
+    "nombre": "Olla de Núria",
+    "kind": "fecha_cambiada",
+    "detail": "2027-09-19 → 2027-09-18"
+   },
+   {
+    "race_id": "cursa-rac1-platja-aro-2027-castell-d-aro-platja-d-aro-i-s",
+    "nombre": "La Cursa de RAC1 Platja d'Aro",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-17 → 2027-10-01"
+   },
+   {
+    "race_id": "cursa-familiar-per-vida-girona-2027-girona",
+    "nombre": "Cursa Familiar per la Vida Girona",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-10-01"
+   },
+   {
+    "race_id": "mitja-marato-puigcerda-2027-puigcerda",
+    "nombre": "Mitja Marató de Puigcerdà",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-17 → 2027-10-01"
+   },
+   {
+    "race_id": "cursa-entrepobles-garrotxa-2027-olot",
+    "nombre": "Cursa Entrepobles La Garrotxa",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-21 → 2027-11-01"
+   },
+   {
+    "race_id": "mitja-marato-ripoll-2027-ripoll",
+    "nombre": "Mitja Marató Ripoll",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "mitja-figueras-2027-figueres",
+    "nombre": "La Mitja de Figueres",
+    "kind": "fecha_cambiada",
+    "detail": "2027-12-05 → 2027-12-01"
+   },
+   {
+    "race_id": "st-esteve-run-2027-l-escala",
+    "nombre": "St. Esteve Run",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "cursa-dona-jonquera-2027-la-jonquera",
+    "nombre": "Cursa de la Dona de la Jonquera",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
