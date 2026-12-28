@@ -45384,5 +45384,128 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-almeria",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 320,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 405,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 40,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 1,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 648,
+   "ya celebrada": 5,
+   "no es carrera a pie": 8,
+   "ninguna distancia entre 4.5 y 42.5 km": 1
+  },
+  "tras_deduplicar": 70,
+  "nuevas": 3,
+  "actualizadas": 67,
+  "total_maestro": 117,
+  "publicadas": 6145,
+  "publicadas_region": 109,
+  "cambios": [
+   {
+    "race_id": "san-silvestre-nijar-2027-nijar",
+    "nombre": "San Silvestre - Níjar",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "ciudad-berja-fuentes-vida-2027-berja",
+    "nombre": "Carrera Ciudad de Berja - Fuentes de Vida",
+    "kind": "fecha_cambiada",
+    "detail": "2027-02-14 → 2027-02-01"
+   },
+   {
+    "race_id": "urbana-antas-2027-antas",
+    "nombre": "Carrera Urbana de Antas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "media-maraton-ciudad-hortalizas-2027-el-ejido",
+    "nombre": "Media Maratón \"Ciudad de las Hortalizas\"",
+    "kind": "fecha_cambiada",
+    "detail": "2027-05-09 → 2027-05-01"
+   },
+   {
+    "race_id": "road-vicar-2027-vicar",
+    "nombre": "Road Running Vícar",
+    "kind": "fecha_cambiada",
+    "detail": "2027-06-05 → 2027-06-01"
+   },
+   {
+    "race_id": "nocturna-contra-cancer-ciudad-almeria-2027-almeria",
+    "nombre": "Carrera Nocturna Contra El Cancer Ciudad de Almeria",
+    "kind": "fecha_cambiada",
+    "detail": "2027-07-03 → 2027-07-01"
+   },
+   {
+    "race_id": "san-juan-terreros-2027-pulpi",
+    "nombre": "San Juan de Los Terreros",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-23 → 2027-10-01"
+   },
+   {
+    "race_id": "cxm-castillo-tahal-2027-tahal",
+    "nombre": "CxM Castillo de Tahal",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-23 → 2027-10-01"
+   },
+   {
+    "race_id": "solidaria-autismo-gallardos-2027-los-gallardos",
+    "nombre": "Carrera Solidaria por el Autismo Los Gallardos",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "media-maraton-ciudad-roquetas-2027-roquetas-de-mar",
+    "nombre": "Media Maratón Ciudad de Roquetas",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-28 → 2027-11-01"
+   },
+   {
+    "race_id": "benefica-ranpjn-2027-vera",
+    "nombre": "Carrera Benéfica RANPJN",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "san-silvestre-ciudad-almeria-2027-almeria",
+    "nombre": "San Silvestre Ciudad de Almería",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
