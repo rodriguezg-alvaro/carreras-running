@@ -46472,5 +46472,331 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-cadiz",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 80,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 420,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 100,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 409,
+   "no es carrera a pie": 7,
+   "ninguna distancia entre 4.5 y 42.5 km": 4
+  },
+  "tras_deduplicar": 132,
+  "nuevas": 2,
+  "actualizadas": 130,
+  "total_maestro": 192,
+  "publicadas": 6185,
+  "publicadas_region": 187,
+  "cambios": [
+   {
+    "race_id": "pilar-marianistas-2027-jerez-de-la-frontera",
+    "nombre": "Carrera El Pilar-Marianistas",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "desafio-sotogrande-solidario-2027-san-roque",
+    "nombre": "Desafío Sotogrande Solidario",
+    "kind": "fecha_confirmada",
+    "detail": "2027-01-30"
+   },
+   {
+    "race_id": "solidaria-son-bosco-2027-jerez-de-la-frontera",
+    "nombre": "Carrera Solidaria Son Bosco",
+    "kind": "fecha_cambiada",
+    "detail": "2027-02-07 → 2027-02-01"
+   },
+   {
+    "race_id": "villa-algar-2027-algar",
+    "nombre": "Carrera Popular Villa de Algar",
+    "kind": "fecha_cambiada",
+    "detail": "2027-03-14 → 2027-03-01"
+   },
+   {
+    "race_id": "media-maraton-trebujena-rio-guadalquivir-2027-trebujena",
+    "nombre": "Media Maratón Trebujena Rio Guadalquivir",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-04 → 2027-03-01"
+   },
+   {
+    "race_id": "eco-cross-parque-guadalete-2027-el-puerto-de-santa-maria",
+    "nombre": "Eco Cross Parque del Guadalete",
+    "kind": "fecha_cambiada",
+    "detail": "2027-03-28 → 2027-03-07 (confirmada)"
+   },
+   {
+    "race_id": "urbana-upacesur-banco-mediolanum-2027-jerez-de-la-frontera",
+    "nombre": "Carrera Urbana Upacesur-Banco Mediolanum",
+    "kind": "fecha_cambiada",
+    "detail": "2027-03-20 → 2027-03-14 (confirmada)"
+   },
+   {
+    "race_id": "igualdad-2027-chipiona",
+    "nombre": "Carrera de la Igualdad",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-18 → 2027-04-01"
+   },
+   {
+    "race_id": "tu-meta-mas-solidaria-2027-jerez-de-la-frontera",
+    "nombre": "Carrera Popular Tu Meta Más Solidaria",
+    "kind": "fecha_cambiada",
+    "detail": "2027-04-04 → 2027-04-01"
+   },
+   {
+    "race_id": "awa-beach-moon-2027-chipiona",
+    "nombre": "AWA Beach Moon Trail",
+    "kind": "fecha_cambiada",
+    "detail": "2027-07-03 → 2027-07-01"
+   },
+   {
+    "race_id": "playa-barrosa-2027-chiclana-de-la-frontera",
+    "nombre": "Carrera Playa de la Barrosa",
+    "kind": "fecha_cambiada",
+    "detail": "2027-07-25 → 2027-07-18 (confirmada)"
+   },
+   {
+    "race_id": "sindrome-rett-2027-conil-de-la-frontera",
+    "nombre": "Carrera de Roche por el Síndrome de Rett",
+    "kind": "fecha_cambiada",
+    "detail": "2027-08-08 → 2027-08-01"
+   },
+   {
+    "race_id": "playas-cadiz-2027-cadiz",
+    "nombre": "Carrera Popular Playas de Cádiz",
+    "kind": "fecha_cambiada",
+    "detail": "2027-08-15 → 2027-08-01"
+   },
+   {
+    "race_id": "nocturna-ciudad-castillo-2027-jimena-de-la-frontera",
+    "nombre": "Carrera Nocturna \"Ciudad del Castillo\"",
+    "kind": "fecha_cambiada",
+    "detail": "2027-08-13 → 2027-08-01"
+   },
+   {
+    "race_id": "nocturna-anos-chiclana-ciudad-2027-chiclana-de-la-frontera",
+    "nombre": "Carrera Nocturna Playa de la Barrosa",
+    "kind": "fecha_cambiada",
+    "detail": "2027-08-28 → 2027-08-14 (confirmada)"
+   },
+   {
+    "race_id": "urbana-villa-gastor-2027-el-gastor",
+    "nombre": "Carrera Urbana El Gastor",
+    "kind": "fecha_cambiada",
+    "detail": "2027-09-25 → 2027-09-01"
+   },
+   {
+    "race_id": "5k-valdelagrana-2027-el-puerto-de-santa-maria",
+    "nombre": "5K Valdelagrana",
+    "kind": "fecha_cambiada",
+    "detail": "2027-09-05 → 2027-09-01"
+   },
+   {
+    "race_id": "santo-angel-policia-nacional-2027-jerez-de-la-frontera",
+    "nombre": "Carrera Popular Santo Angel Policía Nacional",
+    "kind": "fecha_cambiada",
+    "detail": "2027-09-12 → 2027-09-01"
+   },
+   {
+    "race_id": "media-maraton-ciudad-algeciras-2027-algeciras",
+    "nombre": "Media Maratón Ciudad de Algeciras",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-02 → 2027-10-01"
+   },
+   {
+    "race_id": "atletica-chiclana-sancti-petri-2027-chiclana-de-la-frontera",
+    "nombre": "Carrera Atlética Chiclana - Sancti Petri",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-17 → 2027-10-01"
+   },
+   {
+    "race_id": "10k-correplayas-paco-guisado-2027-chipiona",
+    "nombre": "10k Correplayas Memorial Paco Guisado",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-24 → 2027-10-01"
+   },
+   {
+    "race_id": "playa-regla-2027-chipiona",
+    "nombre": "Carrera Popular Playa de Regla",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-10 → 2027-10-01"
+   },
+   {
+    "race_id": "media-maraton-jerez-2027-jerez-de-la-frontera",
+    "nombre": "Media Maratón Ciudad de Jerez",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-17 → 2027-10-01"
+   },
+   {
+    "race_id": "marcha-autismo-2027-medina-sidonia",
+    "nombre": "Marcha-Carrera Por El Autismo",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-24 → 2027-10-01"
+   },
+   {
+    "race_id": "marcha-rolucan-contra-cancer-mama-2027-rota",
+    "nombre": "Carrera Y Marcha Rolucan Contra El Cáncer de Mama",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-16 → 2027-10-01"
+   },
+   {
+    "race_id": "nocturna-dia-mundial-enfermos-alzheimer-2027-san-fernando",
+    "nombre": "Carrera Popular Nocturna Día Mundial Enfermos de Alzheimer",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-16 → 2027-10-01"
+   },
+   {
+    "race_id": "nutrias-pantaneras-2027-ubrique",
+    "nombre": "Carrera Popular Nutrias Pantaneras",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-24 → 2027-10-01"
+   },
+   {
+    "race_id": "trail-pueblos-blancos-2027-setenil-de-las-bodegas",
+    "nombre": "CXM Trail Pueblos Blancos",
+    "kind": "fecha_concretada",
+    "detail": "2027-10-09"
+   },
+   {
+    "race_id": "urbana-ciudad-algeciras-2027-algeciras",
+    "nombre": "Carrera Urbana Ciudad de Algeciras",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-27 → 2027-11-01"
+   },
+   {
+    "race_id": "urbana-ciudad-chiclana-2027-chiclana-de-la-frontera",
+    "nombre": "Carrera Urbana Ciudad de Chiclana",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-21 → 2027-11-01"
+   },
+   {
+    "race_id": "media-maraton-ciudad-cadiz-2027-cadiz",
+    "nombre": "Media Maratón Ciudad de Cádiz",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "puerto-menesteo-2027-el-puerto-de-santa-maria",
+    "nombre": "Carrera Popular Puerto Menesteo",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-21 → 2027-11-01"
+   },
+   {
+    "race_id": "villa-grazalema-2027-grazalema",
+    "nombre": "Carrera Popular Villa de Grazalema",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-01"
+   },
+   {
+    "race_id": "solidaria-contra-ictus-jerez-2027-jerez-de-la-frontera",
+    "nombre": "Carrera Solidaria Contra el Ictus - Jerez",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-31 → 2027-11-01"
+   },
+   {
+    "race_id": "inmaculada-alcaldesa-perpetua-2027-la-linea-de-la-concepcion",
+    "nombre": "Carrera Popular de la Inmaculada 'Alcaldesa Perpetua'",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-27 → 2027-11-01"
+   },
+   {
+    "race_id": "san-roque-contra-violencia-genero-2027-san-roque",
+    "nombre": "Carrera Popular San Roque contra la violencia de Género",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-20 → 2027-11-01"
+   },
+   {
+    "race_id": "solidaria-desafio-ela-tarifa-2027-tarifa",
+    "nombre": "Carrera Solidaria Desafío ELA - Tarifa",
+    "kind": "fecha_cambiada",
+    "detail": "2027-10-31 → 2027-11-01"
+   },
+   {
+    "race_id": "cross-pinar-hierro-espartosa-2027-chiclana-de-la-frontera",
+    "nombre": "Cross Pinar Del Hierro Y la Espartosa",
+    "kind": "fecha_confirmada",
+    "detail": "2027-11-14"
+   },
+   {
+    "race_id": "ciudad-jerez-2027-jerez-de-la-frontera",
+    "nombre": "Cross Popular Ciudad de Jerez",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-28"
+   },
+   {
+    "race_id": "solidaria-navidad-algeciras-2027-algeciras",
+    "nombre": "Carrera Solidaria de Navidad de Algeciras",
+    "kind": "fecha_cambiada",
+    "detail": "2027-12-19 → 2027-12-01"
+   },
+   {
+    "race_id": "montesierra-trail-teja-2027-jerez-de-la-frontera",
+    "nombre": "Montesierra Trail la Teja",
+    "kind": "fecha_cambiada",
+    "detail": "2027-12-05 → 2027-12-01"
+   },
+   {
+    "race_id": "urbana-navidena-puerto-serrano-2027-puerto-serrano",
+    "nombre": "Carrera Urbana Navideña de Puerto Serrano",
+    "kind": "fecha_cambiada",
+    "detail": "2027-12-19 → 2027-12-01"
+   },
+   {
+    "race_id": "navidad-villa-rota-2027-rota",
+    "nombre": "Carrera Popular de Navidad Villa de Rota",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-cruz-valle-2027-san-jose-del-valle",
+    "nombre": "Trail Cruz del Valle",
+    "kind": "fecha_cambiada",
+    "detail": "2027-12-05 → 2027-12-01"
+   },
+   {
+    "race_id": "estrecho-2027-tarifa",
+    "nombre": "Carrera Del Estrecho",
+    "kind": "fecha_cambiada",
+    "detail": "2027-12-05 → 2027-12-01"
+   },
+   {
+    "race_id": "cross-pinar-barrosa-2027-chiclana-de-la-frontera",
+    "nombre": "Cross Pinar de la Barrosa",
+    "kind": "fecha_confirmada",
+    "detail": "2027-12-12"
+   }
+  ],
+  "email": true
  }
 ]

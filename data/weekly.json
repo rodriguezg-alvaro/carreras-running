@@ -136,6 +136,15 @@
    "nuevas": 18,
    "fin": "2026-12-28T12:00+01:00",
    "segundos": 649
+  },
+  "provincia-de-cadiz": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 187,
+   "nuevas": 2,
+   "fin": "2026-12-28T12:02+01:00",
+   "segundos": 145
   }
  }
 }
