@@ -49187,5 +49187,182 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-malaga",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 1,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 1181,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 434,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 113,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 1332,
+   "no es carrera a pie": 14,
+   "ninguna distancia entre 4.5 y 42.5 km": 17,
+   "ya celebrada": 1
+  },
+  "tras_deduplicar": 196,
+  "nuevas": 9,
+  "actualizadas": 187,
+  "total_maestro": 206,
+  "publicadas": 6278,
+  "publicadas_region": 196,
+  "cambios": [
+   {
+    "race_id": "cxm-trail-manilva-2027-manilva",
+    "nombre": "CxM Trail Manilva",
+    "kind": "fecha_confirmada",
+    "detail": "2027-01-16"
+   },
+   {
+    "race_id": "sanse-run-frigiliana-2027-frigiliana",
+    "nombre": "Carrera Popular Sanse Run Frigiliana",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "maraton-sierra-blanca-break-your-limits-2027-marbella",
+    "nombre": "Maratón Sierra Blanca Break Your Limits",
+    "kind": "fecha_concretada",
+    "detail": "2027-02-13"
+   },
+   {
+    "race_id": "mini-maraton-pena-baston-rafael-fuentes-2027-malaga",
+    "nombre": "Mini Maratón Peña el Bastón Memorial Rafael Fuentes",
+    "kind": "fecha_cambiada",
+    "detail": "2027-03-07 → 2027-02-21 (confirmada)"
+   },
+   {
+    "race_id": "trail-canada-lobo-2027-torremolinos",
+    "nombre": "Trail Cañada del Lobo",
+    "kind": "fecha_concretada",
+    "detail": "2027-03-07"
+   },
+   {
+    "race_id": "medio-maraton-alora-valle-sol-2027-alora",
+    "nombre": "Medio Maratón Álora Valle del Sol",
+    "kind": "fecha_concretada",
+    "detail": "2027-03-07"
+   },
+   {
+    "race_id": "cxm-villa-casares-2027-casares",
+    "nombre": "CxM Villa de Casares",
+    "kind": "fecha_confirmada",
+    "detail": "2027-03-27"
+   },
+   {
+    "race_id": "urbana-ciudad-jardin-malaga-2027-malaga",
+    "nombre": "Carrera Urbana Ciudad Jardín Málaga",
+    "kind": "fecha_cambiada",
+    "detail": "2027-02-07 → 2027-04-04 (confirmada)"
+   },
+   {
+    "race_id": "cxm-tolox-corazon-sierra-nieves-2027-tolox",
+    "nombre": "CxM Tolox Corazón de la Sierra de las Nieves",
+    "kind": "fecha_concretada",
+    "detail": "2027-04-25"
+   },
+   {
+    "race_id": "sierra-blanca-estates-marbella-half-marathon-2027-marbella",
+    "nombre": "Sierra Blanca Estates Marbella Media Maratón",
+    "kind": "fecha_concretada",
+    "detail": "2027-09-26"
+   },
+   {
+    "race_id": "maraton-estepona-jardin-costa-sol-2027-malaga",
+    "nombre": "Maratón de Estepona Jardin de la Costa Del Sol",
+    "kind": "fecha_concretada",
+    "detail": "2027-10-10"
+   },
+   {
+    "race_id": "media-maraton-fuengirola-2027-fuengirola",
+    "nombre": "Media Maratón de Fuengirola",
+    "kind": "fecha_cambiada",
+    "detail": "2027-11-14 → 2027-11-07 (confirmada)"
+   },
+   {
+    "race_id": "navidad-estepona-2027-estepona",
+    "nombre": "Carrera de Navidad de Estepona",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-velez-malaga-2027-velez-malaga",
+    "nombre": "San Silvestre - Vélez-Málaga",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-archidonesa-2027-archidona",
+    "nombre": "San Silvestre Archidonesa",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-arriate-2027-arriate",
+    "nombre": "San Silvestre de Arriate",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-competena-2027-competa",
+    "nombre": "San Silvestre Competeña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-nerjena-2027-nerja",
+    "nombre": "San Silvestre Nerjeña",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-km-solidario-rincon-victoria-2027-rincon-de-la-victoria",
+    "nombre": "San Silvestre y Km Solidario de Rincón de la Victoria",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-torremolinos-2027-torremolinos",
+    "nombre": "San Silvestre de Torremolinos",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "sierra-blanca-estates-marbella-media-maraton-2027-marbella",
+    "nombre": "Sierra Blanca Estates Marbella Media Maratón",
+    "kind": "fusionada",
+    "detail": "sierra-blanca-estates-marbella-half-marathon-2027-marbella"
+   }
+  ],
+  "email": true
  }
 ]
