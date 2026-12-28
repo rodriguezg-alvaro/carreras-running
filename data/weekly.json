@@ -99,7 +99,9 @@
    "carreras": 119,
    "nuevas": 6,
    "fin": "2026-12-28T11:41+01:00",
-   "segundos": 335
+   "segundos": 335,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-bizkaia": {
    "intentos": 1,
@@ -108,7 +110,9 @@
    "carreras": 147,
    "nuevas": 3,
    "fin": "2026-12-28T11:46+01:00",
-   "segundos": 258
+   "segundos": 258,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-burgos": {
    "intentos": 1,
@@ -117,7 +121,9 @@
    "carreras": 49,
    "nuevas": 2,
    "fin": "2026-12-28T11:47+01:00",
-   "segundos": 108
+   "segundos": 108,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-caceres": {
    "intentos": 1,
@@ -126,7 +132,9 @@
    "carreras": 62,
    "nuevas": 2,
    "fin": "2026-12-28T11:49+01:00",
-   "segundos": 97
+   "segundos": 97,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "comunidad-de-madrid": {
    "intentos": 1,
@@ -135,7 +143,9 @@
    "carreras": 367,
    "nuevas": 18,
    "fin": "2026-12-28T12:00+01:00",
-   "segundos": 649
+   "segundos": 649,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-cadiz": {
    "intentos": 1,
@@ -144,7 +154,9 @@
    "carreras": 187,
    "nuevas": 2,
    "fin": "2026-12-28T12:02+01:00",
-   "segundos": 145
+   "segundos": 145,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "cantabria": {
    "intentos": 1,
@@ -153,7 +165,9 @@
    "carreras": 72,
    "nuevas": 6,
    "fin": "2026-12-28T12:05+01:00",
-   "segundos": 128
+   "segundos": 128,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-castellon": {
    "intentos": 1,
@@ -162,7 +176,9 @@
    "carreras": 144,
    "nuevas": 7,
    "fin": "2026-12-28T12:09+01:00",
-   "segundos": 276
+   "segundos": 276,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-ciudad-real": {
    "intentos": 1,
@@ -171,7 +187,9 @@
    "carreras": 71,
    "nuevas": 2,
    "fin": "2026-12-28T12:12+01:00",
-   "segundos": 134
+   "segundos": 134,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-cordoba": {
    "intentos": 1,
@@ -180,7 +198,9 @@
    "carreras": 110,
    "nuevas": 1,
    "fin": "2026-12-28T12:12+01:00",
-   "segundos": 54
+   "segundos": 54,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-barcelona": {
    "intentos": 1,
@@ -189,7 +209,9 @@
    "carreras": 434,
    "nuevas": 7,
    "fin": "2026-12-28T12:19+01:00",
-   "segundos": 392
+   "segundos": 392,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-cuenca": {
    "intentos": 1,
@@ -198,7 +220,9 @@
    "carreras": 66,
    "nuevas": 1,
    "fin": "2026-12-28T12:21+01:00",
-   "segundos": 99
+   "segundos": 99,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-gipuzkoa": {
    "intentos": 1,
@@ -207,7 +231,9 @@
    "carreras": 154,
    "nuevas": 1,
    "fin": "2026-12-28T12:25+01:00",
-   "segundos": 261
+   "segundos": 261,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-girona": {
    "intentos": 1,
@@ -216,7 +242,9 @@
    "carreras": 166,
    "nuevas": 18,
    "fin": "2026-12-28T12:28+01:00",
-   "segundos": 147
+   "segundos": 147,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-granada": {
    "intentos": 1,
@@ -225,7 +253,9 @@
    "carreras": 149,
    "nuevas": 1,
    "fin": "2026-12-28T12:29+01:00",
-   "segundos": 79
+   "segundos": 79,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-guadalajara": {
    "intentos": 1,
@@ -234,7 +264,9 @@
    "carreras": 60,
    "nuevas": 2,
    "fin": "2026-12-28T12:31+01:00",
-   "segundos": 95
+   "segundos": 95,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-huelva": {
    "intentos": 1,
@@ -243,7 +275,9 @@
    "carreras": 66,
    "nuevas": 1,
    "fin": "2026-12-28T12:31+01:00",
-   "segundos": 41
+   "segundos": 41,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-huesca": {
    "intentos": 1,
@@ -252,7 +286,9 @@
    "carreras": 52,
    "nuevas": 1,
    "fin": "2026-12-28T12:33+01:00",
-   "segundos": 103
+   "segundos": 103,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   }
  }
 }
