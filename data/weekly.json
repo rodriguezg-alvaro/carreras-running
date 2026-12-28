@@ -55,6 +55,15 @@
    "nuevas": 3,
    "fin": "2026-12-28T03:53+01:00",
    "segundos": 266
+  },
+  "provincia-de-sevilla": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 160,
+   "nuevas": 3,
+   "fin": "2026-12-28T03:56+01:00",
+   "segundos": 135
   }
  }
 }
