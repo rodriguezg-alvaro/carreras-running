@@ -19,6 +19,15 @@
    "nuevas": 0,
    "fin": "2026-12-28T03:38+01:00",
    "segundos": 94
+  },
+  "provincia-de-albacete": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 73,
+   "nuevas": 2,
+   "fin": "2026-12-28T03:40+01:00",
+   "segundos": 131
   }
  }
 }
