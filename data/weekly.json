@@ -163,6 +163,15 @@
    "nuevas": 7,
    "fin": "2026-12-28T12:09+01:00",
    "segundos": 276
+  },
+  "provincia-de-ciudad-real": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 71,
+   "nuevas": 2,
+   "fin": "2026-12-28T12:12+01:00",
+   "segundos": 134
   }
  }
 }
