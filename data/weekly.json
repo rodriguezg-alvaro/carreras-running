@@ -334,6 +334,17 @@
    "nuevas": 6,
    "fin": "2026-12-28T22:34+01:00",
    "segundos": 156
+  },
+  "provincia-de-lleida": {
+   "intentos": 1,
+   "estado": "avisos",
+   "problemas": [
+    "running_life: HTTPError: 404 Client Error: Not Found for url: https://running.life/calendario-carreras/espana/cataluna?page=47"
+   ],
+   "carreras": 150,
+   "nuevas": 3,
+   "fin": "2026-12-28T22:39+01:00",
+   "segundos": 273
   }
  }
 }
