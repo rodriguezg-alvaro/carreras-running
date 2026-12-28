@@ -453,6 +453,15 @@
    "nuevas": 14,
    "fin": "2026-12-28T23:14+01:00",
    "segundos": 237
+  },
+  "provincia-de-teruel": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 49,
+   "nuevas": 2,
+   "fin": "2026-12-28T23:16+01:00",
+   "segundos": 107
   }
  }
 }
