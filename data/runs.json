@@ -46178,5 +46178,67 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-28",
+  "region_id": "provincia-de-caceres",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 7,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 191,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 76,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 25,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "ninguna distancia entre 4.5 y 42.5 km": 11,
+   "municipio fuera de la región": 169,
+   "no es carrera a pie": 8
+  },
+  "tras_deduplicar": 62,
+  "nuevas": 2,
+  "actualizadas": 60,
+  "total_maestro": 64,
+  "publicadas": 6165,
+  "publicadas_region": 62,
+  "cambios": [
+   {
+    "race_id": "montana-sierra-mosca-2027-caceres",
+    "nombre": "Carrera por Montaña Sierra de la Mosca",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "backyard-passio-montanchez-endure-2027-montanchez",
+    "nombre": "Backyard Passio Montánchez Endure",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]

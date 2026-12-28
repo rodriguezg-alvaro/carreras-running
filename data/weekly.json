@@ -118,6 +118,15 @@
    "nuevas": 2,
    "fin": "2026-12-28T11:47+01:00",
    "segundos": 108
+  },
+  "provincia-de-caceres": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 62,
+   "nuevas": 2,
+   "fin": "2026-12-28T11:49+01:00",
+   "segundos": 97
   }
  }
 }
