@@ -51193,5 +51193,67 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-29",
+  "region_id": "provincia-de-zamora",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 1,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 524,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 211,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 13,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 669,
+   "no es carrera a pie": 1,
+   "ninguna distancia entre 4.5 y 42.5 km": 1
+  },
+  "tras_deduplicar": 49,
+  "nuevas": 1,
+  "actualizadas": 48,
+  "total_maestro": 50,
+  "publicadas": 6356,
+  "publicadas_region": 49,
+  "cambios": [
+   {
+    "race_id": "canones-duero-trail-2027-fermoselle",
+    "nombre": "Cañones del Duero Trail",
+    "kind": "fecha_cambiada",
+    "detail": "2027-01-16 → 2027-01-17 (confirmada)"
+   },
+   {
+    "race_id": "muy-silvestre-codesalina-2027-manzanal-de-arriba",
+    "nombre": "Muy Silvestre Codesalina",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]
