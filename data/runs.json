@@ -51255,5 +51255,86 @@
    }
   ],
   "email": true
+ },
+ {
+  "fecha": "2026-12-29",
+  "region_id": "provincia-de-zaragoza",
+  "fuentes": {
+   "sportmaniacs": {
+    "estado": "ok",
+    "carreras": 1,
+    "error": null
+   },
+   "youevent": {
+    "estado": "ok",
+    "carreras": 0,
+    "error": null
+   },
+   "running_life": {
+    "estado": "ok",
+    "carreras": 247,
+    "error": null
+   },
+   "gotrail": {
+    "estado": "ok",
+    "carreras": 117,
+    "error": null
+   },
+   "dorsal_pro": {
+    "estado": "ok",
+    "carreras": 63,
+    "error": null
+   },
+   "correrjuntos": {
+    "estado": "ok",
+    "carreras": 2,
+    "error": null
+   }
+  },
+  "descartes": {
+   "municipio fuera de la región": 188,
+   "ninguna distancia entre 4.5 y 42.5 km": 14,
+   "no es carrera a pie": 18,
+   "ya celebrada": 1
+  },
+  "tras_deduplicar": 120,
+  "nuevas": 4,
+  "actualizadas": 116,
+  "total_maestro": 122,
+  "publicadas": 6360,
+  "publicadas_region": 120,
+  "cambios": [
+   {
+    "race_id": "zaragoza-late-corre-anda-tu-corazon-2027-zaragoza",
+    "nombre": "Zaragoza Late Corre y Anda por tu Corazón",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "trail-iberica-used-2027-used",
+    "nombre": "Trail Ibérica Used",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "desafio-herrerino-2027-herrera-de-los-navarros",
+    "nombre": "Desafío Herrerino",
+    "kind": "fecha_confirmada",
+    "detail": "2027-05-08"
+   },
+   {
+    "race_id": "lobos-chiprana-san-silvestre-2027-chiprana",
+    "nombre": "Carrera de Lobos de Chiprana San Silvestre",
+    "kind": "nueva",
+    "detail": ""
+   },
+   {
+    "race_id": "san-silvestre-ejeana-solidaria-2027-ejea-de-los-caballeros",
+    "nombre": "San Silvestre Ejeana Solidaria",
+    "kind": "nueva",
+    "detail": ""
+   }
+  ],
+  "email": true
  }
 ]

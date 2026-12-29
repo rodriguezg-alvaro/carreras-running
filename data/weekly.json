@@ -542,6 +542,15 @@
    "nuevas": 1,
    "fin": "2026-12-29T04:51+01:00",
    "segundos": 119
+  },
+  "provincia-de-zaragoza": {
+   "intentos": 1,
+   "estado": "ok",
+   "problemas": [],
+   "carreras": 120,
+   "nuevas": 4,
+   "fin": "2026-12-29T04:55+01:00",
+   "segundos": 221
   }
  }
 }
