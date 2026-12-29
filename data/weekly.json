@@ -1,6 +1,6 @@
 {
  "semana": "2026-12-28",
- "resumen_enviado": null,
+ "resumen_enviado": "2026-12-29T04:56+01:00",
  "regiones": {
   "provincia-de-a-coruna": {
    "intentos": 1,
@@ -541,7 +541,9 @@
    "carreras": 49,
    "nuevas": 1,
    "fin": "2026-12-29T04:51+01:00",
-   "segundos": 119
+   "segundos": 119,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   },
   "provincia-de-zaragoza": {
    "intentos": 1,
@@ -550,7 +552,9 @@
    "carreras": 120,
    "nuevas": 4,
    "fin": "2026-12-29T04:55+01:00",
-   "segundos": 221
+   "segundos": 221,
+   "newsletter_intentos": 1,
+   "newsletter": "ok"
   }
  }
 }
